@@ -1,0 +1,37 @@
+# Total Commander NVDA add-on: Croatian, the source language of the texts.
+# Design and project: Nemoguća vizija; Coding: Claude (Anthropic). GPL-2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: nemovizTotalCommander 0.1.0\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: input help for NVDA+up arrow in a file panel.
+msgid "Reports the whole row of the focused item and its position"
+msgstr "Čita cijeli redak stavke u fokusu i njezin položaj"
+
+#. Translators: input help for Alt+1 to Alt+9 in a file panel.
+msgid "Reports a column after the name (Alt+1 to Alt+9); pressed twice, shows all columns"
+msgstr "Čita stupac iza imena (Alt+1 do Alt+9); pritisnuto dvaput brzo, prikazuje sve stupce"
+
+#. Translators: when there is nothing to report.
+msgid "Not available"
+msgstr "Nije dostupno"
+
+#. Translators: input help for Alt+Shift+P.
+msgid "Reports the path of the active panel; pressed twice, copies it to the clipboard"
+msgstr "Čita putanju aktivne ploče; pritisnuto dvaput brzo, kopira je u međuspremnik"
+
+#. Translators: input help for Alt+Shift+A.
+msgid "Reports which panel is active"
+msgstr "Kaže koja je ploča aktivna"
+
+#. Translators: {panel} is TC's own panel name, e.g. LEFT.
+msgid "Active panel {panel}"
+msgstr "Aktivna ploča {panel}"
+
+#. Translators: input help for NVDA+End in Total Commander's main window.
+msgid "Reports the status bar of the active panel"
+msgstr "Čita statusni redak aktivne ploče"

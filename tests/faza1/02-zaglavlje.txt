@@ -1,0 +1,7 @@
+# Phase 1: column titles from the header, sorted by name and by size.
+{DOWN 3}  # citaj.txt
+%1  # size
+%3  # attributes
+^{F6}  # sort by size
+%1
+%3

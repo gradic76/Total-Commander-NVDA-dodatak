@@ -1,0 +1,42 @@
+# Phase 1: file panel with our add-on. Left: .., Mapa A, Mapa B, citaj.txt, isto.txt, razlika.txt
+{DOWN}  # Mapa A
+{DOWN 2}  # citaj.txt
+{UP}  # Mapa B
+{END}  # last
+{HOME}  # .. (top of the sample folder)
+{DOWN}  # Mapa A
+{ENTER}  # into Mapa A: path, then ..
+{DOWN}  # a1.txt
+{BACKSPACE}  # back up: path, then Mapa A
+{DOWN 2}  # citaj.txt
+{SPACE}  # mark
+{SPACE}  # unmark
+{DOWN}  # isto.txt
+{SPACE}  # mark isto.txt
+{UP}  # citaj.txt
+{DOWN}  # isto.txt, marked
+NVDA+{UP}  # whole row and position
+%1  # size
+%2  # date
+%3  # attributes
+%4  # nothing there
+^{F6}  # sort by size: its title is drawn lower now
+%1  # size
+%3  # attributes
+^{F3}  # sort by name again
+%1 @150  # twice: all columns
+%1 @2500
+{ESC} @2000  # close the message
+%+p  # path
+%+a  # active panel
+NVDA+{END}  # status bar of the active panel
+{TAB}  # right panel
+%+a
+NVDA+{END}
+%+p
+{TAB}  # back to left
+{F5} @2000  # dialog
+NVDA+{END}  # status bar in a dialog: NVDA's own
+{ESC} @2000  # back from the dialog
+{HOME}  # ..
+NVDA+{UP}

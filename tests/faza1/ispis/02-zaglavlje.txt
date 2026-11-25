@@ -1,0 +1,24 @@
+﻿finished: True after 54 s
+nvda errors: 6 (see -LogFile for the full log)
+00:49:10.032 >>> disabled add-ons: addonupdater, extendedtotalcmd
+00:49:17.588     Radna površina | popis
+00:49:22.172 >>> nvda running: True
+00:49:26.361     Total Commander (x64) 11.56 - V-Híd Zrt
+00:49:26.363     LIJEVO  | popis
+00:49:26.364     .. proba
+00:49:28.837     .. proba
+00:49:29.911 >>> KEY {DOWN 3}  (citaj.txt)
+00:49:29.947     Mapa A | 1 od 5
+00:49:30.024     Mapa B | 2 od 5
+00:49:30.101     citaj.txt | 3 od 5
+00:49:31.775 >>> KEY %1  (size)
+00:49:31.879     Veličina: 99
+00:49:33.622 >>> KEY %3  (attributes)
+00:49:33.738     Atribut: -a--
+00:49:35.473 >>> KEY ^{F6}  (sort by size)
+00:49:35.684     citaj.txt | 3 od 5
+00:49:37.292 >>> KEY %1
+00:49:37.364     Veličina: 99
+00:49:39.112 >>> KEY %3
+00:49:39.181     Atribut: -a--
+00:49:42.437 >>> quitting nvda
