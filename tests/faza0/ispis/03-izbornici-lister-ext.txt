@@ -1,0 +1,66 @@
+﻿finished: True after 90 s
+nvda errors: 7 (see -LogFile for the full log)
+00:19:54.911 >>> disabled add-ons: addonupdater
+00:20:02.589     Radna površina | popis
+00:20:07.070 >>> nvda running: True
+00:20:11.382     Total Commander (x64) 11.56 - V-Híd Zrt
+00:20:11.383     LIJEVO  | popis
+00:20:11.392     ..; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  0 of 5
+00:20:14.085     ..; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  0 of 5
+00:20:14.924 >>> KEY {F10}  (main menu)
+00:20:15.007     Datoteka | podIzbornik | Alt+ | d
+00:20:16.610 >>> KEY {DOWN}
+00:20:16.666     Promijeni atribute... | p
+00:20:18.303 >>> KEY {DOWN}
+00:20:18.375     Spakiraj (sažmi)...\tAlt+F5 | s
+00:20:20.044 >>> KEY {DOWN}
+00:20:20.069     Raspakiraj specificirane datoteke...\tAlt+F9 | r
+00:20:21.738 >>> KEY {RIGHT}  (next menu)
+00:20:21.788     Datoteka | podIzbornik | Alt+ | d
+00:20:21.805     Označi skupinu...\tNum + | o
+00:20:23.445 >>> KEY {DOWN}
+00:20:23.485     Poništi označavanje skupine...\tNum - | z
+00:20:25.152 >>> KEY {DOWN}
+00:20:25.180     Označi sve\tCtrl Num + | č
+00:20:26.861 >>> KEY {ESC}
+00:20:26.893     Označavanje | podIzbornik | Alt+ | o
+00:20:28.484 >>> KEY {ESC}
+00:20:28.620     Total Commander (x64) 11.56 - V-Híd Zrt
+00:20:28.621     LIJEVO  | popis
+00:20:28.626     ..; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  0 of 5
+00:20:30.117 >>> KEY {HOME}
+00:20:30.173     ..; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  0 of 5
+00:20:31.816 >>> KEY {DOWN 3}  (citaj.txt)
+00:20:31.861     Mapa A; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  1 of 5
+00:20:31.938     Mapa B; Size: <DIR>; Date: 26.11.2026 00:20; Attributes: ----  2 of 5
+00:20:31.999     citaj.txt; Size: 99; Date: 26.11.2026 00:19; Attributes: -a--  3 of 5
+00:20:33.641 >>> KEY {F3}  (Lister)
+00:20:33.851     Lister - [c:\\app\\proba\\lijevo\\citaj.txt] | uređivanje | Prvi redak teksta. /
+00:20:36.667 >>> KEY {DOWN}
+00:20:36.692     Drugi redak | malo duzi od prvoga. /
+00:20:38.361 >>> KEY {DOWN}
+00:20:38.384     Treci redak. /
+00:20:40.069 >>> KEY {DOWN}
+00:20:40.090     prazno
+00:20:41.761 >>> KEY {RIGHT}  (character)
+00:20:41.784     P
+00:20:43.457 >>> KEY ^{RIGHT}  (word)
+00:20:45.083 >>> KEY ^{END}
+00:20:46.700 >>> KEY ^{HOME}
+00:20:48.334 >>> KEY NVDA+{UP}  (current line)
+00:20:48.401     Prvi redak teksta. /
+00:20:50.124 >>> KEY NVDA+t  (title)
+00:20:50.197     Lister - [c:\\app\\proba\\lijevo\\citaj.txt]
+00:20:51.835 >>> KEY {KP8}  (review: current line)
+00:20:51.863     Prvi redak teksta. /
+00:20:53.567 >>> KEY {KP9}  (review: next line)
+00:20:53.588     Drugi redak | malo duzi od prvoga. /
+00:20:55.289 >>> KEY NVDA+{DOWN}  (say all)
+00:20:55.379     CallbackCommand(name=say-all:lineReached) | Prvi redak teksta. /
+00:20:59.492 >>> KEY {ESC}  (close Lister)
+00:20:59.562     Total Commander (x64) 11.56 - V-Híd Zrt
+00:20:59.585     LIJEVO  | popis
+00:20:59.591     citaj.txt; Size: 99; Date: 26.11.2026 00:19; Attributes: -a--  3 of 5
+00:21:01.521 >>> KEY NVDA+{UP}
+00:21:01.596     citaj.txt; Size: 99; Date: 26.11.2026 00:19; Attributes: -a-- Left pannel
+00:21:04.811 >>> quitting nvda

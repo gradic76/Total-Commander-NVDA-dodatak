@@ -1,0 +1,27 @@
+# Phase 0: menus and Lister. Left: .., Mapa A, Mapa B, citaj.txt, isto.txt, razlika.txt
+{F10}  # main menu
+{DOWN}
+{DOWN}
+{DOWN}
+{RIGHT}  # next menu
+{DOWN}
+{DOWN}
+{ESC}
+{ESC}
+{HOME}
+{DOWN 3}  # citaj.txt
+{F3} @3000  # Lister
+{DOWN}
+{DOWN}
+{DOWN}
+{RIGHT}  # character
+^{RIGHT}  # word
+^{END}
+^{HOME}
+NVDA+{UP}  # current line
+NVDA+t  # title
+{KP8}  # review: current line
+{KP9}  # review: next line
+NVDA+{DOWN} @4000  # say all
+{ESC} @2000  # close Lister
+NVDA+{UP}

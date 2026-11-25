@@ -1,0 +1,52 @@
+# Phase 0: file panel. Left: .., Mapa A, Mapa B, citaj.txt, isto.txt, razlika.txt
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Children()
+! [Tc]::U50All()
+{DOWN}  # Mapa A
+{DOWN 2}  # citaj.txt
+{UP}  # Mapa B
+{END}  # last
+{HOME}  # first
+{DOWN}  # Mapa A
+{ENTER}  # into Mapa A
+{DOWN}  # a1.txt
+{BACKSPACE}  # back up
+{DOWN 3}  # citaj.txt
+{SPACE}  # space: select
+{SPACE}  # space: unselect
+{INSERT}  # insert: select and move
+NVDA+{UP}  # say current line
+NVDA+t  # title
+NVDA+{END}  # status bar
+{TAB}  # right panel
+{TAB}  # back to left
+r  # letter: quick search
+{ESC}
++{F10}  # context menu
+{DOWN}
+{ESC}
+%{F1}  # drive menu
+{DOWN}
+{ESC}
+^d  # directory hotlist
+{ESC}
+# Object navigation around the list: path, header, status bar windows
+NVDA+{KP5}  # navigator object
+NVDA+{KP4}  # previous object
+NVDA+{KP4}
+NVDA+{KP4}
+NVDA+{KP4}
+NVDA+{KP4}
+NVDA+{KP6}  # next object
+NVDA+{KP6}
+NVDA+{KP6}
+NVDA+{KP6}
+NVDA+{KP6}
+NVDA+{KP6}
+NVDA+{KP8}  # parent
+NVDA+{KPMINUS}  # navigator to focus
+# Screen review: everything the display model has, top to bottom
+NVDA+{KP7}  # review mode
+{KP7 40}  # up to the top
+{KP9 40} @3000  # every line down
+! [Tc]::U50(1000)

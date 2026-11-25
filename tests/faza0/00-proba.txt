@@ -1,0 +1,16 @@
+# Smoke test: does the setup work, WM_USER+50 from outside, NVDA's screen review on TC.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Children()
+! [Tc]::U50All()
+{DOWN}  # next item
+{DOWN}
+NVDA+t  # title
+NVDA+{END}  # status bar
+NVDA+{TAB}  # focus
+{KP5}  # review: current character
+NVDA+{KP7}  # review mode (object / document / screen)
+{KP8}  # review: current line
+{KP7}  # review: previous line
+{KP9}  # review: next line
+{TAB}  # other panel
+! [Tc]::U50(1000)

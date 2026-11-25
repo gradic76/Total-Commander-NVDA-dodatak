@@ -1,0 +1,159 @@
+﻿finished: True after 143 s
+nvda errors: 10 (see -LogFile for the full log)
+00:23:51.358 >>> disabled add-ons: addonupdater
+00:23:58.830     Radna površina | popis
+00:24:03.494 >>> nvda running: True
+00:24:07.728     Total Commander (x64) 11.56 - V-Híd Zrt
+00:24:07.729     LIJEVO  | popis
+00:24:07.738     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:10.389     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:10.428     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:11.261 >>> RUN Add-Type -Path C:\app\tc.cs
+00:24:11.354 >>> KEY {TAB}  (right panel)
+00:24:11.463     DESNO  | popis
+00:24:11.469     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 4
+00:24:11.487     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 4
+00:24:13.044 >>> KEY {HOME}
+00:24:13.111     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 4
+00:24:14.742 >>> KEY {DOWN 3}  (razlika.txt)
+00:24:14.786     Mapa A; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  1 of 4
+00:24:14.863     isto.txt; Size: 29; Date: 26.11.2026 00:23; Attributes: -a--  2 of 4
+00:24:14.925     razlika.txt; Size: 36; Date: 26.11.2026 00:23; Attributes: -a--  3 of 4
+00:24:16.577 >>> KEY {TAB}  (left panel)
+00:24:16.633     LIJEVO  | popis
+00:24:16.640     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:16.658     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:18.205 >>> KEY {HOME}
+00:24:18.262     ..; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  0 of 5
+00:24:19.901 >>> KEY {DOWN 5}  (razlika.txt)
+00:24:19.942     Mapa A; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  1 of 5
+00:24:20.004     Mapa B; Size: <DIR>; Date: 26.11.2026 00:24; Attributes: ----  2 of 5
+00:24:20.068     citaj.txt; Size: 99; Date: 26.11.2026 00:23; Attributes: -a--  3 of 5
+00:24:20.133     isto.txt; Size: 29; Date: 26.11.2026 00:23; Attributes: -a--  4 of 5
+00:24:20.213     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:24:21.862 >>> RUN [Tc]::Cmd(2022)
+00:24:21.883 >>> RUN Start-Sleep 3
+00:24:22.359     Usporedi sadržaj
+00:24:22.362     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+00:24:22.391     1:Jedan2:Dva3:Tri4:Cetiri5:
+00:24:24.906 >>> KEY NVDA+t  (compare by content)
+00:24:24.988     Usporedi sadržaj
+00:24:26.634 >>> KEY {DOWN}
+00:24:28.344 >>> KEY {DOWN}
+00:24:30.042 >>> KEY {TAB}
+00:24:30.074     1:Jedan2:Dva i pol3:Tri4:Cetiri5:Pet6:
+00:24:31.658 >>> KEY {TAB}
+00:24:31.692     2:Dva2:Dva i pol
+00:24:33.290 >>> KEY {TAB}
+00:24:33.336     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+00:24:34.909 >>> KEY NVDA+{KP7}  (review mode)
+00:24:34.985     Pregled zaslona
+00:24:34.986     Usporedi Sljedeća razlika Prethodna razlika Font
+00:24:36.740 >>> KEY {KP8}
+00:24:36.755     Usporedi Sljedeća razlika Prethodna razlika Font
+00:24:38.464 >>> KEY {KP9}
+00:24:38.486     Binarno
+00:24:40.178 >>> KEY {KP9}
+00:24:40.200     Ignoriraj ponavljane razmake
+00:24:41.902 >>> KEY {KP9}
+00:24:41.926     2
+00:24:43.616 >>> KEY NVDA+{KP7}
+00:24:43.682     Nema sljedećeg modusa pregleda
+00:24:45.422 >>> KEY NVDA+{KP7}  (back to object review)
+00:24:45.487     Nema sljedećeg modusa pregleda
+00:24:47.239 >>> KEY {ESC}
+00:24:47.327     Total Commander (x64) 11.56 - V-Híd Zrt
+00:24:47.348     LIJEVO  | popis
+00:24:47.355     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:24:49.262 >>> RUN [Tc]::Cmd(2020)
+00:24:49.285 >>> RUN Start-Sleep 3
+00:24:49.486     Uskladi mape
+00:24:49.494     Usporedi | gumb | Alt+ | u
+00:24:52.308 >>> KEY NVDA+t  (synchronize dirs)
+00:24:52.377     Uskladi mape
+00:24:54.025 >>> KEY {TAB}
+00:24:54.051     Prazne mape | potvrdni okvir | nije odabrano | Alt+ | m
+00:24:55.647 >>> KEY {TAB}
+00:24:55.675     Asimetrično | potvrdni okvir | nije odabrano | Alt+ | a
+00:24:57.273 >>> KEY {TAB}
+00:24:57.310     podmape | potvrdni okvir | odabrano | Alt+ | p
+00:24:58.900 >>> KEY {TAB}
+00:24:58.930     po sadržaju | potvrdni okvir | odabrano | Alt+ | o
+00:25:00.523 >>> KEY {TAB}
+00:25:00.566     >> | gumb
+00:25:02.165 >>> KEY {TAB}
+00:25:02.201     zanemari datum | potvrdni okvir | nije odabrano | Alt+ | d
+00:25:03.793 >>> KEY {ESC}
+00:25:03.905     Total Commander (x64) 11.56 - V-Híd Zrt
+00:25:03.931     LIJEVO  | popis
+00:25:03.938     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:25:05.814 >>> RUN [Tc]::Cmd(2400)
+00:25:05.832 >>> RUN Start-Sleep 3
+00:25:08.851 >>> KEY NVDA+t  (multi-rename)
+00:25:08.905     Total Commander (x64) 11.56 - V-Híd Zrt
+00:25:10.558 >>> KEY {TAB}
+00:25:10.610     Višestruko preimenovanje
+00:25:10.614     Nastavak | grupiranje
+00:25:10.616     uređivanje | odabrano je [E]
+00:25:12.184 >>> KEY {TAB}
+00:25:12.244     Pronađi i zamijeni | grupiranje
+00:25:12.245     Traži | odabirni okvir | sklopljeno
+00:25:12.247     uređivanje | prazno
+00:25:13.822 >>> KEY {TAB}
+00:25:13.864     Zamijeni s | odabirni okvir | sklopljeno
+00:25:13.868     uređivanje | prazno
+00:25:15.452 >>> KEY {TAB}
+00:25:15.482     ^ | potvrdni okvir | nije odabrano | Alt+krović
+00:25:17.070 >>> KEY {TAB}
+00:25:17.101     1x | potvrdni okvir | nije odabrano | Alt+ | 1
+00:25:18.696 >>> KEY {ESC}
+00:25:18.827     Total Commander (x64) 11.56 - V-Híd Zrt
+00:25:18.858     LIJEVO  | popis
+00:25:18.864     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:25:20.729 >>> RUN [Tc]::Cmd(490)
+00:25:20.777 >>> RUN Start-Sleep 3
+00:25:20.976     Opća podešavanja
+00:25:20.979     popis
+00:25:20.981     Izgled
+00:25:23.827 >>> KEY NVDA+t  (configuration)
+00:25:23.898     Opća podešavanja
+00:25:25.545 >>> KEY {DOWN}
+00:25:25.664     Prikaz
+00:25:27.247 >>> KEY {DOWN}
+00:25:27.506     Ikone
+00:25:28.956 >>> KEY {TAB}
+00:25:29.016     Prikaz ikona lijevo od imena datoteke  | grupiranje
+00:25:29.017     Svih povezanih + EXE/LNK (sporije) | izborni gumb | odabrano | Alt+ | s
+00:25:30.583 >>> KEY {TAB}
+00:25:30.620     Bez EXE/LNK ikona na disketi | potvrdni okvir | odabrano | Alt+ | e
+00:25:32.212 >>> KEY {TAB}
+00:25:32.245     Bez EXE/LNK ikona na mreži | potvrdni okvir | nije odabrano | Alt+ | m
+00:25:33.835 >>> KEY {TAB}
+00:25:33.872     Prikaz ikona za specijalne mape: Normalan datotečni sustav | potvrdni okvir | odabrano | Alt+ | n
+00:25:35.460 >>> KEY {ESC}
+00:25:35.644     Total Commander (x64) 11.56 - V-Híd Zrt
+00:25:35.645     LIJEVO  | popis
+00:25:35.658     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:25:37.480 >>> RUN [Tc]::Cmd(501)
+00:25:37.498 >>> RUN Start-Sleep 3
+00:25:37.905     Pronađi datoteku
+00:25:37.941     kontrola kartica
+00:25:37.942     Traži | odabirni okvir | sklopljeno
+00:25:37.944     uređivanje | prazno
+00:25:40.513 >>> KEY NVDA+t  (search)
+00:25:40.582     Pronađi datoteku
+00:25:42.231 >>> KEY {TAB}
+00:25:42.291     Traži u | odabirni okvir | sklopljeno
+00:25:42.293     uređivanje | odabrano je C:\\app\\proba\\lijevo
+00:25:43.843 >>> KEY {TAB}
+00:25:43.885     >> | gumb
+00:25:45.466 >>> KEY {TAB}
+00:25:45.512     Pogoni: | gumb | Alt+ | p
+00:25:47.098 >>> KEY {ESC}
+00:25:47.285     Total Commander (x64) 11.56 - V-Híd Zrt
+00:25:47.288     LIJEVO  | popis
+00:25:47.307     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:25:47.328     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a--  5 of 5
+00:25:49.120 >>> KEY NVDA+{UP}
+00:25:49.201     razlika.txt; Size: 25; Date: 26.11.2026 00:23; Attributes: -a-- Left pannel
+00:25:52.432 >>> quitting nvda

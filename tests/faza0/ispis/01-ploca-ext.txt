@@ -1,0 +1,308 @@
+﻿finished: True after 131 s
+nvda errors: 6 (see -LogFile for the full log)
+00:12:10.527 >>> disabled add-ons: addonupdater
+00:12:18.552     Radna površina | popis
+00:12:22.664 >>> nvda running: True
+00:12:27.008     Total Commander (x64) 11.56 - V-Híd Zrt
+00:12:27.010     LIJEVO  | popis
+00:12:27.018     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 5
+00:12:29.761     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 5
+00:12:29.786     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 5
+00:12:30.554 >>> RUN Add-Type -Path C:\app\tc.cs
+00:12:30.630 >>> RUN [Tc]::Children()
+00:12:30.665 >>>   = main 202D2
+00:12:30.674 >>>   = 1036E parent 202D2 Window ''
+00:12:30.682 >>>   = 1039C parent 202D2 Window 'VERTICAL.BAR'
+00:12:30.691 >>>   = 1039A parent 202D2 Window 'DEFAULT.BAR'
+00:12:30.699 >>>   = 1037E parent 202D2 Window hidden ''
+00:12:30.710 >>>   = 20362 parent 202D2 LCLListBox ''
+00:12:30.719 >>>   = 1036C parent 202D2 LCLListBox ''
+00:12:30.727 >>>   = 10342 parent 202D2 Window ''
+00:12:30.736 >>>   = 10346 parent 10342 LCLComboBox ''
+00:12:30.744 >>>   = 1034A parent 10346 Edit ''
+00:12:30.752 >>>   = 10344 parent 10342 Window 'c:\app\proba\lijevo>'
+00:12:30.760 >>>   = 102DC parent 202D2 Window ''
+00:12:30.768 >>>   = 1036A parent 102DC Window ''
+00:12:30.776 >>>   = 20338 parent 102DC LCLComboBox ''
+00:12:30.784 >>>   = 1034C parent 102DC Window '0 KB / 0 KB u 0 / 3 datoteka, 0 / 2 mape'
+00:12:30.792 >>>   = 102E0 parent 102DC Window 'c:\app\proba\lijevo\*.*'
+00:12:30.800 >>>   = 102DE parent 102DC Window '[_bez oznake_]  80.620.644 KB od 83.753.964 KB slobodno'
+00:12:30.810 >>>   = 102D4 parent 202D2 Window ''
+00:12:30.818 >>>   = 10368 parent 102D4 Window ''
+00:12:30.827 >>>   = 2033E parent 102D4 LCLComboBox ''
+00:12:30.836 >>>   = 10354 parent 102D4 Window '0 KB / 0 KB u 0 / 3 datoteka, 0 / 1 mape'
+00:12:30.845 >>>   = 102D8 parent 102D4 Window 'c:\app\proba\desno\*.*'
+00:12:30.856 >>>   = 102D6 parent 102D4 Window '[_bez oznake_]  80.620.644 KB od 83.753.964 KB slobodno'
+00:12:30.865 >>> RUN [Tc]::U50All()
+00:12:30.878 >>>   = 1 -> 1036C
+00:12:30.888 >>>   = 2 -> 20362
+00:12:30.899 >>>   = 3 -> 1036C
+00:12:30.907 >>>   = 4 -> 20362
+00:12:30.917 >>>   = 5 -> 1036A
+00:12:30.926 >>>   = 6 -> 10368
+00:12:30.934 >>>   = 7 -> 1034C
+00:12:30.943 >>>   = 8 -> 10354
+00:12:30.952 >>>   = 9 -> 102E0
+00:12:30.960 >>>   = 10 -> 102D8
+00:12:30.969 >>>   = 11 -> 102DE
+00:12:30.977 >>>   = 12 -> 102D6
+00:12:30.986 >>>   = 13 -> 20338
+00:12:30.994 >>>   = 14 -> 2033E
+00:12:31.002 >>>   = 15 -> 102DC
+00:12:31.010 >>>   = 16 -> 102D4
+00:12:31.019 >>>   = 17 -> 10342
+00:12:31.026 >>>   = 18 -> 0
+00:12:31.035 >>>   = 19 -> 0
+00:12:31.044 >>>   = 20 -> 10346
+00:12:31.053 >>>   = 21 -> 10344
+00:12:31.061 >>>   = 1000 -> 1
+00:12:31.070 >>>   = 1001 -> 6
+00:12:31.078 >>>   = 1002 -> 5
+00:12:31.087 >>>   = 1003 -> 6
+00:12:31.095 >>>   = 1004 -> 5
+00:12:31.104 >>>   = 1005 -> 0
+00:12:31.113 >>>   = 1006 -> 0
+00:12:31.122 >>>   = 1007 -> 0
+00:12:31.146 >>> KEY {DOWN}  (Mapa A)
+00:12:31.192     Mapa A; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  1 of 5
+00:12:32.845 >>> KEY {DOWN 2}  (citaj.txt)
+00:12:32.889     Mapa B; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  2 of 5
+00:12:32.965     citaj.txt; Size: 99; Date: 26.11.2026 00:11; Attributes: -a--  3 of 5
+00:12:34.621 >>> KEY {UP}  (Mapa B)
+00:12:34.659     Mapa B; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  2 of 5
+00:12:36.314 >>> KEY {END}  (last)
+00:12:36.361     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:12:38.017 >>> KEY {HOME}  (first)
+00:12:38.060     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 5
+00:12:39.722 >>> KEY {DOWN}  (Mapa A)
+00:12:39.765     Mapa A; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  1 of 5
+00:12:41.427 >>> KEY {ENTER}  (into Mapa A)
+00:12:41.547     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 2
+00:12:43.131 >>> KEY {DOWN}  (a1.txt)
+00:12:43.175     a1.txt; Size: 4; Date: 26.11.2026 00:11; Attributes: -a--  1 of 2
+00:12:44.833 >>> KEY {BACKSPACE}  (back up)
+00:12:45.008     Mapa A; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  1 of 5
+00:12:46.459 >>> KEY {DOWN 3}  (citaj.txt)
+00:12:46.500     Mapa B; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  2 of 5
+00:12:46.562     citaj.txt; Size: 99; Date: 26.11.2026 00:11; Attributes: -a--  3 of 5
+00:12:46.625     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a--  4 of 5
+00:12:48.285 >>> KEY {SPACE}  (space: select)
+00:12:48.340     odabrano isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a--  4 of 5
+00:12:50.019 >>> KEY {SPACE}  (space: unselect)
+00:12:50.075     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a--  4 of 5
+00:12:51.740 >>> KEY {INSERT}  (insert: select and move)
+00:12:53.447 >>> KEY NVDA+{UP}  (say current line)
+00:12:53.547     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a-- Left pannel
+00:12:55.265 >>> KEY NVDA+t  (title)
+00:12:55.333     Total Commander (x64) 11.56 - V-Híd Zrt
+00:12:56.988 >>> KEY NVDA+{END}  (status bar)
+00:12:57.060     0 KB / 0 KB u 0 / 3 datoteka | 0 / 2 mape
+00:12:58.789 >>> KEY {TAB}  (right panel)
+00:12:58.849     DESNO  | popis
+00:12:58.858     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 4
+00:12:58.876     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ----  0 of 4
+00:13:00.413 >>> KEY {TAB}  (back to left)
+00:13:00.468     LIJEVO  | popis
+00:13:00.475     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a--  4 of 5
+00:13:00.493     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a--  4 of 5
+00:13:02.042 >>> KEY r  (letter: quick search)
+00:13:02.119     QUICKSEARCH
+00:13:02.140     uređivanje | r
+00:13:03.670 >>> KEY {ESC}
+00:13:03.730     Total Commander (x64) 11.56 - V-Híd Zrt
+00:13:03.745     LIJEVO  | popis
+00:13:03.761     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:05.311 >>> KEY +{F10}  (context menu)
+00:13:05.459     odabrano razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:05.475     Kontekst | izbornik
+00:13:06.942 >>> KEY {DOWN}
+00:13:06.966     Otvori u programu | v
+00:13:08.633 >>> KEY {ESC}
+00:13:08.799     Total Commander (x64) 11.56 - V-Híd Zrt
+00:13:08.800     LIJEVO  | popis
+00:13:08.806     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:10.261 >>> KEY %{F1}  (drive menu)
+00:13:10.388     odabirni okvir | [-c-] | rasklopljeno
+00:13:11.894 >>> KEY {DOWN}
+00:13:11.934     popis
+00:13:11.936     + (Computer (prikaz pogona))
+00:13:13.598 >>> KEY {ESC}
+00:13:13.658     Total Commander (x64) 11.56 - V-Híd Zrt
+00:13:13.659     LIJEVO  | popis
+00:13:13.666     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:13.681     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:15.222 >>> KEY ^d  (directory hotlist)
+00:13:15.274     Kontekst | izbornik
+00:13:16.858 >>> KEY {ESC}
+00:13:16.979     Total Commander (x64) 11.56 - V-Híd Zrt
+00:13:16.980     LIJEVO  | popis
+00:13:16.985     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a--  5 of 5
+00:13:18.481 >>> KEY NVDA+{KP5}  (navigator object)
+00:13:18.554     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a-- | stavka popisa | fokusirano | Left pannel | 5 od 5
+00:13:20.289 >>> KEY NVDA+{KP4}  (previous object)
+00:13:20.371     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | 5 od 5
+00:13:22.097 >>> KEY NVDA+{KP4}
+00:13:22.183     citaj.txt; Size: 99; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | 5 od 5
+00:13:23.916 >>> KEY NVDA+{KP4}
+00:13:24.003     Mapa B; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ---- | nije odabrano | 5 od 5
+00:13:25.728 >>> KEY NVDA+{KP4}
+00:13:25.816     Mapa A; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ---- | nije odabrano | 5 od 5
+00:13:27.541 >>> KEY NVDA+{KP4}
+00:13:27.627     ..; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ---- | nije odabrano | 5 od 5
+00:13:29.372 >>> KEY NVDA+{KP6}  (next object)
+00:13:29.451     Mapa A; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ---- | nije odabrano | 5 od 5
+00:13:31.180 >>> KEY NVDA+{KP6}
+00:13:31.260     Mapa B; Size: <DIR>; Date: 26.11.2026 00:12; Attributes: ---- | nije odabrano | 5 od 5
+00:13:32.993 >>> KEY NVDA+{KP6}
+00:13:33.071     citaj.txt; Size: 99; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | 5 od 5
+00:13:34.808 >>> KEY NVDA+{KP6}
+00:13:34.892     isto.txt; Size: 29; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | 5 od 5
+00:13:36.614 >>> KEY NVDA+{KP6}
+00:13:36.696     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | 5 od 5
+00:13:38.423 >>> KEY NVDA+{KP6}
+00:13:38.496     Nema sljedećeg
+00:13:40.231 >>> KEY NVDA+{KP8}  (parent)
+00:13:40.314     LIJEVO  | popis
+00:13:42.051 >>> KEY NVDA+{KPMINUS}  (navigator to focus)
+00:13:42.116     Premjesti se na fokus
+00:13:42.129     razlika.txt; Size: 25; Date: 26.11.2026 00:11; Attributes: -a-- | nije odabrano | Left pannel | 5 od 5
+00:13:43.850 >>> KEY NVDA+{KP7}  (review mode)
+00:13:43.923     Pregled zaslona
+00:13:43.923     razlika.txt 25 26.11.2026 00:11 -a--
+00:13:45.653 >>> KEY {KP7 40}  (up to the top)
+00:13:45.686     samo desno.txt 22 26.11.2026 00:11 -a--
+00:13:45.776     razlika.txt 36 26.11.2026 00:11 -a--
+00:13:45.864     isto.txt 29 26.11.2026 00:11 -a--
+00:13:45.954     Mapa A <DIR> 26.11.2026 00:12 ----
+00:13:46.045     .. <DIR> 26.11.2026 00:12 ----
+00:13:46.143     Ime Ime
+00:13:46.240     Nastavak Veličina Vrijeme Atribut Nastavak Veličina Vrijeme Atribut
+00:13:46.338     c:\\app\\proba\\lijevo\\*.* c:\\app\\proba\\desno\\*.*
+00:13:46.418     c Computer (prikaz pogona)0 KB od 83.753.964 KB slobodno c [_bez oznake_]  80.620.644 KB od 83.753.964 KB slobodno
+00:13:46.523     \\ ..
+00:13:46.610     prazno
+00:13:46.698     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:46.795     Vrh
+00:13:46.796     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:46.899     Vrh
+00:13:46.900     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.002     Vrh
+00:13:47.004     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.095     Vrh
+00:13:47.096     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.187     Vrh
+00:13:47.189     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.284     Vrh
+00:13:47.285     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.382     Vrh
+00:13:47.384     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.476     Vrh
+00:13:47.478     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.573     Vrh
+00:13:47.574     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.671     Vrh
+00:13:47.673     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.776     Vrh
+00:13:47.778     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.874     Vrh
+00:13:47.876     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:47.968     Vrh
+00:13:47.969     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.053     Vrh
+00:13:48.055     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.148     Vrh
+00:13:48.150     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.237     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.237     Vrh
+00:13:48.338     Vrh
+00:13:48.340     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.425     Vrh
+00:13:48.426     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.528     Vrh
+00:13:48.529     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.616     Vrh
+00:13:48.618     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.713     Vrh
+00:13:48.715     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.801     Vrh
+00:13:48.803     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.897     Vrh
+00:13:48.898     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:48.988     Vrh
+00:13:48.989     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:49.088     Vrh
+00:13:49.090     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:49.190     Vrh
+00:13:49.192     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:49.288     Vrh
+00:13:49.289     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:49.385     Vrh
+00:13:49.387     Datoteka Označavanje Naredbe Mreža Prikaz Podešavanje Start Pomoć
+00:13:51.070 >>> KEY {KP9 40}  (every line down)
+00:13:51.092     prazno
+00:13:51.192     \\ ..
+00:13:51.290     c Computer (prikaz pogona)0 KB od 83.753.964 KB slobodno c [_bez oznake_]  80.620.644 KB od 83.753.964 KB slobodno
+00:13:51.400     c:\\app\\proba\\lijevo\\*.* c:\\app\\proba\\desno\\*.*
+00:13:51.491     Nastavak Veličina Vrijeme Atribut Nastavak Veličina Vrijeme Atribut
+00:13:51.587     Ime Ime
+00:13:51.683     .. <DIR> 26.11.2026 00:12 ----
+00:13:51.773     Mapa A <DIR> 26.11.2026 00:12 ----
+00:13:51.875     isto.txt 29 26.11.2026 00:11 -a--
+00:13:51.966     razlika.txt 36 26.11.2026 00:11 -a--
+00:13:52.060     samo desno.txt 22 26.11.2026 00:11 -a--
+00:13:52.160     razlika.txt 25 26.11.2026 00:11 -a--
+00:13:52.251     prazno
+00:13:52.351     0 KB / 0 KB u 0 / 3 datoteka | 0 / 2 mape 0 KB / 0 KB u 0 / 3 datoteka | 0 / 1 mape
+00:13:52.442     c:\\app\\proba\\lijevo>
+00:13:52.544     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:52.637     Dno
+00:13:52.639     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:52.729     Dno
+00:13:52.730     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:52.823     Dno
+00:13:52.825     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:52.921     Dno
+00:13:52.922     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.006     Dno
+00:13:53.007     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.103     Dno
+00:13:53.104     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.191     Dno
+00:13:53.193     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.288     Dno
+00:13:53.289     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.398     Dno
+00:13:53.401     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.486     Dno
+00:13:53.487     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.603     Dno
+00:13:53.605     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.694     Dno
+00:13:53.696     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.794     Dno
+00:13:53.796     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.875     Dno
+00:13:53.876     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:53.975     Dno
+00:13:53.977     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.060     Dno
+00:13:54.061     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.156     Dno
+00:13:54.157     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.245     Dno
+00:13:54.246     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.346     Dno
+00:13:54.347     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.446     Dno
+00:13:54.447     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.543     Dno
+00:13:54.545     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.631     Dno
+00:13:54.634     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.729     Dno
+00:13:54.731     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:54.823     Dno
+00:13:54.826     F3 Pregledaj F4 Uredi F5 Kopiraj F6 Premjesti F7 Nova mapa F8 Izbriši Alt+F4 Izlaz
+00:13:57.907 >>> RUN [Tc]::U50(1000)
+00:13:57.926 >>>   = 1
+00:13:59.451 >>> quitting nvda

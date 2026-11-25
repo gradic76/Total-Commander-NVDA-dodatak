@@ -1,0 +1,42 @@
+# Phase 0: file operations. Left: .., Mapa A, Mapa B, citaj.txt, isto.txt, razlika.txt, veliko.bin
+! fsutil file createnew C:\app\proba\lijevo\veliko.bin 2000000000
+! Start-Sleep 2
+{HOME}
+{DOWN 3}  # citaj.txt
+{F5}  # copy dialog
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC}
+{DOWN 2}  # razlika.txt (exists on the right)
+{F5}  # copy dialog
+{ENTER} @2500  # start: overwrite dialog
+{TAB}
+{TAB}
+{TAB}
+NVDA+{TAB}  # focus
+NVDA+b  # read the window
+{ESC} @2500  # cancel
+{END}  # veliko.bin
+{F5}
+{ENTER} @8000  # copy with progress
+NVDA+t  # title
+{HOME}
+{DOWN 3}  # citaj.txt
+{F6}  # rename/move dialog
+{TAB}
+{ESC}
++{F6}  # rename in place
+{ESC}
+{F7}  # new folder dialog
+{TAB}
++{TAB}
+Nova mapa @1000
+{ENTER} @2000
+{F8}  # delete the new folder
+{TAB}
+{ENTER} @2000
+NVDA+{UP}  # where are we

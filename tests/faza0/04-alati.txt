@@ -1,0 +1,62 @@
+# Phase 0: compare, synchronize, multi-rename, configuration, search (opened with WM_USER+51).
+# Left: .., Mapa A, Mapa B, citaj.txt, isto.txt, razlika.txt. Right: .., Mapa A, isto.txt, razlika.txt, samo desno.txt
+! Add-Type -Path C:\app\tc.cs
+{TAB}  # right panel
+{HOME}
+{DOWN 3}  # razlika.txt
+{TAB}  # left panel
+{HOME}
+{DOWN 5}  # razlika.txt
+! [Tc]::Cmd(2022)
+! Start-Sleep 3
+NVDA+t  # compare by content
+{DOWN}
+{DOWN}
+{TAB}
+{TAB}
+{TAB}
+NVDA+{KP7}  # review mode
+{KP8}
+{KP9}
+{KP9}
+{KP9}
+NVDA+{KP7}
+NVDA+{KP7}  # back to object review
+{ESC} @2000
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+NVDA+t  # synchronize dirs
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000
+! [Tc]::Cmd(2400)
+! Start-Sleep 3
+NVDA+t  # multi-rename
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000
+! [Tc]::Cmd(490)
+! Start-Sleep 3
+NVDA+t  # configuration
+{DOWN}
+{DOWN}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000
+! [Tc]::Cmd(501)
+! Start-Sleep 3
+NVDA+t  # search
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000
+NVDA+{UP}

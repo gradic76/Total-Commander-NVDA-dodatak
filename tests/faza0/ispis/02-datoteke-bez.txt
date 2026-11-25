@@ -1,0 +1,130 @@
+﻿finished: True after 119 s
+nvda errors: 6 (see -LogFile for the full log)
+00:14:22.775 >>> disabled add-ons: addonupdater, extendedtotalcmd
+00:14:30.077     Radna površina | popis
+00:14:34.899 >>> nvda running: True
+00:14:39.135     Total Commander (x64) 11.56 - V-Híd Zrt
+00:14:39.136     LIJEVO  | popis
+00:14:39.138     ..\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:14:41.870     ..\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:14:42.710 >>> RUN fsutil file createnew C:\app\proba\lijevo\veliko.bin 2000000000
+00:14:42.796 >>>   = File C:\app\proba\lijevo\veliko.bin is created
+00:14:42.805 >>> RUN Start-Sleep 2
+00:14:44.834 >>> KEY {HOME}
+00:14:44.872     ..\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:14:46.543 >>> KEY {DOWN 3}  (citaj.txt)
+00:14:46.579     Mapa A\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:14:46.655     Mapa B\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:14:46.717     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:14:48.383 >>> KEY {F5}  (copy dialog)
+00:14:48.665     odabrano
+00:14:48.696     Total Commander
+00:14:48.697     Kopiraj "citaj.txt" u | odabirni okvir | sklopljeno
+00:14:48.702     uređivanje | odabrano je C:\\app\\proba\\desno\\citaj.txt
+00:14:50.070 >>> KEY {TAB}
+00:14:50.125     Samo datoteke ove vrste | odabirni okvir | sklopljeno
+00:14:50.128     uređivanje | prazno
+00:14:51.702 >>> KEY {TAB}
+00:14:51.743     Prepiši NTFS dozvole (može zahtijevati administratorske ovlasti) | potvrdni okvir | nije odabrano | Alt+ | n
+00:14:53.326 >>> KEY {TAB}
+00:14:53.357     Verificiraj | potvrdni okvir | nije odabrano | Alt+ | v
+00:14:54.956 >>> KEY {TAB}
+00:14:54.990     Potvrdi | gumb
+00:14:56.589 >>> KEY {TAB}
+00:14:56.619     F2 Red | gumb | Alt+ | r
+00:14:58.218 >>> KEY {TAB}
+00:14:58.252     Stablo | gumb | Alt+ | s
+00:14:59.848 >>> KEY {ESC}
+00:14:59.944     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:00.079     LIJEVO  | popis
+00:15:00.082     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:01.477 >>> KEY {DOWN 2}  (razlika.txt (exists on the right))
+00:15:01.513     isto.txt\t29\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:01.594     razlika.txt\t25\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:03.260 >>> KEY {F5}  (copy dialog)
+00:15:03.463     odabrano
+00:15:03.493     Total Commander
+00:15:03.494     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
+00:15:03.497     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+00:15:04.879 >>> KEY {ENTER}  (start: overwrite dialog)
+00:15:05.138     Total Commander
+00:15:05.140     Zamijeni | gumb | Alt+ | z
+00:15:07.412 >>> KEY {TAB}
+00:15:07.465     Zamijeni sve | gumb | Alt+ | v
+00:15:09.049 >>> KEY {TAB}
+00:15:09.091     Preskoči | gumb | Alt+ | e
+00:15:10.684 >>> KEY {TAB}
+00:15:10.723     Poništi | gumb | Alt+ | n
+00:15:12.308 >>> KEY NVDA+{TAB}  (focus)
+00:15:12.377     Poništi | gumb | fokusirano | Alt+ | n
+00:15:14.029 >>> KEY NVDA+b  (read the window)
+00:15:14.097     CallbackCommand(name=say-all:next) | Total Commander
+00:15:15.754 >>> KEY {ESC}  (cancel)
+00:15:15.925     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:15.928     LIJEVO  | popis
+00:15:15.934     razlika.txt\t25\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:15.951     razlika.txt\t25\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:18.318 >>> KEY {END}  (veliko.bin)
+00:15:18.344     veliko.bin\t2.000.000.000\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:19.999 >>> KEY {F5}
+00:15:20.210     odabrano
+00:15:20.240     Total Commander
+00:15:20.241     Kopiraj "veliko.bin" u | odabirni okvir | sklopljeno
+00:15:20.244     uređivanje | odabrano je C:\\app\\proba\\desno\\veliko.bin
+00:15:21.629 >>> KEY {ENTER}  (copy with progress)
+00:15:21.831     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:21.869     LIJEVO  | popis
+00:15:21.870     veliko.bin\t2.000.000.000\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:29.657 >>> KEY NVDA+t  (title)
+00:15:29.730     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:31.375 >>> KEY {HOME}
+00:15:31.407     ..\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:15:33.070 >>> KEY {DOWN 3}  (citaj.txt)
+00:15:33.093     Mapa A\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:15:33.161     Mapa B\t<DIR>\t26.11.2026 00:14\t---- | nije odabrano
+00:15:33.247     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:34.888 >>> KEY {F6}  (rename/move dialog)
+00:15:35.103     odabrano
+00:15:35.131     Total Commander
+00:15:35.132     Preimenuj/Premjesti "citaj.txt" u | odabirni okvir | sklopljeno
+00:15:35.135     uređivanje | odabrano je C:\\app\\proba\\desno\\citaj.txt
+00:15:36.512 >>> KEY {TAB}
+00:15:36.557     Samo datoteke ove vrste | odabirni okvir | sklopljeno
+00:15:36.561     uređivanje | prazno
+00:15:38.134 >>> KEY {ESC}
+00:15:38.249     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:38.251     LIJEVO  | popis
+00:15:38.253     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:39.770 >>> KEY +{F6}  (rename in place)
+00:15:39.845     uređivanje | odabrano je citaj.txt
+00:15:41.393 >>> KEY {ESC}
+00:15:41.441     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:43.021 >>> KEY {F7}  (new folder dialog)
+00:15:43.159     Total Commander
+00:15:43.160     Nova mapa | odabirni okvir | sklopljeno
+00:15:43.164     uređivanje | odabrano je citaj
+00:15:44.651 >>> KEY {TAB}
+00:15:44.684     Potvrdi | gumb
+00:15:46.286 >>> KEY +{TAB}
+00:15:46.337     Nova mapa | odabirni okvir | sklopljeno
+00:15:46.338     uređivanje | odabrano je citaj
+00:15:47.914 >>> KEY Nova mapa
+00:15:47.961     odabir uklonjen
+00:15:48.958 >>> KEY {ENTER}
+00:15:49.287     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:49.323     LIJEVO  | popis
+00:15:49.324     Nova mapa\t<DIR>\t26.11.2026 00:15\t---- | nije odabrano
+00:15:49.326     citaj.txt\t99\t26.11.2026 00:14\t-a-- | nije odabrano
+00:15:49.328     Nova mapa\t<DIR>\t26.11.2026 00:15\t---- | nije odabrano
+00:15:50.988 >>> KEY {F8}  (delete the new folder)
+00:15:51.068     odabrano
+00:15:51.083     Da | gumb | Alt+ | d
+00:15:52.624 >>> KEY {TAB}
+00:15:52.648     Ne | gumb | Alt+ | n
+00:15:54.254 >>> KEY {ENTER}
+00:15:54.318     Total Commander (x64) 11.56 - V-Híd Zrt
+00:15:54.331     LIJEVO  | popis
+00:15:54.333     Nova mapa\t<DIR>\t26.11.2026 00:15\t---- | nije odabrano
+00:15:56.273 >>> KEY NVDA+{UP}  (where are we)
+00:15:56.352     Nova mapa\t<DIR>\t26.11.2026 00:15\t----
+00:15:59.563 >>> quitting nvda
