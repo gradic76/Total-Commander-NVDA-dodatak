@@ -1,0 +1,21 @@
+# Project notes for Claude (local only, see Skladiste\protokoli\novi-projekt.md)
+CLAUDE.md
+/.claude/
+.claude-chat.json
+/docs/dnevnik.md
+
+# Build output
+/build/
+/dist/
+*.nvda-addon
+__pycache__/
+*.pyc
+bin/
+obj/
+
+# Scratch copies for destructive tests
+/tests/rad/
+
+# Windows
+Thumbs.db
+desktop.ini
