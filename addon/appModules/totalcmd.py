@@ -7,6 +7,7 @@
 
 import ctypes
 import os
+import re
 import time
 from ctypes import wintypes
 
@@ -534,12 +535,70 @@ class TreeItem(IAccessible):
 		self._treeKeyScript(gesture, False)
 
 
+# --- Drive menu (Alt+F1, Alt+F2) and the drive box of a panel --------------------------------
+
+# TC's items are "[-c-]" for a drive, "[-+-]", "[-*-]" and "[-\-]" for This PC, Documents and
+# Network; their labels are painted in a way screen readers cannot read (JAWS script,
+# 2026-11-17). The names are asked from the Windows shell, as Explorer shows them.
+_DRIVE_ITEM = re.compile(r"^\[-(.)-\]$")
+_SHELL_FOLDERS = {"+": 17, "*": 5, "\\": 18}  # ssfDrives, ssfPersonal, ssfNetwork
+_DRIVE_NAME_SECONDS = 30
+_driveNames = {}
+
+
+def _driveName(key):
+	cached = _driveNames.get(key)
+	if cached and time.monotonic() - cached[1] < _DRIVE_NAME_SECONDS:
+		return cached[0]
+	name = ""
+	try:
+		import comtypes.client
+		shell = comtypes.client.CreateObject("Shell.Application", dynamic=True)
+		if key in _SHELL_FOLDERS:
+			name = shell.NameSpace(_SHELL_FOLDERS[key]).Title
+		elif key.isalpha():
+			item = shell.NameSpace(_SHELL_FOLDERS["+"]).ParseName(f"{key}:\\")
+			label = item.Name if item else ""
+			suffix = f" ({key.upper()}:)"
+			if label.endswith(suffix):
+				label = label[: -len(suffix)]
+			name = f"{key} {label}" if label else key
+	except Exception:
+		name = ""
+	_driveNames[key] = (name, time.monotonic())
+	return name
+
+
+def _driveText(raw):
+	match = _DRIVE_ITEM.match((raw or "").strip())
+	if not match:
+		return None
+	return _driveName(match.group(1)) or None
+
+
+class DriveItem(IAccessible):
+	"""An item of the drive menu: the drive letter and its label, or the special folder's name."""
+
+	def _get_name(self):
+		raw = super()._get_name()
+		return _driveText(raw) or raw
+
+
+class DriveBox(IAccessible):
+	"""The drive box of a panel (Alt+F1 opens it): its value is the current drive."""
+
+	def _get_value(self):
+		raw = super()._get_value()
+		return _driveText(raw) or raw
+
+
 # --- TC's own dialogs: their texts are only painted, read from NVDA's display model ----------
 
 _MESSAGE_CLASSES = ("TCheckMsgBox", "TExtMsgForm")  # questions such as the delete confirmation
 _OVERWRITE_CLASS = "TOverWriteForm"
 _PROGRESS_PREFIX = "TDLG2FILEACTION"  # copy, move, delete progress; also the Alt+F10 disk scan
 _DIALOG_RETRY_MS = 200
+_PROGRESS_INTERVAL_MS = 25000  # the periodic progress report (author, 2026-11-26)
 
 
 def _windowLines(hwnd, redraw=False):
@@ -630,16 +689,22 @@ def _overwriteSummary(hwnd, redraw=False):
 def _dialogIntro(hwnd, cls, redraw=False):
 	if cls == _OVERWRITE_CLASS:
 		return _overwriteSummary(hwnd, redraw)
-	return _messageQuestion(hwnd, redraw)
+	question = _messageQuestion(hwnd, redraw)
+	if not question:
+		return ""
+	# The window's title first (author, 2026-11-26: only the question was heard). NVDA itself
+	# says the title of TExtMsgForm, but not of TCheckMsgBox (measured 2026-11-26).
+	title = winUser.getWindowText(hwnd).strip() if cls == "TCheckMsgBox" else ""
+	return f"{title}. {question}" if title else question
 
 
-def _progressSummary(hwnd):
-	"""From the painted lines: the first percent line is the current file, the second the total
-	(one line: only the total); the first path is the source; the first other line holds the
-	operation and the time left after its last comma; the first other " / " line the counts
-	(JAWS script)."""
+def _progressParts(hwnd):
+	"""(total percent, file percent, counts, time left, current file name) from the painted
+	lines: the first percent line is the current file, the second the total (one line: only
+	the total); the first path is the source; the first other line holds the operation and the
+	time left after its last comma; the first other " / " line the counts (JAWS script)."""
 	title = winUser.getWindowText(hwnd).strip()
-	filePct = totalPct = header = counts = ""
+	filePct = totalPct = header = counts = fileName = ""
 	for line in _windowLines(hwnd, redraw=True):
 		if line == title:
 			continue
@@ -649,7 +714,8 @@ def _progressSummary(hwnd):
 			elif not totalPct:
 				totalPct = line
 		elif "\\" in line or ":/" in line:  # a path (FTP: "0:/pub")
-			continue
+			if not fileName:
+				fileName = line.replace("/", "\\").rsplit("\\", 1)[-1]
 		elif not header:
 			header = line
 		elif not counts and " / " in line:
@@ -658,6 +724,12 @@ def _progressSummary(hwnd):
 		filePct, totalPct = "", filePct
 	if not counts and " / " in header:
 		header, counts = "", header
+	timeLeft = header.rsplit(",", 1)[-1].strip() if "," in header else ""
+	return totalPct, filePct, counts, timeLeft, fileName
+
+
+def _progressSummary(hwnd):
+	totalPct, filePct, counts, timeLeft, _name = _progressParts(hwnd)
 	parts = []
 	if totalPct:
 		# Translators: total progress of a copy, e.g. "Total 16 %".
@@ -667,10 +739,20 @@ def _progressSummary(hwnd):
 		parts.append(_("file {percent}").format(percent=filePct))
 	if counts:
 		parts.append(counts)
-	if "," in header:
+	if timeLeft:
 		# Translators: time left of a copy, as TC shows it.
-		parts.append(_("left {time}").format(time=header.rsplit(",", 1)[-1].strip()))
+		parts.append(_("left {time}").format(time=timeLeft))
 	return ", ".join(parts)
+
+
+def _progressTick(hwnd):
+	"""The periodic report: the current file and the total (author, 2026-11-26)."""
+	totalPct, _filePct, _counts, _time, name = _progressParts(hwnd)
+	parts = [name] if name else []
+	if totalPct:
+		parts.append(_("Total {percent}").format(percent=totalPct))
+	return ", ".join(parts)
+
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -693,6 +775,8 @@ class AppModule(appModuleHandler.AppModule):
 		self._viewQuietUntil = 0.0
 		# The TC dialog whose painted question or summary was already said.
 		self._announcedDialog = None
+		# The progress window being reported periodically.
+		self._progressWindow = None
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -730,6 +814,16 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if isinstance(obj, IAccessible) and obj.role in (controlTypes.Role.LISTITEM, controlTypes.Role.COMBOBOX):
+			try:
+				childID = obj.IAccessibleChildID
+				raw = obj.IAccessibleObject.accName(childID) if obj.role == controlTypes.Role.LISTITEM \
+					else obj.IAccessibleObject.accValue(childID)
+			except Exception:
+				raw = ""
+			if _DRIVE_ITEM.match((raw or "").strip()):
+				clsList.insert(0, DriveItem if obj.role == controlTypes.Role.LISTITEM else DriveBox)
+				return
 		if (
 			obj.windowClassName == _LIST_CLASS
 			and isinstance(obj, IAccessible)
@@ -929,6 +1023,31 @@ class AppModule(appModuleHandler.AppModule):
 					core.callLater(_DIALOG_RETRY_MS, self._introLater, root, cls)
 		elif cls == _MAIN_CLASS:
 			self._announcedDialog = None
+		if cls.startswith(_PROGRESS_PREFIX) and self._progressWindow != root:
+			self._progressWindow = root
+			core.callLater(_PROGRESS_INTERVAL_MS, self._progressReport, root)
+		nextHandler()
+
+	def _progressReport(self, hwnd):
+		"""Every 25 seconds while the progress window is in the foreground: the current file and
+		the total; the progress bars themselves are silent there (author, 2026-11-26)."""
+		if self._progressWindow != hwnd:
+			return
+		if not _user32.IsWindow(hwnd) or api.getForegroundObject().windowHandle != hwnd:
+			self._progressWindow = None
+			return
+		text = _progressTick(hwnd)
+		if text:
+			ui.message(text)
+		core.callLater(_PROGRESS_INTERVAL_MS, self._progressReport, hwnd)
+
+	def event_valueChange(self, obj, nextHandler):
+		# The automatic percentages of TC's progress windows jumped between the bars and cut each
+		# other off (author, 2026-11-26): silent there; NVDA+End and the periodic report instead.
+		if obj.role == controlTypes.Role.PROGRESSBAR and obj.windowHandle:
+			root = winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT)
+			if root and winUser.getClassName(root).startswith(_PROGRESS_PREFIX):
+				return
 		nextHandler()
 
 	def _introLater(self, root, cls):

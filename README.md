@@ -40,9 +40,10 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 ## Dijalozi
 
-- Potvrde i pitanja (npr. brisanje, F8): pitanje, koje TC samo iscrtava, čuje se odmah pri otvaranju, prije gumba. NVDA+B čita pitanje i gumbe.
+- Potvrde i pitanja (npr. brisanje, F8): naslov prozora i pitanje, koje TC samo iscrtava, čuju se odmah pri otvaranju, prije gumba. NVDA+B čita pitanje i gumbe.
+- Izbornik diskova (Alt+F1, Alt+F2) i polje diska u ploči: slovo i oznaka diska ("c Lokalni disk"), "Ovaj PC", "Dokumenti", "Mreža", imenima iz Windowsa, jer TC oznake samo iscrtava. (Isto u JAWS-u.)
 - Prepisivanje: pri otvaranju sažetak, npr. "Zamijeni razlika.txt. Postojeća: 36 bajta, datum. Nova: 25 bajta, datum.", pa gumb. NVDA+B: obje datoteke s punim putanjama. (Isto u JAWS-u.)
-- Napredak kopiranja, premještanja i brisanja: NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 100 %, 872 / 6.001, ..."), NVDA+B sve retke prozora. (JAWS: Insert+Page Down i Insert+B.) Automatske postotke traka napretka zasad govori NVDA prema svojim postavkama; što s njima, odlučuje se kad se presluša.
+- Napredak kopiranja, premještanja i brisanja: automatski postoci traka su utišani (Gordan, 2026-11-26); svakih 25 sekundi čuje se trenutna datoteka i ukupni postotak ("datoteka 1732.bin, Ukupno 14 %"). NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 100 %, 872 / 6.001, ..."), NVDA+B sve retke prozora. (JAWS: Insert+Page Down i Insert+B.)
 
 ## Poznato
 
