@@ -54,7 +54,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - F2 (ponovno učitavanje): kratki zvuk. F6: "Tekstni kursor uključeno/isključeno"; strelice čitaju tekst samo dok je uključen. F11: "Uvećani prozor", Alt+Enter: "Cijeli zaslon", s uključeno ili isključeno.
 - NVDA+End: položaj u datoteci u postocima. (JAWS: Insert+Page Down.)
 - Strelice, Ctrl+strelice, Home, End, Ctrl+Home i Ctrl+End čita NVDA sam. Traženje (F7) pročita redak s pronađenim.
-- Još ne radi: čitaj sve (NVDA+strelica dolje) pročita samo prvi redak; veličina slova (plus, minus) još nije vezana.
+- Nije izmjereno: čitaj sve (NVDA+strelica dolje). U Sandboxu stane nakon prvog retka, vjerojatno jer nijemi sintetizator ne javlja dokle je stigao; treba provjeriti uhom. Veličina slova (plus, minus) još nije vezana: NVDA tipku plus imenuje prema rasporedu tipkovnice, pa se veže na Gordanovoj tipkovnici.
 
 ## Poznato
 
