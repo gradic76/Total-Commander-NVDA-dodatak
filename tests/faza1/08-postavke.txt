@@ -1,0 +1,21 @@
+# Add-on settings: the Insert choice and restoring the profile. The marker is preset (-NvdaFile),
+# so the add-on does not create the profile and the extended Insert is still the NVDA key in TC.
+NVDA+^g @3000  # NVDA settings, General
+~+{TAB}  # categories list
+~{END}
+~{UP 3}  # Total Commander
+~{TAB}  # the Insert choice: default, no profile yet
+~{DOWN}  # numeric Insert
+~{ENTER} @3000  # OK: saves
+! Get-Content 'C:\nvcfg\profiles\Total Commander.ini'; Get-Content 'C:\nvcfg\profileTriggers.ini'
+NVDA+^g @3000  # settings again
+~+{TAB}
+~{END}
+~{UP 3}
+~{TAB}  # the choice now: numeric Insert
+~{TAB}  # restore button
+~{SPACE} @2000  # question
+~%d @2000  # yes
+NVDA+{TAB}  # where is the focus
+~{ESC} @2000
+! Get-Content 'C:\nvcfg\profiles\Total Commander.ini'
