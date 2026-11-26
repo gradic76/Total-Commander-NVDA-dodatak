@@ -84,6 +84,12 @@ class SyncItem(IAccessible):
 		# The list's own selection marks only the focused row (JAWS script).
 		return set(super()._get_states()) - {controlTypes.State.SELECTED, controlTypes.State.SELECTABLE}
 
+	def reportFocus(self):
+		# TC raises focus twice for the same row (measured 2026-11-26).
+		if self.appModule._isDuplicateFocus((self.windowHandle, self.IAccessibleChildID, self.name)):
+			return
+		super().reportFocus()
+
 	@script(gestures=("kb(desktop):NVDA+upArrow", "kb(laptop):NVDA+l"))
 	def script_reportRow(self, gesture):
 		speech.speakMessage(" ".join(self.row.split()))

@@ -32,6 +32,7 @@ from .dialogs import *  # noqa: F401,F403
 from .lister import *  # noqa: F401,F403
 from .compare import *  # noqa: F401,F403
 from .sync import *  # noqa: F401,F403
+from .labels import *  # noqa: F401,F403
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -96,6 +97,16 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if isinstance(obj, IAccessible) and isMultiRenameRow(obj):
+			clsList.insert(0, MultiRenameRow)
+			return
+		if (
+			isinstance(obj, IAccessible)
+			and obj.role in (controlTypes.Role.BUTTON, controlTypes.Role.EDITABLETEXT)
+			and controlLabel(obj)
+		):
+			clsList.insert(0, LabelledControl)
+			return
 		if obj.windowClassName == _LISTER_CLASS:
 			clsList.insert(0, ListerText)
 			return

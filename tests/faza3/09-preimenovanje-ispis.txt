@@ -1,0 +1,156 @@
+finished: True after 117 s
+nvda errors: 8 (see -LogFile for the full log)
+18:42:02.048 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:42:09.461     Radna povrçina | popis
+18:42:14.200 >>> nvda running: True
+18:42:18.422     Total Commander (x64) 11.56 - V-H¡d Zrt
+18:42:18.426     LIJEVO  | popis
+18:42:18.428     .. proba
+18:42:21.453     .. proba
+18:42:21.936 >>> RUN Add-Type -Path C:\app\tc.cs
+18:42:22.040 >>> KEY {HOME}
+18:42:22.079     .. proba
+18:42:23.750 >>> KEY {DOWN 3}
+18:42:23.802     Mapa A | 1 od 5
+18:42:23.861     Mapa B | 2 od 5
+18:42:23.924     citaj.txt | 3 od 5
+18:42:25.593 >>> KEY {SPACE}
+18:42:25.630     odabrano citaj.txt | 3 od 5
+18:42:27.332 >>> KEY {SPACE}
+18:42:27.363     citaj.txt | 3 od 5
+18:42:29.050 >>> KEY {SPACE}
+18:42:29.085     odabrano citaj.txt | 3 od 5
+18:42:30.772 >>> RUN [Tc]::Cmd(2400)
+18:42:30.795 >>> RUN Start-Sleep 3; [Tc]::Fg() | Select-Object -First 60
+18:42:31.110     Viçestruko preimenovanje
+18:42:31.125     Maska za preimenovanje: Ime | grupiranje
+18:42:31.126     odabirni okvir | sklopljeno
+18:42:31.130     ureÐivanje | odabrano je [N]
+18:42:33.854 >>>   = window 2024C TMultiRename
+18:42:33.865 >>>   = 10448 parent 2024C Window ''
+18:42:33.876 >>>   = 10450 parent 10448 Button 'P&opis rezultata'
+18:42:33.884 >>>   = 1044E parent 10448 Button '&Vrati staro'
+18:42:33.892 >>>   = 1044C parent 10448 Button 'Zatvori'
+18:42:33.901 >>>   = 1044A parent 10448 Button '&Preimenuj'
+18:42:33.909 >>>   = 1043E parent 2024C LCLListBox ''
+18:42:33.917 >>>   = 200F0 parent 2024C Window ''
+18:42:33.925 >>>   = 2043A parent 200F0 LCLComboBox ''
+18:42:33.934 >>>   = 10446 parent 200F0 Button '?'
+18:42:33.942 >>>   = 10444 parent 200F0 Button ''
+18:42:33.950 >>>   = 10440 parent 200F0 Button 'Nastavak'
+18:42:33.958 >>>   = 10442 parent 10440 Edit '[E]'
+18:42:33.966 >>>   = 20438 parent 200F0 Window ''
+18:42:33.975 >>>   = 10432 parent 200F0 Button 'Ve&lika/mala slova'
+18:42:33.985 >>>   = 10434 parent 10432 LCLComboBox ''
+18:42:33.994 >>>   = 1041A parent 200F0 Button 'Pro&naÐi i zamijeni'
+18:42:34.002 >>>   = 10430 parent 1041A Button '[E]'
+18:42:34.009 >>>   = 1042E parent 1041A Button '&1x'
+18:42:34.018 >>>   = 1042C parent 1041A Button '&^'
+18:42:34.026 >>>   = 10426 parent 1041A LCLComboBox ''
+18:42:34.034 >>>   = 1042A parent 10426 Edit ''
+18:42:34.043 >>>   = 10420 parent 1041A LCLComboBox ''
+18:42:34.052 >>>   = 10424 parent 10420 Edit ''
+18:42:34.063 >>>   = 1041E parent 1041A Button 'Zamjena'
+18:42:34.071 >>>   = 1041C parent 1041A Button 'Re&g. izraz'
+18:42:34.080 >>>   = 40378 parent 200F0 Button 'De&finiraj brojaŸ [C]'
+18:42:34.088 >>>   = 10418 parent 40378 ScrollBar ''
+18:42:34.096 >>>   = 10416 parent 40378 ScrollBar ''
+18:42:34.105 >>>   = 203E8 parent 40378 LCLComboBox ''
+18:42:34.114 >>>   = 403EE parent 40378 Edit '1'
+18:42:34.123 >>>   = 403EC parent 40378 Edit '1'
+18:42:34.131 >>>   = 200FC parent 200F0 Button '&Maska za preimenovanje: Ime'
+18:42:34.141 >>>   = 30368 parent 200FC LCLComboBox ''
+18:42:34.148 >>>   = 3036A parent 30368 Edit ''
+18:42:34.158 >>> KEY {TAB}
+18:42:34.252     Nastavak | grupiranje
+18:42:34.253     ureÐivanje | odabrano je [E]
+18:42:35.828 >>> KEY {TAB}
+18:42:35.887     PronaÐi i zamijeni | grupiranje
+18:42:35.888     Tra§i | odabirni okvir | sklopljeno
+18:42:35.891     ureÐivanje | prazno
+18:42:37.463 >>> KEY {TAB}
+18:42:37.520     Zamijeni s | odabirni okvir | sklopljeno
+18:42:37.522     ureÐivanje | prazno
+18:42:39.104 >>> KEY {TAB}
+18:42:39.139     ^ | potvrdni okvir | nije odabrano | Alt+krovi†
+18:42:40.730 >>> KEY {TAB}
+18:42:40.764     1x | potvrdni okvir | nije odabrano | Alt+ | 1
+18:42:42.357 >>> KEY {TAB}
+18:42:42.388     [E] | potvrdni okvir | odabrano
+18:42:43.992 >>> KEY {TAB}
+18:42:44.030     Reg. izraz | potvrdni okvir | nije odabrano | Alt+ | g
+18:42:45.617 >>> KEY {TAB}
+18:42:45.725     Velika/mala slova | grupiranje
+18:42:45.726     odabirni okvir | Nepromijenjeno | sklopljeno
+18:42:47.303 >>> KEY {TAB}
+18:42:47.340     gumb
+18:42:48.928 >>> KEY {TAB}
+18:42:48.980     Definiraj brojaŸ [C] | grupiranje
+18:42:48.981     PoŸetni broj | ureÐivanje | odabrano je 1
+18:42:50.567 >>> KEY {TAB}
+18:42:50.619     Korak | ureÐivanje | odabrano je 1
+18:42:52.198 >>> KEY {TAB}
+18:42:52.243     Br. znamenki | odabirni okvir | 1 | sklopljeno
+18:42:53.837 >>> KEY {TAB}
+18:42:53.870     odabirni okvir | F2 UŸitaj/spremi postavke | sklopljeno
+18:42:55.466 >>> KEY {TAB}
+18:42:55.496     ? | gumb
+18:42:57.088 >>> KEY {TAB}
+18:42:57.133     popis
+18:42:57.135     citaj.txt\tcitaj.txt\t99\t26.11.2026 18:41:47\tC:\\app\\proba\\lijevo\\ | nije odabrano
+18:42:57.143     citaj.txt\tcitaj.txt\t99\t26.11.2026 18:41:47\tC:\\app\\proba\\lijevo\\ | nije odabrano
+18:42:58.718 >>> KEY {TAB}
+18:42:58.757     Preimenuj | gumb | Alt+ | p
+18:43:00.349 >>> KEY {TAB}
+18:43:00.381     Zatvori | gumb
+18:43:01.978 >>> KEY {TAB}
+18:43:02.036     Maska za preimenovanje: Ime | grupiranje
+18:43:02.037     odabirni okvir | sklopljeno
+18:43:02.039     ureÐivanje | odabrano je [N]
+18:43:03.606 >>> KEY {TAB}
+18:43:03.653     Nastavak | grupiranje
+18:43:03.654     ureÐivanje | odabrano je [E]
+18:43:05.227 >>> KEY {TAB}
+18:43:05.283     PronaÐi i zamijeni | grupiranje
+18:43:05.284     Tra§i | odabirni okvir | sklopljeno
+18:43:05.286     ureÐivanje | prazno
+18:43:06.862 >>> KEY {TAB}
+18:43:06.919     Zamijeni s | odabirni okvir | sklopljeno
+18:43:06.921     ureÐivanje | prazno
+18:43:08.487 >>> KEY {TAB}
+18:43:08.519     ^ | potvrdni okvir | nije odabrano | Alt+krovi†
+18:43:10.117 >>> KEY {TAB}
+18:43:10.149     1x | potvrdni okvir | nije odabrano | Alt+ | 1
+18:43:11.741 >>> KEY {TAB}
+18:43:11.772     [E] | potvrdni okvir | odabrano
+18:43:13.374 >>> KEY {TAB}
+18:43:13.416     Reg. izraz | potvrdni okvir | nije odabrano | Alt+ | g
+18:43:15.004 >>> KEY {TAB}
+18:43:15.053     Velika/mala slova | grupiranje
+18:43:15.054     odabirni okvir | Nepromijenjeno | sklopljeno
+18:43:16.629 >>> KEY {TAB}
+18:43:16.663     gumb
+18:43:18.258 >>> KEY {TAB}
+18:43:18.307     Definiraj brojaŸ [C] | grupiranje
+18:43:18.308     PoŸetni broj | ureÐivanje | odabrano je 1
+18:43:19.887 >>> KEY {TAB}
+18:43:19.933     Korak | ureÐivanje | odabrano je 1
+18:43:21.510 >>> KEY {TAB}
+18:43:21.566     Br. znamenki | odabirni okvir | 1 | sklopljeno
+18:43:23.153 >>> KEY {TAB}
+18:43:23.193     odabirni okvir | F2 UŸitaj/spremi postavke | sklopljeno
+18:43:24.788 >>> KEY {TAB}
+18:43:24.826     ? | gumb
+18:43:26.413 >>> KEY {DOWN}
+18:43:26.483     Maska za preimenovanje: Ime | grupiranje
+18:43:26.484     odabirni okvir | sklopljeno
+18:43:26.486     ureÐivanje | odabrano je [N]
+18:43:28.116 >>> KEY {DOWN}
+18:43:28.248     [N]
+18:43:29.811 >>> KEY NVDA+b
+18:43:29.899     Viçestruko preimenovanje | Maska za preimenovanje: Ime Nastavak PronaÐi i zamijeni Definiraj brojaŸ [C] [N] [E] 1 Tra§i: PoŸetni broj: Zamijeni s: 1 [N] Ime + [YMD] Datum [E] Nastavak Korak: ^ 1x [E] Reg. izraz Zamje 1 [N#-#] Raspon # [hms] Vrijeme [E#-#] Raspon Br. znamenki: Velika/mala slova ? [C] BrojaŸ [=?] Dodatno [C] BrojaŸ Nepromijenjeno F2 UŸitaj/spremi postavke Nast. Novo ime VeliŸina Datum Lokacija Staro ime citaj.txt citaj.txt 9926.11.2026 18:41:47 C:\\app\\proba\\lijevo\\ Kliknite "Preimenuj!" za poŸetak preimenovanja! Preimenuj Vrati staro Popis rezultata Zatvori
+18:43:33.944 >>> KEY {ESC}
+18:43:34.184     Total Commander (x64) 11.56 - V-H¡d Zrt
+18:43:34.211     LIJEVO  | popis
+18:43:34.214     odabrano citaj.txt | 3 od 5
+18:43:37.477 >>> quitting nvda

@@ -1,0 +1,45 @@
+# Multi-rename (cm_MultiRenameFiles 2400): all controls by Tab, the preview list.
+! Add-Type -Path C:\app\tc.cs
+{HOME}
+{DOWN 3}
+{SPACE}
+{SPACE}
+{SPACE}
+! [Tc]::Cmd(2400)
+! Start-Sleep 3; [Tc]::Fg() | Select-Object -First 60
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{DOWN}
+{DOWN}
+NVDA+b @4000
+{ESC} @2000

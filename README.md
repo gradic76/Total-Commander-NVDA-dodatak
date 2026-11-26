@@ -67,6 +67,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Retci rezultata: ime i odnos ("razlika.txt, različito"; jednako, slijeva nadesno, zdesna nalijevo, samo lijevo, samo desno, još nije uspoređeno, preskoči). NVDA+strelica gore: cijeli redak s veličinama i datumima. (Isto u JAWS-u.)
 - Ctrl+Shift+L, E, N, R, D, S (TC-ovi gumbi Prikaži, koji su samo iscrtani): ime gumba i statusni redak, iz kojeg se vidi koliko je skriveno.
 
+## Višestruko preimenovanje
+
+- Redak pregleda: staro i novo ime ("citaj.txt, citaj.txt"). Gumb sa slikom: "Učitaj ili uredi imena". (Isto u JAWS-u.)
+- U usklađivanju mapa polja i gumbi bez imena: "Lijeva mapa", "Desna mapa", "Maska datoteka", "Filter datoteka", "Spremljene usporedbe". (Isto u JAWS-u.)
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.

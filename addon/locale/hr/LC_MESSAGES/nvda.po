@@ -272,3 +272,27 @@ msgstr "prikaži jednostruke"
 #. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
 msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
 msgstr "U usklađivanju mapa uključuje ili isključuje gumb Prikaži kao Total Commander i kaže ga sa statusnim retkom"
+
+#. Translators: Multi-Rename, the picture button with the names menu.
+msgid "Load or edit names"
+msgstr "Učitaj ili uredi imena"
+
+#. Translators: Synchronize dirs, the picture button with saved comparisons.
+msgid "Saved comparisons"
+msgstr "Spremljene usporedbe"
+
+#. Translators: Synchronize dirs, the "1x" button: the file filter.
+msgid "File filter"
+msgstr "Filter datoteka"
+
+#. Translators: Synchronize dirs, the file mask field.
+msgid "File mask"
+msgstr "Maska datoteka"
+
+#. Translators: Synchronize dirs, the left folder field.
+msgid "Left folder"
+msgstr "Lijeva mapa"
+
+#. Translators: Synchronize dirs, the right folder field.
+msgid "Right folder"
+msgstr "Desna mapa"

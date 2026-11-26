@@ -1,0 +1,23 @@
+# Multi-Rename preview rows.
+! Add-Type -Path C:\app\tc.cs
+{HOME}
+{DOWN 3}
+! [Tc]::Cmd(2400)
+! Start-Sleep 3
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+{TAB}
+{ESC} @2000

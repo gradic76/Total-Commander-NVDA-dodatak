@@ -1,0 +1,42 @@
+# Labels: Multi-Rename names button and preview rows; Synchronize dirs fields and buttons.
+! Add-Type -Path C:\app\tc.cs
+{HOME}
+{DOWN 3}
+{SPACE}
+{SPACE}
+! [Tc]::Cmd(2400)
+! Start-Sleep 3
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+{UP}
+{ESC} @2000
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000
