@@ -164,3 +164,7 @@ msgstr "datoteka {percent}"
 #. Translators: time left of a copy, as TC shows it.
 msgid "left {time}"
 msgstr "preostalo {time}"
+
+#. Translators: the pack dialog's button that shows only a digit, the compression level.
+msgid "Compression ratio {level}"
+msgstr "Stupanj sažimanja {level}"

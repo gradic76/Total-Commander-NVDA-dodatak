@@ -1,0 +1,211 @@
+finished: True after 113 s
+nvda errors: 8 (see -LogFile for the full log)
+15:39:03.798 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:39:11.034     Radna povrçina | popis
+15:39:15.937 >>> nvda running: True
+15:39:20.068     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:39:20.069     LIJEVO  | popis
+15:39:20.071     .. proba
+15:39:22.762     .. proba
+15:39:23.573 >>> RUN Add-Type -Path C:\app\tc.cs
+15:39:23.671 >>> KEY {HOME}
+15:39:23.708     .. proba
+15:39:25.383 >>> KEY {DOWN 3}  (citaj.txt)
+15:39:25.433     Mapa A | 1 od 5
+15:39:25.496     Mapa B | 2 od 5
+15:39:25.573     citaj.txt | 3 od 5
+15:39:27.243 >>> KEY {F7}  (new folder)
+15:39:27.446     Total Commander
+15:39:27.447     Nova mapa | odabirni okvir | sklopljeno
+15:39:27.452     ureÐivanje | odabrano je citaj
+15:39:29.335 >>> RUN [Tc]::Fg() | Select-Object -First 12
+15:39:29.379 >>>   = window 20100 TCOMBOINPUT
+15:39:29.390 >>>   = 3035C parent 20100 LCLListBox ''
+15:39:29.398 >>>   = 40358 parent 20100 Button hidden '&Define...'
+15:39:29.406 >>>   = 300B8 parent 20100 Button 'Poniçti'
+15:39:29.416 >>>   = 50012 parent 20100 Button 'Potvrdi'
+15:39:29.425 >>>   = 200F6 parent 20100 LCLComboBox ''
+15:39:29.434 >>>   = 300BC parent 200F6 Edit ''
+15:39:29.442 >>> KEY {TAB}
+15:39:29.464     Potvrdi | gumb
+15:39:31.053 >>> KEY {TAB}
+15:39:31.088     Poniçti | gumb
+15:39:32.679 >>> KEY {TAB}
+15:39:32.739     Nova mapa | odabirni okvir | sklopljeno
+15:39:32.741     ureÐivanje | odabrano je citaj
+15:39:34.314 >>> KEY {ESC}
+15:39:34.516     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:39:34.536     LIJEVO  | popis
+15:39:34.537     citaj.txt | 3 od 5
+15:39:35.843 >>> KEY %{F5}  (pack)
+15:39:36.107     Pakiraj datoteke
+15:39:36.109     Pakiraj 1 datoteka u arhivu | ureÐivanje | odabrano je zip:C:\\app\\proba\\desno\\citaj.zip
+15:39:38.578 >>> RUN [Tc]::Fg() | Select-Object -First 30
+15:39:38.600 >>>   = window 4035C TDLGZIP
+15:39:38.608 >>>   = 10424 parent 4035C Button '0'
+15:39:38.617 >>>   = 10422 parent 4035C Button 'Izostavi osnovni &direktorij pri pakiranju mapa'
+15:39:38.625 >>>   = 10420 parent 4035C Button 'Napravi &odvojene arhive, po jednu za svaku izabranu datoteku/mapu'
+15:39:38.634 >>>   = 1041E parent 4035C Button 'En&kriptiraj'
+15:39:38.641 >>>   = 1041C parent 4035C Button 'Pomo†'
+15:39:38.649 >>>   = 1041A parent 4035C Button '&Napravi samoraspakiraju†u arhivu'
+15:39:38.657 >>>   = 10418 parent 4035C Button '&Premjesti u arhivu'
+15:39:38.665 >>>   = 20238 parent 4035C Button 'Program'
+15:39:38.673 >>>   = 10416 parent 20238 Button 'TGZ'
+15:39:38.680 >>>   = 10414 parent 20238 Button '&GZ'
+15:39:38.688 >>>   = 10412 parent 20238 Button '&TAR'
+15:39:38.697 >>>   = 1040E parent 20238 LCLComboBox hidden ''
+15:39:38.716 >>>   = 1040C parent 20238 Button hidden '&->'
+15:39:38.729 >>>   = 203DA parent 20238 Button 'AC&E*'
+15:39:38.739 >>>   = 303E0 parent 20238 Button 'Pode&çavanje...'
+15:39:38.748 >>>   = 303DE parent 20238 Button '&7-ZIP'
+15:39:38.756 >>>   = 3035A parent 20238 Button '&RAR*'
+15:39:38.763 >>>   = 3035E parent 20238 Button '&LHA*'
+15:39:38.771 >>>   = 30354 parent 20238 Button '&ARJ*'
+15:39:38.779 >>>   = 303E2 parent 20238 Button '&ZIP'
+15:39:38.788 >>>   = 200CA parent 4035C Button 'Poniçti'
+15:39:38.794 >>>   = 300DC parent 4035C Button 'Stablo'
+15:39:38.803 >>>   = 400BC parent 4035C Button 'Potvrdi'
+15:39:38.810 >>>   = 300BA parent 4035C Button 'Arhiva na &viçe diskova (ZIP, 7-ZIP, ARJ, RAR, ACE)'
+15:39:38.818 >>>   = 300F6 parent 4035C Button 'Rekurzivno pohrani &i podmape'
+15:39:38.826 >>>   = 60012 parent 4035C Button 'Po&hrani i nazive staza'
+15:39:38.835 >>>   = 400B8 parent 4035C Edit ''
+15:39:38.843 >>> KEY {TAB}
+15:39:38.881     Pohrani i nazive staza | potvrdni okvir | odabrano | Alt+ | h
+15:39:40.465 >>> KEY {TAB}
+15:39:40.508     Rekurzivno pohrani i podmape | potvrdni okvir | odabrano | Alt+ | i
+15:39:42.091 >>> KEY {TAB}
+15:39:42.136     Arhiva na viçe diskova (ZIP | 7-ZIP | ARJ | RAR | ACE) | potvrdni okvir | nije odabrano | Alt+ | v
+15:39:43.732 >>> KEY {TAB}
+15:39:43.772     Premjesti u arhivu | potvrdni okvir | nije odabrano | Alt+ | p
+15:39:45.372 >>> KEY {TAB}
+15:39:45.447     Napravi samoraspakiraju†u arhivu | potvrdni okvir | nije odabrano | Alt+ | n
+15:39:47.031 >>> KEY {TAB}
+15:39:47.061     Napravi odvojene arhive | po jednu za svaku izabranu datoteku/mapu | potvrdni okvir | nije odabrano | Alt+ | o
+15:39:48.659 >>> KEY {TAB}
+15:39:48.695     Enkriptiraj | potvrdni okvir | nije odabrano | Alt+ | k
+15:39:50.294 >>> KEY {TAB}
+15:39:50.332     Potvrdi | gumb
+15:39:51.926 >>> KEY NVDA+b
+15:39:52.009     CallbackCommand(name=say-all:next) | Pakiraj datoteke
+15:39:55.054 >>> KEY {ESC}
+15:39:55.182     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:39:55.209     LIJEVO  | popis
+15:39:55.210     citaj.txt | 3 od 5
+15:39:56.595 >>> KEY ^a  (change attributes)
+15:39:59.321 >>> RUN [Tc]::Fg() | Select-Object -First 30
+15:39:59.340 >>>   = window 202CE TTOTAL_CMD
+15:39:59.350 >>>   = 10368 parent 202CE Window ''
+15:39:59.360 >>>   = 1039C parent 202CE Window 'VERTICAL.BAR'
+15:39:59.368 >>>   = 1039A parent 202CE Window 'DEFAULT.BAR'
+15:39:59.377 >>>   = 10378 parent 202CE Window hidden ''
+15:39:59.385 >>>   = 10366 parent 202CE LCLListBox ''
+15:39:59.393 >>>   = 10364 parent 202CE LCLListBox ''
+15:39:59.400 >>>   = 1033C parent 202CE Window ''
+15:39:59.408 >>>   = 10340 parent 1033C LCLComboBox ''
+15:39:59.416 >>>   = 10344 parent 10340 Edit ''
+15:39:59.424 >>>   = 1033E parent 1033C Window 'c:\app\proba\lijevo>'
+15:39:59.431 >>>   = 102D8 parent 202CE Window ''
+15:39:59.439 >>>   = 10362 parent 102D8 Window ''
+15:39:59.447 >>>   = 20334 parent 102D8 LCLComboBox ''
+15:39:59.455 >>>   = 10346 parent 102D8 Window '0 KB / 0 KB u 3 / 3 datoteka, 2 / 2 mape'
+15:39:59.463 >>>   = 102DC parent 102D8 Window 'c:\app\proba\lijevo\*.*'
+15:39:59.471 >>>   = 102DA parent 102D8 Window '[_bez oznake_]  80.625.164 KB od 83.753.964 KB slobodno'
+15:39:59.479 >>>   = 102D0 parent 202CE Window ''
+15:39:59.487 >>>   = 10360 parent 102D0 Window ''
+15:39:59.495 >>>   = 20338 parent 102D0 LCLComboBox ''
+15:39:59.504 >>>   = 1034C parent 102D0 Window '0 KB / 0 KB u 0 / 3 datoteka, 0 / 1 mape'
+15:39:59.513 >>>   = 102D4 parent 102D0 Window 'c:\app\proba\desno\*.*'
+15:39:59.524 >>>   = 102D2 parent 102D0 Window '[_bez oznake_]  80.625.164 KB od 83.753.964 KB slobodno'
+15:39:59.533 >>> KEY {TAB}
+15:39:59.572     DESNO  | popis
+15:39:59.573     .. proba
+15:40:01.152 >>> KEY {TAB}
+15:40:01.205     LIJEVO  | popis
+15:40:01.207     odabrano citaj.txt | 3 od 5
+15:40:02.785 >>> KEY {TAB}
+15:40:02.838     DESNO  | popis
+15:40:02.840     .. proba
+15:40:04.418 >>> KEY {TAB}
+15:40:04.471     LIJEVO  | popis
+15:40:04.473     odabrano citaj.txt | 3 od 5
+15:40:06.042 >>> KEY {TAB}
+15:40:06.094     DESNO  | popis
+15:40:06.096     .. proba
+15:40:07.665 >>> KEY {TAB}
+15:40:07.719     LIJEVO  | popis
+15:40:07.721     odabrano citaj.txt | 3 od 5
+15:40:09.293 >>> KEY NVDA+b
+15:40:09.384     CallbackCommand(name=say-all:next) | Total Commander (x64) 11.56 - V-H¡d Zrt
+15:40:12.444 >>> KEY {ESC}
+15:40:13.976 >>> KEY %{F7}  (search)
+15:40:14.423     PronaÐi datoteku
+15:40:14.456     kontrola kartica
+15:40:14.457     Tra§i | odabirni okvir | sklopljeno
+15:40:14.459     ureÐivanje | prazno
+15:40:16.688 >>> RUN [Tc]::Fg() | Select-Object -First 20
+15:40:16.714 >>>   = window 401B0 TFindFile
+15:40:16.724 >>>   = 104B0 parent 401B0 ScrollBar hidden ''
+15:40:16.733 >>>   = 104AE parent 401B0 Button 'Pomo†'
+15:40:16.741 >>>   = 20412 parent 401B0 SysTabControl32 ''
+15:40:16.749 >>>   = 2040E parent 20412 Window ''
+15:40:16.756 >>>   = 1043C parent 2040E Button '&+'
+15:40:16.765 >>>   = 1043A parent 2040E Button 'Dodaci: '
+15:40:16.773 >>>   = 10438 parent 2040E Button ''Everything''
+15:40:16.781 >>>   = 10436 parent 2040E Button 'Office &xml (docx, xlsx, odt...)+EPUB'
+15:40:16.789 >>>   = 10434 parent 2040E Button 'ANSI znako&vlje (Windows)'
+15:40:16.798 >>>   = 60358 parent 2040E LCLComboBox ''
+15:40:16.806 >>>   = 40100 parent 2040E Button '>>'
+15:40:16.814 >>>   = 3018A parent 2040E Button 'UTF&8'
+15:40:16.822 >>>   = 3042C parent 2040E Button 'Reg. izraz (&2)'
+15:40:16.829 >>>   = 2042A parent 2040E Button '&Reg. izraz'
+15:40:16.838 >>>   = 20428 parent 2040E Button '&Hex'
+15:40:16.846 >>>   = 2042E parent 2040E Button 'Unicode UTF&16'
+15:40:16.854 >>>   = 20430 parent 2040E Button 'Tra&§i samo u oznaŸenim mapama/datotekama'
+15:40:16.863 >>>   = 20426 parent 2040E Button 'PronaÐi datoteke ko&je NE sadr§e tekst'
+15:40:16.870 >>>   = 500B8 parent 2040E Button 'ASCII zna&kovlje (DOS)'
+15:40:16.878 >>> KEY NVDA+{TAB}  (the search field)
+15:40:16.948     ureÐivanje | fokusirano | prazno
+15:40:18.608 >>> RUN Set-Clipboard '*.txt'
+15:40:18.671 >>> KEY ^v
+15:40:18.811     Pasted
+15:40:20.482 >>> KEY {ENTER}  (start the search (Tra§i u: the current folder))
+15:40:20.635     Rezultati tra§enja | popis
+15:40:20.636     [NaÐeno 6 datoteka i 0 mapa]
+15:40:24.507 >>> RUN [Tc]::Fg() | Select-Object -First 25
+15:40:24.530 >>>   = window 401B0 TFindFile
+15:40:24.540 >>>   = 104B0 parent 401B0 ScrollBar hidden ''
+15:40:24.549 >>>   = 104AE parent 401B0 Button 'Pomo†'
+15:40:24.557 >>>   = 20412 parent 401B0 SysTabControl32 ''
+15:40:24.566 >>>   = 2040E parent 20412 Window ''
+15:40:24.574 >>>   = 1043C parent 2040E Button '&+'
+15:40:24.582 >>>   = 1043A parent 2040E Button 'Dodaci: '
+15:40:24.590 >>>   = 10438 parent 2040E Button ''Everything''
+15:40:24.598 >>>   = 10436 parent 2040E Button 'Office &xml (docx, xlsx, odt...)+EPUB'
+15:40:24.607 >>>   = 10434 parent 2040E Button 'ANSI znako&vlje (Windows)'
+15:40:24.616 >>>   = 60358 parent 2040E LCLComboBox ''
+15:40:24.626 >>>   = 40100 parent 2040E Button '>>'
+15:40:24.634 >>>   = 3018A parent 2040E Button 'UTF&8'
+15:40:24.642 >>>   = 3042C parent 2040E Button 'Reg. izraz (&2)'
+15:40:24.649 >>>   = 2042A parent 2040E Button '&Reg. izraz'
+15:40:24.657 >>>   = 20428 parent 2040E Button '&Hex'
+15:40:24.665 >>>   = 2042E parent 2040E Button 'Unicode UTF&16'
+15:40:24.673 >>>   = 20430 parent 2040E Button 'Tra&§i samo u oznaŸenim mapama/datotekama'
+15:40:24.681 >>>   = 20426 parent 2040E Button 'PronaÐi datoteke ko&je NE sadr§e tekst'
+15:40:24.689 >>>   = 500B8 parent 2040E Button 'ASCII zna&kovlje (DOS)'
+15:40:24.697 >>>   = 70012 parent 2040E Button 'Ra&zlikuj mala i velika slova'
+15:40:24.705 >>>   = 400F6 parent 2040E Button '&Samo cijele rijeŸi'
+15:40:24.713 >>>   = 400DC parent 2040E LCLComboBox ''
+15:40:24.722 >>>   = 400BA parent 400DC Edit ''
+15:40:24.729 >>>   = 300CA parent 2040E Button 'Na&Ði tekst:'
+15:40:24.738 >>> KEY NVDA+{TAB}
+15:40:24.812     [NaÐeno 6 datoteka i 0 mapa] | stavka popisa | fokusirano | odabrano
+15:40:26.461 >>> KEY {DOWN}
+15:40:26.495     C:\\app\\proba\\lijevo\\citaj.txt
+15:40:28.168 >>> KEY {DOWN}
+15:40:28.203     C:\\app\\proba\\lijevo\\isto.txt
+15:40:29.863 >>> KEY {ESC}
+15:40:30.067     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:40:30.069     LIJEVO  | popis
+15:40:30.075     odabrano citaj.txt | 3 od 5
+15:40:31.397 >>> KEY {ESC}
+15:40:34.428 >>> quitting nvda

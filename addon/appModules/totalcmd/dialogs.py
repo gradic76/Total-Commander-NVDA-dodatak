@@ -148,4 +148,17 @@ def _progressTick(hwnd):
 
 
 
-__all__ = ["_DIALOG_RETRY_MS", "_MESSAGE_CLASSES", "_OVERWRITE_CLASS", "_PROGRESS_INTERVAL_MS", "_PROGRESS_PREFIX", "_dialogIntro", "_messageQuestion", "_overwriteGroups", "_overwriteSummary", "_progressParts", "_progressSummary", "_progressTick"]
+_PACK_CLASS = "TDLGZIP"  # Alt+F5, pack files
+
+
+class CompressionButton(IAccessible):
+	"""The pack dialog's button that shows only the compression level ("0"); JAWS script:
+	"Compression ratio 6 button" (2026-11-16)."""
+
+	def _get_name(self):
+		level = (super()._get_name() or "").strip()
+		# Translators: the pack dialog's button that shows only a digit, the compression level.
+		return _("Compression ratio {level}").format(level=level)
+
+
+__all__ = ["CompressionButton", "_PACK_CLASS", "_DIALOG_RETRY_MS", "_MESSAGE_CLASSES", "_OVERWRITE_CLASS", "_PROGRESS_INTERVAL_MS", "_PROGRESS_PREFIX", "_dialogIntro", "_messageQuestion", "_overwriteGroups", "_overwriteSummary", "_progressParts", "_progressSummary", "_progressTick"]

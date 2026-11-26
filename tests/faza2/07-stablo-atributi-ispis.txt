@@ -1,0 +1,101 @@
+finished: True after 93 s
+nvda errors: 8 (see -LogFile for the full log)
+15:41:23.650 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:41:30.900     Radna povrçina | popis
+15:41:35.796 >>> nvda running: True
+15:41:39.931     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:41:39.932     LIJEVO  | popis
+15:41:39.934     .. proba
+15:41:43.474 >>> RUN Add-Type -Path C:\app\tc.cs
+15:41:43.486     .. proba
+15:41:43.572 >>> KEY %{F10}
+15:41:43.902     Total Commander
+15:41:43.904     Zaustavi | gumb
+15:41:43.911     Total Commander
+15:41:43.938     Stablo mapa
+15:41:46.840 >>> KEY {ESC}  (stop the scan)
+15:41:47.724     Stablo mapa
+15:41:47.740     popis
+15:41:47.741     razina 1 | C:
+15:41:47.753     razina 4 | lijevo
+15:41:49.927 >>> KEY {TAB}
+15:41:50.018     Potvrdi | gumb
+15:41:51.602 >>> KEY {TAB}
+15:41:51.641     Poniçti | gumb
+15:41:53.242 >>> KEY {TAB}
+15:41:53.282     Ispiçi... | gumb | Alt+ | i
+15:41:54.880 >>> KEY {TAB}
+15:41:54.915     Pomo† | gumb
+15:41:56.503 >>> KEY {TAB}
+15:41:56.561     odabirni okvir | c Lokalni disk | sklopljeno
+15:41:58.139 >>> KEY {TAB}
+15:41:58.178     "Everything" | potvrdni okvir | nije odabrano
+15:41:59.776 >>> KEY {TAB}
+15:41:59.827     popis
+15:41:59.828     lijevo | razina 4
+15:42:01.399 >>> KEY NVDA+b
+15:42:01.467     CallbackCommand(name=say-all:next) | Stablo mapa
+15:42:04.524 >>> KEY {ESC}
+15:42:04.741     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:42:04.760     LIJEVO  | popis
+15:42:04.765     .. proba
+15:42:06.554 >>> KEY {HOME}
+15:42:06.588     .. proba
+15:42:08.258 >>> KEY {DOWN 3}  (citaj.txt)
+15:42:08.292     Mapa A | 1 od 5
+15:42:08.369     Mapa B | 2 od 5
+15:42:08.454     citaj.txt | 3 od 5
+15:42:10.112 >>> RUN [Tc]::Cmd(502)
+15:42:10.127 >>> RUN Start-Sleep 3; [Tc]::Fg() | Select-Object -First 40
+15:42:10.322     Promjena atributa
+15:42:10.324     UkljuŸi podmape | potvrdni okvir | nije odabrano | Alt+ | u
+15:42:13.186 >>>   = window 30416 TATTRIBDLG
+15:42:13.196 >>>   = 30422 parent 30416 LCLComboBox ''
+15:42:13.205 >>>   = 10426 parent 30416 Button '&¬itaj iz datoteke oznaŸene kursorom'
+15:42:13.213 >>>   = 1042A parent 10426 Button 'Iz odrediçta (&2)'
+15:42:13.222 >>>   = 10428 parent 10426 Button 'Iz aktivnog panela (izvor) (&1)'
+15:42:13.231 >>>   = 2041C parent 30416 Button ''
+15:42:13.239 >>>   = 201AE parent 2041C Button '>>'
+15:42:13.248 >>>   = 200FC parent 2041C Edit 'hh:mm:ss'
+15:42:13.256 >>>   = 200F0 parent 2041C Edit 'dd/mm/yyyy'
+15:42:13.264 >>>   = 301E0 parent 2041C Button '&TrenutaŸno:'
+15:42:13.272 >>>   = 40360 parent 2041C Button 'Promije&ni datum i vrijeme:'
+15:42:13.280 >>>   = 2041E parent 30416 Button 'Izmijeni &osobine dodatka:'
+15:42:13.288 >>>   = 30238 parent 30416 Window ''
+15:42:13.297 >>>   = 20420 parent 30238 Button '&Manje osobina'
+15:42:13.305 >>>   = 403EE parent 30238 Button '&Viçe osobina'
+15:42:13.314 >>>   = 300D6 parent 30416 Button 'Pomo†'
+15:42:13.322 >>>   = 60366 parent 30416 Button 'Poniçti'
+15:42:13.331 >>>   = 4036A parent 30416 Button 'Potvrdi'
+15:42:13.342 >>>   = 40368 parent 30416 Button 'Promjena atributa'
+15:42:13.354 >>>   = 503EA parent 40368 Button '&s  Sistemska'
+15:42:13.365 >>>   = 503EC parent 40368 Button '&h  Skrivena'
+15:42:13.373 >>>   = 40362 parent 40368 Button '&r  Samo za Ÿitanje'
+15:42:13.383 >>>   = 20414 parent 40368 Button '&a  Arhiva'
+15:42:13.393 >>>   = 30418 parent 30416 Button '&UkljuŸi podmape'
+15:42:13.401 >>> KEY NVDA+{TAB}
+15:42:13.458     UkljuŸi podmape | potvrdni okvir | fokusirano | nije odabrano | Alt+ | u
+15:42:15.104 >>> KEY {TAB}
+15:42:15.148     Promjena atributa | grupiranje
+15:42:15.149     a  Arhiva | potvrdni okvir | odabrano | Alt+ | a
+15:42:16.734 >>> KEY {TAB}
+15:42:16.769     r  Samo za Ÿitanje | potvrdni okvir | nije odabrano | Alt+ | r
+15:42:18.356 >>> KEY {TAB}
+15:42:18.398     h  Skrivena | potvrdni okvir | nije odabrano | Alt+ | h
+15:42:19.995 >>> KEY {TAB}
+15:42:20.028     s  Sistemska | potvrdni okvir | nije odabrano | Alt+ | s
+15:42:21.626 >>> KEY {TAB}
+15:42:21.668     Promijeni datum i vrijeme: | potvrdni okvir | nije odabrano | Alt+ | n
+15:42:23.261 >>> KEY {TAB}
+15:42:23.291     TrenutaŸno: | gumb | Alt+ | t
+15:42:24.886 >>> KEY {TAB}
+15:42:24.930     Datum | ureÐivanje | odabrano je 26.11.2026
+15:42:26.519 >>> KEY {TAB}
+15:42:26.561     Vrijeme | ureÐivanje | odabrano je 15:41:10
+15:42:28.151 >>> KEY NVDA+b
+15:42:28.229     CallbackCommand(name=say-all:next) | Promjena atributa
+15:42:31.265 >>> KEY {ESC}
+15:42:31.357     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:42:31.383     LIJEVO  | popis
+15:42:31.385     citaj.txt | 3 od 5
+15:42:34.803 >>> quitting nvda

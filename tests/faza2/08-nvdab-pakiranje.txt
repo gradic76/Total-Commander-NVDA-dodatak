@@ -1,0 +1,14 @@
+# NVDA+B in other TC dialogs; the compression level button of the pack dialog.
+{HOME}
+{DOWN 3}  # citaj.txt
+%{F5} @2500  # pack
+NVDA+b @6000
++{TAB}
++{TAB}
++{TAB}  # towards the compression button
++{TAB}
++{TAB}
+{ESC} @1500
+{F7} @2000
+NVDA+b @3000
+{ESC} @1500

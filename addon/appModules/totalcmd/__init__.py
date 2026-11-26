@@ -90,6 +90,14 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if (
+			isinstance(obj, IAccessible) and obj.role == controlTypes.Role.BUTTON
+			and obj.windowClassName == "Button"
+			and winUser.getWindowText(obj.windowHandle).strip().isdigit()
+			and winUser.getClassName(winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT)) == _PACK_CLASS
+		):
+			clsList.insert(0, CompressionButton)
+			return
 		if isinstance(obj, IAccessible) and obj.role in (controlTypes.Role.LISTITEM, controlTypes.Role.COMBOBOX):
 			try:
 				childID = obj.IAccessibleChildID
@@ -341,7 +349,9 @@ class AppModule(appModuleHandler.AppModule):
 	def script_readDialog(self, gesture):
 		fg = api.getForegroundObject()
 		cls = fg.windowClassName if fg else ""
-		if not (cls in _MESSAGE_CLASSES or cls == _OVERWRITE_CLASS or cls.startswith(_PROGRESS_PREFIX)):
+		# All of TC's own dialogs: NVDA's command read only the title of most of them, because
+		# their labels are painted (2026-11-26). The main window and Lister keep NVDA's command.
+		if not fg or fg.appModule is not self or cls in (_MAIN_CLASS, _LISTER_CLASS):
 			import globalCommands
 			globalCommands.commands.script_speakForeground(gesture)
 			return

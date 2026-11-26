@@ -1,0 +1,28 @@
+# Alt+F10 window: Tab order and filters; attributes dialog (cm_SetAttrib); unpack (Alt+F9).
+! Add-Type -Path C:\app\tc.cs
+%{F10} @3000
+{ESC} @3000  # stop the scan
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+b @3000
+{ESC} @2000
+{HOME}
+{DOWN 3}  # citaj.txt
+! [Tc]::Cmd(502)
+! Start-Sleep 3; [Tc]::Fg() | Select-Object -First 40
+NVDA+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+b @3000
+{ESC} @2000
