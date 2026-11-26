@@ -1,0 +1,62 @@
+finished: True after 92 s
+nvda errors: 8 (see -LogFile for the full log)
+15:45:09.615 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:45:17.046     Radna povrçina | popis
+15:45:21.802 >>> nvda running: True
+15:45:26.047     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:45:26.049     LIJEVO  | popis
+15:45:26.051     .. proba
+15:45:29.145     .. proba
+15:45:29.599 >>> RUN $t = (1..40 | ForEach-Object { "Redak broj $_ sa nekoliko rijeci za citanje." }) -join "`r...
+15:45:29.652 >>>   = made
+15:45:29.680 >>> KEY ^r
+15:45:29.906     .. proba
+15:45:31.947 >>> KEY {HOME}
+15:45:31.984     .. proba
+15:45:33.646 >>> KEY {DOWN 4}  (dugi.txt (.., Mapa A, Mapa B, citaj, dugi))
+15:45:33.678     Mapa A | 1 od 6
+15:45:33.759     Mapa B | 2 od 6
+15:45:33.838     citaj.txt | 3 od 6
+15:45:33.917     dugi.txt | 4 od 6
+15:45:35.586 >>> KEY {F3}
+15:45:35.808     Lister - [c:\\app\\proba\\lijevo\\dugi.txt] | ureÐivanje | Redak broj 1 sa nekoliko rijeci za citanje. /
+15:45:38.723 >>> KEY {DOWN}
+15:45:38.748     Redak broj 2 sa nekoliko rijeci za citanje. /
+15:45:40.423 >>> KEY ^{RIGHT}  (word)
+15:45:40.517     broj
+15:45:42.259 >>> KEY ^{RIGHT}
+15:45:42.340     2
+15:45:44.075 >>> KEY ^{LEFT}
+15:45:44.171     broj
+15:45:45.899 >>> KEY {END}  (end of line)
+15:45:45.930     novi redak
+15:45:47.601 >>> KEY ^{END}  (end of document)
+15:45:47.689     Redak broj 40 sa nekoliko rijeci za citanje. /
+15:45:49.419 >>> KEY ^{HOME}  (start)
+15:45:49.517     Redak broj 1 sa nekoliko rijeci za citanje. /
+15:45:51.247 >>> KEY NVDA+{DOWN}  (say all)
+15:45:51.348     CallbackCommand(name=say-all:lineReached) | Redak broj 1 sa nekoliko rijeci za citanje. /
+15:45:57.462 >>> KEY ^{HOME}  (stop say all)
+15:45:57.545     Redak broj 1 sa nekoliko rijeci za citanje. /
+15:45:59.279 >>> KEY 2  (mode 2 (binary))
+15:46:01.317 >>> KEY 1  (mode 1 (text))
+15:46:03.336 >>> KEY {F7}  (find)
+15:46:03.449     Lister
+15:46:03.473     Unesite tekst za pretragu | odabirni okvir | sklopljeno
+15:46:03.480     ureÐivanje | prazno
+15:46:05.361 >>> RUN Set-Clipboard 'broj 20'
+15:46:05.420 >>> KEY ^v
+15:46:05.559     Pasted
+15:46:07.239 >>> KEY {ENTER}
+15:46:07.335     Lister - [c:\\app\\proba\\lijevo\\dugi.txt] | ureÐivanje | Redak broj 20 sa nekoliko rijeci za citanje. /
+15:46:09.762 >>> KEY {F3}  (find next)
+15:46:09.843     Nije pronaÐeno:. broj 20
+15:46:09.845     Nije pronaÐeno:
+15:46:09.852     Potvrdi | gumb
+15:46:11.793 >>> KEY {F2}  (reload)
+15:46:13.814 >>> KEY n  (next file)
+15:46:16.355 >>> KEY NVDA+t
+15:46:16.428     Nije pronaÐeno:
+15:46:18.087 >>> KEY {ESC}
+15:46:18.172     Lister - [c:\\app\\proba\\lijevo\\dugi.txt] | ureÐivanje | Redak broj 20 sa nekoliko rijeci za citanje. /
+15:46:21.630 >>> quitting nvda

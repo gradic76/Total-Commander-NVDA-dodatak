@@ -1,0 +1,13 @@
+# Lister: F11 and Alt+Enter after the fix; N without a second announcement.
+{HOME}
+{DOWN 3}
+{SPACE}
+{DOWN}
+{SPACE}
+{F3} @3000
+n @2500
+{F11} @2000
+{F11} @2000
+%{ENTER} @2000
+%{ENTER} @2000
+{ESC} @2000

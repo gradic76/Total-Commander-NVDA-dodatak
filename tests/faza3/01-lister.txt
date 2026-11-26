@@ -1,0 +1,27 @@
+# Lister (F3) with the add-on, the corrected key tool: words, document start and end, say all,
+# modes, find, next file, font size.
+! $t = (1..40 | ForEach-Object { "Redak broj $_ sa nekoliko rijeci za citanje." }) -join "`r`n"; [IO.File]::WriteAllText('C:\app\proba\lijevo\dugi.txt', $t); 'made'
+^r @2000
+{HOME}
+{DOWN 4}  # dugi.txt (.., Mapa A, Mapa B, citaj, dugi)
+{F3} @3000
+{DOWN}
+^{RIGHT}  # word
+^{RIGHT}
+^{LEFT}
+{END}  # end of line
+^{END}  # end of document
+^{HOME}  # start
+NVDA+{DOWN} @6000  # say all
+^{HOME}  # stop say all
+2 @2000  # mode 2 (binary)
+1 @2000  # mode 1 (text)
+{F7} @2000  # find
+! Set-Clipboard 'broj 20'
+^v
+{ENTER} @2500
+{F3} @2000  # find next
+{F2} @2000  # reload
+n @2500  # next file
+NVDA+t
+{ESC} @2000

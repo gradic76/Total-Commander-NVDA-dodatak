@@ -168,3 +168,47 @@ msgstr "preostalo {time}"
 #. Translators: the pack dialog's button that shows only a digit, the compression level.
 msgid "Compression ratio {level}"
 msgstr "Stupanj sažimanja {level}"
+
+#. Translators: Lister's display mode (key 1), TC's menu word.
+msgid "Text only"
+msgstr "Samo tekst"
+
+#. Translators: Lister's display mode (key 2).
+msgid "Binary (fixed line length)"
+msgstr "Binarno (fiksna duljina retka)"
+
+#. Translators: Lister's display mode (key 3).
+msgid "Hex"
+msgstr "Heksadecimalno"
+
+#. Translators: Lister's display mode (key 4).
+msgid "Image/Multimedia"
+msgstr "Slike/Multimedija"
+
+#. Translators: Lister's display mode (key 5).
+msgid "HTML text (strip tags)"
+msgstr "HTML tekst (ukloni tagove)"
+
+#. Translators: Lister's display mode (key 6).
+msgid "Unicode"
+msgstr "Unicode"
+
+#. Translators: Lister's display mode (key 7).
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#. Translators: Lister's display mode (key 8).
+msgid "Explorer Preview"
+msgstr "Pretpregled u Eksploreru"
+
+#. Translators: Lister's command (F6), TC's menu word; followed by NVDA's on or off.
+msgid "Show text cursor"
+msgstr "Tekstni kursor"
+
+#. Translators: Lister's maximized window (F11); followed by NVDA's on or off.
+msgid "Maximized window"
+msgstr "Uvećani prozor"
+
+#. Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
+msgid "Full screen mode"
+msgstr "Cijeli zaslon"

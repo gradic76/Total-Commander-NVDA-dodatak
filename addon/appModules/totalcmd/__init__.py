@@ -29,6 +29,7 @@ from .panel import *  # noqa: F401,F403
 from .tree import *  # noqa: F401,F403
 from .drives import *  # noqa: F401,F403
 from .dialogs import *  # noqa: F401,F403
+from .lister import *  # noqa: F401,F403
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -90,6 +91,9 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if obj.windowClassName == _LISTER_CLASS:
+			clsList.insert(0, ListerText)
+			return
 		if (
 			isinstance(obj, IAccessible) and obj.role == controlTypes.Role.BUTTON
 			and obj.windowClassName == "Button"
@@ -278,6 +282,11 @@ class AppModule(appModuleHandler.AppModule):
 		gestures=("kb(desktop):NVDA+end", "kb(laptop):NVDA+shift+end"),
 	)
 	def script_reportStatusBar(self, gesture):
+		focus = api.getFocusObject()
+		if isinstance(focus, ListerText):
+			# App module scripts come before the focused object's, so Lister's own is called here.
+			focus.script_position(gesture)
+			return
 		fg = api.getForegroundObject()
 		if fg and fg.windowClassName.startswith(_PROGRESS_PREFIX):
 			# The progress window: a summary instead of the status line (JAWS: Insert+Page Down).

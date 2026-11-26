@@ -1,0 +1,24 @@
+# Lister with the add-on: short title, modes, next file, F2, F6, F11, Alt+Enter, position.
+! $t = (1..80 | ForEach-Object { "Redak broj $_ sa nekoliko rijeci za citanje." }) -join "`r`n"; [IO.File]::WriteAllText('C:\app\proba\lijevo\dugi.txt', $t); 'made'
+^r @2000
+{HOME}
+{DOWN 3}  # citaj.txt
+{SPACE}  # mark
+{DOWN}  # dugi.txt
+{SPACE}  # mark
+{F3} @3000  # Lister with both: short title
+2 @2000  # binary
+1 @2000  # text
+{PGDN}
+NVDA+{END}  # position in percent
+n @2500  # next file
+p @2500  # previous file
+{F2} @2000  # reload: a sound
+{F6} @2000  # text cursor off
+{F6} @2000  # on
+{F11} @2000  # maximized
+{F11} @2000
+%{ENTER} @2000  # full screen
+%{ENTER} @2000
+NVDA+b
+{ESC} @2000

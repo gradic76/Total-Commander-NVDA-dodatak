@@ -47,6 +47,15 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Pakiranje (Alt+F5): gumb koji pokazuje samo stupanj sažimanja zove se "Stupanj sažimanja 0". (Isto u JAWS-u.)
 - Napredak kopiranja, premještanja i brisanja: automatski postoci traka su utišani (Gordan, 2026-11-26); svakih 25 sekundi čuje se trenutna datoteka i ukupni postotak ("datoteka 1732.bin, Ukupno 14 %"). NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 100 %, 872 / 6.001, ..."), NVDA+B sve retke prozora. (JAWS: Insert+Page Down i Insert+B.)
 
+## Lister (F3)
+
+- Naslov kratko: "Lister, citaj.txt" (mapa se zna iz ploče). Isto nakon N i P (sljedeća i prethodna datoteka).
+- Tipke 1 do 8 kažu način prikaza TC-ovim riječima ("Samo tekst", "Binarno (fiksna duljina retka)", "Heksadecimalno"...).
+- F2 (ponovno učitavanje): kratki zvuk. F6: "Tekstni kursor uključeno/isključeno"; strelice čitaju tekst samo dok je uključen. F11: "Uvećani prozor", Alt+Enter: "Cijeli zaslon", s uključeno ili isključeno.
+- NVDA+End: položaj u datoteci u postocima. (JAWS: Insert+Page Down.)
+- Strelice, Ctrl+strelice, Home, End, Ctrl+Home i Ctrl+End čita NVDA sam. Traženje (F7) pročita redak s pronađenim.
+- Još ne radi: čitaj sve (NVDA+strelica dolje) pročita samo prvi redak; veličina slova (plus, minus) još nije vezana.
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.
