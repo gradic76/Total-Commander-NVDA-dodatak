@@ -1,0 +1,209 @@
+finished: True after 88 s
+nvda errors: 8 (see -LogFile for the full log)
+15:51:49.035 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:51:56.340     Radna povrçina | popis
+15:52:01.194 >>> nvda running: True
+15:52:05.395     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:52:05.396     LIJEVO  | popis
+15:52:05.398     .. proba
+15:52:08.367     .. proba
+15:52:08.942 >>> RUN Add-Type -Path C:\app\tc.cs
+15:52:09.043 >>> KEY {TAB}
+15:52:09.202     DESNO  | popis
+15:52:09.204     .. proba
+15:52:10.776 >>> KEY {HOME}
+15:52:10.814     .. proba
+15:52:12.475 >>> KEY {DOWN 3}  (right: razlika.txt)
+15:52:12.517     Mapa A | 1 od 4
+15:52:12.591     isto.txt | 2 od 4
+15:52:12.667     razlika.txt | 3 od 4
+15:52:14.331 >>> KEY {TAB}
+15:52:14.383     LIJEVO  | popis
+15:52:14.385     .. proba
+15:52:15.970 >>> KEY {HOME}
+15:52:16.007     .. proba
+15:52:17.682 >>> KEY {DOWN 5}  (left: razlika.txt)
+15:52:17.714     Mapa A | 1 od 5
+15:52:17.794     Mapa B | 2 od 5
+15:52:17.877     citaj.txt | 3 od 5
+15:52:17.950     isto.txt | 4 od 5
+15:52:18.035     razlika.txt | 5 od 5
+15:52:19.700 >>> RUN [Tc]::Cmd(2022)
+15:52:19.720 >>> RUN Start-Sleep 3; [Tc]::Fg()
+15:52:20.180     Usporedi sadr§aj
+15:52:20.187     ureÐivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+15:52:20.220     1:Jedan2:Dva3:Tri4:Cetiri5:
+15:52:22.792 >>>   = window 400DA TFileCompForm
+15:52:22.809 >>>   = 10426 parent 400DA Window ''
+15:52:22.817 >>>   = 10424 parent 400DA Window ''
+15:52:22.825 >>>   = 10422 parent 400DA Window ''
+15:52:22.833 >>>   = 10420 parent 400DA Window ''
+15:52:22.841 >>>   = 1041E parent 400DA Window 'pronaÐeno je 2 razlika'
+15:52:22.849 >>>   = 400B8 parent 1041E msctls_progress32 hidden ''
+15:52:22.859 >>>   = 30100 parent 400DA Window ''
+15:52:22.868 >>>   = 10428 parent 30100 LCLComboBox hidden ''
+15:52:22.876 >>>   = 1041C parent 30100 Button 'Si&nkronizacija: 1'
+15:52:22.884 >>>   = 10418 parent 30100 LCLComboBox ''
+15:52:22.893 >>>   = 10416 parent 30100 Button '&Prika§i samo razlike, s dodatnim linijama'
+15:52:22.901 >>>   = 203E8 parent 30100 Button 'ANSI<&->ANSI'
+15:52:22.910 >>>   = 303EC parent 30100 Button 'Ignoriraj &Ÿeste retke'
+15:52:22.918 >>>   = 20414 parent 30100 Button '&Ignoriraj ponavljane razmake'
+15:52:22.927 >>>   = 30366 parent 30100 Button 'Ur&eÐivanje'
+15:52:22.936 >>>   = 30362 parent 30100 Button ''
+15:52:22.944 >>>   = 403EE parent 30100 Button ''
+15:52:22.953 >>>   = 3036A parent 30100 Button '&Binarno'
+15:52:22.961 >>>   = 40368 parent 30100 Button 'Ra&zlikuj mala i velika slova'
+15:52:22.970 >>>   = 30364 parent 30100 Button '&Font'
+15:52:22.978 >>>   = 200C4 parent 30100 Button 'P&rethodna razlika'
+15:52:23.007 >>>   = 300B4 parent 30100 Button '&Sljede†a razlika'
+15:52:23.015 >>>   = 201B0 parent 30100 Button '>>'
+15:52:23.024 >>>   = 400C2 parent 30100 Button '>>'
+15:52:23.033 >>>   = 30410 parent 30100 Button '&Usporedi'
+15:52:23.042 >>>   = 3023E parent 30100 Edit ''
+15:52:23.050 >>>   = 300F6 parent 30100 Edit ''
+15:52:23.059 >>> RUN [Msaa]::Dump([Fg]::Hwnd())
+15:52:23.113 >>>   =         traka prikaza tijeka '' = [60%]
+15:52:23.123 >>>   =         kombinirani okvir '' = [8] collapsed
+15:52:23.132 >>>   =           tekst '' = [8]
+15:52:23.140 >>>   =           gumb za pritiskanje 'Otvori'
+15:52:23.150 >>>   =             popis ''
+15:52:23.159 >>>   =               stavka popisa '8' selected
+15:52:23.167 >>>   =               stavka popisa '16'
+15:52:23.177 >>>   =               stavka popisa '24'
+15:52:23.185 >>>   =               stavka popisa '32'
+15:52:23.195 >>>   =         gumb za pritiskanje 'Sinkronizacija: 1'
+15:52:23.204 >>>   =         kombinirani okvir '' = [2] collapsed unavailable
+15:52:23.213 >>>   =           tekst '' = [2]
+15:52:23.221 >>>   =           gumb za pritiskanje 'Otvori'
+15:52:23.230 >>>   =             popis '' unavailable
+15:52:23.239 >>>   =               stavka popisa '0'
+15:52:23.249 >>>   =               stavka popisa '1'
+15:52:23.257 >>>   =               stavka popisa '2' selected
+15:52:23.267 >>>   =               stavka popisa '3'
+15:52:23.275 >>>   =               stavka popisa '4'
+15:52:23.284 >>>   =               stavka popisa '5'
+15:52:23.293 >>>   =               stavka popisa '6'
+15:52:23.301 >>>   =               stavka popisa '7'
+15:52:23.311 >>>   =               stavka popisa '8'
+15:52:23.320 >>>   =               stavka popisa '9'
+15:52:23.330 >>>   =               stavka popisa '10'
+15:52:23.339 >>>   =               stavka popisa '11'
+15:52:23.347 >>>   =               stavka popisa '12'
+15:52:23.356 >>>   =               stavka popisa '13'
+15:52:23.364 >>>   =               stavka popisa '14'
+15:52:23.373 >>>   =               stavka popisa '15'
+15:52:23.383 >>>   =               stavka popisa '16'
+15:52:23.392 >>>   =               stavka popisa '17'
+15:52:23.401 >>>   =               stavka popisa '18'
+15:52:23.410 >>>   =               stavka popisa '19'
+15:52:23.419 >>>   =               stavka popisa '20'
+15:52:23.427 >>>   =         potvrdni okvir 'Prika§i samo razlike, s dodatnim linijama'
+15:52:23.436 >>>   =         gumb za pritiskanje 'ANSI<->ANSI'
+15:52:23.446 >>>   =         potvrdni okvir 'Ignoriraj Ÿeste retke'
+15:52:23.454 >>>   =         potvrdni okvir 'Ignoriraj ponavljane razmake'
+15:52:23.463 >>>   =         gumb za pritiskanje 'UreÐivanje'
+15:52:23.472 >>>   =         gumb za pritiskanje ''
+15:52:23.480 >>>   =         gumb za pritiskanje ''
+15:52:23.489 >>>   =         potvrdni okvir 'Binarno'
+15:52:23.498 >>>   =         potvrdni okvir 'Razlikuj mala i velika slova'
+15:52:23.507 >>>   =         gumb za pritiskanje 'Font'
+15:52:23.516 >>>   =         gumb za pritiskanje 'Prethodna razlika'
+15:52:23.525 >>>   =         gumb za pritiskanje 'Sljede†a razlika'
+15:52:23.533 >>>   =         gumb za pritiskanje '>>'
+15:52:23.542 >>>   =         gumb za pritiskanje '>>'
+15:52:23.552 >>>   =         gumb za pritiskanje 'Usporedi'
+15:52:23.565 >>>   =         tekst koji se mo§e ureÐivati '' = [C:\app\proba\desno\razlika.txt]
+15:52:23.574 >>>   =         tekst koji se mo§e ureÐivati '' = [C:\app\proba\lijevo\razlika.txt]
+15:52:23.583 >>> KEY NVDA+{KP8}
+15:52:23.659     Usporedi sadr§aj | prozor
+15:52:25.414 >>> KEY {KP7 20}
+15:52:25.431     Vrh
+15:52:25.432     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:25.533     Vrh
+15:52:25.534     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:25.632     Vrh
+15:52:25.633     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:25.720     Vrh
+15:52:25.721     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:25.823     Vrh
+15:52:25.824     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:25.916     Vrh
+15:52:25.919     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.008     Vrh
+15:52:26.010     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.105     Vrh
+15:52:26.107     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.200     Vrh
+15:52:26.202     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.295     Vrh
+15:52:26.296     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.389     Vrh
+15:52:26.391     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.485     Vrh
+15:52:26.486     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.577     Vrh
+15:52:26.578     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.675     Vrh
+15:52:26.677     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.766     Vrh
+15:52:26.767     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.862     Vrh
+15:52:26.863     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:26.959     Vrh
+15:52:26.960     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:27.055     Vrh
+15:52:27.056     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:27.148     Vrh
+15:52:27.149     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:27.245     Vrh
+15:52:27.247     C:\\app\\proba\\lijevo\\razlika.txt C:\\app\\proba\\desno\\razlika.txt
+15:52:28.939 >>> KEY {KP9 20}
+15:52:28.966     >> >>
+15:52:29.076     Razlikuj mala i velika slova
+15:52:29.186     Usporedi Sljede†a razlika Prethodna razlika Font
+15:52:29.280     Binarno
+15:52:29.376     Ignoriraj ponavljane razmake
+15:52:29.486     2
+15:52:29.592     UreÐivanje Sinkronizacija: 1 ANSI<->ANSI
+15:52:29.690     Prika§i samo razlike | s dodatnim linijama
+15:52:29.784     Ignoriraj Ÿeste retke
+15:52:29.876     1:Jedan 1:Jedan
+15:52:29.972     2:Dva 2:Dva i pol
+15:52:30.069     3:Tri 3:Tri
+15:52:30.178     4:Cetiri 4:Cetiri
+15:52:30.271     5: 5:Pet
+15:52:30.382     6:
+15:52:30.472     prazno
+15:52:30.573     2:Dva
+15:52:30.666     2:Dva i pol
+15:52:30.759     pronaÐeno je 2 razlika
+15:52:30.854     Dno
+15:52:30.855     pronaÐeno je 2 razlika
+15:52:33.954 >>> KEY NVDA+{KPMINUS}
+15:52:34.022     Premjesti se na fokus
+15:52:34.026     1:Jedan2:Dva3:Tri4:Cetiri5:
+15:52:35.771 >>> KEY {TAB}
+15:52:35.820     1:Jedan2:Dva i pol3:Tri4:Cetiri5:Pet6:
+15:52:37.410 >>> KEY {TAB}
+15:52:37.472     2:Dva2:Dva i pol
+15:52:39.068 >>> KEY {TAB}
+15:52:39.106     ureÐivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+15:52:40.692 >>> KEY {TAB}
+15:52:40.738     >> | gumb
+15:52:42.331 >>> KEY {TAB}
+15:52:42.377     ureÐivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+15:52:43.956 >>> KEY {TAB}
+15:52:43.999     >> | gumb
+15:52:45.591 >>> KEY {TAB}
+15:52:45.629     Usporedi | gumb | Alt+ | u
+15:52:47.217 >>> KEY {TAB}
+15:52:47.253     Sljede†a razlika | gumb | Alt+ | s
+15:52:48.846 >>> KEY {TAB}
+15:52:48.888     Prethodna razlika | gumb | Alt+ | r
+15:52:50.476 >>> KEY {TAB}
+15:52:50.513     Font | gumb | Alt+ | f
+15:52:52.111 >>> KEY {ESC}
+15:52:52.203     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:52:52.212     LIJEVO  | popis
+15:52:52.213     razlika.txt | 5 od 5
+15:52:55.645 >>> quitting nvda

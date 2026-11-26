@@ -1,0 +1,25 @@
+# Compare by content with the add-on: summary on opening, panes by lines, next/previous difference.
+! Add-Type -Path C:\app\tc.cs
+{TAB}
+{HOME}
+{DOWN 3}  # right: razlika.txt
+{TAB}
+{HOME}
+{DOWN 5}  # left: razlika.txt
+! [Tc]::Cmd(2022)
+! Start-Sleep 3
+{TAB}  # right pane
+{TAB}  # difference pane
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}  # Sljedeća razlika
+{SPACE} @2000
++{TAB}  # Usporedi... back to Prethodna? (Tab order: Usporedi, Sljedeća, Prethodna)
+{TAB}
+{TAB}  # Prethodna razlika
+{SPACE} @2000
+NVDA+b @3000
+{ESC} @2000

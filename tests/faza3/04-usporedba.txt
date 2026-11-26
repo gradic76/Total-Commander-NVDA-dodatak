@@ -1,0 +1,26 @@
+# Compare by content (cm_CompareFilesByContent 2022): structure, panes, buttons.
+! Add-Type -Path C:\app\tc.cs
+{TAB}
+{HOME}
+{DOWN 3}  # right: razlika.txt
+{TAB}
+{HOME}
+{DOWN 5}  # left: razlika.txt
+! [Tc]::Cmd(2022)
+! Start-Sleep 3; [Tc]::Fg()
+! [Msaa]::Dump([Fg]::Hwnd())
+NVDA+{KP8}
+{KP7 20}
+{KP9 20} @3000
+NVDA+{KPMINUS}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{ESC} @2000

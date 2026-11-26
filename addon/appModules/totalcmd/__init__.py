@@ -30,6 +30,7 @@ from .tree import *  # noqa: F401,F403
 from .drives import *  # noqa: F401,F403
 from .dialogs import *  # noqa: F401,F403
 from .lister import *  # noqa: F401,F403
+from .compare import *  # noqa: F401,F403
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -54,6 +55,9 @@ class AppModule(appModuleHandler.AppModule):
 		self._announcedDialog = None
 		# The progress window being reported periodically.
 		self._progressWindow = None
+		# The comparison being watched, and its current difference as last said.
+		self._compareWindow = None
+		self._compareDiff = ""
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -93,6 +97,9 @@ class AppModule(appModuleHandler.AppModule):
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
 		if obj.windowClassName == _LISTER_CLASS:
 			clsList.insert(0, ListerText)
+			return
+		if isinstance(obj, IAccessible) and obj.windowClassName == "Window" and isComparePane(obj):
+			clsList.insert(0, ComparePane)
 			return
 		if (
 			isinstance(obj, IAccessible) and obj.role == controlTypes.Role.BUTTON
@@ -319,7 +326,31 @@ class AppModule(appModuleHandler.AppModule):
 		if cls.startswith(_PROGRESS_PREFIX) and self._progressWindow != root:
 			self._progressWindow = root
 			core.callLater(_PROGRESS_INTERVAL_MS, self._progressReport, root)
+		if cls == _COMPARE_CLASS and self._compareWindow != root:
+			# Opening: the two files and the status line; then the current difference is watched.
+			self._compareWindow = root
+			self._compareDiff = currentDifference(root)
+			summary = compareSummary(root)
+			if summary:
+				speech.speakMessage(summary)
+			core.callLater(_COMPARE_WATCH_MS, self._watchCompare, root)
 		nextHandler()
+
+	def _watchCompare(self, hwnd):
+		"""While the comparison is in the foreground: a new current difference (Next difference,
+		Previous difference, by key or button, in any language) is said: left line, right line,
+		status (JAWS script)."""
+		if self._compareWindow != hwnd:
+			return
+		if not _user32.IsWindow(hwnd):
+			self._compareWindow = None
+			return
+		if api.getForegroundObject().windowHandle == hwnd:
+			diff = currentDifference(hwnd)
+			if diff != self._compareDiff:
+				self._compareDiff = diff
+				ui.message(diff)
+		core.callLater(_COMPARE_WATCH_MS, self._watchCompare, hwnd)
 
 	def _progressReport(self, hwnd):
 		"""Every 25 seconds while the progress window is in the foreground: the current file and
@@ -368,6 +399,8 @@ class AppModule(appModuleHandler.AppModule):
 		if cls == _OVERWRITE_CLASS:
 			groups = _overwriteGroups(hwnd)
 			text = " ".join(f"{label} {path}, {details}." for label, path, details in groups)
+		elif cls == _COMPARE_CLASS:
+			text = compareSummary(hwnd)
 		else:
 			text = " ".join(_windowLines(hwnd, redraw=True))
 		speech.speak([fg.name or "", text or _("Not available")])

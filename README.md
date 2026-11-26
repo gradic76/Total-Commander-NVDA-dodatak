@@ -56,6 +56,12 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Strelice, Ctrl+strelice, Home, End, Ctrl+Home i Ctrl+End čita NVDA sam. Traženje (F7) pročita redak s pronađenim.
 - Nije izmjereno: čitaj sve (NVDA+strelica dolje). U Sandboxu stane nakon prvog retka, vjerojatno jer nijemi sintetizator ne javlja dokle je stigao; treba provjeriti uhom. Veličina slova (plus, minus) još nije vezana: NVDA tipku plus imenuje prema rasporedu tipkovnice, pa se veže na Gordanovoj tipkovnici.
 
+## Usporedba po sadržaju
+
+- Pri otvaranju: lijeva i desna datoteka i TC-ov statusni redak ("pronađeno je 2 razlika"). NVDA+B isto.
+- Okna (lijevo, desno, trenutna razlika) čitaju se redak po redak; NVDA ih je čitao kao slijepljen tekst ("1:Jedan2:Dva").
+- Sljedeća i Prethodna razlika (tipkom ili gumbom, na bilo kojem jeziku TC-a): redak lijeve, pa desne datoteke, pa statusni redak. Dodatak prati okno trenutne razlike dok je usporedba otvorena. (Kao JAWS skripta, bez načina Uređivanje.)
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.
