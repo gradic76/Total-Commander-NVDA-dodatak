@@ -1,0 +1,44 @@
+# Phase 2: the other TC dialogs as NVDA reads them with the add-on: class, MSAA, Tab order.
+! Add-Type -Path C:\app\tc.cs
+{HOME}
+{DOWN 3}  # citaj.txt
+{F7} @2000  # new folder
+! [Tc]::Fg() | Select-Object -First 12
+{TAB}
+{TAB}
+{TAB}
+{ESC} @1500
+%{F5} @2500  # pack
+! [Tc]::Fg() | Select-Object -First 30
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+b @3000
+{ESC} @1500
+^a @2500  # change attributes
+! [Tc]::Fg() | Select-Object -First 30
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+NVDA+b @3000
+{ESC} @1500
+%{F7} @2500  # search
+! [Tc]::Fg() | Select-Object -First 20
+NVDA+{TAB}  # the search field
+! Set-Clipboard '*.txt'
+^v
+{ENTER} @4000  # start the search (Traži u: the current folder)
+! [Tc]::Fg() | Select-Object -First 25
+NVDA+{TAB}
+{DOWN}
+{DOWN}
+{ESC} @1500
+{ESC} @1500

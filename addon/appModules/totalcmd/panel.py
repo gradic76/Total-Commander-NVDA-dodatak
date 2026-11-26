@@ -1,0 +1,211 @@
+# Total Commander add-on for NVDA: file panel rows and lists
+# Design and project: Nemoguća vizija. Code: Claude (Anthropic). GPL-2.0, see LICENSE.txt.
+
+import ctypes
+import os
+import re
+import time
+from ctypes import wintypes
+
+import addonHandler
+import api
+import appModuleHandler
+import controlTypes
+import core
+import scriptHandler
+import speech
+import textInfos
+import ui
+import winUser
+from NVDAObjects.IAccessible import IAccessible, getNVDAObjectFromEvent
+from NVDAObjects.window import Window
+from displayModel import DisplayModelTextInfo
+from scriptHandler import script
+
+addonHandler.initTranslation()
+
+from .tc import *  # noqa: F401,F403
+
+
+class FileItem(IAccessible):
+	"""A row in a file panel: TC gives the columns separated by tabs."""
+
+	scriptCategory = CATEGORY
+
+	def _get_row(self):
+		return super()._get_name() or ""
+
+	def _get_columns(self):
+		return self.row.split("\t")
+
+	def _get_isUpDir(self):
+		return self.columns[0] == ".."
+
+	def _get_values(self):
+		"""The columns after the name, without TC's angle brackets ("<DIR>" was read as
+		"less than DIR greater than", author 2026-11-26)."""
+		return [_plain(v) for v in self.columns[1:]]
+
+	def _get_isMarked(self):
+		return controlTypes.State.SELECTED in super()._get_states()
+
+	def _get_name(self):
+		first = self.columns[0]
+		if first == "..":
+			main = _mainWindow(self.windowHandle)
+			target = _parentName(_panelPath(main, _panelIndex(self.windowHandle)))
+			return f".. {target}" if target else ".."
+		# A marked item starts with NVDA's own word for the state, before the name (author,
+		# 2026-11-26: the state at the end, after the name and before the position, came too late).
+		if self.isMarked:
+			return f"{controlTypes.State.SELECTED.displayString} {first}"
+		return first
+
+	def _get_states(self):
+		# TC's marked files come as MSAA "selected", which NVDA does not say on the focused row,
+		# while every unmarked row gets "not selected". The name carries the marking instead.
+		states = set(super()._get_states())
+		states -= {controlTypes.State.SELECTED, controlTypes.State.SELECTABLE}
+		return states
+
+	def _hasUpDir(self):
+		try:
+			first = self.IAccessibleObject.accName(1) or ""
+		except Exception:
+			return False
+		return first.split("\t")[0] == ".."
+
+	def _get_positionInfo(self):
+		# Position without '..', like the JAWS script.
+		if self.isUpDir:
+			return {}
+		try:
+			count = self.IAccessibleObject.accChildCount
+		except Exception:
+			return {}
+		offset = 1 if self._hasUpDir() else 0
+		index = self.IAccessibleChildID - offset
+		total = count - offset
+		if index < 1 or total < 1:
+			return {}
+		return {"indexInGroup": index, "similarItemsInGroup": total}
+
+	def reportFocus(self):
+		app = self.appModule
+		if app._isDuplicateFocus((self.windowHandle, self.IAccessibleChildID, self.row)):
+			return
+		main = _mainWindow(self.windowHandle)
+		panel = _panelIndex(self.windowHandle)
+		path = _panelPath(main, panel)
+		previous = app._lastPath.get(self.windowHandle)
+		app._lastPath[self.windowHandle] = path
+		if app._inViewQuiet():
+			app._lastList = self.windowHandle
+			return
+		# A new folder in the same panel: its path first. Entering a panel says only the row.
+		if path and previous is not None and previous != path and app._lastList == self.windowHandle:
+			speech.speakMessage(path)
+		app._lastList = self.windowHandle
+		# After Insert: how many items are marked now, then the item TC moved to. TC first raises
+		# focus again on the item it just marked (measured 2026-11-26); that one is not said.
+		pending = app._pendingMark
+		if pending and pending[0] == self.windowHandle:
+			if not pending[2]:
+				counts = _markCounts(_statusText(main, panel))
+				if counts:
+					speech.speakMessage(counts)
+				app._pendingMark = (pending[0], pending[1], True)
+			if self.IAccessibleChildID == pending[1]:
+				return
+			app._pendingMark = None
+		super().reportFocus()
+
+	def _isPendingMark(self):
+		pending = self.appModule._pendingMark
+		return bool(pending) and pending[0] == self.windowHandle
+
+	def event_nameChange(self):
+		# The item Insert just marked changes its name (the state word); after Insert only the
+		# counts and the next item are said. With Space this is how the mark is heard.
+		if self._isPendingMark():
+			return
+		super().event_nameChange()
+
+	def event_stateChange(self):
+		if self._isPendingMark():
+			return
+		super().event_stateChange()
+
+	@script(
+		# Translators: input help for the extended Insert in a file panel.
+		description=_("Marks the item and moves to the next one, reporting how many items are marked"),
+		gestures=("kb:insert", "kb:numpadInsert"),
+	)
+	def script_markAndMove(self, gesture):
+		app = self.appModule
+		app._pendingMark = (self.windowHandle, self.IAccessibleChildID, False)
+		gesture.send()
+		# On the last item TC may not raise focus at all: say the counts anyway, then stop waiting.
+		core.callLater(_MARK_COUNT_FALLBACK_MS, app._endPendingMark, self.windowHandle)
+
+	@script(
+		# Translators: input help for NVDA+up arrow in a file panel.
+		description=_("Reports the whole row of the focused item and its position"),
+		gestures=("kb(desktop):NVDA+upArrow", "kb(laptop):NVDA+l"),
+	)
+	def script_reportRow(self, gesture):
+		values = [v for v in [self.columns[0]] + self.values if v]
+		seq = [", ".join(values)]
+		# getPropertiesSpeech takes the position as positionInfo_<key> arguments.
+		position = {f"positionInfo_{k}": v for k, v in self.positionInfo.items()}
+		seq.extend(speech.getPropertiesSpeech(reason=controlTypes.OutputReason.QUERY, **position))
+		speech.speak(seq)
+
+	@script(
+		# Translators: input help for Alt+1 to Alt+9 in a file panel.
+		description=_("Reports a column after the name (Alt+1 to Alt+9); pressed twice, shows all columns"),
+		gestures=[f"kb:alt+{n}" for n in range(1, 10)],
+	)
+	def script_reportColumn(self, gesture):
+		number = int(gesture.mainKeyName)
+		values = self.values
+		columns = [self.columns[0]] + values
+		main = _mainWindow(self.windowHandle)
+		titles = _headerTitles(main, _panelIndex(self.windowHandle))
+		# The name column may hold the extension too, so titles are matched from the right.
+		titles = titles[-len(values):] if values and len(titles) >= len(values) else [""] * len(values)
+		if scriptHandler.getLastScriptRepeatCount() == 1:
+			allTitles = [""] + titles
+			lines = [f"{t}: {v}" if t else v for t, v in zip(allTitles, columns)]
+			ui.browseableMessage("\n".join(lines), CATEGORY)
+			return
+		if number > len(values):
+			# Translators: when there is nothing to report, e.g. no such column.
+			ui.message(_("Not available"))
+			return
+		title = titles[number - 1]
+		value = values[number - 1]
+		# A column that exists but holds no letter or digit ("----" for a folder's attributes)
+		# was silent, which could mean anything (author, 2026-11-26): NVDA's own word for blank.
+		if not any(c.isalnum() for c in value):
+			value = _nvdaBlank()
+		ui.message(f"{title}: {value}" if title else value)
+
+
+class PanelList(IAccessible):
+	"""A panel's list itself ("LEFT list"): quiet right after a view change, like its items."""
+
+	def reportFocus(self):
+		if self.appModule._inViewQuiet():
+			return
+		super().reportFocus()
+
+	def _get_isPresentableFocusAncestor(self):
+		# NVDA says the list as the new item's ancestor ("LEFT list") when TC rebuilds it.
+		if self.appModule._inViewQuiet():
+			return False
+		return super().isPresentableFocusAncestor
+
+
+
+__all__ = ["FileItem", "PanelList"]

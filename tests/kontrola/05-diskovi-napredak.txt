@@ -1,0 +1,77 @@
+﻿finished: True after 109 s
+nvda errors: 6 (see -LogFile for the full log)
+15:37:02.105 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:37:09.176     Radna površina | popis
+15:37:14.243 >>> nvda running: True
+15:37:18.290     Total Commander (x64) 11.56 - V-Híd Zrt
+15:37:18.291     LIJEVO  | popis
+15:37:18.293     .. proba
+15:37:21.384     .. proba
+15:37:21.850 >>> KEY %{F1}  (drive menu)
+15:37:21.998     odabirni okvir | c Lokalni disk | rasklopljeno
+15:37:24.096 >>> KEY {DOWN}
+15:37:24.140     popis
+15:37:24.143     Ovaj PC
+15:37:25.793 >>> KEY {DOWN}
+15:37:25.845     Dokumenti
+15:37:27.490 >>> KEY {DOWN}
+15:37:27.536     Mreža
+15:37:29.195 >>> KEY {ESC}
+15:37:29.307     Total Commander (x64) 11.56 - V-Híd Zrt
+15:37:29.308     LIJEVO  | popis
+15:37:29.309     .. proba
+15:37:30.773 >>> KEY {ESC}
+15:37:32.297 >>> KEY {HOME}
+15:37:32.330     .. proba
+15:37:33.997 >>> KEY {DOWN 4}  (isto.txt)
+15:37:34.028     Mapa A | 1 od 5
+15:37:34.110     Mapa B | 2 od 5
+15:37:34.186     citaj.txt | 3 od 5
+15:37:34.266     isto.txt | 4 od 5
+15:37:35.929 >>> KEY {F8}  (delete question with the title)
+15:37:36.029     Total Commander. Želite li zaista premjestiti odabranu datoteku isto.txt u kantu za smeće?
+15:37:36.031     Da | gumb | Alt+ | d
+15:37:38.452 >>> KEY {ESC}
+15:37:38.645     Total Commander (x64) 11.56 - V-Híd Zrt
+15:37:38.662     LIJEVO  | popis
+15:37:38.664     isto.txt | 4 od 5
+15:37:40.495 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
+15:37:43.158 >>>   = made
+15:37:43.170 >>> KEY ^r
+15:37:43.268     isto.txt | 5 od 6
+15:37:45.380 >>> KEY {HOME}
+15:37:45.412     .. proba
+15:37:47.087 >>> KEY {DOWN 3}  (Velika)
+15:37:47.122     Mapa A | 1 od 6
+15:37:47.197     Mapa B | 2 od 6
+15:37:47.279     Velika | 3 od 6
+15:37:48.949 >>> KEY {F5}
+15:37:49.199     Total Commander
+15:37:49.201     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
+15:37:49.204     uređivanje | odabrano je C:\\app\\proba\\desno\\*.*
+15:37:50.480 >>> KEY {ENTER}  (start copying)
+15:37:50.732     Total Commander (x64) 11.56 - V-Híd Zrt | nedostupno
+15:37:50.744     Total Commander
+15:37:50.751     Poništi | gumb
+15:37:51.205 >>> KEY +{TAB}  (to Zaustavi (pause))
+15:37:51.291     Zaustavi | gumb
+15:37:51.615 >>> KEY {SPACE}  (pause; wait for the periodic report)
+15:37:51.649     pritisnuto
+15:37:51.696     Pokreni
+15:38:15.769     datoteka 1818.bin | Ukupno 15 %
+15:38:18.738 >>> KEY NVDA+{END}  (summary)
+15:38:18.813     Ukupno 15 % | datoteka 100 % | 910 / 6.001 868 | 7 MB / 5.722 | 0 MB
+15:38:20.941 >>> KEY {SPACE}  (resume: no automatic percentages)
+15:38:20.989     pritisnuto
+15:38:21.037     Zaustavi
+15:38:24.078 >>> KEY {ESC}  (cancel)
+15:38:24.167     Prekinuto od strane korisnika!
+15:38:24.169     Total Commander
+15:38:24.176     Potvrdi (Stani) | gumb
+15:38:25.607 >>> KEY {ENTER}  (confirm)
+15:38:25.674     Total Commander
+15:38:25.684     Zaustavi | gumb
+15:38:25.845     Total Commander (x64) 11.56 - V-Híd Zrt
+15:38:25.880     LIJEVO  | popis
+15:38:25.882     Velika | 3 od 6
+15:38:29.137 >>> quitting nvda
