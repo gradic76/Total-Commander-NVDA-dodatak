@@ -1,0 +1,59 @@
+﻿finished: True after 88 s
+nvda errors: 7 (see -LogFile for the full log)
+19:02:52.169 >>> disabled add-ons: addonupdater, extendedtotalcmd
+19:02:59.780     Radna površina | popis
+19:03:04.378 >>> nvda running: True
+19:03:08.703     Total Commander (x64) 11.56 - V-Híd Zrt
+19:03:08.704     LIJEVO  | popis
+19:03:08.706     .. proba
+19:03:11.171     .. proba
+19:03:12.223 >>> RUN $t = (1..80 | ForEach-Object { "Redak broj $_ sa nekoliko rijeci za citanje." }) -join "`r...
+19:03:12.269 >>>   = made
+19:03:12.296 >>> KEY ^r
+19:03:12.522     .. proba
+19:03:14.540 >>> KEY {HOME}
+19:03:14.578     .. proba
+19:03:16.239 >>> KEY {DOWN 3}  (citaj.txt)
+19:03:16.270     Mapa A | 1 od 6
+19:03:16.358     Mapa B | 2 od 6
+19:03:16.428     citaj.txt | 3 od 6
+19:03:18.097 >>> KEY {SPACE}  (mark)
+19:03:18.140     odabrano citaj.txt | 3 od 6
+19:03:19.839 >>> KEY {DOWN}  (dugi.txt)
+19:03:19.870     dugi.txt | 4 od 6
+19:03:21.546 >>> KEY {SPACE}  (mark)
+19:03:21.583     odabrano dugi.txt | 4 od 6
+19:03:23.282 >>> KEY {F3}  (Lister with both: short title)
+19:03:23.439     Lister | citaj.txt | uređivanje | Prvi redak teksta. /
+19:03:26.355 >>> KEY 2  (binary)
+19:03:26.733     Binarno (fiksna duljina retka)
+19:03:28.389 >>> KEY 1  (text)
+19:03:28.738     Samo tekst
+19:03:30.426 >>> KEY {PGDN}
+19:03:30.455     prazno
+19:03:32.134 >>> KEY NVDA+{END}  (position in percent)
+19:03:32.220     0 %
+19:03:33.947 >>> KEY n  (next file)
+19:03:33.992     Lister | dugi.txt
+19:03:36.484 >>> KEY p  (previous file)
+19:03:36.525     Lister | citaj.txt
+19:03:39.016 >>> KEY {F2}  (reload: a sound)
+19:03:41.048 >>> KEY {F6}  (text cursor off)
+19:03:41.393     Tekstni kursor isključeno
+19:03:43.066 >>> KEY {F6}  (on)
+19:03:43.409     Tekstni kursor uključeno
+19:03:45.086 >>> KEY {F11}  (maximized)
+19:03:45.444     Uvećani prozor uključeno
+19:03:47.121 >>> KEY {F11}
+19:03:47.467     Uvećani prozor isključeno
+19:03:49.151 >>> KEY %{ENTER}  (full screen)
+19:03:49.588     Cijeli zaslon uključeno
+19:03:51.386 >>> KEY %{ENTER}
+19:03:51.793     Cijeli zaslon isključeno
+19:03:53.600 >>> KEY NVDA+b
+19:03:53.670     CallbackCommand(name=say-all:next) | Lister | citaj.txt | uređivanje | Prvi redak teksta. /
+19:03:55.323 >>> KEY {ESC}
+19:03:55.393     Total Commander (x64) 11.56 - V-Híd Zrt
+19:03:55.413     LIJEVO  | popis
+19:03:55.415     odabrano dugi.txt | 4 od 6
+19:03:58.854 >>> quitting nvda

@@ -1,34 +1,35 @@
 ﻿finished: True after 56 s
-nvda errors: 5 (see -LogFile for the full log)
-15:36:04.616 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:36:11.731     Radna površina | popis
-15:36:16.759 >>> nvda running: True
-15:36:20.786     Total Commander (x64) 11.56 - V-Híd Zrt
-15:36:20.788     LIJEVO  | popis
-15:36:20.789     .. proba
-15:36:23.938     .. proba
-15:36:24.382 >>> KEY {HOME}
-15:36:26.079 >>> KEY {DOWN 5}  (razlika.txt (exists on the right))
-15:36:26.107     Mapa A | 1 od 5
-15:36:26.196     Mapa B | 2 od 5
-15:36:26.270     citaj.txt | 3 od 5
-15:36:26.344     isto.txt | 4 od 5
-15:36:26.407     razlika.txt | 5 od 5
-15:36:28.075 >>> KEY {F5}
-15:36:28.364     Total Commander
-15:36:28.365     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
-15:36:28.370     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
-15:36:29.652 >>> KEY {ENTER}  (overwrite dialog: summary, then the button)
-15:36:30.062     Total Commander (x64) 11.56 - V-Híd Zrt | nedostupno
-15:36:30.078     Total Commander
-15:36:30.084     Zamijeni razlika.txt. Postojeća: 36 bajta | 26.11.2026 15:35:50. Nova: 25 bajta | 26.11.2026 15:35:50.
-15:36:30.085     Zamijeni | gumb | Alt+ | z
-15:36:32.177 >>> KEY {TAB}  (no summary again)
-15:36:32.216     Zamijeni sve | gumb | Alt+ | v
-15:36:33.803 >>> KEY NVDA+b
-15:36:33.897     Total Commander | Zamijeni: C:\\app\\proba\\desno\\razlika.txt | 36 bajta | 26.11.2026 15:35:50. Datotekom: C:\\app\\proba\\lijevo\\razlika.txt | 25 bajta | 26.11.2026 15:35:50.
-15:36:36.932 >>> KEY {ESC}
-15:36:37.051     Total Commander (x64) 11.56 - V-Híd Zrt
-15:36:37.053     LIJEVO  | popis
-15:36:37.055     razlika.txt | 5 od 5
-15:36:40.968 >>> quitting nvda
+nvda errors: 6 (see -LogFile for the full log)
+18:58:50.629 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:58:57.978     Radna površina | popis
+18:59:02.767 >>> nvda running: True
+18:59:07.077     Total Commander (x64) 11.56 - V-Híd Zrt
+18:59:07.079     LIJEVO  | popis
+18:59:07.080     .. proba
+18:59:09.685     .. proba
+18:59:10.626 >>> KEY {HOME}
+18:59:10.663     .. proba
+18:59:12.329 >>> KEY {DOWN 5}  (razlika.txt (exists on the right))
+18:59:12.359     Mapa A | 1 od 5
+18:59:12.446     Mapa B | 2 od 5
+18:59:12.523     citaj.txt | 3 od 5
+18:59:12.595     isto.txt | 4 od 5
+18:59:12.673     razlika.txt | 5 od 5
+18:59:14.335 >>> KEY {F5}
+18:59:14.642     Total Commander
+18:59:14.643     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
+18:59:14.648     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+18:59:15.925 >>> KEY {ENTER}  (overwrite dialog: summary, then the button)
+18:59:16.302     Total Commander (x64) 11.56 - V-Híd Zrt | nedostupno
+18:59:16.319     Total Commander
+18:59:16.326     Zamijeni razlika.txt. Postojeća: 36 bajta | 26.11.2026 18:58:36. Nova: 25 bajta | 26.11.2026 18:58:36.
+18:59:16.328     Zamijeni | gumb | Alt+ | z
+18:59:18.457 >>> KEY {TAB}  (no summary again)
+18:59:18.496     Zamijeni sve | gumb | Alt+ | v
+18:59:20.096 >>> KEY NVDA+b
+18:59:20.186     Total Commander | Zamijeni: C:\\app\\proba\\desno\\razlika.txt | 36 bajta | 26.11.2026 18:58:36. Datotekom: C:\\app\\proba\\lijevo\\razlika.txt | 25 bajta | 26.11.2026 18:58:36.
+18:59:23.222 >>> KEY {ESC}
+18:59:23.344     Total Commander (x64) 11.56 - V-Híd Zrt
+18:59:23.346     LIJEVO  | popis
+18:59:23.352     razlika.txt | 5 od 5
+18:59:27.248 >>> quitting nvda

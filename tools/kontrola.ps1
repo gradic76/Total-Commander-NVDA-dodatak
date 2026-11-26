@@ -7,7 +7,9 @@ $out = Join-Path $root 'tests\kontrola'
 $runs = @(
     @('faza1\01-ploca.txt', ''), @('faza1\06-oznacavanje.txt', ''), @('faza1\07-prazno.txt', ''),
     @('faza1\09-stablo.txt', ''), @('faza1\11-prikazi.txt', ''), @('faza1\08-postavke.txt', 'nemovizTotalCommander-profile.done=x'),
-    @('faza2\04-prepisivanje.txt', ''), @('faza2\05-diskovi-napredak.txt', '')
+    @('faza2\04-prepisivanje.txt', ''), @('faza2\05-diskovi-napredak.txt', ''), @('faza2\08-nvdab-pakiranje.txt', ''),
+    @('faza3\02-lister-dodatak.txt', ''), @('faza3\03-lister-prozor.txt', ''), @('faza3\05-usporedba-dodatak.txt', ''),
+    @('faza3\08-uskladivanje-dodatak.txt', ''), @('faza3\10-oznake.txt', ''), @('faza3\11-preimenovanje-retci.txt', '')
 )
 foreach ($r in $runs) {
     $steps = Join-Path $root ('tests\' + $r[0])

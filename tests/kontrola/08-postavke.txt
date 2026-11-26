@@ -1,81 +1,81 @@
-﻿finished: True after 78 s
+﻿finished: True after 76 s
 nvda errors: 9 (see -LogFile for the full log)
-15:34:45.534 >>> nvda file: nemovizTotalCommander-profile.done
-15:34:45.588 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:34:52.526     Radna površina | popis
-15:34:57.722 >>> nvda running: True
-15:35:01.698     Total Commander (x64) 11.56 - V-Híd Zrt
-15:35:01.700     LIJEVO  | popis
-15:35:01.701     .. proba
-15:35:04.252     .. proba
-15:35:05.291 >>> KEY NVDA+^g  (NVDA settings, General)
-15:35:05.687     NVDA postavke: Opće (uobičajena konfiguracija) | dijaloški okvir
-15:35:05.693     Opće | stranica svojstva
-15:35:05.694     Jezik NVDA sučelja (Zahtijeva ponovno pokretanje): | odabirni okvir | Zadano | sklopljeno | Alt+ | j
-15:35:08.666 >>> KEY +{TAB}  (categories list)
-15:35:08.743     Kategorije: | popis | Alt+ | k
-15:35:08.744     Opće | 1 od 25
-15:35:10.478 >>> KEY {END}
-15:35:10.516     ClipSpeak | 25 od 25
-15:35:12.178 >>> KEY {UP 3}  (Total Commander)
-15:35:12.235     LION | 24 od 25
-15:35:12.287     Mozilla Apps Enhancements | 23 od 25
-15:35:12.362     Total Commander | 22 od 25
-15:35:14.002 >>> KEY {TAB}  (the Insert choice: default, no profile yet)
-15:35:14.089     Total Commander | stranica svojstva
-15:35:14.090     Insert tipka koja označava stavke u Total Commanderu: | odabirni okvir | Prošireni Insert (numerički Insert ostaje NVDA tipka) | sklopljeno | Alt+ | i
-15:35:15.693 >>> KEY {DOWN}  (numeric Insert)
-15:35:15.718     Numerički Insert (prošireni Insert ostaje NVDA tipka)
-15:35:17.391 >>> KEY {ENTER}  (OK: saves)
-15:35:17.489     Total Commander (x64) 11.56 - V-Híd Zrt
-15:35:17.490     LIJEVO  | popis
-15:35:17.491     .. proba
-15:35:20.422 >>> RUN Get-Content 'C:\nvcfg\profiles\Total Commander.ini'; Get-Content 'C:\nvcfg\profileTriggers...
-15:35:20.458 >>>   = schemaVersion = 25
-15:35:20.469 >>>   = [keyboard]
-15:35:20.477 >>>   = 	NVDAModifierKeys = 4
-15:35:20.486 >>>   = [braille]
-15:35:20.494 >>>   = 	[[auto]]
-15:35:20.503 >>>   = 		excludedDisplays = dotPad,
-15:35:20.512 >>>   = [triggersToProfiles]
-15:35:20.520 >>>   = 	app:thunderbird = thunderbird
-15:35:20.528 >>>   = 	app:excel = Excel
-15:35:20.536 >>>   = 	app:winword = Word
-15:35:20.545 >>>   = 	app:totalcmd64 = Total Commander
-15:35:20.554 >>>   = 	app:totalcmd = Total Commander
-15:35:20.562 >>> KEY NVDA+^g  (settings again)
-15:35:20.588     0 / 3 datoteka | 0 / 2 mape
-15:35:20.594     Mapa A | 1 od 5
-15:35:23.867 >>> KEY +{TAB}
-15:35:23.968     DESNO  | popis
-15:35:23.970     .. proba
-15:35:25.682 >>> KEY {END}
-15:35:25.724     samo desno.txt | 4 od 4
-15:35:27.383 >>> KEY {UP 3}
-15:35:27.418     razlika.txt | 3 od 4
-15:35:27.497     isto.txt | 2 od 4
-15:35:27.567     Mapa A | 1 od 4
-15:35:29.224 >>> KEY {TAB}  (the choice now: numeric Insert)
-15:35:29.279     LIJEVO  | popis
-15:35:29.281     Mapa A | 1 od 5
-15:35:30.862 >>> KEY {TAB}  (restore button)
-15:35:30.912     DESNO  | popis
-15:35:30.914     Mapa A | 1 od 4
-15:35:32.488 >>> KEY {SPACE}  (question)
-15:35:32.538     odabrano Mapa A | 1 od 4
-15:35:34.624 >>> KEY %d  (yes)
-15:35:34.728     Datoteka | podIzbornik | Alt+ | d
-15:35:34.744     Promijeni atribute... | p
-15:35:36.831 >>> KEY NVDA+{TAB}  (where is the focus)
-15:35:37.004     Total Commander (x64) 11.56 - V-Híd Zrt
-15:35:37.006     DESNO  | popis
-15:35:37.007     odabrano Mapa A | 1 od 4
-15:35:38.568 >>> KEY {ESC}
-15:35:40.623 >>> RUN Get-Content 'C:\nvcfg\profiles\Total Commander.ini'
-15:35:40.645 >>>   = schemaVersion = 25
-15:35:40.657 >>>   = [keyboard]
-15:35:40.670 >>>   = 	NVDAModifierKeys = 4
-15:35:40.679 >>>   = [braille]
-15:35:40.690 >>>   = 	[[auto]]
-15:35:40.702 >>>   = 		excludedDisplays = dotPad,
-15:35:42.229 >>> quitting nvda
+18:57:32.605 >>> nvda file: nemovizTotalCommander-profile.done
+18:57:32.643 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:57:40.011     Radna površina | popis
+18:57:44.781 >>> nvda running: True
+18:57:49.204     Total Commander (x64) 11.56 - V-Híd Zrt
+18:57:49.205     LIJEVO  | popis
+18:57:49.206     .. proba
+18:57:51.935     .. proba
+18:57:52.755 >>> KEY NVDA+^g  (NVDA settings, General)
+18:57:53.173     NVDA postavke: Opće (uobičajena konfiguracija) | dijaloški okvir
+18:57:53.178     Opće | stranica svojstva
+18:57:53.179     Jezik NVDA sučelja (Zahtijeva ponovno pokretanje): | odabirni okvir | Zadano | sklopljeno | Alt+ | j
+18:57:56.139 >>> KEY +{TAB}  (categories list)
+18:57:56.207     Kategorije: | popis | Alt+ | k
+18:57:56.210     Opće | 1 od 25
+18:57:57.946 >>> KEY {END}
+18:57:57.980     ClipSpeak | 25 od 25
+18:57:59.648 >>> KEY {UP 3}  (Total Commander)
+18:57:59.713     LION | 24 od 25
+18:57:59.757     Mozilla Apps Enhancements | 23 od 25
+18:57:59.834     Total Commander | 22 od 25
+18:58:01.491 >>> KEY {TAB}  (the Insert choice: default, no profile yet)
+18:58:01.575     Total Commander | stranica svojstva
+18:58:01.577     Insert tipka koja označava stavke u Total Commanderu: | odabirni okvir | Prošireni Insert (numerički Insert ostaje NVDA tipka) | sklopljeno | Alt+ | i
+18:58:03.173 >>> KEY {DOWN}  (numeric Insert)
+18:58:03.190     Numerički Insert (prošireni Insert ostaje NVDA tipka)
+18:58:04.861 >>> KEY {ENTER}  (OK: saves)
+18:58:04.945     Total Commander (x64) 11.56 - V-Híd Zrt
+18:58:04.956     LIJEVO  | popis
+18:58:04.958     .. proba
+18:58:07.898 >>> RUN Get-Content 'C:\nvcfg\profiles\Total Commander.ini'; Get-Content 'C:\nvcfg\profileTriggers...
+18:58:07.958 >>>   = schemaVersion = 25
+18:58:07.968 >>>   = [keyboard]
+18:58:07.976 >>>   = 	NVDAModifierKeys = 4
+18:58:07.986 >>>   = [braille]
+18:58:07.994 >>>   = 	[[auto]]
+18:58:08.003 >>>   = 		excludedDisplays = dotPad,
+18:58:08.011 >>>   = [triggersToProfiles]
+18:58:08.019 >>>   = 	app:thunderbird = thunderbird
+18:58:08.027 >>>   = 	app:excel = Excel
+18:58:08.035 >>>   = 	app:winword = Word
+18:58:08.043 >>>   = 	app:totalcmd64 = Total Commander
+18:58:08.051 >>>   = 	app:totalcmd = Total Commander
+18:58:08.059 >>> KEY NVDA+^g  (settings again)
+18:58:08.085     0 / 3 datoteka | 0 / 2 mape
+18:58:08.089     Mapa A | 1 od 5
+18:58:11.366 >>> KEY +{TAB}
+18:58:11.479     DESNO  | popis
+18:58:11.480     .. proba
+18:58:13.201 >>> KEY {END}
+18:58:13.232     samo desno.txt | 4 od 4
+18:58:14.905 >>> KEY {UP 3}
+18:58:14.939     razlika.txt | 3 od 4
+18:58:15.022     isto.txt | 2 od 4
+18:58:15.094     Mapa A | 1 od 4
+18:58:16.763 >>> KEY {TAB}  (the choice now: numeric Insert)
+18:58:16.817     LIJEVO  | popis
+18:58:16.819     Mapa A | 1 od 5
+18:58:18.395 >>> KEY {TAB}  (restore button)
+18:58:18.447     DESNO  | popis
+18:58:18.448     Mapa A | 1 od 4
+18:58:20.022 >>> KEY {SPACE}  (question)
+18:58:20.125     odabrano Mapa A | 1 od 4
+18:58:22.210 >>> KEY %d  (yes)
+18:58:22.307     Datoteka | podIzbornik | Alt+ | d
+18:58:22.322     Promijeni atribute... | p
+18:58:24.423 >>> KEY NVDA+{TAB}  (where is the focus)
+18:58:24.630     Total Commander (x64) 11.56 - V-Híd Zrt
+18:58:24.631     DESNO  | popis
+18:58:24.633     odabrano Mapa A | 1 od 4
+18:58:26.149 >>> KEY {ESC}
+18:58:28.182 >>> RUN Get-Content 'C:\nvcfg\profiles\Total Commander.ini'
+18:58:28.204 >>>   = schemaVersion = 25
+18:58:28.217 >>>   = [keyboard]
+18:58:28.228 >>>   = 	NVDAModifierKeys = 4
+18:58:28.239 >>>   = [braille]
+18:58:28.250 >>>   = 	[[auto]]
+18:58:28.261 >>>   = 		excludedDisplays = dotPad,
+18:58:29.780 >>> quitting nvda
