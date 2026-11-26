@@ -24,9 +24,13 @@ public static class Tc {
     foreach (int w in ws) o.Add(w + " -> " + U50(w));
     return o;
   }
-  public static List<string> Children() {
-    var o = new List<string>(); IntPtr m = Top();
-    o.Add("main " + ((long)m).ToString("X"));
+  [DllImport("user32.dll")] static extern IntPtr GetForegroundWindow();
+  // Class and title of the foreground window and of its child windows.
+  public static List<string> Fg() { return Tree(GetForegroundWindow()); }
+  public static List<string> Children() { return Tree(Top()); }
+  static List<string> Tree(IntPtr m) {
+    var o = new List<string>();
+    var mc = new StringBuilder(80); GetClassName(m, mc, 80); o.Add("window " + ((long)m).ToString("X") + " " + mc);
     EnumChildWindows(m, (h, l) => {
       var c = new StringBuilder(80); GetClassName(h, c, 80);
       var t = new StringBuilder(200); GetWindowText(h, t, 200);

@@ -18,6 +18,12 @@ Ploča s datotekama:
 - Stupci bez TC-ovih šiljastih zagrada: "DIR", a ne "<DIR>".
 - Ulazak u drugu mapu (Enter, Backspace): najprije nova putanja, pa stavka. Ulazak u ploču (Tab, povratak iz dijaloga): samo ploča i stavka, jednom.
 
+Stablo mapa (Ctrl+F8 u ploči i dijalog Alt+F10):
+
+- Strelice kažu ime mape, je li rasklopljena ili sklopljena (ako ima podmapa) i razinu, NVDA-ovim riječima. Razinu NVDA kaže kad se promijeni.
+- Strelica desno otvara granu i odmah prelazi na prvu podmapu: najprije se čuje "rasklopljeno", pa podmapa. Strelica lijevo na otvorenoj grani zatvara je: "sklopljeno" i razina.
+- TC stanje grane ne daje, pa ga dodatak zaključuje iz onoga što se vidi i pritisne (kao JAWS skripta). Na početku, prije kretanja, otvorena grana može se čuti kao sklopljena. Virtualne mape (Radna površina, Mreža) nemaju razinu ni stanje.
+
 Tipke (NVDA; u zagradi JAWS skripta):
 
 - Alt+1 do Alt+9: stupci iza imena, s naslovom iz zaglavlja TC-a, npr. "Veličina: 99". Stupac bez slova i brojki (atributi mape "----"): NVDA-ova riječ "prazno". Stupca kojeg nema: "Nije dostupno". Dvaput brzo: svi stupci u preglednom prozoru. (Isto u JAWS-u.)

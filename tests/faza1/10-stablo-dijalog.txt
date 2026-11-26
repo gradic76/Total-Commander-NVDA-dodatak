@@ -1,0 +1,11 @@
+# The Alt+F10 tree dialog, from the file list; the disk scan is stopped with Esc.
+%{F10} @3000  # tree dialog, scanning
+{ESC} @3000  # stop the scan: the dialog shows what was read
+! Add-Type -Path C:\app\tc.cs; [Tc]::Fg()
+NVDA+{TAB}
+{UP}
+{DOWN}
+{DOWN}
+{LEFT}  # close or to the parent
+{RIGHT}
+{ESC} @2000

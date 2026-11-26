@@ -1,0 +1,15 @@
+# Folder tree in the panel (Ctrl+F8). The focus starts on C:\app\proba\desno.
+^{F8} @3000  # tree in the panel
+NVDA+{TAB}  # focus
+{DOWN}  # lijevo
+{UP}  # desno
+{UP}  # proba: open, level 3
+{LEFT}  # close proba
+{RIGHT}  # open proba: moves to desno
+{UP}  # proba
+{UP}  # C:\app
+{UP}
+{LEFT}  # to the parent (closed) or close
+{DOWN}
+{DOWN}
+^{F8} @2500  # back to the file list
