@@ -13,7 +13,9 @@ Ploča s datotekama:
 - Strelice čitaju samo ime stavke, a mape bez oznake <DIR>. Ostali stupci su na Alt+broj.
 - ".." kaže i kamo vodi, npr. ".. proba".
 - Položaj se broji bez "..", npr. "3 od 5". Čuje se ako je u NVDA-u uključeno izgovaranje položaja objekta.
-- Označena stavka: NVDA kaže "odabrano".
+- Označena stavka: "odabrano" prije imena (NVDA-ova riječ za stanje).
+- Insert (prošireni): označi stavku i prijeđe na sljedeću; kaže broj označenih iz statusnog retka ("1 / 3 datoteka, 0 / 2 mape"), pa sljedeću stavku. (Isto u JAWS-u.)
+- Stupci bez TC-ovih šiljastih zagrada: "DIR", a ne "<DIR>".
 - Ulazak u drugu mapu (Enter, Backspace): najprije nova putanja, pa stavka. Ulazak u ploču (Tab, povratak iz dijaloga): samo ploča i stavka, jednom.
 
 Tipke (NVDA; u zagradi JAWS skripta):

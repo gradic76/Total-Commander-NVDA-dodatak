@@ -1,0 +1,11 @@
+# Marking: the state word first; Insert says the marked counts, then the next item; <DIR> without brackets.
+{DOWN}  # Mapa A
+%1  # size: DIR without angle brackets
+{DOWN 2}  # citaj.txt
+{SPACE}  # mark: state word before the name
+{SPACE}  # unmark
+{INSERT}  # mark and move: counts, then isto.txt
+{INSERT}  # mark isto.txt and move: counts, then razlika.txt
+{END}
+{INSERT}  # last item: TC does not move; counts anyway
+{UP}  # isto.txt, marked

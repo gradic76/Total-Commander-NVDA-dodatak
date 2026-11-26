@@ -35,3 +35,7 @@ msgstr "Aktivna ploča {panel}"
 #. Translators: input help for NVDA+End in Total Commander's main window.
 msgid "Reports the status bar of the active panel"
 msgstr "Čita statusni redak aktivne ploče"
+
+#. Translators: input help for the extended Insert in a file panel.
+msgid "Marks the item and moves to the next one, reporting how many items are marked"
+msgstr "Označava stavku i prelazi na sljedeću, uz broj označenih stavki"

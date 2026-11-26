@@ -35,6 +35,12 @@ $t = [regex]::Replace($t, '(?m)^negative Sortorder=\d+', 'negative Sortorder=0')
 $t = [regex]::Replace($t, '(?m)^InstallDir=[^\r\n]*', 'InstallDir=C:\app\App\TotalCommander')
 [IO.File]::WriteAllText($ini, $t, $enc)
 
+# Without a key file TC opens with its registration reminder; the test copy's key is used then.
+$keyDir = Join-Path $stage 'Data\TotalCommander'
+if (-not (Get-ChildItem -LiteralPath $stage -Recurse -Filter '*.key')) {
+    Copy-Item -LiteralPath 'D:\TotalCommanderPortable(OS)\Data\TotalCommander\wincmd.key' -Destination $keyDir
+}
+
 # Sample files. Big files for the progress dialog are made inside with fsutil (a "!" line in the steps).
 function W($rel, $text) {
     $p = Join-Path $stage ('proba\' + $rel)

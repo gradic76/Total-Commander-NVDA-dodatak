@@ -23,7 +23,7 @@ Stanje 2026-11-26.
 
 ## Za Gordanovu presudu (uhom)
 
-1. Označena stavka kaže NVDA-ovu riječ za stanje "checked", na hrvatskom "odabrano" (na engleskom "checked"). Druga mogućnost bila bi da dodatak sam kaže "označeno", ali onda riječ ne dolazi od NVDA-a.
+1. Riješeno 2026-11-26 (Gordan): "odabrano" (NVDA-ova riječ za selected) prije imena; Insert kaže broj označenih, pa sljedeću stavku; "DIR" bez zagrada. Izmjereno u Sandboxu, čeka uho.
 2. Micanje oznake ne kaže "nije odabrano", samo ime i položaj. JAWS skripta kaže "Not Selected".
 3. Položaj se čuje na svakoj strelici ako je u NVDA-u uključeno izgovaranje položaja (kod tebe jest). JAWS skripta ga na strelicama ne kaže. Prijedlog: ostaviti NVDA-ovoj postavci.
 4. Poruke su u kodu na engleskom (gettext msgid), a hrvatski je prijevod. Tako korisnik NVDA-a na jeziku bez prijevoda čuje engleski, a ne hrvatski. Izvorni tekst i dalje pišemo na hrvatskom.

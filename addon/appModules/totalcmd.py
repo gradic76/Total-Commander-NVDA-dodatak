@@ -15,6 +15,7 @@ import api
 import appModuleHandler
 import config
 import controlTypes
+import core
 import globalVars
 import scriptHandler
 import speech
@@ -50,6 +51,7 @@ _GET_ACTIVE_LIST = 3
 _GET_ACTIVE_PANEL = 1000  # 1 left, 2 right
 
 _DUPLICATE_FOCUS_SECONDS = 0.5
+_MARK_COUNT_FALLBACK_MS = 400
 
 _MAIN_CLASS = "TTOTAL_CMD"
 _LIST_CLASS = "LCLListBox"
@@ -194,6 +196,29 @@ def _headerTitles(main, panel):
 	return [title for _left, _i, title in chunks]
 
 
+def _plain(value):
+	"""'<DIR>' -> 'DIR': TC's angle brackets are read out as symbols."""
+	if len(value) > 2 and value.startswith("<") and value.endswith(">"):
+		return value[1:-1]
+	return value
+
+
+def _statusText(main, panel):
+	if main and panel is not None:
+		return _windowText(_tcGet(main, _GET_STATUS[panel])).strip()
+	return ""
+
+
+def _markCounts(status):
+	"""'0 KB / 878 KB u 1 / 3 datoteka, 0 / 2 mape' -> '1 / 3 datoteka, 0 / 2 mape':
+	the status line from the marked file count on, without the sizes and without words of
+	our own (as the JAWS script, decision 2026-11-18)."""
+	parts = status.split("/")
+	if len(parts) < 3 or not parts[1].split():
+		return status
+	return parts[1].split()[-1] + " /" + "/".join(parts[2:])
+
+
 class FileItem(IAccessible):
 	"""A row in a file panel: TC gives the columns separated by tabs."""
 
@@ -208,22 +233,31 @@ class FileItem(IAccessible):
 	def _get_isUpDir(self):
 		return self.columns[0] == ".."
 
+	def _get_values(self):
+		"""The columns after the name, without TC's angle brackets ("<DIR>" was read as
+		"less than DIR greater than", author 2026-11-26)."""
+		return [_plain(v) for v in self.columns[1:]]
+
+	def _get_isMarked(self):
+		return controlTypes.State.SELECTED in super()._get_states()
+
 	def _get_name(self):
 		first = self.columns[0]
 		if first == "..":
 			main = _mainWindow(self.windowHandle)
 			target = _parentName(_panelPath(main, _panelIndex(self.windowHandle)))
 			return f".. {target}" if target else ".."
+		# A marked item starts with NVDA's own word for the state, before the name (author,
+		# 2026-11-26: the state at the end, after the name and before the position, came too late).
+		if self.isMarked:
+			return f"{controlTypes.State.SELECTED.displayString} {first}"
 		return first
 
 	def _get_states(self):
 		# TC's marked files come as MSAA "selected", which NVDA does not say on the focused row,
-		# while every unmarked row gets "not selected". Marked is reported as checked instead.
+		# while every unmarked row gets "not selected". The name carries the marking instead.
 		states = set(super()._get_states())
-		marked = controlTypes.State.SELECTED in states
 		states -= {controlTypes.State.SELECTED, controlTypes.State.SELECTABLE}
-		if marked:
-			states.add(controlTypes.State.CHECKED)
 		return states
 
 	def _hasUpDir(self):
@@ -267,7 +301,47 @@ class FileItem(IAccessible):
 		if path and previous is not None and previous != path and app._lastList == self.windowHandle:
 			speech.speakMessage(path)
 		app._lastList = self.windowHandle
+		# After Insert: how many items are marked now, then the item TC moved to. TC first raises
+		# focus again on the item it just marked (measured 2026-11-26); that one is not said.
+		pending = app._pendingMark
+		if pending and pending[0] == self.windowHandle:
+			if not pending[2]:
+				counts = _markCounts(_statusText(main, panel))
+				if counts:
+					speech.speakMessage(counts)
+				app._pendingMark = (pending[0], pending[1], True)
+			if self.IAccessibleChildID == pending[1]:
+				return
+			app._pendingMark = None
 		super().reportFocus()
+
+	def _isPendingMark(self):
+		pending = self.appModule._pendingMark
+		return bool(pending) and pending[0] == self.windowHandle
+
+	def event_nameChange(self):
+		# The item Insert just marked changes its name (the state word); after Insert only the
+		# counts and the next item are said. With Space this is how the mark is heard.
+		if self._isPendingMark():
+			return
+		super().event_nameChange()
+
+	def event_stateChange(self):
+		if self._isPendingMark():
+			return
+		super().event_stateChange()
+
+	@script(
+		# Translators: input help for the extended Insert in a file panel.
+		description=_("Marks the item and moves to the next one, reporting how many items are marked"),
+		gesture="kb:insert",
+	)
+	def script_markAndMove(self, gesture):
+		app = self.appModule
+		app._pendingMark = (self.windowHandle, self.IAccessibleChildID, False)
+		gesture.send()
+		# On the last item TC may not raise focus at all: say the counts anyway, then stop waiting.
+		core.callLater(_MARK_COUNT_FALLBACK_MS, app._endPendingMark, self.windowHandle)
 
 	@script(
 		# Translators: input help for NVDA+up arrow in a file panel.
@@ -275,7 +349,7 @@ class FileItem(IAccessible):
 		gestures=("kb(desktop):NVDA+upArrow", "kb(laptop):NVDA+l"),
 	)
 	def script_reportRow(self, gesture):
-		values = [v for v in self.columns if v]
+		values = [v for v in [self.columns[0]] + self.values if v]
 		seq = [", ".join(values)]
 		# getPropertiesSpeech takes the position as positionInfo_<key> arguments.
 		position = {f"positionInfo_{k}": v for k, v in self.positionInfo.items()}
@@ -289,8 +363,8 @@ class FileItem(IAccessible):
 	)
 	def script_reportColumn(self, gesture):
 		number = int(gesture.mainKeyName)
-		columns = self.columns
-		values = columns[1:]
+		values = self.values
+		columns = [self.columns[0]] + values
 		main = _mainWindow(self.windowHandle)
 		titles = _headerTitles(main, _panelIndex(self.windowHandle))
 		# The name column may hold the extension too, so titles are matched from the right.
@@ -319,7 +393,19 @@ class AppModule(appModuleHandler.AppModule):
 		self._lastFocusTime = 0.0
 		self._lastPath = {}
 		self._lastList = None
+		# After Insert: (list window, child ID of the item marked, counts already said).
+		self._pendingMark = None
 		_ensureInsertProfile()
+
+	def _endPendingMark(self, listHwnd):
+		pending = self._pendingMark
+		if not pending or pending[0] != listHwnd:
+			return
+		self._pendingMark = None
+		if not pending[2]:
+			counts = _markCounts(_statusText(_mainWindow(listHwnd), _panelIndex(listHwnd)))
+			if counts:
+				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
 		if (
@@ -389,5 +475,4 @@ class AppModule(appModuleHandler.AppModule):
 			globalCommands.commands.script_reportStatusLine(gesture)
 			return
 		main, panel = _activePanel(api.getForegroundObject().windowHandle)
-		text = _windowText(_tcGet(main, _GET_STATUS[panel])) if panel is not None else ""
-		ui.message(text.strip() or _("Not available"))
+		ui.message(_statusText(main, panel) or _("Not available"))
