@@ -1,0 +1,4 @@
+# Alt+F10: its name at once, while TC scans the disk.
+%{F10} @3000  # tree dialog, scanning
+{ESC} @3000  # stop the scan
+{ESC} @2000

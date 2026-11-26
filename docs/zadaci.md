@@ -31,7 +31,7 @@ Stanje 2026-11-26.
 ## Sljedeće
 
 1. Stablo mapa (Ctrl+F8 provjereno uhom 2026-11-26; Alt+F10 bez stanja grane, Gordanova primjedba). Najave prikaza i sortiranja (Gordan, 2026-11-26), izmjereno u Sandboxu, čeka uho.
-2. Napredak kopiranja: izmjeriti s mnogo datoteka ili sporijim kopiranjem; dijalog prepisivanja i pitanje F8 (faza 2).
+2. Prozor napretka TDLG2FILEACTIONMIN (i pretraga diska na Alt+F10: natpisi i gumb Zaustavi skriveni od čitača, čuje se samo "Total Commander, okno"). Napredak kopiranja: izmjeriti s mnogo datoteka ili sporijim kopiranjem; dijalog prepisivanja i pitanje F8 (faza 2).
 3. Gordanov prolaz na njegovoj kopiji (deploy.ps1 -Author, uz najavu), korekcije. Ondje provjeriti i WM_USER+50 prema povišenom TC-u.
 4. Insert: profil "Total Commander" i postavke dodatka (izbor Inserta kao u JAWS-u, vraćanje profila), 2026-11-26; izmjereno u Sandboxu, čeka uho.
 5. Dugi naslov glavnog prozora ("Total Commander (x64) 11.56 - ...") pri povratku iz dijaloga; JAWS skripta ga skraćuje na "Total Commander" (cjelina brbljanja viška).

@@ -24,6 +24,8 @@ Stablo mapa (Ctrl+F8 u ploči i dijalog Alt+F10):
 - Strelica desno otvara granu i odmah prelazi na prvu podmapu: najprije se čuje "rasklopljeno", pa podmapa. Strelica lijevo na otvorenoj grani zatvara je: "sklopljeno" i razina.
 - TC stanje grane ne daje, pa ga dodatak zaključuje iz onoga što se vidi i pritisne (kao JAWS skripta). Na početku, prije kretanja, otvorena grana može se čuti kao sklopljena. Virtualne mape (Radna površina, Mreža) nemaju razinu ni stanje.
 
+Alt+F10: odmah se čuje "Stablo mapa", jer TC najprije pretražuje disk u prozoru napretka koji kaže samo "Total Commander". U tom prozoru Ctrl+F1 i Ctrl+F2 ne mijenjaju prikaz, nego TC ponovno pretražuje disk; izlazi se Enterom ili Escom.
+
 Prikazi i sortiranje: TC-ove tipke (Ctrl+F1 do Ctrl+F8, Ctrl+Shift+F1, F2 i F8, Ctrl+Q, Ctrl+T, Ctrl+F10, Ctrl+F11) kažu novi prikaz TC-ovim riječima iz izbornika (npr. "Samo imena datoteka", "Po veličini", "Stablo mapa"); ponovno čitanje ploče nakon toga šuti 1,5 s. (Isto u JAWS-u.) U prikazu samo imena stavka se čita kao i u punom prikazu.
 
 Tipke (NVDA; u zagradi JAWS skripta):

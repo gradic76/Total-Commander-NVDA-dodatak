@@ -690,6 +690,20 @@ class AppModule(appModuleHandler.AppModule):
 		self._viewQuietUntil = time.monotonic() + _VIEW_QUIET_SECONDS
 		core.callLater(_VIEW_MESSAGE_DELAY_MS, ui.message, message)
 
+	@script(
+		# Translators: input help for Alt+F10 in Total Commander's main window.
+		description=_("Opens Total Commander's directory tree window and says its name"),
+		gesture="kb:alt+f10",
+	)
+	def script_directoryTree(self, gesture):
+		inMain = self._inMainWindow()
+		gesture.send()
+		if inMain:
+			# TC first scans the disk in a progress window that says only "Total Commander"
+			# (author, 2026-11-26): its name at once, so it is clear what started.
+			# Translators: TC's directory tree window (Alt+F10), in TC's own words.
+			core.callLater(_VIEW_MESSAGE_DELAY_MS, ui.message, _("Directory tree"))
+
 	def _inMainWindow(self):
 		fg = api.getForegroundObject()
 		return fg is not None and fg.windowClassName == _MAIN_CLASS

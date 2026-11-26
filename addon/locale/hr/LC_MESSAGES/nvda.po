@@ -135,3 +135,11 @@ msgstr "Sve datoteke"
 #. Translators: TC's filter, said after Ctrl+F11.
 msgid "Programs"
 msgstr "Samo programi"
+
+#. Translators: input help for Alt+F10 in Total Commander's main window.
+msgid "Opens Total Commander's directory tree window and says its name"
+msgstr "Otvara Total Commanderov prozor Stablo mapa i kaže njegovo ime"
+
+#. Translators: TC's directory tree window (Alt+F10), in TC's own words.
+msgid "Directory tree"
+msgstr "Stablo mapa"
