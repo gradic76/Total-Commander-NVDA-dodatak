@@ -1,0 +1,5 @@
+# A column that exists but has no letters or digits: NVDA's word for blank.
+{DOWN}  # Mapa A
+%3  # attributes "----": blank
+%1  # size: DIR
+%4  # no such column: not available

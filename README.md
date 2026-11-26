@@ -20,7 +20,7 @@ Ploča s datotekama:
 
 Tipke (NVDA; u zagradi JAWS skripta):
 
-- Alt+1 do Alt+9: stupci iza imena, s naslovom iz zaglavlja TC-a, npr. "Veličina: 99". Dvaput brzo: svi stupci u preglednom prozoru. (Isto u JAWS-u.)
+- Alt+1 do Alt+9: stupci iza imena, s naslovom iz zaglavlja TC-a, npr. "Veličina: 99". Stupac bez slova i brojki (atributi mape "----"): NVDA-ova riječ "prazno". Stupca kojeg nema: "Nije dostupno". Dvaput brzo: svi stupci u preglednom prozoru. (Isto u JAWS-u.)
 - NVDA+strelica gore (laptop: NVDA+L): cijeli redak i položaj. (JAWS: Insert+strelica gore.)
 - NVDA+End (laptop: NVDA+Shift+End): statusni redak aktivne ploče. U dijalozima i drugim prozorima NVDA-ova vlastita naredba. (JAWS: Insert+Page Down.)
 - Alt+Shift+P: putanja aktivne ploče; dvaput brzo kopira je u međuspremnik. (Isto u JAWS-u.)

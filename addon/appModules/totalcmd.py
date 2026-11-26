@@ -39,7 +39,11 @@ _SendMessageTimeout.argtypes = (
 	wintypes.UINT, wintypes.UINT, ctypes.POINTER(ctypes.c_size_t),
 )
 _SendMessageTimeout.restype = ctypes.c_ssize_t
+_user32.RedrawWindow.argtypes = (wintypes.HWND, ctypes.c_void_p, wintypes.HANDLE, wintypes.UINT)
+_user32.RedrawWindow.restype = wintypes.BOOL
 _SMTO_ABORTIFHUNG = 0x2
+_RDW_INVALIDATE = 0x1
+_RDW_UPDATENOW = 0x100
 
 # WM_USER+50: TC returns window handles and numbers (measured 2026-11-26, docs\stanje.md).
 _TC_GET = winUser.WM_USER + 50
@@ -166,6 +170,16 @@ def _headerTitles(main, panel):
 	hwnd = _tcGet(main, _GET_HEADER[panel]) if main and panel is not None else 0
 	if not hwnd:
 		return []
+	titles = _readHeader(hwnd)
+	if not titles:
+		# The display model holds only what was drawn while NVDA ran: after NVDA restarts with
+		# TC open, the header is empty until TC draws it again (author's machine, 2026-11-26).
+		_user32.RedrawWindow(hwnd, None, None, _RDW_INVALIDATE | _RDW_UPDATENOW)
+		titles = _readHeader(hwnd)
+	return titles
+
+
+def _readHeader(hwnd):
 	# Each title is drawn separately, so it is its own chunk of text in the display model;
 	# the joined text glued titles from different heights together ("AtributIme").
 	# The title of the sorted column is drawn a little lower, so reading order put it last
@@ -194,6 +208,13 @@ def _headerTitles(main, panel):
 	if chunks and all(left is not None for left, _i, _t in chunks):
 		chunks.sort()
 	return [title for _left, _i, title in chunks]
+
+
+def _nvdaBlank():
+	"""NVDA's own word for an empty line ("blank", Croatian "prazno"), from NVDA's translations:
+	addonHandler.initTranslation replaces _ only in this module, builtins keeps NVDA's."""
+	import builtins
+	return builtins._("blank")
 
 
 def _plain(value):
@@ -374,12 +395,16 @@ class FileItem(IAccessible):
 			lines = [f"{t}: {v}" if t else v for t, v in zip(allTitles, columns)]
 			ui.browseableMessage("\n".join(lines), CATEGORY)
 			return
-		if number > len(values) or not values[number - 1]:
-			# Translators: when there is nothing to report.
+		if number > len(values):
+			# Translators: when there is nothing to report, e.g. no such column.
 			ui.message(_("Not available"))
 			return
 		title = titles[number - 1]
 		value = values[number - 1]
+		# A column that exists but holds no letter or digit ("----" for a folder's attributes)
+		# was silent, which could mean anything (author, 2026-11-26): NVDA's own word for blank.
+		if not any(c.isalnum() for c in value):
+			value = _nvdaBlank()
 		ui.message(f"{title}: {value}" if title else value)
 
 
