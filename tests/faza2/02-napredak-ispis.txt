@@ -1,0 +1,253 @@
+finished: True after 103 s
+nvda errors: 9 (see -LogFile for the full log)
+10:58:06.093 >>> disabled add-ons: addonupdater, extendedtotalcmd
+10:58:13.154     Radna povrçina | popis
+10:58:18.235 >>> nvda running: True
+10:58:22.331     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:58:22.332     LIJEVO  | popis
+10:58:22.334     .. proba
+10:58:25.501     .. proba
+10:58:25.883 >>> RUN Add-Type -Path C:\app\tc.cs
+10:58:25.967 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
+10:58:28.890 >>>   = made
+10:58:28.920 >>> KEY ^r
+10:58:29.146     .. proba
+10:58:31.185 >>> KEY {HOME}
+10:58:31.226     .. proba
+10:58:32.891 >>> KEY {DOWN 3}  (Velika)
+10:58:32.921     Mapa A | 1 od 6
+10:58:33.009     Mapa B | 2 od 6
+10:58:33.086     Velika | 3 od 6
+10:58:34.753 >>> KEY {F5}
+10:58:35.071     Total Commander
+10:58:35.072     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
+10:58:35.077     ureÐivanje | odabrano je C:\\app\\proba\\desno\\*.*
+10:58:36.352 >>> KEY {ENTER}  (start copying)
+10:58:36.551     Total Commander (x64) 11.56 - V-H¡d Zrt | nedostupno
+10:58:36.595     Total Commander
+10:58:36.598     Poniçti | gumb
+10:58:37.080 >>> KEY +{TAB}  (to Zaustavi (pause))
+10:58:37.164     Zaustavi | gumb
+10:58:37.491 >>> KEY {SPACE}  (pause)
+10:58:37.541     pritisnuto
+10:58:37.560     Pokreni
+10:58:37.605     99 postotaka
+10:58:39.112 >>> RUN [Tc]::Fg()
+10:58:39.138 >>>   = window 20412 TDLG2FILEACTIONMIN
+10:58:39.147 >>>   = 20418 parent 20412 Button '&U pozadini'
+10:58:39.156 >>>   = 20420 parent 20412 Button 'Pokreni'
+10:58:39.165 >>>   = 2041E parent 20412 Window hidden ''
+10:58:39.174 >>>   = 20422 parent 20412 Window ''
+10:58:39.183 >>>   = 20416 parent 20412 Button 'Poniçti'
+10:58:39.191 >>>   = 2041C parent 20412 msctls_progress32 hidden ''
+10:58:39.199 >>>   = 2041A parent 20412 msctls_progress32 ''
+10:58:39.207 >>> KEY NVDA+{TAB}
+10:58:39.278     Pokreni | gumb | fokusirano
+10:58:40.938 >>> KEY NVDA+{KP8}  (the window)
+10:58:41.025     Total Commander | prozor
+10:58:42.778 >>> KEY NVDA+{KP5}
+10:58:42.864     Total Commander | prozor
+10:58:44.606 >>> KEY {KP7 12}
+10:58:44.629     Vrh
+10:58:44.630     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:44.724     Vrh
+10:58:44.726     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:44.818     Vrh
+10:58:44.821     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:44.915     Vrh
+10:58:44.918     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.007     Vrh
+10:58:45.009     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.104     Vrh
+10:58:45.106     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.198     Vrh
+10:58:45.200     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.293     Vrh
+10:58:45.296     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.387     Vrh
+10:58:45.389     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.484     Vrh
+10:58:45.486     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.574     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:45.574     Vrh
+10:58:45.673     Vrh
+10:58:45.675     Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1847.bin
+10:58:47.362 >>> KEY {KP9 14}
+10:58:47.387     U:  C:\\app\\proba\\desno\\Velika\\datoteka 1847.bin
+10:58:47.495     100 %
+10:58:47.591     16 %
+10:58:47.688     prazno
+10:58:47.797     942 / 6.001 899 | 3 MB / 5.722 | 0 MB
+10:58:47.891     Pokreni
+10:58:47.986     Poniçti U pozadini
+10:58:48.082     Dno
+10:58:48.084     Poniçti U pozadini
+10:58:48.172     Dno
+10:58:48.174     Poniçti U pozadini
+10:58:48.271     Dno
+10:58:48.271     Poniçti U pozadini
+10:58:48.364     Dno
+10:58:48.366     Poniçti U pozadini
+10:58:48.461     Dno
+10:58:48.462     Poniçti U pozadini
+10:58:48.554     Dno
+10:58:48.556     Poniçti U pozadini
+10:58:48.649     Dno
+10:58:48.651     Poniçti U pozadini
+10:58:51.749 >>> KEY NVDA+{KPMINUS}
+10:58:51.861     Premjesti se na fokus
+10:58:51.863     Pokreni | gumb
+10:58:53.612 >>> KEY {SPACE}  (resume (the button now says continue?))
+10:58:53.660     pritisnuto
+10:58:53.710     Zaustavi
+10:58:53.818     0 postotaka
+10:58:56.740 >>> KEY NVDA+{TAB}
+10:58:56.806     Zaustavi | gumb | fokusirano
+10:58:58.462 >>> KEY {ESC}  (cancel)
+10:58:58.557     Total Commander
+10:58:58.566     Potvrdi (Stani) | gumb
+10:59:00.493 >>> KEY {ESC}
+10:59:00.604     Total Commander
+10:59:00.610     Zaustavi | gumb
+10:59:01.599     99 postotaka
+10:59:01.698     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:59:01.728     LIJEVO  | popis
+10:59:01.730     Velika | 3 od 6
+10:59:02.553 >>> KEY {HOME}
+10:59:02.584     .. proba
+10:59:04.253 >>> KEY {DOWN 5}  (isto.txt)
+10:59:04.283     Mapa A | 1 od 6
+10:59:04.364     Mapa B | 2 od 6
+10:59:04.448     Velika | 3 od 6
+10:59:04.526     citaj.txt | 4 od 6
+10:59:04.607     isto.txt | 5 od 6
+10:59:06.275 >>> KEY {F8}  (delete confirmation)
+10:59:06.363     Da | gumb | Alt+ | d
+10:59:08.794 >>> KEY NVDA+{KP7}  (screen review)
+10:59:08.869     Pregled zaslona
+10:59:08.870     Da Ne Poniçti
+10:59:10.604 >>> KEY {KP7 30}
+10:59:10.629     prazno
+10:59:10.739     sme†e?
+10:59:10.835     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:10.943     Vrh
+10:59:10.945     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.039     Vrh
+10:59:11.040     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.148     Vrh
+10:59:11.150     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.241     Vrh
+10:59:11.243     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.337     Vrh
+10:59:11.340     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.431     Vrh
+10:59:11.432     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.525     Vrh
+10:59:11.527     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.619     Vrh
+10:59:11.621     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.715     Vrh
+10:59:11.717     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.808     Vrh
+10:59:11.810     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.903     Vrh
+10:59:11.904     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:11.997     Vrh
+10:59:11.999     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.092     Vrh
+10:59:12.093     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.186     Vrh
+10:59:12.188     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.281     Vrh
+10:59:12.282     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.374     Vrh
+10:59:12.377     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.472     Vrh
+10:59:12.475     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.567     Vrh
+10:59:12.568     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.660     Vrh
+10:59:12.662     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.756     Vrh
+10:59:12.757     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.850     Vrh
+10:59:12.852     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:12.943     Vrh
+10:59:12.945     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:13.039     Vrh
+10:59:13.041     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:13.132     Vrh
+10:59:13.134     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:13.226     Vrh
+10:59:13.229     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:13.322     Vrh
+10:59:13.324     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:13.417     Vrh
+10:59:13.419     ¦elite li zaista premjestiti odabranu datoteku isto.txt u kantu za
+10:59:15.112 >>> KEY {KP9 30}
+10:59:15.139     sme†e?
+10:59:15.245     prazno
+10:59:15.355     Da Ne Poniçti
+10:59:15.452     Dno
+10:59:15.454     Da Ne Poniçti
+10:59:15.546     Dno
+10:59:15.549     Da Ne Poniçti
+10:59:15.642     Dno
+10:59:15.644     Da Ne Poniçti
+10:59:15.737     Dno
+10:59:15.739     Da Ne Poniçti
+10:59:15.833     Dno
+10:59:15.835     Da Ne Poniçti
+10:59:15.929     Dno
+10:59:15.930     Da Ne Poniçti
+10:59:16.021     Dno
+10:59:16.023     Da Ne Poniçti
+10:59:16.114     Dno
+10:59:16.117     Da Ne Poniçti
+10:59:16.206     Dno
+10:59:16.208     Da Ne Poniçti
+10:59:16.302     Dno
+10:59:16.304     Da Ne Poniçti
+10:59:16.392     Da Ne Poniçti
+10:59:16.392     Dno
+10:59:16.487     Dno
+10:59:16.488     Da Ne Poniçti
+10:59:16.581     Dno
+10:59:16.582     Da Ne Poniçti
+10:59:16.675     Dno
+10:59:16.676     Da Ne Poniçti
+10:59:16.775     Dno
+10:59:16.777     Da Ne Poniçti
+10:59:16.867     Dno
+10:59:16.868     Da Ne Poniçti
+10:59:16.965     Dno
+10:59:16.967     Da Ne Poniçti
+10:59:17.061     Dno
+10:59:17.063     Da Ne Poniçti
+10:59:17.154     Dno
+10:59:17.157     Da Ne Poniçti
+10:59:17.249     Dno
+10:59:17.250     Da Ne Poniçti
+10:59:17.344     Dno
+10:59:17.346     Da Ne Poniçti
+10:59:17.440     Dno
+10:59:17.443     Da Ne Poniçti
+10:59:17.534     Dno
+10:59:17.536     Da Ne Poniçti
+10:59:17.629     Dno
+10:59:17.631     Da Ne Poniçti
+10:59:17.720     Dno
+10:59:17.721     Da Ne Poniçti
+10:59:17.820     Dno
+10:59:17.822     Da Ne Poniçti
+10:59:17.913     Dno
+10:59:17.914     Da Ne Poniçti
+10:59:21.009 >>> KEY NVDA+{KP7}
+10:59:21.094     Nema sljede†eg modusa pregleda
+10:59:22.837 >>> KEY NVDA+{KP7}
+10:59:22.921     Nema sljede†eg modusa pregleda
+10:59:24.660 >>> KEY {ESC}
+10:59:24.735     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:59:24.761     LIJEVO  | popis
+10:59:24.763     isto.txt | 5 od 6
+10:59:28.201 >>> quitting nvda

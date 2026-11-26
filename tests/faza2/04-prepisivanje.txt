@@ -1,0 +1,8 @@
+# Overwrite dialog with the add-on: summary on opening, NVDA+B reads both files.
+{HOME}
+{DOWN 5}  # razlika.txt (exists on the right)
+{F5} @1500
+{ENTER} @2500  # overwrite dialog: summary, then the button
+{TAB}  # no summary again
+NVDA+b @3000
+{ESC} @2500

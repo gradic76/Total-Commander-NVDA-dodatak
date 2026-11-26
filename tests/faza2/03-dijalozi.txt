@@ -1,0 +1,26 @@
+# Phase 2 with the add-on: progress summary, overwrite summary, delete question.
+! $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Object byte[] 1000000; for ($i = 1; $i -le 6000; $i++) { [IO.File]::WriteAllBytes("$d\datoteka $i.bin", $b) }; 'made'
+^r @2000
+{HOME}
+{DOWN 3}  # Velika
+{F5} @1500
+{ENTER} @700  # start copying
++{TAB} @200  # to Zaustavi (pause)
+{SPACE} @1500  # pause
+NVDA+{END}  # progress summary
+NVDA+b @3000  # the whole window
+{ESC} @2000  # cancel
+{ESC} @2000
+{HOME}
+{DOWN 6}  # razlika.txt (exists on the right)
+{F5} @1500
+{ENTER} @2500  # overwrite dialog: summary, then the button
+{TAB}  # no summary again
+NVDA+b @3000
+{ESC} @2500
+{HOME}
+{DOWN 5}  # isto.txt
+{F8} @2500  # delete confirmation: question, then the button
+{TAB}
+NVDA+b @3000
+{ESC} @2000

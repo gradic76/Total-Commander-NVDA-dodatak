@@ -1,0 +1,293 @@
+finished: True after 115 s
+nvda errors: 9 (see -LogFile for the full log)
+10:55:39.389 >>> disabled add-ons: addonupdater, extendedtotalcmd
+10:55:46.585     Radna povrçina | popis
+10:55:51.530 >>> nvda running: True
+10:55:55.684     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:55:55.686     LIJEVO  | popis
+10:55:55.687     .. proba
+10:55:58.695     terminal
+10:55:58.736     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:55:58.738     LIJEVO  | popis
+10:55:58.740     .. proba
+10:55:59.211 >>> RUN Add-Type -Path C:\app\tc.cs
+10:55:59.297 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
+10:56:00.558 >>>   = made
+10:56:00.608 >>> KEY ^r  (reread the panel)
+10:56:00.840     .. proba
+10:56:02.864 >>> KEY {HOME}
+10:56:02.900     .. proba
+10:56:04.563 >>> KEY {DOWN 3}  (Velika)
+10:56:04.596     Mapa A | 1 od 6
+10:56:04.677     Mapa B | 2 od 6
+10:56:04.757     Velika | 3 od 6
+10:56:06.422 >>> KEY {F5}  (copy dialog)
+10:56:06.732     Total Commander
+10:56:06.733     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
+10:56:06.739     ureÐivanje | odabrano je C:\\app\\proba\\desno\\*.*
+10:56:08.015 >>> KEY {ENTER}  (start copying)
+10:56:08.252     Total Commander
+10:56:08.255     Poniçti | gumb
+10:56:09.546 >>> RUN [Tc]::Fg()
+10:56:09.565 >>>   = window 20414 TDLG2FILEACTIONMIN
+10:56:09.577 >>>   = 2041A parent 20414 Button '&U pozadini'
+10:56:09.590 >>>   = 20422 parent 20414 Button 'Zaustavi'
+10:56:09.601 >>>   = 20420 parent 20414 Window hidden ''
+10:56:09.616 >>>   = 20424 parent 20414 Window ''
+10:56:09.631 >>>   = 20418 parent 20414 Button 'Poniçti'
+10:56:09.648 >>>   = 2041E parent 20414 msctls_progress32 hidden ''
+10:56:09.662 >>>   = 2041C parent 20414 msctls_progress32 ''
+10:56:09.679 >>> RUN [Msaa]::Dump([Fg]::Hwnd())
+10:56:09.753 >>>   =     gumb za pritiskanje 'U pozadini'
+10:56:09.766 >>>   =     gumb za pritiskanje 'Zaustavi'
+10:56:09.776 >>>   =     gumb za pritiskanje 'Poniçti' focused
+10:56:09.788 >>>   =     traka prikaza tijeka '' = [0%]
+10:56:09.803 >>>   =     traka prikaza tijeka '' = [0%]
+10:56:09.816 >>> KEY NVDA+{TAB}  (focus in the progress window)
+10:56:09.882     Poniçti | gumb | fokusirano
+10:56:10.133     99 postotaka
+10:56:10.222     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:56:10.258     LIJEVO  | popis
+10:56:10.260     Velika | 3 od 6
+10:56:11.532 >>> KEY NVDA+{END}  (status bar (NVDA))
+10:56:11.617     0 KB / 0 KB u 0 / 3 datoteka | 0 / 3 mape
+10:56:13.346 >>> KEY NVDA+b  (read the window)
+10:56:13.418     CallbackCommand(name=say-all:next) | Total Commander (x64) 11.56 - V-H¡d Zrt
+10:56:15.965 >>> KEY NVDA+{KP8}  (navigator to the parent: the window)
+10:56:16.035     LIJEVO  | popis
+10:56:17.800 >>> KEY {KP7 12}  (object review: up to the top)
+10:56:17.816     Vrh
+10:56:17.817     LIJEVO
+10:56:17.918     Vrh
+10:56:17.920     LIJEVO
+10:56:18.013     Vrh
+10:56:18.015     LIJEVO
+10:56:18.106     Vrh
+10:56:18.108     LIJEVO
+10:56:18.201     Vrh
+10:56:18.203     LIJEVO
+10:56:18.294     Vrh
+10:56:18.296     LIJEVO
+10:56:18.392     Vrh
+10:56:18.394     LIJEVO
+10:56:18.487     Vrh
+10:56:18.488     LIJEVO
+10:56:18.583     Vrh
+10:56:18.585     LIJEVO
+10:56:18.679     Vrh
+10:56:18.681     LIJEVO
+10:56:18.774     Vrh
+10:56:18.776     LIJEVO
+10:56:18.868     Vrh
+10:56:18.870     LIJEVO
+10:56:20.566 >>> KEY {KP9 12}  (every line down)
+10:56:20.588     Dno
+10:56:20.589     LIJEVO
+10:56:20.682     Dno
+10:56:20.684     LIJEVO
+10:56:20.792     Dno
+10:56:20.794     LIJEVO
+10:56:20.886     Dno
+10:56:20.888     LIJEVO
+10:56:20.982     Dno
+10:56:20.984     LIJEVO
+10:56:21.076     Dno
+10:56:21.078     LIJEVO
+10:56:21.170     Dno
+10:56:21.172     LIJEVO
+10:56:21.262     Dno
+10:56:21.264     LIJEVO
+10:56:21.359     Dno
+10:56:21.361     LIJEVO
+10:56:21.453     Dno
+10:56:21.455     LIJEVO
+10:56:21.549     Dno
+10:56:21.551     LIJEVO
+10:56:21.646     Dno
+10:56:21.648     LIJEVO
+10:56:24.736 >>> KEY NVDA+{KPMINUS}  (navigator back to the focus)
+10:56:24.800     Premjesti se na fokus
+10:56:24.802     Velika | 3 od 6
+10:56:26.550 >>> KEY {ESC}  (cancel the copy)
+10:56:28.076 >>> RUN [Tc]::Fg()
+10:56:28.097 >>>   = window 202D4 TTOTAL_CMD
+10:56:28.106 >>>   = 10372 parent 202D4 Window ''
+10:56:28.116 >>>   = 1039C parent 202D4 Window 'VERTICAL.BAR'
+10:56:28.125 >>>   = 1039A parent 202D4 Window 'DEFAULT.BAR'
+10:56:28.133 >>>   = 10382 parent 202D4 Window hidden ''
+10:56:28.141 >>>   = 10370 parent 202D4 LCLListBox ''
+10:56:28.150 >>>   = 1036E parent 202D4 LCLListBox ''
+10:56:28.159 >>>   = 10344 parent 202D4 Window ''
+10:56:28.167 >>>   = 10348 parent 10344 LCLComboBox ''
+10:56:28.175 >>>   = 1034C parent 10348 Edit ''
+10:56:28.185 >>>   = 10346 parent 10344 Window 'c:\app\proba\lijevo>'
+10:56:28.195 >>>   = 102DE parent 202D4 Window ''
+10:56:28.205 >>>   = 1036C parent 102DE Window ''
+10:56:28.215 >>>   = 2033C parent 102DE LCLComboBox ''
+10:56:28.223 >>>   = 1034E parent 102DE Window '0 KB / 0 KB u 0 / 3 datoteka, 0 / 3 mape'
+10:56:28.236 >>>   = 102E2 parent 102DE Window 'c:\app\proba\lijevo\*.*'
+10:56:28.246 >>>   = 102E0 parent 102DE Window '[_bez oznake_]  77.475.424 KB od 83.753.964 KB slobodno'
+10:56:28.255 >>>   = 102D6 parent 202D4 Window ''
+10:56:28.263 >>>   = 1036A parent 102D6 Window ''
+10:56:28.273 >>>   = 20340 parent 102D6 LCLComboBox ''
+10:56:28.281 >>>   = 10356 parent 102D6 Window '0 KB / 0 KB u 0 / 3 datoteka, 0 / 2 mape'
+10:56:28.290 >>>   = 102DA parent 102D6 Window 'c:\app\proba\desno\*.*'
+10:56:28.298 >>>   = 102D8 parent 102D6 Window '[_bez oznake_]  77.475.424 KB od 83.753.964 KB slobodno'
+10:56:28.307 >>> KEY {ESC}
+10:56:30.327 >>> KEY {HOME}
+10:56:30.359     .. proba
+10:56:32.026 >>> KEY {DOWN 6}  (razlika.txt (exists on the right))
+10:56:32.049     Mapa A | 1 od 6
+10:56:32.123     Mapa B | 2 od 6
+10:56:32.204     Velika | 3 od 6
+10:56:32.280     citaj.txt | 4 od 6
+10:56:32.361     isto.txt | 5 od 6
+10:56:32.438     razlika.txt | 6 od 6
+10:56:34.110 >>> KEY {F5}
+10:56:34.345     Total Commander
+10:56:34.346     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
+10:56:34.349     ureÐivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+10:56:35.633 >>> KEY {ENTER}  (overwrite dialog)
+10:56:35.900     Total Commander (x64) 11.56 - V-H¡d Zrt | nedostupno
+10:56:35.915     Total Commander
+10:56:35.918     Zamijeni | gumb | Alt+ | z
+10:56:38.163 >>> RUN [Tc]::Fg()
+10:56:38.183 >>>   = window 60412 TOverWriteForm
+10:56:38.192 >>>   = 4041E parent 60412 Button '&+'
+10:56:38.201 >>>   = 4040E parent 60412 Button 'Vlastita &polja'
+10:56:38.210 >>>   = 40420 parent 60412 Window ''
+10:56:38.218 >>>   = 40424 parent 60412 Button '&SliŸice'
+10:56:38.228 >>>   = 4042C parent 60412 Button 'Datotekom: '
+10:56:38.238 >>>   = 4041A parent 4042C Window ''
+10:56:38.246 >>>   = 30434 parent 60412 Button 'Zamijeni: '
+10:56:38.254 >>>   = 30432 parent 30434 Window ''
+10:56:38.262 >>>   = 3042E parent 60412 Button 'Viçe opcija &>>'
+10:56:38.271 >>>   = 40430 parent 60412 Button 'Pri&dodaj'
+10:56:38.279 >>>   = 3042A parent 60412 Button 'Pre&imenuj'
+10:56:38.288 >>>   = 8023A parent 60412 Button 'Pres&koŸi sve'
+10:56:38.296 >>>   = 400D8 parent 60412 Button 'Zamijeni sve st&arije'
+10:56:38.306 >>>   = 50418 parent 60412 Button 'Po&niçti'
+10:56:38.314 >>>   = 40416 parent 60412 Button 'Pr&eskoŸi'
+10:56:38.324 >>>   = 30438 parent 60412 Button 'Zamijeni s&ve'
+10:56:38.335 >>>   = 3043A parent 60412 Button '&Zamijeni'
+10:56:38.344 >>> RUN [Msaa]::Dump([Fg]::Hwnd())
+10:56:38.378 >>>   =     gumb za pritiskanje '+'
+10:56:38.388 >>>   =     potvrdni okvir 'Vlastita polja'
+10:56:38.396 >>>   =     potvrdni okvir 'SliŸice'
+10:56:38.406 >>>   =     grupiranje 'Datotekom:'
+10:56:38.415 >>>   =     grupiranje 'Zamijeni:'
+10:56:38.424 >>>   =     gumb za pritiskanje 'Viçe opcija >>'
+10:56:38.433 >>>   =     gumb za pritiskanje 'Pridodaj'
+10:56:38.442 >>>   =     gumb za pritiskanje 'Preimenuj'
+10:56:38.450 >>>   =     gumb za pritiskanje 'PreskoŸi sve'
+10:56:38.458 >>>   =     gumb za pritiskanje 'Zamijeni sve starije'
+10:56:38.468 >>>   =     gumb za pritiskanje 'Poniçti'
+10:56:38.477 >>>   =     gumb za pritiskanje 'PreskoŸi'
+10:56:38.487 >>>   =     gumb za pritiskanje 'Zamijeni sve'
+10:56:38.496 >>>   =     gumb za pritiskanje 'Zamijeni' focused
+10:56:38.504 >>> KEY NVDA+b
+10:56:38.580     CallbackCommand(name=say-all:next) | Total Commander
+10:56:41.126 >>> KEY NVDA+{KP8}
+10:56:41.198     Total Commander | prozor
+10:56:42.940 >>> KEY {KP7 12}
+10:56:42.964     Vrh
+10:56:42.965     Zamijeni:
+10:56:43.056     Vrh
+10:56:43.058     Zamijeni:
+10:56:43.151     Vrh
+10:56:43.153     Zamijeni:
+10:56:43.247     Vrh
+10:56:43.248     Zamijeni:
+10:56:43.343     Vrh
+10:56:43.345     Zamijeni:
+10:56:43.436     Vrh
+10:56:43.438     Zamijeni:
+10:56:43.535     Vrh
+10:56:43.537     Zamijeni:
+10:56:43.630     Vrh
+10:56:43.631     Zamijeni:
+10:56:43.724     Vrh
+10:56:43.726     Zamijeni:
+10:56:43.819     Vrh
+10:56:43.820     Zamijeni:
+10:56:43.909     Vrh
+10:56:43.910     Zamijeni:
+10:56:44.009     Vrh
+10:56:44.011     Zamijeni:
+10:56:45.703 >>> KEY {KP9 12}
+10:56:45.727     C:\\app\\proba\\desno\\razlika.txt
+10:56:45.837     36 bajta | 26.11.2026 10:55:25
+10:56:45.931     Datotekom:
+10:56:46.019     C:\\app\\proba\\lijevo\\razlika.txt
+10:56:46.120     25 bajta | 26.11.2026 10:55:25
+10:56:46.215     +
+10:56:46.309     SliŸice Vlastita polja
+10:56:46.404     Zamijeni Zamijeni sve PreskoŸi
+10:56:46.498     Poniçti Zamijeni sve starije PreskoŸi sve
+10:56:46.595     Preimenuj Pridodaj Viçe opcija >>
+10:56:46.688     Dno
+10:56:46.690     Preimenuj Pridodaj Viçe opcija >>
+10:56:46.784     Dno
+10:56:46.786     Preimenuj Pridodaj Viçe opcija >>
+10:56:49.878 >>> KEY NVDA+{KPMINUS}
+10:56:49.949     Premjesti se na fokus
+10:56:49.952     Zamijeni | gumb | Alt+ | z
+10:56:51.699 >>> KEY {ESC}
+10:56:51.789     okno
+10:56:51.837     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:56:51.839     LIJEVO  | popis
+10:56:51.843     razlika.txt | 6 od 6
+10:56:54.230 >>> KEY {HOME}
+10:56:54.261     .. proba
+10:56:55.933 >>> KEY {DOWN 5}  (isto.txt)
+10:56:55.963     Mapa A | 1 od 6
+10:56:56.044     Mapa B | 2 od 6
+10:56:56.125     Velika | 3 od 6
+10:56:56.203     citaj.txt | 4 od 6
+10:56:56.282     isto.txt | 5 od 6
+10:56:57.945 >>> KEY {F8}  (delete confirmation)
+10:56:58.040     Da | gumb | Alt+ | d
+10:57:00.474 >>> KEY NVDA+{KP8}
+10:57:00.540     Radna povrçina | prozor
+10:57:02.292 >>> KEY {KP7 8}
+10:57:02.313     Vrh
+10:57:02.314     Radna povrçina
+10:57:02.406     Vrh
+10:57:02.408     Radna povrçina
+10:57:02.500     Vrh
+10:57:02.502     Radna povrçina
+10:57:02.596     Vrh
+10:57:02.599     Radna povrçina
+10:57:02.690     Vrh
+10:57:02.692     Radna povrçina
+10:57:02.787     Vrh
+10:57:02.789     Radna povrçina
+10:57:02.880     Vrh
+10:57:02.882     Radna povrçina
+10:57:02.976     Vrh
+10:57:02.979     Radna povrçina
+10:57:04.677 >>> KEY {KP9 8}
+10:57:04.701     Dno
+10:57:04.702     Radna povrçina
+10:57:04.808     Dno
+10:57:04.811     Radna povrçina
+10:57:04.903     Dno
+10:57:04.905     Radna povrçina
+10:57:04.997     Dno
+10:57:05.000     Radna povrçina
+10:57:05.092     Dno
+10:57:05.094     Radna povrçina
+10:57:05.187     Dno
+10:57:05.189     Radna povrçina
+10:57:05.279     Dno
+10:57:05.282     Radna povrçina
+10:57:05.377     Dno
+10:57:05.379     Radna povrçina
+10:57:07.480 >>> KEY NVDA+{KPMINUS}
+10:57:07.556     Premjesti se na fokus
+10:57:07.560     Da | gumb | Alt+ | d
+10:57:09.304 >>> KEY {ESC}
+10:57:09.372     Total Commander (x64) 11.56 - V-H¡d Zrt
+10:57:09.386     LIJEVO  | popis
+10:57:09.388     isto.txt | 5 od 6
+10:57:12.846 >>> quitting nvda

@@ -143,3 +143,24 @@ msgstr "Otvara Total Commanderov prozor Stablo mapa i kaže njegovo ime"
 #. Translators: TC's directory tree window (Alt+F10), in TC's own words.
 msgid "Directory tree"
 msgstr "Stablo mapa"
+
+#. Translators: input help for NVDA+B in Total Commander's dialogs.
+msgid "In Total Commander's own dialogs, reads the whole dialog including its painted text"
+msgstr "U Total Commanderovim dijalozima čita cijeli dijalog, i iscrtani tekst"
+
+#. Translators: said when the overwrite dialog opens. {operation} is TC's own word
+#. (e.g. "Overwrite"), {existing} and {new} are TC's "size, date" of the two files.
+msgid "{operation} {name}. Existing: {existing}. New: {new}."
+msgstr "{operation} {name}. Postojeća: {existing}. Nova: {new}."
+
+#. Translators: total progress of a copy, e.g. "Total 16 %".
+msgid "Total {percent}"
+msgstr "Ukupno {percent}"
+
+#. Translators: progress of the current file, e.g. "file 100 %".
+msgid "file {percent}"
+msgstr "datoteka {percent}"
+
+#. Translators: time left of a copy, as TC shows it.
+msgid "left {time}"
+msgstr "preostalo {time}"

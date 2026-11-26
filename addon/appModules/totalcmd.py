@@ -42,6 +42,11 @@ _user32.RedrawWindow.restype = wintypes.BOOL
 _SMTO_ABORTIFHUNG = 0x2
 _RDW_INVALIDATE = 0x1
 _RDW_UPDATENOW = 0x100
+_RDW_ALLCHILDREN = 0x80
+_user32.GetWindow.argtypes = (wintypes.HWND, wintypes.UINT)
+_user32.GetWindow.restype = wintypes.HWND
+_GW_HWNDNEXT = 2
+_GW_CHILD = 5
 
 # WM_USER+50: TC returns window handles and numbers (measured 2026-11-26, docs\stanje.md).
 _TC_GET = winUser.WM_USER + 50
@@ -529,6 +534,145 @@ class TreeItem(IAccessible):
 		self._treeKeyScript(gesture, False)
 
 
+# --- TC's own dialogs: their texts are only painted, read from NVDA's display model ----------
+
+_MESSAGE_CLASSES = ("TCheckMsgBox", "TExtMsgForm")  # questions such as the delete confirmation
+_OVERWRITE_CLASS = "TOverWriteForm"
+_PROGRESS_PREFIX = "TDLG2FILEACTION"  # copy, move, delete progress; also the Alt+F10 disk scan
+_DIALOG_RETRY_MS = 200
+
+
+def _windowLines(hwnd, redraw=False):
+	"""The painted lines of a window, top to bottom, as NVDA's object review reads them."""
+	def read():
+		lines = []
+		try:
+			obj = Window(windowHandle=hwnd)  # kept alive: the TextInfo holds a weak reference
+			info = DisplayModelTextInfo(obj, textInfos.POSITION_FIRST)
+			for _i in range(200):
+				line = info.copy()
+				line.expand(textInfos.UNIT_LINE)
+				text = " ".join(line.text.split())
+				if text and (not lines or lines[-1] != text):
+					lines.append(text)
+				if not info.move(textInfos.UNIT_LINE, 1):
+					break
+		except Exception:
+			return []
+		return lines
+	lines = read()
+	if not lines and redraw:
+		_user32.RedrawWindow(hwnd, None, None, _RDW_INVALIDATE | _RDW_UPDATENOW | _RDW_ALLCHILDREN)
+		lines = read()
+	return lines
+
+
+def _childWindows(hwnd):
+	result = []
+	child = _user32.GetWindow(hwnd, _GW_CHILD)
+	while child:
+		result.append(child)
+		child = _user32.GetWindow(child, _GW_HWNDNEXT)
+	return result
+
+
+def _controlWords(hwnd):
+	"""Words of the dialog's buttons and check boxes (TC's own texts, without the & marks)."""
+	words = set()
+	for child in _childWindows(hwnd):
+		words.update(winUser.getWindowText(child).replace("&", "").split())
+	return words
+
+
+def _messageQuestion(hwnd, redraw=False):
+	"""The painted question of a TC message box: every line except the row of buttons."""
+	controls = _controlWords(hwnd)
+	lines = [
+		line for line in _windowLines(hwnd, redraw)
+		if not all(word in controls for word in line.split())
+	]
+	return " ".join(lines)
+
+
+def _overwriteGroups(hwnd, redraw=False):
+	"""[(label, path, details)] for the existing file and the new one, top to bottom.
+	The two group boxes are Button windows with a child window (the icon); below each painted
+	label come the path and "size, date" (JAWS script, measured again 2026-11-26)."""
+	labels = [
+		winUser.getWindowText(child).strip()
+		for child in _childWindows(hwnd)
+		if winUser.getClassName(child) == "Button" and _user32.GetWindow(child, _GW_CHILD)
+	]
+	lines = _windowLines(hwnd, redraw)
+	found = []
+	for label in labels:
+		if label in lines:
+			i = lines.index(label)
+			if i + 2 < len(lines):
+				found.append((i, label, lines[i + 1], lines[i + 2]))
+	found.sort()
+	return [(label, path, details) for _i, label, path, details in found]
+
+
+def _overwriteSummary(hwnd, redraw=False):
+	groups = _overwriteGroups(hwnd, redraw)
+	if len(groups) < 2:
+		return ""
+	(label, existingPath, existing), (_label2, _newPath, new) = groups[0], groups[1]
+	name = existingPath.replace("/", "\\").rsplit("\\", 1)[-1]
+	# Translators: said when the overwrite dialog opens. {operation} is TC's own word
+	# (e.g. "Overwrite"), {existing} and {new} are TC's "size, date" of the two files.
+	return _("{operation} {name}. Existing: {existing}. New: {new}.").format(
+		operation=label.rstrip(": "), name=name, existing=existing, new=new,
+	)
+
+
+def _dialogIntro(hwnd, cls, redraw=False):
+	if cls == _OVERWRITE_CLASS:
+		return _overwriteSummary(hwnd, redraw)
+	return _messageQuestion(hwnd, redraw)
+
+
+def _progressSummary(hwnd):
+	"""From the painted lines: the first percent line is the current file, the second the total
+	(one line: only the total); the first path is the source; the first other line holds the
+	operation and the time left after its last comma; the first other " / " line the counts
+	(JAWS script)."""
+	title = winUser.getWindowText(hwnd).strip()
+	filePct = totalPct = header = counts = ""
+	for line in _windowLines(hwnd, redraw=True):
+		if line == title:
+			continue
+		if line.endswith("%"):
+			if not filePct:
+				filePct = line
+			elif not totalPct:
+				totalPct = line
+		elif "\\" in line or ":/" in line:  # a path (FTP: "0:/pub")
+			continue
+		elif not header:
+			header = line
+		elif not counts and " / " in line:
+			counts = line
+	if filePct and not totalPct:
+		filePct, totalPct = "", filePct
+	if not counts and " / " in header:
+		header, counts = "", header
+	parts = []
+	if totalPct:
+		# Translators: total progress of a copy, e.g. "Total 16 %".
+		parts.append(_("Total {percent}").format(percent=totalPct))
+	if filePct:
+		# Translators: progress of the current file, e.g. "file 100 %".
+		parts.append(_("file {percent}").format(percent=filePct))
+	if counts:
+		parts.append(counts)
+	if "," in header:
+		# Translators: time left of a copy, as TC shows it.
+		parts.append(_("left {time}").format(time=header.rsplit(",", 1)[-1].strip()))
+	return ", ".join(parts)
+
+
 class AppModule(appModuleHandler.AppModule):
 
 	scriptCategory = CATEGORY
@@ -547,6 +691,8 @@ class AppModule(appModuleHandler.AppModule):
 		self._treePrevious = {}  # list window -> (path, child ID)
 		self._treeKey = None
 		self._viewQuietUntil = 0.0
+		# The TC dialog whose painted question or summary was already said.
+		self._announcedDialog = None
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -754,6 +900,11 @@ class AppModule(appModuleHandler.AppModule):
 		gestures=("kb(desktop):NVDA+end", "kb(laptop):NVDA+shift+end"),
 	)
 	def script_reportStatusBar(self, gesture):
+		fg = api.getForegroundObject()
+		if fg and fg.windowClassName.startswith(_PROGRESS_PREFIX):
+			# The progress window: a summary instead of the status line (JAWS: Insert+Page Down).
+			ui.message(_progressSummary(fg.windowHandle) or _("Not available"))
+			return
 		if not self._inMainWindow():
 			# Elsewhere (dialogs, Lister) NVDA's own command.
 			import globalCommands
@@ -761,3 +912,48 @@ class AppModule(appModuleHandler.AppModule):
 			return
 		main, panel = _activePanel(api.getForegroundObject().windowHandle)
 		ui.message(_statusText(main, panel) or _("Not available"))
+
+	# --- TC's own dialogs (phase 2) -------------------------------------------------------
+
+	def event_gainFocus(self, obj, nextHandler):
+		root = winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT) if obj.windowHandle else 0
+		cls = winUser.getClassName(root) if root else ""
+		if cls in _MESSAGE_CLASSES or cls == _OVERWRITE_CLASS:
+			if root != self._announcedDialog:
+				self._announcedDialog = root
+				text = _dialogIntro(root, cls)
+				if text:
+					speech.speakMessage(text)
+				else:
+					# Not painted yet: said once it is, after the focused control.
+					core.callLater(_DIALOG_RETRY_MS, self._introLater, root, cls)
+		elif cls == _MAIN_CLASS:
+			self._announcedDialog = None
+		nextHandler()
+
+	def _introLater(self, root, cls):
+		if winUser.getAncestor(api.getFocusObject().windowHandle, winUser.GA_ROOT) != root:
+			return
+		text = _dialogIntro(root, cls, redraw=True)
+		if text:
+			ui.message(text)
+
+	@script(
+		# Translators: input help for NVDA+B in Total Commander's dialogs.
+		description=_("In Total Commander's own dialogs, reads the whole dialog including its painted text"),
+		gesture="kb:NVDA+b",
+	)
+	def script_readDialog(self, gesture):
+		fg = api.getForegroundObject()
+		cls = fg.windowClassName if fg else ""
+		if not (cls in _MESSAGE_CLASSES or cls == _OVERWRITE_CLASS or cls.startswith(_PROGRESS_PREFIX)):
+			import globalCommands
+			globalCommands.commands.script_speakForeground(gesture)
+			return
+		hwnd = fg.windowHandle
+		if cls == _OVERWRITE_CLASS:
+			groups = _overwriteGroups(hwnd)
+			text = " ".join(f"{label} {path}, {details}." for label, path, details in groups)
+		else:
+			text = " ".join(_windowLines(hwnd, redraw=True))
+		speech.speak([fg.name or "", text or _("Not available")])

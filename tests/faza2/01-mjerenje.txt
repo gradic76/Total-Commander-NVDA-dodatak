@@ -1,0 +1,40 @@
+# Phase 2 measurement: progress window (many files), overwrite dialog, delete confirmation.
+! Add-Type -Path C:\app\tc.cs
+! $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Object byte[] 400000; for ($i = 1; $i -le 4000; $i++) { [IO.File]::WriteAllBytes("$d\datoteka $i.bin", $b) }; 'made'
+^r @2000  # reread the panel
+{HOME}
+{DOWN 3}  # Velika
+{F5} @1500  # copy dialog
+{ENTER} @1500  # start copying
+! [Tc]::Fg()
+! [Msaa]::Dump([Fg]::Hwnd())
+NVDA+{TAB}  # focus in the progress window
+NVDA+{END}  # status bar (NVDA)
+NVDA+b @2500  # read the window
+NVDA+{KP8}  # navigator to the parent: the window
+{KP7 12}  # object review: up to the top
+{KP9 12} @3000  # every line down
+NVDA+{KPMINUS}  # navigator back to the focus
+{ESC} @1500  # cancel the copy
+! [Tc]::Fg()
+{ESC} @2000
+{HOME}
+{DOWN 6}  # razlika.txt (exists on the right)
+{F5} @1500
+{ENTER} @2500  # overwrite dialog
+! [Tc]::Fg()
+! [Msaa]::Dump([Fg]::Hwnd())
+NVDA+b @2500
+NVDA+{KP8}
+{KP7 12}
+{KP9 12} @3000
+NVDA+{KPMINUS}
+{ESC} @2500
+{HOME}
+{DOWN 5}  # isto.txt
+{F8} @2500  # delete confirmation
+NVDA+{KP8}
+{KP7 8}
+{KP9 8} @2000
+NVDA+{KPMINUS}
+{ESC} @2000

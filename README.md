@@ -38,6 +38,12 @@ Tipke (NVDA; u zagradi JAWS skripta):
 
 Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total Commander.
 
+## Dijalozi
+
+- Potvrde i pitanja (npr. brisanje, F8): pitanje, koje TC samo iscrtava, čuje se odmah pri otvaranju, prije gumba. NVDA+B čita pitanje i gumbe.
+- Prepisivanje: pri otvaranju sažetak, npr. "Zamijeni razlika.txt. Postojeća: 36 bajta, datum. Nova: 25 bajta, datum.", pa gumb. NVDA+B: obje datoteke s punim putanjama. (Isto u JAWS-u.)
+- Napredak kopiranja, premještanja i brisanja: NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 100 %, 872 / 6.001, ..."), NVDA+B sve retke prozora. (JAWS: Insert+Page Down i Insert+B.) Automatske postotke traka napretka zasad govori NVDA prema svojim postavkama; što s njima, odlučuje se kad se presluša.
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.

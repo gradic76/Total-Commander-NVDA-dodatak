@@ -1,0 +1,84 @@
+finished: True after 92 s
+nvda errors: 8 (see -LogFile for the full log)
+11:01:35.233 >>> disabled add-ons: addonupdater, extendedtotalcmd
+11:01:42.324     Radna povrçina | popis
+11:01:47.388 >>> nvda running: True
+11:01:51.497     Total Commander (x64) 11.56 - V-H¡d Zrt
+11:01:51.498     LIJEVO  | popis
+11:01:51.500     .. proba
+11:01:54.055     .. proba
+11:01:55.054 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
+11:01:57.908 >>>   = made
+11:01:57.941 >>> KEY ^r
+11:01:58.169     .. proba
+11:02:00.192 >>> KEY {HOME}
+11:02:00.230     .. proba
+11:02:01.901 >>> KEY {DOWN 3}  (Velika)
+11:02:01.935     Mapa A | 1 od 6
+11:02:02.014     Mapa B | 2 od 6
+11:02:02.083     Velika | 3 od 6
+11:02:03.748 >>> KEY {F5}
+11:02:04.066     Total Commander
+11:02:04.067     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
+11:02:04.073     ureÐivanje | odabrano je C:\\app\\proba\\desno\\*.*
+11:02:05.340 >>> KEY {ENTER}  (start copying)
+11:02:05.561     Total Commander
+11:02:05.566     Poniçti | gumb
+11:02:06.064 >>> KEY +{TAB}  (to Zaustavi (pause))
+11:02:06.152     Zaustavi | gumb
+11:02:06.477 >>> KEY {SPACE}  (pause)
+11:02:06.510     pritisnuto
+11:02:06.560     Pokreni
+11:02:06.576     99 postotaka
+11:02:08.100 >>> KEY NVDA+{END}  (progress summary)
+11:02:08.174     Ukupno 15 % | datoteka 100 % | 872 / 6.001 832 | 5 MB / 5.722 | 0 MB
+11:02:09.893 >>> KEY NVDA+b  (the whole window)
+11:02:09.967     Total Commander | Iz: C:\\app\\proba\\lijevo\\Velika\\datoteka 1784.bin U: C:\\app\\proba\\desno\\Velika\\datoteka 1784.bin 100 % 15 % 872 / 6.001 832 | 5 MB / 5.722 | 0 MB Pokreni Poniçti U pozadini
+11:02:13.016 >>> KEY {ESC}  (cancel)
+11:02:13.099     Zaustavi
+11:02:13.129     Prekinuto od strane korisnika!
+11:02:13.133     Total Commander
+11:02:13.139     Potvrdi (Stani) | gumb
+11:02:15.052 >>> KEY {ESC}
+11:02:15.119     Total Commander
+11:02:15.133     Zaustavi | gumb
+11:02:15.164     0 postotaka
+11:02:17.083 >>> KEY {HOME}
+11:02:18.777 >>> KEY {DOWN 6}  (razlika.txt (exists on the right))
+11:02:18.811     Poniçti | gumb
+11:02:18.874     U pozadini | gumb | Alt+ | u
+11:02:18.946     nepoznato
+11:02:20.794 >>> KEY {F5}
+11:02:20.956     99 postotaka
+11:02:21.073     Total Commander (x64) 11.56 - V-H¡d Zrt
+11:02:21.114     LIJEVO  | popis
+11:02:21.116     Velika | 3 od 6
+11:02:22.323 >>> KEY {ENTER}  (overwrite dialog: summary, then the button)
+11:02:23.211     c:\\app\\proba\\lijevo\\Velika
+11:02:23.213     .. lijevo
+11:02:24.850 >>> KEY {TAB}  (no summary again)
+11:02:24.900     DESNO  | popis
+11:02:24.901     .. proba
+11:02:26.487 >>> KEY NVDA+b
+11:02:26.559     CallbackCommand(name=say-all:next) | Total Commander (x64) 11.56 - V-H¡d Zrt
+11:02:29.606 >>> KEY {ESC}
+11:02:32.142 >>> KEY {HOME}
+11:02:32.169     .. proba
+11:02:33.829 >>> KEY {DOWN 5}  (isto.txt)
+11:02:33.863     Mapa A | 1 od 5
+11:02:33.934     Velika | 2 od 5
+11:02:34.007     isto.txt | 3 od 5
+11:02:34.076     razlika.txt | 4 od 5
+11:02:34.145     samo desno.txt | 5 od 5
+11:02:35.817 >>> KEY {F8}  (delete confirmation: question, then the button)
+11:02:35.918     ¦elite li zaista premjestiti odabranu datoteku samo desno.txt u kantu za sme†e?
+11:02:35.920     Da | gumb | Alt+ | d
+11:02:38.352 >>> KEY {TAB}
+11:02:38.387     Ne | gumb | Alt+ | n
+11:02:39.987 >>> KEY NVDA+b
+11:02:40.061     Total Commander | ¦elite li zaista premjestiti odabranu datoteku samo desno.txt u kantu za sme†e? Da Ne Poniçti
+11:02:43.127 >>> KEY {ESC}
+11:02:43.204     Total Commander (x64) 11.56 - V-H¡d Zrt
+11:02:43.216     DESNO  | popis
+11:02:43.218     samo desno.txt | 5 od 5
+11:02:46.666 >>> quitting nvda
