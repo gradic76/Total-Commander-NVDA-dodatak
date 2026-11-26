@@ -1,0 +1,18 @@
+# View and sort keys: the name at once, the panel stays quiet for a moment.
+{DOWN 3}  # citaj.txt
+^{F1} @2500  # brief
+{DOWN}  # a brief row: name and position
+^{F2} @2500  # full
++^{F1} @2500  # thumbnails
+^{F2} @2500
+^{F6} @2500  # by size
+^{F3} @2500  # by name
+^{F8} @2500  # tree
+{UP}
+^{F2} @2500  # full again
+{DOWN}
+%{F10} @3000  # tree dialog
+{ESC} @3000  # stop the scan
+{UP}
+{LEFT}  # moves, no branch state
+{ESC} @2000

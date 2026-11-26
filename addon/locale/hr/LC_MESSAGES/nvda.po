@@ -71,3 +71,67 @@ msgid ""
 msgstr ""
 "Sve postavke u konfiguracijskom profilu Total Commander bit će zamijenjene "
 "zadanim postavkama dodatka. Nastaviti?"
+
+#. Translators: input help for TC's view and sort keys.
+msgid "Changes the panel view or sorting as Total Commander does, and says the new one"
+msgstr "Mijenja prikaz ili sortiranje ploče kao Total Commander i kaže novi"
+
+#. Translators: TC's view, said after Ctrl+F1 (TC's menu word).
+msgid "Brief view"
+msgstr "Samo imena datoteka"
+
+#. Translators: TC's view, said after Ctrl+F2.
+msgid "Full view"
+msgstr "Svi atributi datoteka"
+
+#. Translators: TC's view, said after Ctrl+Shift+F1.
+msgid "Thumbnail view"
+msgstr "Prikaz sličicama"
+
+#. Translators: TC's view, said after Ctrl+Shift+F2.
+msgid "Comments view"
+msgstr "Komentari"
+
+#. Translators: TC's view, said after Ctrl+F8.
+msgid "Tree view"
+msgstr "Stablo mapa"
+
+#. Translators: TC's view, said after Ctrl+Shift+F8.
+msgid "Separate tree"
+msgstr "Posebno stablo"
+
+#. Translators: TC's sort order, said after Ctrl+F3.
+msgid "Sorted by name"
+msgstr "Po imenu"
+
+#. Translators: TC's sort order, said after Ctrl+F4.
+msgid "Sorted by extension"
+msgstr "Po nastavku"
+
+#. Translators: TC's sort order, said after Ctrl+F5.
+msgid "Sorted by date"
+msgstr "Po vremenu"
+
+#. Translators: TC's sort order, said after Ctrl+F6.
+msgid "Sorted by size"
+msgstr "Po veličini"
+
+#. Translators: TC's sort order, said after Ctrl+F7.
+msgid "Unsorted"
+msgstr "Nesortirano"
+
+#. Translators: TC's command, said after Ctrl+Q.
+msgid "Quick View Panel"
+msgstr "Brzi pregled u ploči"
+
+#. Translators: TC's command, said after Ctrl+T.
+msgid "New Folder Tab"
+msgstr "Otvori novu karticu"
+
+#. Translators: TC's filter, said after Ctrl+F10.
+msgid "All Files"
+msgstr "Sve datoteke"
+
+#. Translators: TC's filter, said after Ctrl+F11.
+msgid "Programs"
+msgstr "Samo programi"

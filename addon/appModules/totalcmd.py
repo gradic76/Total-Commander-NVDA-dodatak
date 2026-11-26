@@ -56,6 +56,8 @@ _DUPLICATE_FOCUS_SECONDS = 0.5
 _MARK_COUNT_FALLBACK_MS = 400
 _TREE_KEY_SECONDS = 1.0
 _TREE_KEY_CHECK_MS = 200
+_VIEW_QUIET_SECONDS = 1.5
+_VIEW_MESSAGE_DELAY_MS = 150
 
 _MAIN_CLASS = "TTOTAL_CMD"
 _LIST_CLASS = "LCLListBox"
@@ -277,19 +279,16 @@ class FileItem(IAccessible):
 
 	def reportFocus(self):
 		app = self.appModule
-		key = (self.windowHandle, self.IAccessibleChildID, self.row)
-		now = time.monotonic()
-		# TC raises focus twice for the same row within a few milliseconds (after Tab, at start),
-		# with a focus loss in between (measured 2026-11-26); say it once.
-		if key == app._lastFocusKey and now - app._lastFocusTime < _DUPLICATE_FOCUS_SECONDS:
+		if app._isDuplicateFocus((self.windowHandle, self.IAccessibleChildID, self.row)):
 			return
-		app._lastFocusKey = key
-		app._lastFocusTime = now
 		main = _mainWindow(self.windowHandle)
 		panel = _panelIndex(self.windowHandle)
 		path = _panelPath(main, panel)
 		previous = app._lastPath.get(self.windowHandle)
 		app._lastPath[self.windowHandle] = path
+		if app._inViewQuiet():
+			app._lastList = self.windowHandle
+			return
 		# A new folder in the same panel: its path first. Entering a panel says only the row.
 		if path and previous is not None and previous != path and app._lastList == self.windowHandle:
 			speech.speakMessage(path)
@@ -380,6 +379,21 @@ class FileItem(IAccessible):
 		ui.message(f"{title}: {value}" if title else value)
 
 
+class PanelList(IAccessible):
+	"""A panel's list itself ("LEFT list"): quiet right after a view change, like its items."""
+
+	def reportFocus(self):
+		if self.appModule._inViewQuiet():
+			return
+		super().reportFocus()
+
+	def _get_isPresentableFocusAncestor(self):
+		# NVDA says the list as the new item's ancestor ("LEFT list") when TC rebuilds it.
+		if self.appModule._inViewQuiet():
+			return False
+		return super().isPresentableFocusAncestor
+
+
 def _isTreeRow(row):
 	"""The folder tree (Ctrl+F8) shows full paths ("C:", "C:\\Program Files", "\\\\Desktop")
 	without columns; file names cannot hold "\\" or ":" (JAWS script, measured 2026-11-21)."""
@@ -444,7 +458,11 @@ class TreeItem(IAccessible):
 	def _get_states(self):
 		states = set(super()._get_states())
 		states -= {controlTypes.State.SELECTED, controlTypes.State.SELECTABLE}
+		# In the Alt+F10 dialog every branch stays open and the arrows only move (author,
+		# 2026-11-26: "collapsed" was said, Left Arrow changed nothing): no branch state there.
 		path = self.path
+		if self._inTreeDialog or not _isTreeRow(path):
+			return states
 		if path in self._openSet:
 			states.add(controlTypes.State.EXPANDED)
 		elif _hasSubfolders(path):
@@ -452,6 +470,9 @@ class TreeItem(IAccessible):
 		return states
 
 	def _get_positionInfo(self):
+		# Virtual folders below the desktop have only a name, so no level.
+		if not _isTreeRow(self.path):
+			return {}
 		level = len(_treeParts(self.path))
 		return {"level": level} if level else {}
 
@@ -474,6 +495,8 @@ class TreeItem(IAccessible):
 
 	def reportFocus(self):
 		app = self.appModule
+		if app._isDuplicateFocus((self.windowHandle, self.IAccessibleChildID, self.path)):
+			return
 		key = app._treeKey
 		# Right Arrow on a closed branch opens it and moves to its first subfolder at once
 		# (JAWS script, 2026-11-21): the opening is said first.
@@ -484,10 +507,15 @@ class TreeItem(IAccessible):
 			parts = _treeParts(key[0])
 			speech.speakMessage(f"{parts[-1] if parts else key[0]} {controlTypes.State.EXPANDED.displayString}")
 		self._learn()
+		if app._inViewQuiet():
+			return
 		super().reportFocus()
 
 	def _treeKeyScript(self, gesture, opening):
 		app = self.appModule
+		if self._inTreeDialog:
+			gesture.send()
+			return
 		app._treeKey = (self.path, opening, self.IAccessibleChildID, time.monotonic())
 		gesture.send()
 		core.callLater(_TREE_KEY_CHECK_MS, app._afterTreeKey, self.windowHandle)
@@ -518,6 +546,7 @@ class AppModule(appModuleHandler.AppModule):
 		self._treeOpen = {}  # list window -> set of open paths
 		self._treePrevious = {}  # list window -> (path, child ID)
 		self._treeKey = None
+		self._viewQuietUntil = 0.0
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -558,18 +587,108 @@ class AppModule(appModuleHandler.AppModule):
 		if (
 			obj.windowClassName == _LIST_CLASS
 			and isinstance(obj, IAccessible)
+			and obj.role == controlTypes.Role.LIST
+			and _mainWindow(obj.windowHandle)
+		):
+			clsList.insert(0, PanelList)
+			return
+		if (
+			obj.windowClassName == _LIST_CLASS
+			and isinstance(obj, IAccessible)
 			and obj.role == controlTypes.Role.LISTITEM
 		):
-			name = obj.IAccessibleObject.accName(obj.IAccessibleChildID) or ""
-			# Rows of the file panels have tab-separated columns; the folder tree (same class) does not.
-			if _mainWindow(obj.windowHandle) and ("\t" in name or name == ".."):
-				clsList.insert(0, FileItem)
-			# Only in the main window: other lists with paths (search results) are not trees.
-			elif _mainWindow(obj.windowHandle) and _isTreeRow(name):
-				clsList.insert(0, TreeItem)
+			if _mainWindow(obj.windowHandle):
+				# A panel shows files or the folder tree (Ctrl+F8) in the same list. The tree starts
+				# with a path ("\\Desktop"); its virtual folders below have only names. Only in the
+				# main window: other lists with paths (search results) are not trees.
+				try:
+					first = obj.IAccessibleObject.accName(1) or ""
+				except Exception:
+					first = ""
+				if _isTreeRow(first):
+					clsList.insert(0, TreeItem)
+				else:
+					# Full view has tab-separated columns; Brief view only names (2026-11-26).
+					clsList.insert(0, FileItem)
 			elif winUser.getClassName(winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT)) == _TREE_DIALOG_CLASS:
 				# Alt+F10: every row of its list is a folder.
 				clsList.insert(0, TreeItem)
+
+	def _isDuplicateFocus(self, key):
+		"""TC raises focus twice for the same item within a few milliseconds (after Tab, at start,
+		in the tree dialog), with a focus loss in between (measured 2026-11-26)."""
+		now = time.monotonic()
+		if key == self._lastFocusKey and now - self._lastFocusTime < _DUPLICATE_FOCUS_SECONDS:
+			return True
+		self._lastFocusKey = key
+		self._lastFocusTime = now
+		return False
+
+	def _inViewQuiet(self):
+		return time.monotonic() < self._viewQuietUntil
+
+	@staticmethod
+	def _viewMessage(key):
+		"""Messages for TC's view and sort keys, in TC's own words (its menus; the Croatian ones
+		from WCMD_HR.MNU, as in the JAWS script)."""
+		messages = {
+			# Translators: TC's view, said after Ctrl+F1 (TC's menu word).
+			"f1": _("Brief view"),
+			# Translators: TC's view, said after Ctrl+F2.
+			"f2": _("Full view"),
+			# Translators: TC's view, said after Ctrl+Shift+F1.
+			"shift+f1": _("Thumbnail view"),
+			# Translators: TC's view, said after Ctrl+Shift+F2.
+			"shift+f2": _("Comments view"),
+			# Translators: TC's view, said after Ctrl+F8.
+			"f8": _("Tree view"),
+			# Translators: TC's view, said after Ctrl+Shift+F8.
+			"shift+f8": _("Separate tree"),
+			# Translators: TC's sort order, said after Ctrl+F3.
+			"f3": _("Sorted by name"),
+			# Translators: TC's sort order, said after Ctrl+F4.
+			"f4": _("Sorted by extension"),
+			# Translators: TC's sort order, said after Ctrl+F5.
+			"f5": _("Sorted by date"),
+			# Translators: TC's sort order, said after Ctrl+F6.
+			"f6": _("Sorted by size"),
+			# Translators: TC's sort order, said after Ctrl+F7.
+			"f7": _("Unsorted"),
+			# Translators: TC's command, said after Ctrl+Q.
+			"q": _("Quick View Panel"),
+			# Translators: TC's command, said after Ctrl+T.
+			"t": _("New Folder Tab"),
+			# Translators: TC's filter, said after Ctrl+F10.
+			"f10": _("All Files"),
+			# Translators: TC's filter, said after Ctrl+F11.
+			"f11": _("Programs"),
+		}
+		return messages.get(key, "")
+
+	@script(
+		# Translators: input help for TC's view and sort keys.
+		description=_("Changes the panel view or sorting as Total Commander does, and says the new one"),
+		gestures=(
+			"kb:control+f1", "kb:control+f2", "kb:control+shift+f1", "kb:control+shift+f2",
+			"kb:control+f8", "kb:control+shift+f8", "kb:control+f3", "kb:control+f4",
+			"kb:control+f5", "kb:control+f6", "kb:control+f7", "kb:control+q", "kb:control+t",
+			"kb:control+f10", "kb:control+f11",
+		),
+	)
+	def script_changeView(self, gesture):
+		inMain = self._inMainWindow()
+		gesture.send()
+		if not inMain:
+			return
+		shift = "shift+" if "shift" in getattr(gesture, "modifierNames", ()) else ""
+		message = self._viewMessage(shift + gesture.mainKeyName)
+		if not message:
+			return
+		# The name at once; TC's re-reading of the panel and item stays quiet for a while
+		# (JAWS script, author's decision 2026-11-21). Said a moment later, so the focus
+		# events of the change do not cut it off.
+		self._viewQuietUntil = time.monotonic() + _VIEW_QUIET_SECONDS
+		core.callLater(_VIEW_MESSAGE_DELAY_MS, ui.message, message)
 
 	def _inMainWindow(self):
 		fg = api.getForegroundObject()
