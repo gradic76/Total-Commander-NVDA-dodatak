@@ -21,6 +21,8 @@ Stanje 2026-11-26.
   - Alt+1 do Alt+9: stupac s naslovom iz zaglavlja ("Veličina: 99"), i kad je sortirano po drugom stupcu; dvaput: svi stupci u preglednom prozoru;
   - NVDA+strelica gore: cijeli redak i položaj; NVDA+End: statusni redak aktivne ploče (u dijalogu NVDA-ov); Alt+Shift+P putanja (dvaput kopira); Alt+Shift+A aktivna ploča.
 
+- Faza 2, prvi dio (2026-11-26), izmjereno u Sandboxu, čeka uho: pitanje u TCheckMsgBox/TExtMsgForm pri otvaranju; sažetak prepisivanja (TOverWriteForm); NVDA+End sažetak napretka (TDLG2FILEACTION*); NVDA+B u tim dijalozima (display model).
+
 ## Za Gordanovu presudu (uhom)
 
 1. Riješeno 2026-11-26 (Gordan): "odabrano" (NVDA-ova riječ za selected) prije imena; Insert kaže broj označenih, pa sljedeću stavku; "DIR" bez zagrada. Izmjereno u Sandboxu, čeka uho.
