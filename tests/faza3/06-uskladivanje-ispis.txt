@@ -1,0 +1,65 @@
+finished: True after 66 s
+nvda errors: 8 (see -LogFile for the full log)
+15:59:18.171 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:59:25.500     Radna povrçina | popis
+15:59:30.319 >>> nvda running: True
+15:59:34.536     Total Commander (x64) 11.56 - V-H¡d Zrt
+15:59:34.537     LIJEVO  | popis
+15:59:34.539     .. proba
+15:59:37.527     .. proba
+15:59:38.083 >>> RUN Add-Type -Path C:\app\tc.cs
+15:59:38.162 >>> RUN [Tc]::Cmd(2020)
+15:59:38.172 >>> RUN Start-Sleep 3
+15:59:38.371     Uskladi mape
+15:59:38.379     Usporedi | gumb | Alt+ | u
+15:59:41.232 >>> KEY {ENTER}  (Usporedi (the focused button))
+15:59:41.344     nedostupno
+15:59:41.444     popis
+15:59:41.446     L L to R citaj.txt 99 26.11.26 15:59:04 |
+15:59:41.468     L L to R citaj.txt 99 26.11.26 15:59:04 |
+15:59:45.342 >>> RUN [Tc]::Fg() | Select-Object -First 45
+15:59:45.412 >>>   = window 3035A TCmpForm
+15:59:45.422 >>>   = 10430 parent 3035A Window ''
+15:59:45.430 >>>   = 3035E parent 3035A Window ''
+15:59:45.438 >>>   = 1042E parent 3035E Button '1x'
+15:59:45.446 >>>   = 1042C parent 3035E Button '>>'
+15:59:45.454 >>>   = 1042A parent 3035E Button 'Prazne &mape'
+15:59:45.462 >>>   = 10428 parent 3035E Button ''
+15:59:45.471 >>>   = 10426 parent 3035E Button '&AsimetriŸno'
+15:59:45.478 >>>   = 10424 parent 3035E Button 'Samo odabrano'
+15:59:45.486 >>>   = 10422 parent 3035E Button 'Zatvori'
+15:59:45.494 >>>   = 10420 parent 3035E Button '>>'
+15:59:45.502 >>>   = 1041E parent 3035E Button '>>'
+15:59:45.509 >>>   = 1041C parent 3035E Button 'zanemari &datum'
+15:59:45.518 >>>   = 1041A parent 3035E Button 'p&o sadr§aju'
+15:59:45.526 >>>   = 10418 parent 3035E Button 'U&skladi...'
+15:59:45.534 >>>   = 20414 parent 3035E Window ''
+15:59:45.542 >>>   = 10416 parent 3035E Button 'Poka§i:'
+15:59:45.551 >>>   = 10412 parent 3035E Button '&podmape'
+15:59:45.560 >>>   = 30358 parent 3035E LCLComboBox ''
+15:59:45.569 >>>   = 10410 parent 30358 Edit ''
+15:59:45.580 >>>   = 403E2 parent 3035E Edit ''
+15:59:45.589 >>>   = 403E0 parent 3035E Button '&Usporedi'
+15:59:45.597 >>>   = 30360 parent 3035E Edit ''
+15:59:45.605 >>>   = 5035C parent 3035A LCLListBox ''
+15:59:45.613 >>> KEY NVDA+{TAB}
+15:59:45.683     L L to R citaj.txt 99 26.11.26 15:59:04 | | stavka popisa | fokusirano | odabrano
+15:59:47.351 >>> KEY {HOME}
+15:59:47.419     L L to R citaj.txt 99 26.11.26 15:59:04 |
+15:59:49.081 >>> KEY {DOWN}
+15:59:49.116     2 EQ isto.txt 29 26.11.26 15:59:04 | 26.11.26 15:59:04 29 isto.txt
+15:59:50.784 >>> KEY {DOWN}
+15:59:50.828     2 UNEQ razlika.txt 25 26.11.26 15:59:04 | 26.11.26 15:59:04 36 razlika.txt
+15:59:52.485 >>> KEY {DOWN}
+15:59:52.525     R R to L  | 26.11.26 15:59:04 22 samo desno.txt
+15:59:54.191 >>> KEY {DOWN}
+15:59:54.228     Mapa A\\
+15:59:55.891 >>> KEY {DOWN}
+15:59:55.929     2 EQ a1.txt 4 26.11.26 15:59:04 | 26.11.26 15:59:04 4 a1.txt
+15:59:57.591 >>> KEY NVDA+b
+15:59:57.685     Uskladi mape | C:\\app\\proba\\lijevo\\ *.* C:\\app\\proba\\desno\\ >> 1x >> AsimetriŸno Poka§i: Usporedi Uskladi... podmape dvostruke Samo odabrano 1/2 po sadr§aju >> (u glavnom prozoru) Zatvori jednostruke Mapa A zanemari datum Prazne mape VeliŸina Datum <=>Datum VeliŸina Ime Ime citaj.txt 99 26.11.26 15:59:04 isto.txt 29 26.11.26 15:59:04 26.11.26 15:59:04 29 isto.txt razlika.txt 25 26.11.26 15:59:04 26.11.26 15:59:0 36 razlika.txt dvostruke 26.11.26 15:59: 22 samo desno.txt jednostruke Mapa A\\ a1.txt 4 26.11.26 15:59:04 26.11.26 15:59:04 4 a1.txt a2.txt 4 26.11.26 15:59:04 Mapa B\\ b1.txt 4 26.11.26 15:59:04 PronaÐeno datoteka: 7 (IdentiŸno: 2 | RazliŸito: 1 | Samo lijevo: 3 | Samo desno: 1)
+16:00:00.725 >>> KEY {ESC}
+16:00:00.968     Total Commander (x64) 11.56 - V-H¡d Zrt
+16:00:01.004     LIJEVO  | popis
+16:00:01.010     .. proba
+16:00:04.297 >>> quitting nvda

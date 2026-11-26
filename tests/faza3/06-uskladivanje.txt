@@ -1,0 +1,15 @@
+# Synchronize dirs (cm_FileSync 2020): structure, compare, result rows.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @4000  # Usporedi (the focused button)
+! [Tc]::Fg() | Select-Object -First 45
+NVDA+{TAB}
+{HOME}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+NVDA+b @3000
+{ESC} @2000

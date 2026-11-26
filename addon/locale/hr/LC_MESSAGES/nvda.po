@@ -212,3 +212,63 @@ msgstr "Uvećani prozor"
 #. Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
 msgid "Full screen mode"
 msgstr "Cijeli zaslon"
+
+#. Translators: Synchronize dirs: the row is switched off (the file is skipped).
+msgid "skip"
+msgstr "preskoči"
+
+#. Translators: Synchronize dirs: the file exists only on the left.
+msgid "left only"
+msgstr "samo lijevo"
+
+#. Translators: Synchronize dirs: the file exists only on the right.
+msgid "right only"
+msgstr "samo desno"
+
+#. Translators: Synchronize dirs: the two files are equal.
+msgid "equal"
+msgstr "jednako"
+
+#. Translators: Synchronize dirs: the two files differ.
+msgid "different"
+msgstr "različito"
+
+#. Translators: Synchronize dirs: not compared by content yet.
+msgid "not compared yet"
+msgstr "još nije uspoređeno"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "left to right"
+msgstr "slijeva nadesno"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "right to left"
+msgstr "zdesna nalijevo"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+L: TC's Show button.
+msgid "show left to right"
+msgstr "prikaži slijeva nadesno"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+E.
+msgid "show equal"
+msgstr "prikaži jednake"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+N.
+msgid "show different"
+msgstr "prikaži različite"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+R.
+msgid "show right to left"
+msgstr "prikaži zdesna nalijevo"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+D.
+msgid "show duplicates"
+msgstr "prikaži dvostruke"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+S.
+msgid "show singles"
+msgstr "prikaži jednostruke"
+
+#. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
+msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
+msgstr "U usklađivanju mapa uključuje ili isključuje gumb Prikaži kao Total Commander i kaže ga sa statusnim retkom"

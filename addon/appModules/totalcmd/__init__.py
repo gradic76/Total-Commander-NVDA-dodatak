@@ -31,6 +31,7 @@ from .drives import *  # noqa: F401,F403
 from .dialogs import *  # noqa: F401,F403
 from .lister import *  # noqa: F401,F403
 from .compare import *  # noqa: F401,F403
+from .sync import *  # noqa: F401,F403
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -97,6 +98,13 @@ class AppModule(appModuleHandler.AppModule):
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
 		if obj.windowClassName == _LISTER_CLASS:
 			clsList.insert(0, ListerText)
+			return
+		if (
+			isinstance(obj, IAccessible) and obj.windowClassName == _LIST_CLASS
+			and obj.role == controlTypes.Role.LISTITEM
+			and winUser.getClassName(winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT)) == _SYNC_CLASS
+		):
+			clsList.insert(0, SyncItem)
 			return
 		if isinstance(obj, IAccessible) and obj.windowClassName == "Window" and isComparePane(obj):
 			clsList.insert(0, ComparePane)
@@ -238,6 +246,24 @@ class AppModule(appModuleHandler.AppModule):
 			# (author, 2026-11-26): its name at once, so it is clear what started.
 			# Translators: TC's directory tree window (Alt+F10), in TC's own words.
 			core.callLater(_VIEW_MESSAGE_DELAY_MS, ui.message, _("Directory tree"))
+
+	@script(
+		# Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
+		description=_("In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"),
+		gestures=[f"kb:control+shift+{k}" for k in "lenrds"],
+	)
+	def script_syncShow(self, gesture):
+		fg = api.getForegroundObject()
+		gesture.send()
+		if not fg or fg.windowClassName != _SYNC_CLASS:
+			return
+		message = syncShowMessage(gesture.mainKeyName)
+		hwnd = fg.windowHandle
+
+		def report():
+			# The button's state is only painted; the status line's hidden count tells it.
+			ui.message(", ".join(p for p in (message, syncStatus(hwnd)) if p))
+		core.callLater(_VIEW_MESSAGE_DELAY_MS * 2, report)
 
 	def _inMainWindow(self):
 		fg = api.getForegroundObject()

@@ -62,6 +62,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Okna (lijevo, desno, trenutna razlika) čitaju se redak po redak; NVDA ih je čitao kao slijepljen tekst ("1:Jedan2:Dva").
 - Sljedeća i Prethodna razlika (tipkom ili gumbom, na bilo kojem jeziku TC-a): redak lijeve, pa desne datoteke, pa statusni redak. Dodatak prati okno trenutne razlike dok je usporedba otvorena. (Kao JAWS skripta, bez načina Uređivanje.)
 
+## Usklađivanje mapa
+
+- Retci rezultata: ime i odnos ("razlika.txt, različito"; jednako, slijeva nadesno, zdesna nalijevo, samo lijevo, samo desno, još nije uspoređeno, preskoči). NVDA+strelica gore: cijeli redak s veličinama i datumima. (Isto u JAWS-u.)
+- Ctrl+Shift+L, E, N, R, D, S (TC-ovi gumbi Prikaži, koji su samo iscrtani): ime gumba i statusni redak, iz kojeg se vidi koliko je skriveno.
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.

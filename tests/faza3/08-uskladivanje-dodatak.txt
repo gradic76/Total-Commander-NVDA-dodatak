@@ -1,0 +1,17 @@
+# Synchronize dirs with the add-on: rows as name and relation, Space, Show keys, NVDA+Up.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @4000
+NVDA+{TAB}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{UP 3}  # razlika.txt
+NVDA+{UP}
+{SPACE} @1500  # change the direction
+{SPACE} @1500
+^+e @2500  # show equal off
+^+e @2500  # on
+{ESC} @2000

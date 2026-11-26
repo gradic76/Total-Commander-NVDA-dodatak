@@ -1,0 +1,8 @@
+# Synchronize dirs: raw result rows (MSAA names with their separators, escaped).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @4000
+! Add-Type -ReferencedAssemblies Accessibility -TypeDefinition 'using System;using System.Runtime.InteropServices;using Accessibility;public static class Rows{[DllImport("oleacc.dll")]static extern int AccessibleObjectFromWindow(IntPtr h,uint id,ref Guid g,[MarshalAs(UnmanagedType.Interface)]out IAccessible o);[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern IntPtr FindWindowEx(IntPtr p,IntPtr a,string c,string t);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();public static string[] Get(){var l=FindWindowEx(GetForegroundWindow(),IntPtr.Zero,"LCLListBox",null);var g=new Guid("618736E0-3C3D-11CF-810C-00AA00389B71");IAccessible a;AccessibleObjectFromWindow(l,0xFFFFFFFC,ref g,out a);int n=a.accChildCount;var r=new string[n];for(int i=1;i<=n;i++){r[i-1]=a.get_accName(i).Replace("\t","<TAB>");}return r;}}'
+! [Rows]::Get()
+{ESC} @2000
