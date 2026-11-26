@@ -29,7 +29,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.
-- Insert je u NVDA-u zadano NVDA tipka, pa TC-ova naredba Insert (označi i pomakni) ne radi. Do rješenja koristite razmaknicu. Rješenje je planirano (faza 5).
+- Insert: dodatak pri prvom pokretanju TC-a napravi NVDA-ov konfiguracijski profil "Total Commander" koji se sam uključuje u TC-u. U njemu prošireni Insert nije NVDA tipka, pa označava i pomiče se kao u TC-u, a NVDA tipka ostaje numerički Insert (ili Caps Lock, ako ga koristite). Profil se mijenja ili briše u NVDA-u (NVDA+Ctrl+P); dodatak ga više ne stvara ako ga obrišete. Ako već imate profil tog imena ili profil za TC, dodatak ga ne dira.
 - Kad TC radi s administratorskim pravima, dodatak vjerojatno treba instalirani NVDA, jer se povišenom programu poruke smiju slati samo iz povlaštenog procesa. Još nije provjereno.
 
 ## Razvoj

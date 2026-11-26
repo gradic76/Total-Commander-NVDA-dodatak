@@ -1,0 +1,6 @@
+# Insert key in TC with a configuration profile for Total Commander: only the numeric Insert is the NVDA key.
+{DOWN 3}  # citaj.txt
+{INSERT}  # extended Insert: TC marks citaj.txt and moves to isto.txt
+{UP}  # citaj.txt, marked
+{INSERT}  # unmark, move on
+{UP}

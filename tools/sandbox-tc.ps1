@@ -12,7 +12,9 @@ param(
     [switch]$Addon,
     [string]$Tc = 'D:\TotalCommanderPortable(OS)',
     [string]$LogFile,
-    [int]$TimeoutSeconds = 280
+    [int]$TimeoutSeconds = 280,
+    # "relative path=content" written into the NVDA settings copy inside; a literal \n in content is a line break.
+    [string[]]$NvdaFile = @()
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
@@ -60,6 +62,7 @@ $a = @{
 if ($WithExtended) { $a.EnableAddons = @('extendedtotalcmd') }
 if ($Addon) { $a.AddonFolder = Join-Path $root 'addon' }
 if ($LogFile) { $a.LogFile = $LogFile }
+if ($NvdaFile) { $a.NvdaFile = @($NvdaFile | ForEach-Object { $_.Replace('\n', "`r`n") }) }
 try { & $tool @a; $code = $LASTEXITCODE }
 finally { Remove-Item -LiteralPath $stage -Recurse -Force -Confirm:$false }
 exit $code

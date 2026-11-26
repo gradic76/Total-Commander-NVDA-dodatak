@@ -1,0 +1,8 @@
+# The add-on creates the Insert profile when TC starts; it applies from the next switch to TC.
+! Get-Content 'C:\nvcfg\profileTriggers.ini'; Get-Content 'C:\nvcfg\profiles\Total Commander.ini'; Test-Path 'C:\nvcfg\nemovizTotalCommander-profile.done'
+! Start-Process notepad; Start-Sleep 3
+{DOWN 3}  # back in TC (activated by the tool): citaj.txt
+{INSERT}  # extended Insert: mark and move
+{UP}  # citaj.txt, marked
+NVDA+t  # the extended Insert is not the NVDA key here any more: no title expected
+{ESC}

@@ -6,13 +6,16 @@
 # never by words. Labels come from TC, roles and states from NVDA.
 
 import ctypes
+import os
 import time
 from ctypes import wintypes
 
 import addonHandler
 import api
 import appModuleHandler
+import config
 import controlTypes
+import globalVars
 import scriptHandler
 import speech
 import textInfos
@@ -50,6 +53,46 @@ _DUPLICATE_FOCUS_SECONDS = 0.5
 
 _MAIN_CLASS = "TTOTAL_CMD"
 _LIST_CLASS = "LCLListBox"
+
+
+# Insert marks files in TC, but both Inserts are NVDA keys by default. A configuration profile
+# triggered by TC makes only the numeric Insert (or Caps Lock) the NVDA key there, so the extended
+# Insert reaches TC (measured 2026-11-26). The user can change or delete the profile in NVDA.
+_PROFILE_NAME = "Total Commander"
+_PROFILE_TRIGGERS = ("app:totalcmd64", "app:totalcmd")
+_PROFILE_MARKER = "nemovizTotalCommander-profile.done"
+_MODIFIER_EXTENDED_INSERT = 4
+_MODIFIER_NUMPAD_INSERT = 2
+
+
+def _ensureInsertProfile():
+	"""Creates the profile once. Never again after that, so a deleted profile stays deleted."""
+	from logHandler import log
+	try:
+		configPath = globalVars.appArgs.configPath
+		marker = os.path.join(configPath, _PROFILE_MARKER)
+		if os.path.exists(marker):
+			return
+		profileFile = os.path.join(configPath, "profiles", _PROFILE_NAME + ".ini")
+		triggers = config.conf.triggersToProfiles
+		# A profile of the same name or a trigger for TC is the user's own: leave everything alone.
+		if not os.path.exists(profileFile) and not any(t in triggers for t in _PROFILE_TRIGGERS):
+			base = config.conf.profiles[0]
+			keys = int(base.get("keyboard", {}).get("NVDAModifierKeys", 6))
+			keys &= ~_MODIFIER_EXTENDED_INSERT
+			if not keys:
+				keys = _MODIFIER_NUMPAD_INSERT
+			os.makedirs(os.path.dirname(profileFile), exist_ok=True)
+			with open(profileFile, "w", encoding="utf-8") as f:
+				f.write(f"[keyboard]\n\tNVDAModifierKeys = {keys}\n")
+			for trigger in _PROFILE_TRIGGERS:
+				triggers[trigger] = _PROFILE_NAME
+			config.conf.saveProfileTriggers()
+			log.info(f"Total Commander add-on: created profile {_PROFILE_NAME!r} (NVDA keys {keys})")
+		with open(marker, "w", encoding="utf-8") as f:
+			f.write("The Total Commander add-on created or found its configuration profile.\n")
+	except Exception:
+		log.error("Total Commander add-on: could not create the configuration profile", exc_info=True)
 
 
 def _tcGet(mainHwnd, code):
@@ -276,6 +319,7 @@ class AppModule(appModuleHandler.AppModule):
 		self._lastFocusTime = 0.0
 		self._lastPath = {}
 		self._lastList = None
+		_ensureInsertProfile()
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
 		if (

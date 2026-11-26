@@ -33,5 +33,5 @@ Stanje 2026-11-26.
 1. Stablo mapa (Ctrl+F8, Alt+F10): pravila iz JAWS projekta (stanje grane, razina).
 2. Napredak kopiranja: izmjeriti s mnogo datoteka ili sporijim kopiranjem; dijalog prepisivanja i pitanje F8 (faza 2).
 3. Gordanov prolaz na njegovoj kopiji (deploy.ps1 -Author, uz najavu), korekcije. Ondje provjeriti i WM_USER+50 prema povišenom TC-u.
-4. Insert kao TC-ova tipka za označavanje (faza 5, postavke).
+4. Insert riješen 2026-11-26 profilom "Total Commander" (vidi README); izmjereno u Sandboxu, čeka uho.
 5. Dugi naslov glavnog prozora ("Total Commander (x64) 11.56 - ...") pri povratku iz dijaloga; JAWS skripta ga skraćuje na "Total Commander" (cjelina brbljanja viška).
