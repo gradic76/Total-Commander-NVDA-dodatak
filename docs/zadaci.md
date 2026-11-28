@@ -18,6 +18,8 @@ Stanje 2026-11-26.
 - Stablo na Ctrl+F8; najave prikaza i sortiranja; Alt+F10 najava.
 - Prepisivanje (sažetak).
 
+- 2026-11-28, provjereno uhom: napredak (ukupno iz veličina, vrijeme, ponovno iscrtavanje), zvukovi (rub popisa, ponovno čitanje, veličina slova), Lister (veličina slova, Esc iz cijelog zaslona), gumbi ">>", natpisi: brza pretraga, naredbeni redak, povijest naredbenog retka, trake s tipkama.
+
 ## Isporučeno Gordanu, čeka uho
 
 - Pitanje i naslov kod potvrda (F8); izbornik diskova (Alt+F1/F2) s imenima iz Windowsa.
