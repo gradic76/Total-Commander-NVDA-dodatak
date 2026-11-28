@@ -114,10 +114,42 @@ def _progressParts(hwnd):
 			counts = line
 		elif not timeLeft and "," in line and _TIME.search(line.rsplit(",", 1)[-1]):
 			timeLeft = line.rsplit(",", 1)[-1].strip()
-	# Two percent lines: the current file, then the total; one: the total (JAWS script).
-	totalPct = percents[1] if len(percents) > 1 else (percents[0] if percents else "")
+	# The total from the sizes in the counts line: a lone painted percent line was the current
+	# file's while the total's was being repainted ("Ukupno 76 %" at the start of 15,000 files,
+	# author, 2026-11-28). Two percent lines: the current file, then the total (JAWS script).
+	totalPct = _sizePercent(counts) or (percents[1] if len(percents) > 1 else "")
 	filePct = percents[0] if len(percents) > 1 else ""
 	return totalPct, filePct, counts, timeLeft, fileName
+
+
+_SIZES = re.compile(r"([\d.,]+)\s*(\S+)\s*/\s*([\d.,]+)\s*(\S+)\s*$")
+
+
+def _number(text):
+	"""'8.583,0' or '8,583.0' -> 8583.0: the last separator followed by fewer than three digits
+	is the decimal one; the others group thousands."""
+	last = max(text.rfind(","), text.rfind("."))
+	if last >= 0 and len(text) - last - 1 < 3:
+		whole, fraction = text[:last], text[last + 1:]
+	else:
+		whole, fraction = text, ""
+	whole = whole.replace(",", "").replace(".", "")
+	return float(f"{whole or 0}.{fraction or 0}")
+
+
+def _sizePercent(counts):
+	"""'872 / 6.001 832,5 MB / 5.722,0 MB' -> '14 %': the size done of the total size, when
+	both have the same unit."""
+	match = _SIZES.search(counts or "")
+	if not match or match.group(2) != match.group(4):
+		return ""
+	try:
+		done, total = _number(match.group(1)), _number(match.group(3))
+	except ValueError:
+		return ""
+	if total <= 0:
+		return ""
+	return f"{int(done * 100 / total)} %"
 
 
 def _progressSummary(hwnd):

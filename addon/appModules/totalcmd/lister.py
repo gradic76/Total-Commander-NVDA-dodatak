@@ -7,6 +7,7 @@
 # file) NVDA itself says the new short title, measured 2026-11-26.
 
 import builtins
+from ctypes import wintypes
 
 import addonHandler
 import api
@@ -27,6 +28,12 @@ addonHandler.initTranslation()
 
 _AFTER_KEY_MS = 300
 _FONT_SIZE_MS = 600
+_WM_KEYDOWN = 0x0100
+_WM_KEYUP = 0x0101
+_VK_ADD = 0x6B
+_VK_SUBTRACT = 0x6D
+_user32.PostMessageW.argtypes = (wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM)
+_user32.MapVirtualKeyW.argtypes = (wintypes.UINT, wintypes.UINT)
 _OBJID_VSCROLL = -5
 _GWL_STYLE = -16
 _WS_MAXIMIZE = 0x01000000
@@ -142,12 +149,22 @@ class ListerText(Window):
 					ui.message(f"{_('Full screen mode')} {_onOff(False)}")
 			self._later(report)
 
-	# NVDA names the keys "plus" and "-" (measured 2026-11-28); the numeric keypad's plus is
-	# NVDA's own review command and stays NVDA's.
+	# Lister changes the font size only on the numeric keypad's plus and minus (JAWS project,
+	# 2026-11-20), and those are NVDA's own review commands. So the ordinary plus and minus are
+	# taken here (NVDA names them "plus" and "-", measured 2026-11-28) and the keypad keys are
+	# posted to Lister's window directly, past NVDA. The size changes about every second press:
+	# Lister's steps are smaller than a point.
 	@script(gestures=("kb:plus", "kb:-", "kb:control+0"))
 	def script_fontSize(self, gesture):
-		gesture.send()
 		key = gesture.mainKeyName
+		if key in ("plus", "-"):
+			vk = _VK_ADD if key == "plus" else _VK_SUBTRACT
+			hwnd = self._top()
+			scan = _user32.MapVirtualKeyW(vk, 0)
+			_user32.PostMessageW(hwnd, _WM_KEYDOWN, vk, 1 | (scan << 16))
+			_user32.PostMessageW(hwnd, _WM_KEYUP, vk, 1 | (scan << 16) | (0xC0 << 24))
+		else:
+			gesture.send()
 		_sound("zoomIn" if key == "plus" else "zoomOut" if key == "-" else "zoomReset")
 		core.callLater(_FONT_SIZE_MS, self._reportFontSize)
 
