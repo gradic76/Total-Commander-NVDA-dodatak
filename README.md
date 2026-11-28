@@ -82,6 +82,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Alt+Shift+V (privremeno; NVDA+Shift+V je zauzet): virtualni prozor s tablicom svih datoteka, staro i novo ime u cijelosti, i sažetak koliko se imena mijenja. U njemu radi sve NVDA-ovo kretanje (znak po znak, s interpunkcijom; tablično Ctrl+Alt+strelice; traženje). Escape vraća u preimenovanje. Prvi prijedlog (2026-11-28); slijede usklađivanje i usporedba.
 
 - Redak pregleda: staro i novo ime ("citaj.txt, citaj.txt"). Gumb sa slikom: "Učitaj ili uredi imena". (Isto u JAWS-u.)
+- Ispravljanje pojedinih novih imena: gumb "Učitaj ili uredi imena", pa uređivanje imena. TC otvori sva nova imena u uređivaču teksta (zadano Notepad), svako u svom retku; nakon spremanja i zatvaranja TC preuzme popis. Tada TC isprazni polja maske i traženja i zamjene, ali ono što je bilo primijenjeno ostaje u popisu (TC-ovo ponašanje, Gordan 2026-11-28). Prije Preimenuj provjeriti s Alt+Shift+V.
 - U usklađivanju mapa polja i gumbi bez imena: "Lijeva mapa", "Desna mapa", "Maska datoteka", "Filter datoteka", "Spremljene usporedbe". (Isto u JAWS-u.)
 
 ## Konfiguracija i drugi TC-ovi dijalozi
