@@ -57,7 +57,7 @@ Stanje 2026-11-26.
 
 1. Isporuka svega iz Sandboxa u Gordanov NVDA (puni restart, novi prijevodi i novi dio koda) i preslušavanje.
 2. Lister: veličina slova (plus, minus) vezati na Gordanovoj tipkovnici; čitaj sve provjeriti uhom.
-3. Dugi naslov glavnog prozora ("Total Commander (x64) 11.56 - ...") pri povratku iz dijaloga; JAWS skripta ga skraćuje na "Total Commander".
+3. Dugi naslov glavnog prozora: napravljeno 2026-11-28 ("Total Commander"; NVDA+T cijeli), izmjereno u Sandboxu, čeka uho.
 4. FTP (treba mreža) i red čekanja (F2 u kopiranju).
 5. Faza 4: Konfiguracija (natpisi po položaju, boje, format vremena; nalazi iz JAWS projekta).
 6. Faza 5: pomoć (cjelovita), prijevodi na ostale jezike, pakiranje .nvda-addon, objava.

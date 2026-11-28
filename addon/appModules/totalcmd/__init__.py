@@ -35,6 +35,19 @@ from .sync import *  # noqa: F401,F403
 from .labels import *  # noqa: F401,F403
 
 
+class MainWindow(IAccessible):
+	"""TC's main window: its long title is said once, short, on entering (event_foreground), not
+	again as the ancestor of the panel (measured 2026-11-28)."""
+
+	def _get_isPresentableFocusAncestor(self):
+		return False
+
+	def reportFocus(self):
+		# After some dialogs (F7) the focus rests on the main window itself for a moment; its short
+		# name was already said by event_foreground.
+		pass
+
+
 class AppModule(appModuleHandler.AppModule):
 
 	scriptCategory = CATEGORY
@@ -99,6 +112,9 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if obj.windowClassName == _MAIN_CLASS and isinstance(obj, IAccessible) and obj.role != controlTypes.Role.LIST:
+			clsList.insert(0, MainWindow)
+			return
 		if isBarButton(obj):
 			clsList.insert(0, BarButton)
 			return
@@ -426,6 +442,13 @@ class AppModule(appModuleHandler.AppModule):
 	def event_foreground(self, obj, nextHandler):
 		# The quick search window's title is TC's internal "QUICKSEARCH"; its field is named instead.
 		if obj.windowClassName == "TQUICKSEARCH":
+			return
+		# The main window on entering TC and on returning from a dialog: only the program's name,
+		# not "<user>^ - Total Commander (x64) 11.56 - <licensee>"; NVDA+T still reads the whole
+		# title (JAWS script, author's decision 2026-11-18).
+		if obj.windowClassName == _MAIN_CLASS and _PRODUCT_NAME in (obj.name or ""):
+			speech.cancelSpeech()
+			speech.speakMessage(_PRODUCT_NAME)
 			return
 		nextHandler()
 

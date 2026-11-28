@@ -38,6 +38,10 @@ Tipke (NVDA; u zagradi JAWS skripta):
 
 Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total Commander.
 
+## Naslov
+
+- Ulazak u TC i povratak iz dijaloga: samo "Total Commander", ne cijeli naslov ("korisnik^ - Total Commander (x64) 11.56 - vlasnik licence"). NVDA+T i dalje čita cijeli naslov. (Isto u JAWS-u, odluka 2026-11-18.)
+
 ## Male kontrole
 
 - Brza pretraga (slovo u ploči): "Brza pretraga", bez TC-ova internog naslova "QUICKSEARCH".

@@ -1,0 +1,7 @@
+# Main window title on returning from dialogs; NVDA+T keeps the whole title.
+{DOWN 3}
+{F5} @2000
+{ESC} @2000
+{F7} @2000
+{ESC} @2000
+NVDA+t
