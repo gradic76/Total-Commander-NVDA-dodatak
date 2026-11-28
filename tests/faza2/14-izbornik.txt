@@ -1,0 +1,26 @@
+# Main menu bar after the title fix; the "Dodaj \" check box of Configuration, Display (page 2).
+! Add-Type -Path C:\app\tc.cs
+{F10} @1500
+{RIGHT}
+{RIGHT}
+{DOWN}
+{DOWN}
+{ESC}
+{ESC} @1500
+{F5} @2000
+{ESC} @2000  # back: only "Total Commander"
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN} @1200  # page 2, Prikaz
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}  # Dodaj \
+{SPACE}  # switch it on
+{ENTER} @2500  # OK
+{HOME}
+{DOWN}  # Mapa A
+NVDA+{UP}
+! [Tc]::Children() | Select-String 'lijevo'

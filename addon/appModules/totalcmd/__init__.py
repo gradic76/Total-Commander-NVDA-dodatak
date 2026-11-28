@@ -114,7 +114,12 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
-		if obj.windowClassName == _MAIN_CLASS and isinstance(obj, IAccessible) and obj.role != controlTypes.Role.LIST:
+		# Only the main window itself (its frame and pane), not its menu bar and menu items: those
+		# went silent when every object of the window was silenced (author, 2026-11-28).
+		if (
+			obj.windowClassName == _MAIN_CLASS and isinstance(obj, IAccessible)
+			and obj.IAccessibleChildID == 0 and obj.role in (controlTypes.Role.WINDOW, controlTypes.Role.PANE)
+		):
 			clsList.insert(0, MainWindow)
 			return
 		if isBarButton(obj):

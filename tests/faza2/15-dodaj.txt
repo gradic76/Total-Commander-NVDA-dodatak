@@ -1,0 +1,35 @@
+# "Dodaj \" with square brackets, in Full and Brief view.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN} @1200  # page 2, Prikaz
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}  # square brackets
+{SPACE}
+{TAB}  # Dodaj \
+{SPACE}
+{ENTER} @2500
+{HOME}
+{DOWN}
+NVDA+{UP}  # full view row
+^{F1} @2500  # brief view
+{HOME}
+{DOWN}
+NVDA+{UP}
+! [Msaa]::Dump([Fg]::Hwnd()) | Select-String 'Mapa'
+^{F2} @2000
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN} @1200
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{TAB}
+{SPACE}  # brackets off
+{ENTER} @2500
+^{F1} @2500
+! [Msaa]::Dump([Fg]::Hwnd()) | Select-String 'Mapa'
