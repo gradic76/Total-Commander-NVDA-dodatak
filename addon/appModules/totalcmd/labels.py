@@ -89,6 +89,15 @@ def _browseLabel(button):
 	return f"{name}, {_('browse')}" if name else _("Browse")
 
 
+def _droppedDown(combo):
+	"""Whether a combo box's list is open (CB_GETDROPPEDSTATE)."""
+	result = ctypes.c_size_t(0)
+	ctypes.windll.user32.SendMessageTimeoutW(
+		wintypes.HWND(combo), 0x0157, wintypes.WPARAM(0), wintypes.LPARAM(0), 0x2, 300, ctypes.byref(result),
+	)
+	return bool(result.value)
+
+
 def controlLabel(obj):
 	"""The name for a control TC leaves unnamed, or "" when the control is not one of them."""
 	hwnd = obj.windowHandle
@@ -104,7 +113,11 @@ def controlLabel(obj):
 		combo = winUser.getAncestor(hwnd, winUser.GA_PARENT)
 		main = _root(hwnd)
 		if combo and combo == _tcGet(main, _GET_COMMAND_LINE):
-			# Translators: TC's command line (also its history, Alt+F8), JAWS script's word.
+			# With its list open (Alt+F8) it is the history (JAWS script, author 2026-11-28).
+			if _droppedDown(combo):
+				# Translators: TC's command line history (Alt+F8), JAWS script's word.
+				return _("Command line history")
+			# Translators: TC's command line, JAWS script's word.
 			return _("Command line")
 	if (
 		cls == "Button" and text == _BROWSE_CAPTION and obj.role == controlTypes.Role.BUTTON

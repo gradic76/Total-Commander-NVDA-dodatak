@@ -309,7 +309,7 @@ msgstr "Pregledaj"
 msgid "Quick search"
 msgstr "Brza pretraga"
 
-#. Translators: TC's command line (also its history, Alt+F8), JAWS script's word.
+#. Translators: TC's command line, JAWS script's word.
 msgid "Command line"
 msgstr "Naredbeni redak"
 
@@ -320,3 +320,7 @@ msgstr "Okomita traka s tipkama"
 #. Translators: TC's button bar, said on entering it (JAWS script's word).
 msgid "Button bar"
 msgstr "Traka s tipkama"
+
+#. Translators: TC's command line history (Alt+F8), JAWS script's word.
+msgid "Command line history"
+msgstr "Povijest naredbenog retka"
