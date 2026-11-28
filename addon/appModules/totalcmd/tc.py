@@ -191,6 +191,27 @@ def _readHeader(hwnd):
 	return [title for _left, _i, title in chunks]
 
 
+# Sounds where there is nothing to say (JAWS script: list edge, reread, font size). JAWS's own
+# sound files belong to Freedom Scientific and cannot be shipped, so these are short tones in the
+# same spirit, to be judged by ear (2026-11-28). Each: [(frequency Hz, length ms), ...].
+_SOUNDS = {
+	"edge": [(220, 40)],
+	"reread": [(880, 45), (660, 60)],
+	"zoomIn": [(523, 45), (659, 60)],
+	"zoomOut": [(659, 45), (523, 60)],
+	"zoomReset": [(587, 40), (587, 40), (587, 40)],
+}
+
+
+def _sound(kind):
+	import core
+	import tones
+	delay = 0
+	for frequency, length in _SOUNDS.get(kind, ()):
+		core.callLater(delay, tones.beep, frequency, length)
+		delay += length + 25
+
+
 def _nvdaBlank():
 	"""NVDA's own word for an empty line ("blank", Croatian "prazno"), from NVDA's translations:
 	addonHandler.initTranslation replaces _ only in this module, builtins keeps NVDA's."""
@@ -265,4 +286,4 @@ def _controlWords(hwnd):
 
 
 
-__all__ = ["CATEGORY", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_STATUS", "_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords", "_ensureInsertProfile", "_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]
+__all__ = ["CATEGORY", "_SOUNDS", "_sound", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_STATUS", "_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords", "_ensureInsertProfile", "_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]

@@ -90,33 +90,33 @@ def _dialogIntro(hwnd, cls, redraw=False):
 	return f"{title}. {question}" if title else question
 
 
+_COUNTS = re.compile(r"^\d[\d.,]* / \d")
+_TIME = re.compile(r"\d+:\d\d")
+_PERCENT = re.compile(r"^\d{1,3} ?%$")
+
+
 def _progressParts(hwnd):
-	"""(total percent, file percent, counts, time left, current file name) from the painted
-	lines: the first percent line is the current file, the second the total (one line: only
-	the total); the first path is the source; the first other line holds the operation and the
-	time left after its last comma; the first other " / " line the counts (JAWS script)."""
-	title = winUser.getWindowText(hwnd).strip()
-	filePct = totalPct = header = counts = fileName = ""
+	"""(total percent, file percent, counts, time left, current file name), from the painted
+	lines, only in their exact forms (author, 2026-11-28: the reading mixed up percents, counts
+	and minutes): a line that is only a percent; the first path is the source; a line starting with
+	"<number> / <number>" the counts, and the time left the part after the last comma of a line
+	that holds a time ("00:01:23"); anything else is left out rather than guessed."""
+	percents = []
+	counts = timeLeft = fileName = ""
 	for line in _windowLines(hwnd, redraw=True):
-		if line == title:
+		if _PERCENT.match(line):
+			percents.append(line)
 			continue
-		if line.endswith("%"):
-			if not filePct:
-				filePct = line
-			elif not totalPct:
-				totalPct = line
-		elif "\\" in line or ":/" in line:  # a path (FTP: "0:/pub")
+		if "\\" in line or ":/" in line:  # a path (FTP: "0:/pub")
 			if not fileName:
 				fileName = line.replace("/", "\\").rsplit("\\", 1)[-1]
-		elif not header:
-			header = line
-		elif not counts and " / " in line:
+		elif not counts and _COUNTS.match(line):
 			counts = line
-	if filePct and not totalPct:
-		filePct, totalPct = "", filePct
-	if not counts and " / " in header:
-		header, counts = "", header
-	timeLeft = header.rsplit(",", 1)[-1].strip() if "," in header else ""
+		elif not timeLeft and "," in line and _TIME.search(line.rsplit(",", 1)[-1]):
+			timeLeft = line.rsplit(",", 1)[-1].strip()
+	# Two percent lines: the current file, then the total; one: the total (JAWS script).
+	totalPct = percents[1] if len(percents) > 1 else (percents[0] if percents else "")
+	filePct = percents[0] if len(percents) > 1 else ""
 	return totalPct, filePct, counts, timeLeft, fileName
 
 

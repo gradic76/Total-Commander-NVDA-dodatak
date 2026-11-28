@@ -1,0 +1,7 @@
+# The plus key name.
+{HOME}
+{DOWN 3}
+{F3} @3000
+{+} @1500
+{ADD} @1500
+{ESC} @2000

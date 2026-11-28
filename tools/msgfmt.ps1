@@ -22,7 +22,8 @@ function Unquote([string]$s) {
 }
 
 function Read-Po([string]$path) {
-    $entries = @{}
+    # Case-sensitive: a PowerShell hashtable treated "browse" and "Browse" as one key (2026-11-28).
+    $entries = New-Object 'System.Collections.Generic.Dictionary[string,string]'([StringComparer]::Ordinal)
     $id = $null; $str = $null; $ctx = $null; $cur = $null; $fuzzy = $false; $nextFuzzy = $false
     # Called when the next entry starts and at the end of the file.
     $flush = {
@@ -53,10 +54,10 @@ function Read-Po([string]$path) {
         throw "Unexpected line in ${path}: $line"
     }
     & $flush
-    $entries
+    , $entries  # the comma keeps the dictionary whole instead of unrolling it
 }
 
-function Write-Mo([hashtable]$entries, [string]$path) {
+function Write-Mo($entries, [string]$path) {
     # Keys sorted by their UTF-8 bytes, as gettext expects.
     [string[]]$keys = @($entries.Keys)
     [string[]]$hex = @($keys | ForEach-Object { [BitConverter]::ToString($utf8.GetBytes($_)) })

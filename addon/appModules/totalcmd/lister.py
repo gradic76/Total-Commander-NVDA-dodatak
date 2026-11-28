@@ -26,6 +26,7 @@ from .tc import *  # noqa: F401,F403
 addonHandler.initTranslation()
 
 _AFTER_KEY_MS = 300
+_FONT_SIZE_MS = 600
 _OBJID_VSCROLL = -5
 _GWL_STYLE = -16
 _WS_MAXIMIZE = 0x01000000
@@ -100,7 +101,7 @@ class ListerText(Window):
 	def script_reload(self, gesture):
 		gesture.send()
 		# Nothing to say: a short sound (JAWS script).
-		tones.beep(880, 60)
+		_sound("reread")
 
 	@script(gesture="kb:f6")
 	def script_caret(self, gesture):
@@ -128,11 +129,33 @@ class ListerText(Window):
 		# Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
 		self._later(lambda: ui.message(f"{_('Full screen mode')} {_onOff(not _style(hwnd) & _WS_CAPTION)}"))
 
-	# Font size keys (plus, minus, Ctrl+0): not bound yet; NVDA names the plus key by the keyboard
-	# layout, to be found on the author's keyboard. The report itself is ready.
+	@script(gesture="kb:escape")
+	def script_escape(self, gesture):
+		# Escape leaves full screen mode first; only then does it close Lister (author, 2026-11-28:
+		# leaving full screen with Escape said nothing).
+		hwnd = self._top()
+		fullScreen = not _style(hwnd) & _WS_CAPTION
+		gesture.send()
+		if fullScreen:
+			def report():
+				if _user32.IsWindow(hwnd) and _style(hwnd) & _WS_CAPTION:
+					ui.message(f"{_('Full screen mode')} {_onOff(False)}")
+			self._later(report)
+
+	# NVDA names the keys "plus" and "-" (measured 2026-11-28); the numeric keypad's plus is
+	# NVDA's own review command and stays NVDA's.
+	@script(gestures=("kb:plus", "kb:-", "kb:control+0"))
+	def script_fontSize(self, gesture):
+		gesture.send()
+		key = gesture.mainKeyName
+		_sound("zoomIn" if key == "plus" else "zoomOut" if key == "-" else "zoomReset")
+		core.callLater(_FONT_SIZE_MS, self._reportFontSize)
+
 	def _reportFontSize(self):
 		# The size of the text at the top of the window, as NVDA's display model reports it
 		# ("12 points" in NVDA's words; TC shows the size nowhere).
+		# The display model keeps the old size until the text is drawn again (measured 2026-11-28).
+		_user32.RedrawWindow(self._top(), None, None, _RDW_INVALIDATE | _RDW_UPDATENOW | _RDW_ALLCHILDREN)
 		try:
 			info = self.makeTextInfo(textInfos.POSITION_FIRST)
 			info.expand(textInfos.UNIT_LINE)

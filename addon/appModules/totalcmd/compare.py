@@ -89,9 +89,9 @@ def currentDifference(root):
 	without the line."""
 	_panes, diff, status, _edits = _compareParts(root)
 	lines = _windowLines(diff, redraw=True) if diff else []
-	parts = lines[:2] or [_nvdaBlank()]
-	text = winUser.getWindowText(status).strip() if status else ""
-	return ", ".join(parts + ([text] if text else []))
+	# Without the status line: it repeated "pronađeno je 2 razlika" with every difference
+	# (author, 2026-11-28); it is said on opening and on NVDA+B.
+	return ", ".join(lines[:2] or [_nvdaBlank()])
 
 
 class ComparePane(IAccessible):

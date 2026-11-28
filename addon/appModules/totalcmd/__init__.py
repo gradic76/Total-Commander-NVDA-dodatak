@@ -276,6 +276,20 @@ class AppModule(appModuleHandler.AppModule):
 			ui.message(", ".join(p for p in (message, syncStatus(hwnd)) if p))
 		core.callLater(_VIEW_MESSAGE_DELAY_MS * 2, report)
 
+	@script(gestures=("kb:f2", "kb:control+r"))
+	def script_reread(self, gesture):
+		focus = api.getFocusObject()
+		if isinstance(focus, ListerText):
+			# App module scripts come before the focused object's: Lister's own F2.
+			focus.script_reload(gesture)
+			return
+		inMain = self._inMainWindow() and isinstance(api.getFocusObject(), (FileItem, TreeItem))
+		gesture.send()
+		if inMain:
+			# Rereading the panel: a sound, and the panel's repeated item stays quiet (JAWS script).
+			_sound("reread")
+			self._viewQuietUntil = time.monotonic() + _VIEW_QUIET_SECONDS
+
 	def _inMainWindow(self):
 		fg = api.getForegroundObject()
 		return fg is not None and fg.windowClassName == _MAIN_CLASS

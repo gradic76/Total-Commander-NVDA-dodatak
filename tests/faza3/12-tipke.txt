@@ -1,0 +1,14 @@
+# Key names NVDA gives the plus and minus keys, and Ctrl+Up/Down in Lister.
+{HOME}
+{DOWN 3}
+{F3} @3000
+{DOWN}
+^{DOWN}
+NVDA+{UP}
+^{DOWN}
+NVDA+{UP}
+^{UP}
+NVDA+{UP}
++ @1500
+- @1500
+{ESC} @2000

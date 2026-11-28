@@ -296,3 +296,11 @@ msgstr "Lijeva mapa"
 #. Translators: Synchronize dirs, the right folder field.
 msgid "Right folder"
 msgstr "Desna mapa"
+
+#. Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
+#. field beside it, e.g. "Search in, browse" (author, 2026-11-28).
+msgid "browse"
+msgstr "pregledaj"
+
+msgid "Browse"
+msgstr "Pregledaj"

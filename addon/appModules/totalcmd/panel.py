@@ -148,6 +148,30 @@ class FileItem(IAccessible):
 		# On the last item TC may not raise focus at all: say the counts anyway, then stop waiting.
 		core.callLater(_MARK_COUNT_FALLBACK_MS, app._endPendingMark, self.windowHandle)
 
+	def _atEdge(self, toEnd):
+		try:
+			count = self.IAccessibleObject.accChildCount
+		except Exception:
+			return False
+		index = self.IAccessibleChildID
+		return index >= count if toEnd else index <= 1
+
+	# At the first or last item TC raised focus on the same item again and NVDA repeated its name
+	# (author, 2026-11-28); JAWS plays a sound there instead.
+	@script(gesture="kb:downArrow")
+	def script_nextItem(self, gesture):
+		if self._atEdge(True):
+			_sound("edge")
+			return
+		gesture.send()
+
+	@script(gesture="kb:upArrow")
+	def script_previousItem(self, gesture):
+		if self._atEdge(False):
+			_sound("edge")
+			return
+		gesture.send()
+
 	@script(
 		# Translators: input help for NVDA+up arrow in a file panel.
 		description=_("Reports the whole row of the focused item and its position"),

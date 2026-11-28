@@ -1,0 +1,9 @@
+# Lister font size after the redraw; the compare ">>" buttons in Croatian.
+{HOME}
+{DOWN 3}
+{F3} @3000
+{+} @2000
+{+} @2000
+- @2000
+^0 @2000
+{ESC} @2000

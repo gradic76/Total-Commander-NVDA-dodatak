@@ -35,12 +35,67 @@ def _left(hwnd):
 	return r.left
 
 
+_BROWSE_CAPTION = ">>"  # TC's caption of its browse buttons (not a word)
+# Where ">>" is not browsing (JAWS project: colours in Configuration; the attributes dialog).
+_NOT_BROWSE_ROOTS = ("TATTRIBDLG", "TDLGCONFIGALL")
+
+
+def _rect(hwnd):
+	r = wintypes.RECT()
+	ctypes.windll.user32.GetWindowRect(hwnd, ctypes.byref(r))
+	return r
+
+
+def _allWindows(hwnd):
+	result = []
+	for child in _childWindows(hwnd):
+		result.append(child)
+		result.extend(_allWindows(child))
+	return result
+
+
+def _fieldBefore(button):
+	"""The field to the left of a button in the same row: an edit field or a combo box."""
+	b = _rect(button)
+	middle = (b.top + b.bottom) // 2
+	best, bestGap = 0, None
+	for w in _allWindows(_root(button)):
+		if winUser.getClassName(w) not in ("Edit", "LCLComboBox") or not winUser.isWindowVisible(w):
+			continue
+		r = _rect(w)
+		if r.top <= middle <= r.bottom and r.right <= b.left + 4:
+			gap = b.left - r.right
+			if bestGap is None or gap < bestGap:
+				best, bestGap = w, gap
+	# An edit field inside a combo box is named by the combo box.
+	if best and winUser.getClassName(winUser.getAncestor(best, winUser.GA_PARENT)) == "LCLComboBox":
+		best = winUser.getAncestor(best, winUser.GA_PARENT)
+	return best
+
+
+def _browseLabel(button):
+	from NVDAObjects.IAccessible import getNVDAObjectFromEvent
+	field = _fieldBefore(button)
+	name = ""
+	if field:
+		obj = getNVDAObjectFromEvent(field, winUser.OBJID_CLIENT, 0)
+		name = (obj.name or "").strip() if obj else ""
+	# Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
+	# field beside it, e.g. "Search in, browse" (author, 2026-11-28).
+	return f"{name}, {_('browse')}" if name else _("Browse")
+
+
 def controlLabel(obj):
 	"""The name for a control TC leaves unnamed, or "" when the control is not one of them."""
 	hwnd = obj.windowHandle
 	cls = winUser.getClassName(hwnd)
 	root = _rootClass(hwnd)
 	text = winUser.getWindowText(hwnd)
+	if (
+		cls == "Button" and text == _BROWSE_CAPTION and obj.role == controlTypes.Role.BUTTON
+		and root not in _NOT_BROWSE_ROOTS
+	):
+		return _browseLabel(hwnd)
 	if root == _MULTIRENAME_CLASS and cls == "Button" and not text and obj.role == controlTypes.Role.BUTTON:
 		# The only button without text: the picture button with the names menu (load from a
 		# file, edit, configure the editor).

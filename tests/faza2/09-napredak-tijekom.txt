@@ -1,0 +1,16 @@
+# Progress summary while the copy runs (not paused), several times; then paused for the 25 s report.
+! $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Object byte[] 1000000; for ($i = 1; $i -le 9000; $i++) { [IO.File]::WriteAllBytes("$d\datoteka $i.bin", $b) }; 'made'
+^r @2000
+{HOME}
+{DOWN 3}  # Velika
+{F5} @1500
+{ENTER} @600  # start copying
+NVDA+{END} @700
+NVDA+{END} @700
+NVDA+{END} @700
+NVDA+b @1500
++{TAB} @200  # to Zaustavi (pause)
+{SPACE} @27000  # paused: the 25 s report
+NVDA+{END} @1500
+{ESC} @1500
+{ENTER} @2000

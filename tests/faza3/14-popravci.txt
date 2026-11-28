@@ -1,0 +1,39 @@
+# Fixes of 2026-11-28: list edges, panel reread, Lister font size and Escape, compare, ">>" buttons.
+! Add-Type -Path C:\app\tc.cs
+{HOME}  # ..
+{UP}  # edge: a sound, no name
+{END}
+{DOWN}  # edge
+{F2} @2000  # reread: a sound, quiet
+{HOME}
+{DOWN 3}  # citaj.txt
+{F3} @3000
+{+} @1500  # font larger: sound and size
+- @1500  # smaller
+^0 @1500  # stored size
+%{ENTER} @2000  # full screen on
+{ESC} @2000  # full screen off, said
+{F2} @1500  # reload: a sound
+{ESC} @2000  # close Lister
+%{F7} @2500  # search
+{TAB}
+{TAB}  # the ">>" beside Traži u
+{ESC} @1500
+{TAB}
+{HOME}
+{DOWN 3}
+{TAB}
+{HOME}
+{DOWN 5}
+! [Tc]::Cmd(2022)
+! Start-Sleep 3
+{TAB}
+{TAB}
+{TAB}
+{TAB}  # ">>" beside the left path
+{TAB}
+{TAB}
+{TAB}
+{TAB}  # Sljedeća razlika
+{SPACE} @2000  # difference without the status line
+{ESC} @2000
