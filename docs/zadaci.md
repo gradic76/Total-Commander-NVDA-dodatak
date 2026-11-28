@@ -38,7 +38,18 @@ Stanje 2026-11-26.
 1. Micanje oznake ne kaže "nije odabrano" (stvar ukusa, Gordan 2026-11-26: razmislit ćemo).
 2. Položaj na svakoj strelici prema NVDA-ovoj postavci (prijedlog: ostaviti).
 3. Lister: čitaj sve u Sandboxu stane nakon prvog retka (vjerojatno nijemi sintetizator); poslušati.
-4. Gumbi ">>" u dijalozima (pretraga, usklađivanje, usporedba, atributi) i dalje se čitaju kao ">>"; JAWS ih je u većini zvao "Pregledaj", ali u atributima i Konfiguraciji nisu pregledavanje. Prijedlog: ime po polju uz koje stoje.
+4. Zvukovi (rub popisa, ponovno čitanje, veličina slova) su tonovi, jer JAWS-ove datoteke pripadaju Freedom Scientificu; odobriti ili zamijeniti uhom.
+5. Lister, plus i minus: mijenja li TC u tekstnom načinu uopće veličinu slova (dodatak uvijek mjeri 11 točaka).
+6. Lister, Ctrl+strelica gore/dolje: Lister ne pomiče kursor, samo prikaz, pa NVDA čita isti odlomak (izmjereno 2026-11-28). Oponašati odlomke ili ostaviti?
+
+## Posebna faza (Gordan, 2026-11-28): usporedba, usklađivanje, višestruko preimenovanje
+
+Čitaju se, ali je praćenje razlika i redaka konfuzno (koje okno, skače li fokus, ponavljanje). Gordan ima ideje za NVDA i JAWS; radi se zajedno, kasnije.
+
+## Odluke 2026-11-28
+
+- Gumbi ">>": ime polja uz koje stoje i "pregledaj" (napravljeno; u atributima i Konfiguraciji nisu pregledavanje).
+- "Nije odabrano" pri micanju oznake: odluka zajedno s JAWS skriptom.
 
 ## Sljedeće
 
