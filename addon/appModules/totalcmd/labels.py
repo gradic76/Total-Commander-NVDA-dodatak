@@ -264,16 +264,38 @@ def _groupCaption(hwnd):
 	return ""
 
 
+def _previousInTabOrder(target):
+	"""The visible sibling window before a control in the tab order (z-order), or 0."""
+	w = _user32.GetWindow(target, _GW_HWNDPREV)
+	for _i in range(20):
+		if not w:
+			return 0
+		if winUser.isWindowVisible(w):
+			return w
+		w = _user32.GetWindow(w, _GW_HWNDPREV)
+	return 0
+
+
 def _labelAt(target, root):
 	t = _rect(target)
 	middle = (t.top + t.bottom) // 2
+	# First the check box or option button just before the field in the tab order, in its row
+	# (JAWS script's rule). Geometry alone failed on the author's screen at 150 %: the check box
+	# "Dodatni redci ispod kursora:" reaches under the field, and another one was taken (2026-11-28).
+	previous = _previousInTabOrder(target)
+	if previous and winUser.getClassName(previous) == "Button" and not _childWindows(previous):
+		caption = winUser.getWindowText(previous).replace("&", "").strip()
+		p = _rect(previous)
+		if caption and caption != _BROWSE_CAPTION and p.top - _LAYOUT_ROW_SLACK <= middle <= p.bottom + _LAYOUT_ROW_SLACK:
+			return caption
 	candidates = _labelCandidates(root)
 	best = None
 	for (left, top, right, bottom), text in candidates:
 		if (left, top, right, bottom) == (t.left, t.top, t.right, t.bottom):
 			continue
-		if top - _LAYOUT_ROW_SLACK <= middle <= bottom + _LAYOUT_ROW_SLACK and right <= t.left + 2:
-			gap = t.left - right
+		# Left of the field in its row; a label reaching under the field counts as touching it.
+		if top - _LAYOUT_ROW_SLACK <= middle <= bottom + _LAYOUT_ROW_SLACK and left < t.left:
+			gap = max(0, t.left - right)
 			if gap <= _LAYOUT_LEFT_GAP and (best is None or gap < best[0]):
 				best = (gap, text)
 	if best:

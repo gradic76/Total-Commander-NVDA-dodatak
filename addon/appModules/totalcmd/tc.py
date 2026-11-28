@@ -47,6 +47,7 @@ _RDW_ALLCHILDREN = 0x80
 _user32.GetWindow.argtypes = (wintypes.HWND, wintypes.UINT)
 _user32.GetWindow.restype = wintypes.HWND
 _GW_HWNDNEXT = 2
+_GW_HWNDPREV = 3
 _GW_CHILD = 5
 
 # WM_USER+50: TC returns window handles and numbers (measured 2026-11-26, docs\stanje.md).
@@ -287,4 +288,4 @@ def _controlWords(hwnd):
 
 
 
-__all__ = ["CATEGORY", "_PRODUCT_NAME", "_SOUNDS", "_sound", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_STATUS", "_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords", "_ensureInsertProfile", "_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]
+__all__ = ["CATEGORY", "_GW_HWNDPREV", "_PRODUCT_NAME", "_SOUNDS", "_sound", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_STATUS", "_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords", "_ensureInsertProfile", "_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]
