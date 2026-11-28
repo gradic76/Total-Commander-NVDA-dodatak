@@ -1,0 +1,24 @@
+# Multi-Rename review (NVDA+Shift+V): mark three files, a mask that changes the names, the table.
+! Add-Type -Path C:\app\tc.cs
+{HOME}
+{DOWN 3}
+{SPACE}
+~{DOWN}
+{SPACE}
+~{DOWN}
+{SPACE}
+! [Tc]::Cmd(2400)
+! Start-Sleep 3
+! Set-Clipboard '[N]-novo'
+^a
+^v @1500  # the mask: name and "-novo"
+NVDA++v @3000  # the review
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{ESC} @1500
+{ESC} @1500

@@ -33,6 +33,7 @@ from .lister import *  # noqa: F401,F403
 from .compare import *  # noqa: F401,F403
 from .sync import *  # noqa: F401,F403
 from .labels import *  # noqa: F401,F403
+from .review import *  # noqa: F401,F403
 
 
 class MainWindow(IAccessible):
@@ -325,6 +326,17 @@ class AppModule(appModuleHandler.AppModule):
 			# Rereading the panel: a sound, and the panel's repeated item stays quiet (JAWS script).
 			_sound("reread")
 			self._viewQuietUntil = time.monotonic() + _VIEW_QUIET_SECONDS
+
+	@script(
+		# Translators: input help for NVDA+Shift+V.
+		description=_("In Multi-Rename, shows all old and new names in a virtual window for detailed review"),
+		gesture="kb:NVDA+shift+v",
+	)
+	def script_review(self, gesture):
+		fg = api.getForegroundObject()
+		if not fg or not reviewWindow(fg.windowHandle):
+			# Translators: NVDA+Shift+V where there is nothing to review.
+			ui.message(_("Not available"))
 
 	def _inMainWindow(self):
 		fg = api.getForegroundObject()

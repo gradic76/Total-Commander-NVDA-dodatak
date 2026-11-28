@@ -328,3 +328,18 @@ msgstr "Povijest naredbenog retka"
 #. Translators: Configuration, Columns: the time format box.
 msgid "Time format"
 msgstr "Format vremena"
+
+#. Translators: column headers of the Multi-Rename review table.
+msgid "Old name"
+msgstr "Staro ime"
+
+msgid "New name"
+msgstr "Novo ime"
+
+#. Translators: the summary above the Multi-Rename review table.
+msgid "{changed} of {total} names change"
+msgstr "Mijenja se {changed} od {total} imena"
+
+#. Translators: input help for NVDA+Shift+V.
+msgid "In Multi-Rename, shows all old and new names in a virtual window for detailed review"
+msgstr "U višestrukom preimenovanju prikazuje sva stara i nova imena u virtualnom prozoru za detaljan pregled"

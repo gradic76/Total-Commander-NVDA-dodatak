@@ -79,6 +79,8 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 ## Višestruko preimenovanje
 
+- NVDA+Shift+V (u JAWS-u Insert+Shift+V; tipka čitača, dakle onaj Insert koji je u TC-u NVDA tipka, ili Caps Lock): virtualni prozor s tablicom svih datoteka, staro i novo ime u cijelosti, i sažetak koliko se imena mijenja. U njemu radi sve NVDA-ovo kretanje (znak po znak, s interpunkcijom; tablično Ctrl+Alt+strelice; traženje). Escape vraća u preimenovanje. Prvi prijedlog (2026-11-28); slijede usklađivanje i usporedba.
+
 - Redak pregleda: staro i novo ime ("citaj.txt, citaj.txt"). Gumb sa slikom: "Učitaj ili uredi imena". (Isto u JAWS-u.)
 - U usklađivanju mapa polja i gumbi bez imena: "Lijeva mapa", "Desna mapa", "Maska datoteka", "Filter datoteka", "Spremljene usporedbe". (Isto u JAWS-u.)
 
