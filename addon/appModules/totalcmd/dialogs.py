@@ -91,7 +91,9 @@ def _dialogIntro(hwnd, cls, redraw=False):
 
 
 _COUNTS = re.compile(r"^\d[\d.,]* / \d")
-_TIME = re.compile(r"\d+:\d\d")
+# The operation line: "Kopiraj: 34.615 Kbajta/s, 37 m" (author's screen, 2026-11-28): a speed per
+# second ("/s") followed by a comma and the time left in TC's own form ("37 m").
+_SPEED_TIME = re.compile(r"/s\s*,\s*(.+)$")
 _PERCENT = re.compile(r"^\d{1,3} ?%$")
 
 
@@ -99,8 +101,8 @@ def _progressParts(hwnd):
 	"""(total percent, file percent, counts, time left, current file name), from the painted
 	lines, only in their exact forms (author, 2026-11-28: the reading mixed up percents, counts
 	and minutes): a line that is only a percent; the first path is the source; a line starting with
-	"<number> / <number>" the counts, and the time left the part after the last comma of a line
-	that holds a time ("00:01:23"); anything else is left out rather than guessed."""
+	"<number> / <number>" the counts; the time left after the speed ("/s, 37 m"); anything else
+	is left out rather than guessed."""
 	percents = []
 	counts = timeLeft = fileName = ""
 	for line in _windowLines(hwnd, redraw=True):
@@ -112,8 +114,8 @@ def _progressParts(hwnd):
 				fileName = line.replace("/", "\\").rsplit("\\", 1)[-1]
 		elif not counts and _COUNTS.match(line):
 			counts = line
-		elif not timeLeft and "," in line and _TIME.search(line.rsplit(",", 1)[-1]):
-			timeLeft = line.rsplit(",", 1)[-1].strip()
+		elif not timeLeft and _SPEED_TIME.search(line):
+			timeLeft = _SPEED_TIME.search(line).group(1).strip()
 	# The total from the sizes in the counts line: a lone painted percent line was the current
 	# file's while the total's was being repainted ("Ukupno 76 %" at the start of 15,000 files,
 	# author, 2026-11-28). Two percent lines: the current file, then the total (JAWS script).
