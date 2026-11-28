@@ -82,6 +82,13 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Redak pregleda: staro i novo ime ("citaj.txt, citaj.txt"). Gumb sa slikom: "Učitaj ili uredi imena". (Isto u JAWS-u.)
 - U usklađivanju mapa polja i gumbi bez imena: "Lijeva mapa", "Desna mapa", "Maska datoteka", "Filter datoteka", "Spremljene usporedbe". (Isto u JAWS-u.)
 
+## Konfiguracija i drugi TC-ovi dijalozi
+
+- Polja, odabirni okviri i gumbi bez imena dobivaju natpis po položaju (opće pravilo, kao u JAWS-u): potvrdni okvir ili iscrtani tekst lijevo u istom retku, inače natpis neposredno iznad, inače ime grupe. Npr. "Ograniči širinu zaglavlja kartice na: uređivanje 32", "Automatski nastavi prijenos... za: uređivanje 30" (TC je davao samo "s"), "Veličina ikona 32x32". Tekst popisa stranica i drugih polja ne uzima se kao natpis.
+- Gumb ">>" uz polje s putanjom: ime polja i "pregledaj". Gumbi ">>" uz boje (bez polja s putanjom): ime okvira boje ("Boja slova"). Gumb "+": natpis lijevo i "+".
+- Potvrdni okvir bez natpisa (Boje): ime gumba desno od njega ("Odredi boju prema vrsti datoteke..."). Okvir formata vremena ("hh:mm"): "Format vremena".
+- Još nije: imena boja umjesto brojeva u okvirima boja (paleta je izmjerena u JAWS projektu).
+
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.

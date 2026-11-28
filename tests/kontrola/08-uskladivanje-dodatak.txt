@@ -1,45 +1,46 @@
-﻿finished: True after 72 s
+﻿finished: True after 74 s
 nvda errors: 7 (see -LogFile for the full log)
-15:47:55.790 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:48:03.321     Radna površina | popis
-15:48:07.953 >>> nvda running: True
-15:48:12.557     Total Commander
-15:48:12.558     LIJEVO  | popis
-15:48:12.560     .. proba
-15:48:15.222     .. proba
-15:48:15.907 >>> RUN Add-Type -Path C:\app\tc.cs
-15:48:15.990 >>> RUN [Tc]::Cmd(2020)
-15:48:16.001 >>> RUN Start-Sleep 3
-15:48:16.193     Uskladi mape
-15:48:16.201     Usporedi | gumb | Alt+ | u
-15:48:19.070 >>> KEY {ENTER}
-15:48:19.291     popis
-15:48:19.293     citaj.txt | samo lijevo
-15:48:23.192 >>> KEY NVDA+{TAB}
-15:48:23.280     citaj.txt | samo lijevo | stavka popisa | fokusirano
-15:48:24.924 >>> KEY {DOWN}
-15:48:24.973     razlika.txt | različito
-15:48:26.630 >>> KEY {DOWN}
-15:48:26.669     samo desno.txt | samo desno
-15:48:28.326 >>> KEY {DOWN}
-15:48:28.357     Mapa A\\
-15:48:30.035 >>> KEY {DOWN}
-15:48:30.071     a2.txt | samo lijevo
-15:48:31.736 >>> KEY {UP 3}  (razlika.txt)
-15:48:31.768     Mapa A\\
-15:48:31.851     samo desno.txt | samo desno
-15:48:31.926     razlika.txt | različito
-15:48:33.597 >>> KEY NVDA+{UP}
-15:48:33.667     2 UNEQ razlika.txt 25 28.11.26 15:47:42 | 28.11.26 15:47:42 36 razlika.txt
-15:48:35.398 >>> KEY {SPACE}  (change the direction)
-15:48:35.453     razlika.txt | slijeva nadesno
-15:48:37.038 >>> KEY {SPACE}
-15:48:37.082     razlika.txt | zdesna nalijevo
-15:48:38.677 >>> KEY ^+e  (show equal off)
-15:48:38.861     razlika.txt | zdesna nalijevo
-15:48:39.178     prikaži jednake | Pronađeno datoteka: 7 (Identično: 2 | Različito: 1 | Samo lijevo: 3 | Samo desno: 1)
-15:48:41.547 >>> KEY ^+e  (on)
-15:48:41.701     razlika.txt | zdesna nalijevo
-15:48:42.012     prikaži jednake | Pronađeno datoteka: 5/7 (Identično: 0/2 | Različito: 1 | Samo lijevo: 3 | Samo desno: 1) 2
-15:48:44.371 >>> KEY {ESC}
-15:48:47.936 >>> quitting nvda
+18:44:46.317 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:44:52.945     NVDA se učitava. Molimo pričekajte...
+18:44:55.624     Radna površina | popis
+18:44:58.460 >>> nvda running: True
+18:45:03.094     Total Commander
+18:45:03.095     LIJEVO  | popis
+18:45:03.096     .. proba
+18:45:05.223     .. proba
+18:45:06.572 >>> RUN Add-Type -Path C:\app\tc.cs
+18:45:06.663 >>> RUN [Tc]::Cmd(2020)
+18:45:06.675 >>> RUN Start-Sleep 3
+18:45:06.887     Uskladi mape
+18:45:06.895     Usporedi | gumb | Alt+ | u
+18:45:09.743 >>> KEY {ENTER}
+18:45:09.955     popis
+18:45:09.957     citaj.txt | samo lijevo
+18:45:13.847 >>> KEY NVDA+{TAB}
+18:45:13.923     citaj.txt | samo lijevo | stavka popisa | fokusirano
+18:45:15.571 >>> KEY {DOWN}
+18:45:15.614     razlika.txt | različito
+18:45:17.276 >>> KEY {DOWN}
+18:45:17.309     samo desno.txt | samo desno
+18:45:18.969 >>> KEY {DOWN}
+18:45:19.000     Mapa A\\
+18:45:20.677 >>> KEY {DOWN}
+18:45:20.711     a2.txt | samo lijevo
+18:45:22.382 >>> KEY {UP 3}  (razlika.txt)
+18:45:22.421     Mapa A\\
+18:45:22.490     samo desno.txt | samo desno
+18:45:22.553     razlika.txt | različito
+18:45:24.213 >>> KEY NVDA+{UP}
+18:45:24.284     2 UNEQ razlika.txt 25 28.11.26 18:44:32 | 28.11.26 18:44:32 36 razlika.txt
+18:45:26.013 >>> KEY {SPACE}  (change the direction)
+18:45:26.063     razlika.txt | slijeva nadesno
+18:45:27.655 >>> KEY {SPACE}
+18:45:27.694     razlika.txt | zdesna nalijevo
+18:45:29.270 >>> KEY ^+e  (show equal off)
+18:45:29.430     razlika.txt | zdesna nalijevo
+18:45:29.734     prikaži jednake | Pronađeno datoteka: 7 (Identično: 2 | Različito: 1 | Samo lijevo: 3 | Samo desno: 1)
+18:45:32.084 >>> KEY ^+e  (on)
+18:45:32.227     razlika.txt | zdesna nalijevo
+18:45:32.549     prikaži jednake | Pronađeno datoteka: 5/7 (Identično: 0/2 | Različito: 1 | Samo lijevo: 3 | Samo desno: 1) 2
+18:45:34.892 >>> KEY {ESC}
+18:45:38.419 >>> quitting nvda

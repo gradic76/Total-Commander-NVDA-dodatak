@@ -1,38 +1,39 @@
-﻿finished: True after 66 s
-nvda errors: 8 (see -LogFile for the full log)
-15:45:24.563 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:45:31.893     Radna površina | popis
-15:45:36.732 >>> nvda running: True
-15:45:41.069     Total Commander
-15:45:41.070     LIJEVO  | popis
-15:45:41.072     .. proba
-15:45:43.990     .. proba
-15:45:44.629 >>> KEY {HOME}
-15:45:44.663     .. proba
-15:45:46.339 >>> KEY {DOWN 3}
-15:45:46.375     Mapa A | 1 od 5
-15:45:46.450     Mapa B | 2 od 5
-15:45:46.534     citaj.txt | 3 od 5
-15:45:48.191 >>> KEY {SPACE}
-15:45:48.229     odabrano citaj.txt | 3 od 5
-15:45:49.933 >>> KEY {DOWN}
-15:45:49.969     isto.txt | 4 od 5
-15:45:51.633 >>> KEY {SPACE}
-15:45:51.667     odabrano isto.txt | 4 od 5
-15:45:53.357 >>> KEY {F3}
-15:45:53.630     Lister | citaj.txt | uređivanje | Prvi redak teksta. /
-15:45:56.444 >>> KEY n
-15:45:56.494     Lister | isto.txt
-15:45:58.981 >>> KEY {F11}
-15:45:59.342     Uvećani prozor uključeno
-15:46:01.011 >>> KEY {F11}
-15:46:01.357     Uvećani prozor isključeno
-15:46:03.031 >>> KEY %{ENTER}
-15:46:03.473     Cijeli zaslon uključeno
-15:46:05.271 >>> KEY %{ENTER}
-15:46:05.665     Cijeli zaslon isključeno
-15:46:07.480 >>> KEY {ESC}
-15:46:07.544     Total Commander
-15:46:07.560     LIJEVO  | popis
-15:46:07.561     odabrano isto.txt | 4 od 5
-15:46:11.024 >>> quitting nvda
+﻿finished: True after 68 s
+nvda errors: 6 (see -LogFile for the full log)
+18:42:11.069 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:42:17.134     NVDA se učitava. Molimo pričekajte...
+18:42:20.031     Radna površina | popis
+18:42:23.218 >>> nvda running: True
+18:42:27.865     Total Commander
+18:42:27.867     LIJEVO  | popis
+18:42:27.868     .. proba
+18:42:29.817     .. proba
+18:42:31.308 >>> KEY {HOME}
+18:42:31.346     .. proba
+18:42:33.018 >>> KEY {DOWN 3}
+18:42:33.048     Mapa A | 1 od 5
+18:42:33.118     Mapa B | 2 od 5
+18:42:33.194     citaj.txt | 3 od 5
+18:42:34.859 >>> KEY {SPACE}
+18:42:34.896     odabrano citaj.txt | 3 od 5
+18:42:36.580 >>> KEY {DOWN}
+18:42:36.615     isto.txt | 4 od 5
+18:42:38.287 >>> KEY {SPACE}
+18:42:38.321     odabrano isto.txt | 4 od 5
+18:42:40.001 >>> KEY {F3}
+18:42:40.300     Lister | citaj.txt | uređivanje | Prvi redak teksta. /
+18:42:43.111 >>> KEY n
+18:42:43.146     Lister | isto.txt
+18:42:45.633 >>> KEY {F11}
+18:42:45.980     Uvećani prozor uključeno
+18:42:47.654 >>> KEY {F11}
+18:42:48.002     Uvećani prozor isključeno
+18:42:49.681 >>> KEY %{ENTER}
+18:42:50.107     Cijeli zaslon uključeno
+18:42:51.909 >>> KEY %{ENTER}
+18:42:52.300     Cijeli zaslon isključeno
+18:42:54.123 >>> KEY {ESC}
+18:42:54.235     Total Commander
+18:42:54.245     LIJEVO  | popis
+18:42:54.247     odabrano isto.txt | 4 od 5
+18:42:57.697 >>> quitting nvda

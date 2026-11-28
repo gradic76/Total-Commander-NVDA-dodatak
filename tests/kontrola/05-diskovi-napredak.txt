@@ -1,77 +1,75 @@
-﻿finished: True after 109 s
-nvda errors: 6 (see -LogFile for the full log)
-15:40:53.500 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:41:01.043     Radna površina | popis
-15:41:05.629 >>> nvda running: True
-15:41:09.876     Total Commander
-15:41:09.877     LIJEVO  | popis
-15:41:09.879     .. proba
-15:41:13.175     .. proba
-15:41:13.455 >>> KEY %{F1}  (drive menu)
-15:41:13.673     odabirni okvir | c Lokalni disk | rasklopljeno
-15:41:15.683 >>> KEY {DOWN}
-15:41:15.724     Total Commander
-15:41:15.725     popis
-15:41:15.727     Ovaj PC
-15:41:17.390 >>> KEY {DOWN}
-15:41:17.438     Dokumenti
-15:41:19.092 >>> KEY {DOWN}
-15:41:19.136     Mreža
-15:41:20.797 >>> KEY {ESC}
-15:41:20.933     Total Commander
-15:41:20.934     LIJEVO  | popis
-15:41:20.935     .. proba
-15:41:22.415 >>> KEY {ESC}
-15:41:23.948 >>> KEY {HOME}
-15:41:23.977     .. proba
-15:41:25.637 >>> KEY {DOWN 4}  (isto.txt)
-15:41:25.676     Mapa A | 1 od 5
-15:41:25.750     Mapa B | 2 od 5
-15:41:25.831     citaj.txt | 3 od 5
-15:41:25.910     isto.txt | 4 od 5
-15:41:27.575 >>> KEY {F8}  (delete question with the title)
-15:41:27.682     Total Commander. Želite li zaista premjestiti odabranu datoteku isto.txt u kantu za smeće?
-15:41:27.686     Da | gumb | Alt+ | d
-15:41:30.111 >>> KEY {ESC}
-15:41:30.299     Total Commander
-15:41:30.323     LIJEVO  | popis
-15:41:30.324     isto.txt | 4 od 5
-15:41:32.148 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
-15:41:35.133 >>>   = made
-15:41:35.144 >>> KEY ^r
-15:41:37.365 >>> KEY {HOME}
-15:41:37.392     .. proba
-15:41:39.071 >>> KEY {DOWN 3}  (Velika)
-15:41:39.100     Mapa A | 1 od 6
-15:41:39.178     Mapa B | 2 od 6
-15:41:39.258     Velika | 3 od 6
-15:41:40.928 >>> KEY {F5}
-15:41:41.250     Total Commander
-15:41:41.251     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
-15:41:41.255     uređivanje | odabrano je C:\\app\\proba\\desno\\*.*
-15:41:42.460 >>> KEY {ENTER}  (start copying)
-15:41:42.737     nedostupno
-15:41:42.754     Total Commander
-15:41:42.759     Poništi | gumb
-15:41:43.179 >>> KEY +{TAB}  (to Zaustavi (pause))
-15:41:43.261     Zaustavi | gumb
-15:41:43.585 >>> KEY {SPACE}  (pause; wait for the periodic report)
-15:41:43.634     pritisnuto
-15:41:43.653     Pokreni
-15:42:07.778     datoteka 1741.bin | Ukupno 13 %
-15:42:10.704 >>> KEY NVDA+{END}  (summary)
-15:42:10.779     Ukupno 13 % | datoteka 100 % | 825 / 6.001 787 | 7 MB / 5.722 | 0 MB
-15:42:12.904 >>> KEY {SPACE}  (resume: no automatic percentages)
-15:42:12.935     pritisnuto
-15:42:12.999     Zaustavi
-15:42:16.040 >>> KEY {ESC}  (cancel)
-15:42:16.141     Prekinuto od strane korisnika!
-15:42:16.143     Total Commander
-15:42:16.149     Potvrdi (Stani) | gumb
-15:42:17.558 >>> KEY {ENTER}  (confirm)
-15:42:17.625     Total Commander
-15:42:17.634     Zaustavi | gumb
-15:42:17.796     Total Commander
-15:42:17.829     LIJEVO  | popis
-15:42:17.831     Velika | 3 od 6
-15:42:21.076 >>> quitting nvda
+﻿finished: True after 108 s
+nvda errors: 9 (see -LogFile for the full log)
+18:37:37.534 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:37:45.860     Radna površina | popis
+18:37:49.683 >>> nvda running: True
+18:37:54.356     Total Commander
+18:37:54.357     LIJEVO  | popis
+18:37:54.359     .. proba
+18:37:56.598     .. proba
+18:37:57.878 >>> KEY %{F1}  (drive menu)
+18:37:58.095     odabirni okvir | c Lokalni disk | rasklopljeno
+18:38:00.112 >>> KEY {DOWN}
+18:38:00.157     popis
+18:38:00.160     Ovaj PC
+18:38:01.821 >>> KEY {DOWN}
+18:38:01.867     Dokumenti
+18:38:03.526 >>> KEY {DOWN}
+18:38:03.575     Mreža
+18:38:05.216 >>> KEY {ESC}
+18:38:05.336     LIJEVO  | popis
+18:38:05.338     .. proba
+18:38:06.808 >>> KEY {ESC}
+18:38:08.330 >>> KEY {HOME}
+18:38:08.362     .. proba
+18:38:10.027 >>> KEY {DOWN 4}  (isto.txt)
+18:38:10.060     Mapa A | 1 od 5
+18:38:10.141     Mapa B | 2 od 5
+18:38:10.215     citaj.txt | 3 od 5
+18:38:10.297     isto.txt | 4 od 5
+18:38:11.946 >>> KEY {F8}  (delete question with the title)
+18:38:12.055     Total Commander. Želite li zaista premjestiti odabranu datoteku isto.txt u kantu za smeće?
+18:38:12.057     Da | gumb | Alt+ | d
+18:38:14.474 >>> KEY {ESC}
+18:38:14.656     Total Commander
+18:38:14.680     LIJEVO  | popis
+18:38:14.681     isto.txt | 4 od 5
+18:38:16.506 >>> RUN $d = 'C:\app\proba\lijevo\Velika'; [void][IO.Directory]::CreateDirectory($d); $b = New-Obj...
+18:38:19.691 >>>   = made
+18:38:19.704 >>> KEY ^r
+18:38:21.916 >>> KEY {HOME}
+18:38:21.946     .. proba
+18:38:23.603 >>> KEY {DOWN 3}  (Velika)
+18:38:23.631     Mapa A | 1 od 6
+18:38:23.699     Mapa B | 2 od 6
+18:38:23.757     Velika | 3 od 6
+18:38:25.409 >>> KEY {F5}
+18:38:25.701     Total Commander
+18:38:25.702     Kopiraj 1 datoteka u  | odabirni okvir | sklopljeno
+18:38:25.704     uređivanje | odabrano je C:\\app\\proba\\desno\\*.*
+18:38:26.937 >>> KEY {ENTER}  (start copying)
+18:38:27.227     nedostupno
+18:38:27.241     Total Commander
+18:38:27.244     Poništi | gumb
+18:38:27.670 >>> KEY +{TAB}  (to Zaustavi (pause))
+18:38:27.755     Zaustavi | gumb
+18:38:28.077 >>> KEY {SPACE}  (pause; wait for the periodic report)
+18:38:28.127     pritisnuto
+18:38:28.145     Pokreni
+18:38:52.280     datoteka 1712.bin | Ukupno 13 %
+18:38:55.193 >>> KEY NVDA+{END}  (summary)
+18:38:55.264     Ukupno 13 % | datoteka 100 % | 793 / 6.001 757 | 2 MB / 5.722 | 0 MB
+18:38:57.380 >>> KEY {SPACE}  (resume: no automatic percentages)
+18:38:57.412     pritisnuto
+18:38:57.460     Zaustavi
+18:39:00.493 >>> KEY {ESC}  (cancel)
+18:39:00.598     Prekinuto od strane korisnika!
+18:39:00.600     Total Commander
+18:39:00.605     Potvrdi (Stani) | gumb
+18:39:02.011 >>> KEY {ENTER}  (confirm)
+18:39:02.068     Total Commander
+18:39:02.078     Zaustavi | gumb
+18:39:02.236     Total Commander
+18:39:02.265     LIJEVO  | popis
+18:39:02.268     Velika | 3 od 6
+18:39:05.537 >>> quitting nvda

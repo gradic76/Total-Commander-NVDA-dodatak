@@ -1,71 +1,71 @@
-﻿finished: True after 82 s
-nvda errors: 6 (see -LogFile for the full log)
-15:46:31.873 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:46:39.723     Radna površina | popis
-15:46:44.008 >>> nvda running: True
-15:46:48.378     Total Commander
-15:46:48.379     LIJEVO  | popis
-15:46:48.381     .. proba
-15:46:51.614     .. proba
-15:46:51.892 >>> RUN Add-Type -Path C:\app\tc.cs
-15:46:51.985 >>> KEY {TAB}
-15:46:52.102     DESNO  | popis
-15:46:52.103     .. proba
-15:46:53.676 >>> KEY {HOME}
-15:46:53.706     .. proba
-15:46:55.381 >>> KEY {DOWN 3}  (right: razlika.txt)
-15:46:55.420     Mapa A | 1 od 4
-15:46:55.499     isto.txt | 2 od 4
-15:46:55.573     razlika.txt | 3 od 4
-15:46:57.236 >>> KEY {TAB}
-15:46:57.287     LIJEVO  | popis
-15:46:57.289     .. proba
-15:46:58.874 >>> KEY {HOME}
-15:46:58.908     .. proba
-15:47:00.579 >>> KEY {DOWN 5}  (left: razlika.txt)
-15:47:00.613     Mapa A | 1 od 5
-15:47:00.693     Mapa B | 2 od 5
-15:47:00.772     citaj.txt | 3 od 5
-15:47:00.856     isto.txt | 4 od 5
-15:47:00.935     razlika.txt | 5 od 5
-15:47:02.598 >>> RUN [Tc]::Cmd(2022)
-15:47:02.616 >>> RUN Start-Sleep 3
-15:47:03.087     Usporedi sadržaj
-15:47:03.102     C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
-15:47:03.104     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
-15:47:03.143     1:Jedan | 2:Dva | 3:Tri | 4:Cetiri | 5:
-15:47:05.643 >>> KEY {TAB}  (right pane)
-15:47:05.683     1:Jedan | 2:Dva i pol | 3:Tri | 4:Cetiri | 5:Pet | 6:
-15:47:07.268 >>> KEY {TAB}  (difference pane)
-15:47:07.309     2:Dva | 2:Dva i pol
-15:47:08.893 >>> KEY {TAB}
-15:47:08.940     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
-15:47:10.522 >>> KEY {TAB}
-15:47:10.565     Pregledaj | gumb
-15:47:12.156 >>> KEY {TAB}
-15:47:12.206     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
-15:47:13.795 >>> KEY {TAB}
-15:47:13.833     Pregledaj | gumb
-15:47:15.417 >>> KEY {TAB}
-15:47:15.457     Usporedi | gumb | Alt+ | u
-15:47:17.039 >>> KEY {TAB}  (Sljedeća razlika)
-15:47:17.078     Sljedeća razlika | gumb | Alt+ | s
-15:47:18.677 >>> KEY {SPACE}
-15:47:18.725     pritisnuto
-15:47:19.048     5: | 5:Pet
-15:47:20.815 >>> KEY +{TAB}  (Usporedi... back to Prethodna? (Tab order: Usporedi, Sljedeća, Prethodna))
-15:47:20.944     Usporedi | gumb | Alt+ | u
-15:47:22.688 >>> KEY {TAB}
-15:47:22.732     Sljedeća razlika | gumb | Alt+ | s
-15:47:24.328 >>> KEY {TAB}  (Prethodna razlika)
-15:47:24.369     Prethodna razlika | gumb | Alt+ | r
-15:47:25.968 >>> KEY {SPACE}
-15:47:25.999     pritisnuto
-15:47:26.355     2:Dva | 2:Dva i pol
-15:47:28.101 >>> KEY NVDA+b
-15:47:28.167     Usporedi sadržaj | C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
-15:47:31.215 >>> KEY {ESC}
-15:47:31.300     Total Commander
-15:47:31.320     LIJEVO  | popis
-15:47:31.324     razlika.txt | 5 od 5
-15:47:34.746 >>> quitting nvda
+﻿finished: True after 84 s
+nvda errors: 8 (see -LogFile for the full log)
+18:43:20.392 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:43:28.368     Radna površina | popis
+18:43:32.547 >>> nvda running: True
+18:43:37.112     Total Commander
+18:43:37.114     LIJEVO  | popis
+18:43:37.116     .. proba
+18:43:39.450     .. proba
+18:43:40.608 >>> RUN Add-Type -Path C:\app\tc.cs
+18:43:40.705 >>> KEY {TAB}
+18:43:40.839     DESNO  | popis
+18:43:40.840     .. proba
+18:43:42.426 >>> KEY {HOME}
+18:43:42.463     .. proba
+18:43:44.123 >>> KEY {DOWN 3}  (right: razlika.txt)
+18:43:44.155     Mapa A | 1 od 4
+18:43:44.235     isto.txt | 2 od 4
+18:43:44.313     razlika.txt | 3 od 4
+18:43:45.961 >>> KEY {TAB}
+18:43:46.015     LIJEVO  | popis
+18:43:46.017     .. proba
+18:43:47.593 >>> KEY {HOME}
+18:43:47.619     .. proba
+18:43:49.273 >>> KEY {DOWN 5}  (left: razlika.txt)
+18:43:49.309     Mapa A | 1 od 5
+18:43:49.386     Mapa B | 2 od 5
+18:43:49.466     citaj.txt | 3 od 5
+18:43:49.537     isto.txt | 4 od 5
+18:43:49.606     razlika.txt | 5 od 5
+18:43:51.254 >>> RUN [Tc]::Cmd(2022)
+18:43:51.278 >>> RUN Start-Sleep 3
+18:43:51.772     Usporedi sadržaj
+18:43:51.779     C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
+18:43:51.783     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+18:43:51.807     1:Jedan | 2:Dva | 3:Tri | 4:Cetiri | 5:
+18:43:54.298 >>> KEY {TAB}  (right pane)
+18:43:54.344     1:Jedan | 2:Dva i pol | 3:Tri | 4:Cetiri | 5:Pet | 6:
+18:43:55.930 >>> KEY {TAB}  (difference pane)
+18:43:55.972     2:Dva | 2:Dva i pol
+18:43:57.559 >>> KEY {TAB}
+18:43:57.615     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+18:43:59.192 >>> KEY {TAB}
+18:43:59.238     Pregledaj | gumb
+18:44:00.819 >>> KEY {TAB}
+18:44:00.877     >> | uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+18:44:02.440 >>> KEY {TAB}
+18:44:02.484     >> | pregledaj | gumb
+18:44:04.061 >>> KEY {TAB}
+18:44:04.138     Usporedi | gumb | Alt+ | u
+18:44:05.714 >>> KEY {TAB}  (Sljedeća razlika)
+18:44:05.748     Sljedeća razlika | gumb | Alt+ | s
+18:44:07.332 >>> KEY {SPACE}
+18:44:07.381     pritisnuto
+18:44:07.619     5: | 5:Pet
+18:44:09.468 >>> KEY +{TAB}  (Usporedi... back to Prethodna? (Tab order: Usporedi, Sljedeća, Prethodna))
+18:44:09.585     Usporedi | gumb | Alt+ | u
+18:44:11.316 >>> KEY {TAB}
+18:44:11.349     Sljedeća razlika | gumb | Alt+ | s
+18:44:12.937 >>> KEY {TAB}  (Prethodna razlika)
+18:44:12.973     Prethodna razlika | gumb | Alt+ | r
+18:44:14.567 >>> KEY {SPACE}
+18:44:14.599     pritisnuto
+18:44:14.919     2:Dva | 2:Dva i pol
+18:44:16.677 >>> KEY NVDA+b
+18:44:16.744     Usporedi sadržaj | C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
+18:44:19.798 >>> KEY {ESC}
+18:44:19.906     Total Commander
+18:44:19.908     LIJEVO  | popis
+18:44:19.912     razlika.txt | 5 od 5
+18:44:23.327 >>> quitting nvda

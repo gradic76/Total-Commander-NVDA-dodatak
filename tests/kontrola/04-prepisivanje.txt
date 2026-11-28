@@ -1,34 +1,34 @@
 ﻿finished: True after 58 s
-nvda errors: 6 (see -LogFile for the full log)
-15:39:54.230 >>> disabled add-ons: addonupdater, extendedtotalcmd
-15:40:01.587     Radna površina | popis
-15:40:06.399 >>> nvda running: True
-15:40:10.837     Total Commander
-15:40:10.839     LIJEVO  | popis
-15:40:10.841     .. proba
-15:40:13.767     .. proba
-15:40:14.365 >>> KEY {HOME}
-15:40:14.405     .. proba
-15:40:16.068 >>> KEY {DOWN 5}  (razlika.txt (exists on the right))
-15:40:16.099     Mapa A | 1 od 5
-15:40:16.178     Mapa B | 2 od 5
-15:40:16.255     citaj.txt | 3 od 5
-15:40:16.335     isto.txt | 4 od 5
-15:40:16.406     razlika.txt | 5 od 5
-15:40:18.057 >>> KEY {F5}
-15:40:18.376     Total Commander
-15:40:18.377     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
-15:40:18.380     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
-15:40:19.653 >>> KEY {ENTER}  (overwrite dialog: summary, then the button)
-15:40:20.060     Total Commander
-15:40:20.066     Zamijeni razlika.txt. Postojeća: 36 bajta | 28.11.2026 15:39:40. Nova: 25 bajta | 28.11.2026 15:39:40.
-15:40:20.069     Zamijeni | gumb | Alt+ | z
-15:40:22.183 >>> KEY {TAB}  (no summary again)
-15:40:22.219     Zamijeni sve | gumb | Alt+ | v
-15:40:23.804 >>> KEY NVDA+b
-15:40:23.882     Total Commander | Zamijeni: C:\\app\\proba\\desno\\razlika.txt | 36 bajta | 28.11.2026 15:39:40. Datotekom: C:\\app\\proba\\lijevo\\razlika.txt | 25 bajta | 28.11.2026 15:39:40.
-15:40:26.924 >>> KEY {ESC}
-15:40:27.053     Total Commander
-15:40:27.055     LIJEVO  | popis
-15:40:27.060     razlika.txt | 5 od 5
-15:40:30.975 >>> quitting nvda
+nvda errors: 8 (see -LogFile for the full log)
+18:36:37.856 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:36:45.886     Radna površina | popis
+18:36:49.997 >>> nvda running: True
+18:36:54.607     Total Commander
+18:36:54.608     LIJEVO  | popis
+18:36:54.610     .. proba
+18:36:56.818     .. proba
+18:36:58.115 >>> KEY {HOME}
+18:36:58.154     .. proba
+18:36:59.836 >>> KEY {DOWN 5}  (razlika.txt (exists on the right))
+18:36:59.875     Mapa A | 1 od 5
+18:36:59.943     Mapa B | 2 od 5
+18:37:00.004     citaj.txt | 3 od 5
+18:37:00.065     isto.txt | 4 od 5
+18:37:00.131     razlika.txt | 5 od 5
+18:37:01.799 >>> KEY {F5}
+18:37:02.144     Total Commander
+18:37:02.145     Kopiraj "razlika.txt" u | odabirni okvir | sklopljeno
+18:37:02.150     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+18:37:03.411 >>> KEY {ENTER}  (overwrite dialog: summary, then the button)
+18:37:03.823     Total Commander
+18:37:03.828     Zamijeni razlika.txt. Postojeća: 36 bajta | 28.11.2026 18:36:23. Nova: 25 bajta | 28.11.2026 18:36:23.
+18:37:03.832     Zamijeni | gumb | Alt+ | z
+18:37:05.939 >>> KEY {TAB}  (no summary again)
+18:37:05.974     Zamijeni sve | gumb | Alt+ | v
+18:37:07.562 >>> KEY NVDA+b
+18:37:07.639     Total Commander | Zamijeni: C:\\app\\proba\\desno\\razlika.txt | 36 bajta | 28.11.2026 18:36:23. Datotekom: C:\\app\\proba\\lijevo\\razlika.txt | 25 bajta | 28.11.2026 18:36:23.
+18:37:10.680 >>> KEY {ESC}
+18:37:10.824     Total Commander
+18:37:10.827     LIJEVO  | popis
+18:37:10.836     razlika.txt | 5 od 5
+18:37:14.716 >>> quitting nvda

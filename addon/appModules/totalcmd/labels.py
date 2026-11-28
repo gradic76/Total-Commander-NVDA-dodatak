@@ -186,7 +186,7 @@ _LAYOUT_LEFT_GAP = 300  # px: how far to the left a label may be
 _LAYOUT_ABOVE_GAP = 28  # px: how far above
 _LAYOUT_ROW_SLACK = 4
 _chunkCache = {}
-_NOT_LABEL_CLASSES = ("LCLListBox", "Edit", "LCLComboBox", "ScrollBar", "msctls_progress32", "ComboLBox")
+_NOT_LABEL_CLASSES = ("LCLListBox", "Edit", "LCLComboBox", "ScrollBar", "msctls_progress32", "ComboLBox", "Button")
 
 
 def _paintedChunks(root):
