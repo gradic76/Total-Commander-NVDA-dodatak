@@ -1,7 +1,7 @@
 # Total Commander add-on for NVDA: detailed review of TC's working windows in a virtual window
 # (NVDA's browseable message): every character can be checked there by NVDA's own navigation
-# (author's idea, 2026-11-28). First: Multi-Rename. The key is NVDA+Shift+V; the JAWS script
-# gets Insert+Shift+V.
+# (author's idea, 2026-11-28). First: Multi-Rename. The key is Alt+Shift+V for now (NVDA+Shift+V was taken);
+# the JAWS script gets the same.
 # Design and project: Nemoguća vizija. Code: Claude (Anthropic). GPL-2.0, see LICENSE.txt.
 
 import html

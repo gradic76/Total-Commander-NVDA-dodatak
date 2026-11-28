@@ -1,0 +1,12 @@
+# Review key Alt+Shift+V.
+{HOME}
+{DOWN 3}
+{SPACE}
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2400)
+! Start-Sleep 3
+%+v @3000
+~{DOWN}
+~{DOWN}
+~{ESC} @1500
+{ESC} @1500

@@ -330,7 +330,8 @@ class AppModule(appModuleHandler.AppModule):
 	@script(
 		# Translators: input help for NVDA+Shift+V.
 		description=_("In Multi-Rename, shows all old and new names in a virtual window for detailed review"),
-		gesture="kb:NVDA+shift+v",
+		# NVDA+Shift+V turned out to be taken (formatting information, author 2026-11-28); for now ours.
+		gesture="kb:alt+shift+v",
 	)
 	def script_review(self, gesture):
 		fg = api.getForegroundObject()
