@@ -1,0 +1,1622 @@
+finished: True after 109 s
+nvda errors: 6 (see -LogFile for the full log)
+18:08:07.274 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:08:13.710     NVDA se uüitava. Molimo priüekajte...
+18:08:16.120     Radna povrÁina | popis
+18:08:17.453     KoÁ za smeÜe | nije odabrano | 1 od 4
+18:08:19.437 >>> nvda running: True
+18:08:23.872     Total Commander
+18:08:23.873     LIJEVO  | popis
+18:08:23.875     .. proba
+18:08:27.394 >>> RUN Add-Type -Path C:\app\tc.cs
+18:08:27.476 >>> RUN [Tc]::Cmd(490)
+18:08:27.488 >>> RUN Start-Sleep 3
+18:08:27.687     OpÜa podeÁavanja
+18:08:27.689     popis
+18:08:27.691     Izgled
+18:08:30.520 >>> RUN "=== page 1"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:30.599 >>>   = === page 1
+18:08:30.610 >>>   =     popis '' focused
+18:08:30.620 >>>   =             grupiranje ''
+18:08:30.629 >>>   =                 potvrdni okvir 'Windows XP pozadina (izbornik i sve trake)'
+18:08:30.639 >>>   =                 potvrdni okvir 'PloÁno suüelje (vrpca s gumbima se posebno podeÁava)'
+18:08:30.647 >>>   =             grupiranje 'Izgled programa'
+18:08:30.657 >>>   =                 potvrdni okvir 'Pokreni naredbeni redak samo kada je fokusiran"'
+18:08:30.668 >>>   =                 potvrdni okvir 'Prikaßi vrpcu s gumbima 2 (okomitu)'
+18:08:30.677 >>>   =                 potvrdni okvir 'Automatsko otvaranje kad je miÁ iznad'
+18:08:30.686 >>>   =                 potvrdni okvir 'Prikaz klikabilnih dijelova staze (breadcrumb vrpca)'
+18:08:30.695 >>>   =                 potvrdni okvir 'Prikaz kartica mapa'
+18:08:30.703 >>>   =                 potvrdni okvir 'Prikaz gumba za povijest kretanja i skoüni izbornik mapa'
+18:08:30.713 >>>   =                 potvrdni okvir 'Prikaz dvije vrpce pogona (fiksna Áirina, iznad panela)' unavailable
+18:08:30.723 >>>   =                 potvrdni okvir 'PloÁne ikone' unavailable
+18:08:30.734 >>>   =                 potvrdni okvir 'Prikaz gumba s funkcijskim tipkama'
+18:08:30.743 >>>   =                 potvrdni okvir 'Prikaz naredbenog retka'
+18:08:30.751 >>>   =                 potvrdni okvir 'Prikaz statusnog retka'
+18:08:30.764 >>>   =                 potvrdni okvir 'Prikaz zaglavlja kartica'
+18:08:30.773 >>>   =                 potvrdni okvir 'Prikaz trenutaüne mape'
+18:08:30.782 >>>   =                 potvrdni okvir 'Prikaz padajuÜih izbornika za pogone'
+18:08:30.791 >>>   =                 potvrdni okvir 'Prikaz vrpce pogona'
+18:08:30.800 >>>   =                 potvrdni okvir 'Prikaz vrpce s gumbima'
+18:08:30.809 >>>   =     gumb za pritiskanje 'PomoÜ'
+18:08:30.818 >>>   =     gumb za pritiskanje 'Primijeni' unavailable
+18:08:30.827 >>>   =     gumb za pritiskanje 'PoniÁti'
+18:08:30.835 >>>   =     gumb za pritiskanje 'Potvrdi'
+18:08:30.872 >>> KEY {DOWN}
+18:08:30.980     Prikaz
+18:08:32.158 >>> RUN "=== page 2"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:32.233 >>>   = === page 2
+18:08:32.244 >>>   =     popis '' focused
+18:08:32.255 >>>   =             grupiranje 'Stablo mapa'
+18:08:32.264 >>>   =                 potvrdni okvir 'Pritisnite Enter kako bi otvorili mapu u drugom prozoru'
+18:08:32.274 >>>   =                 potvrdni okvir 'Uvijek uüitaj potpuno stablo mapa'
+18:08:32.283 >>>   =             grupiranje 'Tekst pomoÜi'
+18:08:32.293 >>>   =                 potvrdni okvir 'Komentari iz Eksplorera (OLE2)' unavailable
+18:08:32.303 >>>   =                 potvrdni okvir 'Komentari iz descript.ion/files.bbs' unavailable
+18:08:32.312 >>>   =                 gumb za pritiskanje '+' unavailable
+18:08:32.321 >>>   =                 potvrdni okvir 'Naputci u Win32-stilu, s komentarima (ako ih ima)' unavailable
+18:08:32.330 >>>   =                 potvrdni okvir 'Prikaz imena datoteka u popisu poput naputka, ako su skraÜena'
+18:08:32.339 >>>   =                 potvrdni okvir 'Prikaz naziva pogona/mreßnih staza za pogone'
+18:08:32.347 >>>   =                 potvrdni okvir 'Prikaz teksta pomoÜi na gumbima (oblaüiÜ)'
+18:08:32.355 >>>   =             grupiranje 'Sortiranje mapa'
+18:08:32.363 >>>   =                 izborni gumb 'Kao datoteke (i po vremenu)'
+18:08:32.372 >>>   =                 izborni gumb 'Uvijek po imenu'
+18:08:32.381 >>>   =             grupiranje 'Prikaz datoteka'
+18:08:32.390 >>>   =                 potvrdni okvir 'Dodaj \'
+18:08:32.400 >>>   =                 potvrdni okvir 'Prikaßi sistemske datoteke'
+18:08:32.408 >>>   =                 tekst koji se moße ure–ivati '' = [200] unavailable
+18:08:32.416 >>>   =                 kombinirani okvir 'Metoda sortiranja' = [Abeceda, sa kvaüicama] collapsed
+18:08:32.425 >>>   =                   tekst '' = [Abeceda, sa kvaüicama]
+18:08:32.432 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:32.441 >>>   =                     popis 'Metoda sortiranja'
+18:08:32.450 >>>   =                 potvrdni okvir 'Ograniüi Áirinu kratkog pregleda stupaca na:'
+18:08:32.458 >>>   =                 potvrdni okvir 'Prikaz uglatih zagrada [ ] oko mapa'
+18:08:32.467 >>>   =                 potvrdni okvir 'Koristi duga imena datoteka'
+18:08:32.475 >>>   =                 potvrdni okvir 'Prikaz roditeljske mape [..] i u korijenu pogona'
+18:08:32.483 >>>   =                 potvrdni okvir 'Prikaz starih imena (8.3) malim slovima (kao u Eksploreru)'
+18:08:32.492 >>>   =                 potvrdni okvir 'Prikaßi skrivene datoteke'
+18:08:32.500 >>>   =             grupiranje ''
+18:08:32.510 >>>   =                 potvrdni okvir 'Windows XP pozadina (izbornik i sve trake)'
+18:08:32.520 >>>   =                 potvrdni okvir 'PloÁno suüelje (vrpca s gumbima se posebno podeÁava)'
+18:08:32.529 >>>   =             grupiranje 'Izgled programa'
+18:08:32.537 >>>   =                 potvrdni okvir 'Pokreni naredbeni redak samo kada je fokusiran"'
+18:08:32.546 >>>   =                 potvrdni okvir 'Prikaßi vrpcu s gumbima 2 (okomitu)'
+18:08:32.554 >>>   =                 potvrdni okvir 'Automatsko otvaranje kad je miÁ iznad'
+18:08:32.563 >>>   =                 potvrdni okvir 'Prikaz klikabilnih dijelova staze (breadcrumb vrpca)'
+18:08:32.572 >>>   =                 potvrdni okvir 'Prikaz kartica mapa'
+18:08:32.581 >>>   =                 potvrdni okvir 'Prikaz gumba za povijest kretanja i skoüni izbornik mapa'
+18:08:32.591 >>>   =                 potvrdni okvir 'Prikaz dvije vrpce pogona (fiksna Áirina, iznad panela)' unavailable
+18:08:32.603 >>>   =                 potvrdni okvir 'PloÁne ikone' unavailable
+18:08:32.612 >>>   =                 potvrdni okvir 'Prikaz gumba s funkcijskim tipkama'
+18:08:32.622 >>>   =                 potvrdni okvir 'Prikaz naredbenog retka'
+18:08:32.631 >>>   =                 potvrdni okvir 'Prikaz statusnog retka'
+18:08:32.640 >>>   =                 potvrdni okvir 'Prikaz zaglavlja kartica'
+18:08:32.650 >>>   =                 potvrdni okvir 'Prikaz trenutaüne mape'
+18:08:32.658 >>>   =                 potvrdni okvir 'Prikaz padajuÜih izbornika za pogone'
+18:08:32.667 >>>   =                 potvrdni okvir 'Prikaz vrpce pogona'
+18:08:32.676 >>>   =                 potvrdni okvir 'Prikaz vrpce s gumbima'
+18:08:32.686 >>>   =     gumb za pritiskanje 'PomoÜ'
+18:08:32.696 >>>   =     gumb za pritiskanje 'Primijeni' unavailable
+18:08:32.704 >>>   =     gumb za pritiskanje 'PoniÁti'
+18:08:32.714 >>>   =     gumb za pritiskanje 'Potvrdi'
+18:08:32.724 >>> KEY {DOWN}
+18:08:32.962     Ikone
+18:08:34.011 >>> RUN "=== page 3"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:34.109 >>>   = === page 3
+18:08:34.119 >>>   =     popis '' focused
+18:08:34.129 >>>   =             grupiranje ''
+18:08:34.138 >>>   =                 kombinirani okvir '' = [0] collapsed
+18:08:34.146 >>>   =                     tekst koji se moße ure–ivati '' = [0]
+18:08:34.155 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:34.164 >>>   =                     popis ''
+18:08:34.174 >>>   =                 kombinirani okvir 'Dodatni prostor na disku' = [0] collapsed
+18:08:34.182 >>>   =                     tekst koji se moße ure–ivati 'Dodatni prostor na disku' = [0]
+18:08:34.190 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:34.199 >>>   =                     popis 'Dodatni prostor na disku'
+18:08:34.208 >>>   =                 potvrdni okvir 'Prikaßi ikone pogona iz Eksplorera'
+18:08:34.217 >>>   =                 gumb za pritiskanje 'Postavi zadanu biblioteku ikona'
+18:08:34.226 >>>   =             grupiranje 'Ikone u glavnom izborniku'
+18:08:34.235 >>>   =                 potvrdni okvir 'Prikaz potvr–enih stavki kao pritisnutih gumba, umjesto znaka potvrde'
+18:08:34.243 >>>   =                 potvrdni okvir 'Prikaz 3D okvira oko ikona'
+18:08:34.253 >>>   =                 kombinirani okvir '' = [16x16] collapsed
+18:08:34.262 >>>   =                   tekst '' = [16x16]
+18:08:34.270 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:34.278 >>>   =                     popis ''
+18:08:34.287 >>>   =                 potvrdni okvir 'Prikaz ikona za opcije u glavnom izborniku'
+18:08:34.294 >>>   =             grupiranje 'Prikaz ikona lijevo od imena datoteke'
+18:08:34.304 >>>   =                 potvrdni okvir 'Zatamni skrivene datoteke'
+18:08:34.312 >>>   =                 potvrdni okvir 'Prikaßi '!' na skrivenim/sistemskim'
+18:08:34.321 >>>   =                 potvrdni okvir 'Prikaßi zadane ikone mapa/datoteka iz Eksplorera'
+18:08:34.330 >>>   =                 potvrdni okvir 'Prikaz slojevitih ikona, npr. za poveznice'
+18:08:34.339 >>>   =                 potvrdni okvir 'Prikaz ikona za specijalne mape: Virtualne mape (npr. Mreßa)'
+18:08:34.349 >>>   =                 potvrdni okvir 'Prikaz ikona za specijalne mape: Normalan datoteüni sustav'
+18:08:34.357 >>>   =                 potvrdni okvir 'Bez EXE/LNK ikona na mreßi'
+18:08:34.365 >>>   =                 potvrdni okvir 'Bez EXE/LNK ikona na disketi'
+18:08:34.374 >>>   =                 izborni gumb 'Svih povezanih + EXE/LNK (sporije)'
+18:08:34.383 >>>   =                 izborni gumb 'Bez ikona'
+18:08:34.392 >>>   =                 izborni gumb 'Samo standardne ikone'
+18:08:34.401 >>>   =                 izborni gumb 'Svih povezanih'
+18:08:34.410 >>>   =             grupiranje 'Veliüina ikona'
+18:08:34.419 >>>   =                 kombinirani okvir 'Okomito' = [1] collapsed
+18:08:34.427 >>>   =                     tekst koji se moße ure–ivati 'Okomito' = [1]
+18:08:34.435 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:34.444 >>>   =                     popis 'Okomito'
+18:08:34.455 >>>   =                 kombinirani okvir 'Dodatni razmak: Vodoravno' = [2] collapsed
+18:08:34.464 >>> KEY {DOWN}
+18:08:34.544     Fontovi
+18:08:35.757 >>> RUN "=== page 4"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:35.849 >>>   = === page 4
+18:08:35.860 >>>   =     popis '' focused
+18:08:35.870 >>>   =             grupiranje 'Skaliranje dijaloÁkog okvira (ne skalira glavni prozor)'
+18:08:35.880 >>>   =                 potvrdni okvir 'Automatski prilagodi dijaloÁke okvire veÜim fontovima'
+18:08:35.891 >>>   =                 kombinirani okvir '' = [144] collapsed unavailable
+18:08:35.899 >>>   =                     tekst koji se moße ure–ivati '' = [144] unavailable
+18:08:35.908 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:35.917 >>>   =                     popis '' unavailable
+18:08:35.926 >>>   =                 potvrdni okvir 'Postavi broj toüaka po inüu (DPI) na:'
+18:08:35.935 >>>   =             grupiranje 'Font dijaloÁkog okvira'
+18:08:35.944 >>>   =                 gumb za pritiskanje 'Promijeni font'
+18:08:35.954 >>>   =             grupiranje 'Font glavnog prozora'
+18:08:35.962 >>>   =                 gumb za pritiskanje 'Promijeni font'
+18:08:35.971 >>>   =             grupiranje 'Font za prikaz datoteka'
+18:08:35.979 >>>   =                 gumb za pritiskanje 'Promijeni font'
+18:08:35.987 >>>   =             grupiranje ''
+18:08:35.996 >>>   =                 kombinirani okvir '' = [0] collapsed
+18:08:36.004 >>>   =                     tekst koji se moße ure–ivati '' = [0]
+18:08:36.012 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:36.021 >>>   =                     popis ''
+18:08:36.029 >>>   =                 kombinirani okvir 'Dodatni prostor na disku' = [0] collapsed
+18:08:36.039 >>>   =                     tekst koji se moße ure–ivati 'Dodatni prostor na disku' = [0]
+18:08:36.049 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:36.058 >>>   =                     popis 'Dodatni prostor na disku'
+18:08:36.066 >>>   =                 potvrdni okvir 'Prikaßi ikone pogona iz Eksplorera'
+18:08:36.074 >>>   =                 gumb za pritiskanje 'Postavi zadanu biblioteku ikona'
+18:08:36.082 >>>   =             grupiranje 'Ikone u glavnom izborniku'
+18:08:36.091 >>>   =                 potvrdni okvir 'Prikaz potvr–enih stavki kao pritisnutih gumba, umjesto znaka potvrde'
+18:08:36.100 >>>   =                 potvrdni okvir 'Prikaz 3D okvira oko ikona'
+18:08:36.109 >>>   =                 kombinirani okvir '' = [16x16] collapsed
+18:08:36.117 >>>   =                   tekst '' = [16x16]
+18:08:36.127 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:36.135 >>>   =                     popis ''
+18:08:36.144 >>>   =                 potvrdni okvir 'Prikaz ikona za opcije u glavnom izborniku'
+18:08:36.153 >>>   =             grupiranje 'Prikaz ikona lijevo od imena datoteke'
+18:08:36.161 >>>   =                 potvrdni okvir 'Zatamni skrivene datoteke'
+18:08:36.171 >>>   =                 potvrdni okvir 'Prikaßi '!' na skrivenim/sistemskim'
+18:08:36.179 >>>   =                 potvrdni okvir 'Prikaßi zadane ikone mapa/datoteka iz Eksplorera'
+18:08:36.188 >>>   =                 potvrdni okvir 'Prikaz slojevitih ikona, npr. za poveznice'
+18:08:36.197 >>>   =                 potvrdni okvir 'Prikaz ikona za specijalne mape: Virtualne mape (npr. Mreßa)'
+18:08:36.206 >>>   =                 potvrdni okvir 'Prikaz ikona za specijalne mape: Normalan datoteüni sustav'
+18:08:36.216 >>>   =                 potvrdni okvir 'Bez EXE/LNK ikona na mreßi'
+18:08:36.225 >>>   =                 potvrdni okvir 'Bez EXE/LNK ikona na disketi'
+18:08:36.234 >>>   =                 izborni gumb 'Svih povezanih + EXE/LNK (sporije)'
+18:08:36.242 >>>   =                 izborni gumb 'Bez ikona'
+18:08:36.252 >>>   =                 izborni gumb 'Samo standardne ikone'
+18:08:36.262 >>>   =                 izborni gumb 'Svih povezanih'
+18:08:36.271 >>>   =             grupiranje 'Veliüina ikona'
+18:08:36.280 >>>   =                 kombinirani okvir 'Okomito' = [1] collapsed
+18:08:36.289 >>> KEY {DOWN}
+18:08:36.690     Boje
+18:08:37.578 >>> RUN "=== page 5"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:37.657 >>>   = === page 5
+18:08:37.668 >>>   =     popis '' focused
+18:08:37.678 >>>   =             grupiranje 'Boje'
+18:08:37.687 >>>   =                 kombinirani okvir '' = [4] collapsed unavailable
+18:08:37.697 >>>   =                   tekst '' = [4]
+18:08:37.707 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:37.716 >>>   =                     popis '' unavailable
+18:08:37.725 >>>   =                 potvrdni okvir 'Koristi Windows temu za kursor'
+18:08:37.734 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:08:37.742 >>>   =                 kombinirani okvir 'Ostalo' = [Preglednik (Lister):] collapsed
+18:08:37.751 >>>   =                   tekst '' = [Preglednik (Lister):]
+18:08:37.759 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:37.768 >>>   =                     popis 'Ostalo'
+18:08:37.777 >>>   =                 potvrdni okvir 'Koristi invertirani izbor'
+18:08:37.786 >>>   =                 potvrdni okvir ''
+18:08:37.795 >>>   =                 gumb za pritiskanje 'Odredi boju prema vrsti datoteke...'
+18:08:37.804 >>>   =                 potvrdni okvir 'Koristi invertirani kursor'
+18:08:37.812 >>>   =                     kombinirani okvir 'Pozadina 2' = [0] collapsed
+18:08:37.820 >>>   =                       tekst '' = [0]
+18:08:37.829 >>>   =                       gumb za pritiskanje 'Otvori'
+18:08:37.838 >>>   =                         popis 'Pozadina 2'
+18:08:37.847 >>>   =                     kombinirani okvir 'Boja slova pod kursorom' = [0] collapsed unavailable
+18:08:37.857 >>>   =                       tekst '' = [0]
+18:08:37.865 >>> KEY {DOWN}
+18:08:38.114     Stupci
+18:08:39.167 >>> RUN "=== page 6"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:39.272 >>>   = === page 6
+18:08:39.283 >>>   =     popis '' focused
+18:08:39.293 >>>   =             grupiranje 'Razdjelnici'
+18:08:39.302 >>>   =                 kombinirani okvir 'Decimale' = [<zadano>] collapsed
+18:08:39.312 >>>   =                     tekst koji se moße ure–ivati 'Decimale' = [<zadano>]
+18:08:39.322 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.331 >>>   =                     popis 'Decimale'
+18:08:39.341 >>>   =                 kombinirani okvir 'TisuÜice' = [<zadano>] collapsed
+18:08:39.350 >>>   =                     tekst koji se moße ure–ivati 'TisuÜice' = [<zadano>]
+18:08:39.360 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.369 >>>   =                     popis 'TisuÜice'
+18:08:39.378 >>>   =                 kombinirani okvir 'Vrijeme' = [<zadano>] collapsed
+18:08:39.388 >>>   =                     tekst koji se moße ure–ivati 'Vrijeme' = [<zadano>]
+18:08:39.396 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.406 >>>   =                     popis 'Vrijeme'
+18:08:39.415 >>>   =                 kombinirani okvir 'Datum' = [<zadano>] collapsed
+18:08:39.425 >>>   =                     tekst koji se moße ure–ivati 'Datum' = [<zadano>]
+18:08:39.434 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.442 >>>   =                     popis 'Datum'
+18:08:39.451 >>>   =             grupiranje ''
+18:08:39.461 >>>   =                 kombinirani okvir '' = [hh:mm] collapsed
+18:08:39.470 >>>   =                   tekst '' = [hh:mm]
+18:08:39.479 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.488 >>>   =                     popis ''
+18:08:39.498 >>>   =                 kombinirani okvir 'Format datuma' = [<zadano>] collapsed
+18:08:39.506 >>>   =                   tekst '' = [<zadano>]
+18:08:39.517 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.526 >>>   =                     popis 'Format datuma'
+18:08:39.536 >>>   =                 potvrdni okvir 'Prikaz broja mapa u podnoßju'
+18:08:39.546 >>>   =                 kombinirani okvir 'U zaglavlju/podnoßju' = [Kbajti] collapsed
+18:08:39.557 >>>   =                   tekst '' = [Kbajti]
+18:08:39.568 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.577 >>>   =                     popis 'U zaglavlju/podnoßju'
+18:08:39.588 >>>   =                 kombinirani okvir 'Prikaz veliüine' = [bajtovi] collapsed
+18:08:39.597 >>>   =                   tekst '' = [bajtovi]
+18:08:39.607 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.616 >>>   =                     popis 'Prikaz veliüine'
+18:08:39.627 >>>   =                 potvrdni okvir 'Podesi tabulatore na Áirinu prozora'
+18:08:39.637 >>>   =                 potvrdni okvir 'Koristi 12-satni AM/PM format'
+18:08:39.646 >>>   =                 potvrdni okvir 'U datumu pokaßi stoljeÜe (20xx)'
+18:08:39.656 >>>   =             gumb za pritiskanje 'Zadano'
+18:08:39.666 >>>   =             grupiranje 'Tabulatori'
+18:08:39.675 >>>   =                 tekst koji se moße ure–ivati 'Komentari (fiksno)' = [92]
+18:08:39.685 >>>   =                 tekst koji se moße ure–ivati 'Nastavak' = [-1] unavailable
+18:08:39.695 >>>   =                 tekst koji se moße ure–ivati 'Atributi' = [241]
+18:08:39.706 >>>   =                 tekst koji se moße ure–ivati 'Vrijeme' = [181]
+18:08:39.715 >>>   =                 tekst koji se moße ure–ivati 'Veliüina' = [177]
+18:08:39.725 >>>   =             grupiranje 'Pokaßi nastavke datoteka'
+18:08:39.735 >>>   =                 izborni gumb 'poravnate tabulatorima'
+18:08:39.744 >>>   =                 izborni gumb 'odmah iza imena'
+18:08:39.755 >>>   =             grupiranje 'Boje'
+18:08:39.765 >>>   =                 kombinirani okvir '' = [4] collapsed unavailable
+18:08:39.774 >>>   =                   tekst '' = [4]
+18:08:39.784 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:39.794 >>> KEY {DOWN}
+18:08:39.870     Kartice mapa
+18:08:41.088 >>> RUN "=== page 7"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:41.219 >>>   = === page 7
+18:08:41.269 >>>   =     popis '' focused
+18:08:41.295 >>>   =             grupiranje 'Zaglavlja kartica mapa'
+18:08:41.305 >>>   =                 potvrdni okvir 'Ctrl+Tab prebacuje na zadnje vi–enu'
+18:08:41.314 >>>   =                 potvrdni okvir 'Ctrl+Tab otvara kao popis'
+18:08:41.323 >>>   =                 potvrdni okvir 'Spremi prikazane vrste datoteka zasebno za svaku karticu'
+18:08:41.334 >>>   =                 potvrdni okvir 'Povratak u zakljuüanu karticu korijenskog direktorija pri promjeni kartice'
+18:08:41.344 >>>   =                 gumb za pritiskanje '>>'
+18:08:41.354 >>>   =                 potvrdni okvir 'Prikaßi ikone na karticama'
+18:08:41.364 >>>   =                 potvrdni okvir 'Uvijek prikaßi slovo pogona u naslovu kartice'
+18:08:41.373 >>>   =                 potvrdni okvir 'Aktiviraj odrediÁni panel klikom na neku od njegovih kartica'
+18:08:41.383 >>>   =                 potvrdni okvir 'Prikaßi zvjezdicu * na zakljuüanim karticama'
+18:08:41.392 >>>   =                 potvrdni okvir 'Pokaßi zaglavlje kartice i kad je samo jedna'
+18:08:41.401 >>>   =                 potvrdni okvir 'Otvori nove kartice pokraj trenutaüne'
+18:08:41.411 >>>   =                 potvrdni okvir 'Ctrl+gore otvara novu karticu u prednjem planu'
+18:08:41.420 >>>   =                 potvrdni okvir 'Zatvori karticu dvostrukim klikom'
+18:08:41.429 >>>   =                 potvrdni okvir 'Potvrdi zatvaranje svih kartica'
+18:08:41.438 >>>   =                 tekst koji se moße ure–ivati '' = [32]
+18:08:41.447 >>>   =                 potvrdni okvir 'Ograniüi Áirinu zaglavlja kartice na:'
+18:08:41.456 >>>   =                 potvrdni okvir 'Sve kartice iste Áirine'
+18:08:41.466 >>>   =                 potvrdni okvir 'Kartice u viÁe redova'
+18:08:41.475 >>>   =             grupiranje 'Razdjelnici'
+18:08:41.485 >>>   =                 kombinirani okvir 'Decimale' = [<zadano>] collapsed
+18:08:41.495 >>>   =                     tekst koji se moße ure–ivati 'Decimale' = [<zadano>]
+18:08:41.504 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.514 >>>   =                     popis 'Decimale'
+18:08:41.523 >>>   =                 kombinirani okvir 'TisuÜice' = [<zadano>] collapsed
+18:08:41.532 >>>   =                     tekst koji se moße ure–ivati 'TisuÜice' = [<zadano>]
+18:08:41.541 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.550 >>>   =                     popis 'TisuÜice'
+18:08:41.559 >>>   =                 kombinirani okvir 'Vrijeme' = [<zadano>] collapsed
+18:08:41.569 >>>   =                     tekst koji se moße ure–ivati 'Vrijeme' = [<zadano>]
+18:08:41.578 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.587 >>>   =                     popis 'Vrijeme'
+18:08:41.597 >>>   =                 kombinirani okvir 'Datum' = [<zadano>] collapsed
+18:08:41.606 >>>   =                     tekst koji se moße ure–ivati 'Datum' = [<zadano>]
+18:08:41.616 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.625 >>>   =                     popis 'Datum'
+18:08:41.634 >>>   =             grupiranje ''
+18:08:41.644 >>>   =                 kombinirani okvir '' = [hh:mm] collapsed
+18:08:41.653 >>>   =                   tekst '' = [hh:mm]
+18:08:41.663 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.672 >>>   =                     popis ''
+18:08:41.681 >>>   =                 kombinirani okvir 'Format datuma' = [<zadano>] collapsed
+18:08:41.690 >>>   =                   tekst '' = [<zadano>]
+18:08:41.699 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.708 >>>   =                     popis 'Format datuma'
+18:08:41.718 >>>   =                 potvrdni okvir 'Prikaz broja mapa u podnoßju'
+18:08:41.728 >>>   =                 kombinirani okvir 'U zaglavlju/podnoßju' = [Kbajti] collapsed
+18:08:41.738 >>>   =                   tekst '' = [Kbajti]
+18:08:41.747 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.757 >>>   =                     popis 'U zaglavlju/podnoßju'
+18:08:41.766 >>>   =                 kombinirani okvir 'Prikaz veliüine' = [bajtovi] collapsed
+18:08:41.776 >>>   =                   tekst '' = [bajtovi]
+18:08:41.785 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:41.795 >>>   =                     popis 'Prikaz veliüine'
+18:08:41.805 >>> KEY {DOWN}
+18:08:41.867     Vlastiti stupci
+18:08:43.101 >>> RUN "=== page 8"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:43.198 >>>   = === page 8
+18:08:43.209 >>>   =     popis '' focused
+18:08:43.219 >>>   =             kombinirani okvir 'PodeÁavanje stupaca za datoteüni sustav' = [<OpÜenito>] collapsed
+18:08:43.229 >>>   =               tekst '' = [<OpÜenito>]
+18:08:43.241 >>>   =               gumb za pritiskanje 'Otvori'
+18:08:43.251 >>>   =                 popis 'PodeÁavanje stupaca za datoteüni sustav'
+18:08:43.261 >>>   =             gumb za pritiskanje 'Kopiraj'
+18:08:43.271 >>>   =             gumb za pritiskanje 'Novi'
+18:08:43.282 >>>   =             gumb za pritiskanje 'IzbriÁi'
+18:08:43.291 >>>   =             popis 'Postavke vlastitih stupaca (poredajte pomoÜu povuci i ispusti)'
+18:08:43.300 >>>   =             gumb za pritiskanje 'Uredi'
+18:08:43.310 >>>   =             grupiranje 'Zaglavlja kartica mapa'
+18:08:43.319 >>>   =                 potvrdni okvir 'Ctrl+Tab prebacuje na zadnje vi–enu'
+18:08:43.329 >>>   =                 potvrdni okvir 'Ctrl+Tab otvara kao popis'
+18:08:43.338 >>>   =                 potvrdni okvir 'Spremi prikazane vrste datoteka zasebno za svaku karticu'
+18:08:43.348 >>>   =                 potvrdni okvir 'Povratak u zakljuüanu karticu korijenskog direktorija pri promjeni kartice'
+18:08:43.357 >>>   =                 gumb za pritiskanje '>>'
+18:08:43.366 >>>   =                 potvrdni okvir 'Prikaßi ikone na karticama'
+18:08:43.376 >>>   =                 potvrdni okvir 'Uvijek prikaßi slovo pogona u naslovu kartice'
+18:08:43.385 >>>   =                 potvrdni okvir 'Aktiviraj odrediÁni panel klikom na neku od njegovih kartica'
+18:08:43.394 >>>   =                 potvrdni okvir 'Prikaßi zvjezdicu * na zakljuüanim karticama'
+18:08:43.404 >>>   =                 potvrdni okvir 'Pokaßi zaglavlje kartice i kad je samo jedna'
+18:08:43.413 >>>   =                 potvrdni okvir 'Otvori nove kartice pokraj trenutaüne'
+18:08:43.423 >>>   =                 potvrdni okvir 'Ctrl+gore otvara novu karticu u prednjem planu'
+18:08:43.433 >>>   =                 potvrdni okvir 'Zatvori karticu dvostrukim klikom'
+18:08:43.441 >>>   =                 potvrdni okvir 'Potvrdi zatvaranje svih kartica'
+18:08:43.451 >>>   =                 tekst koji se moße ure–ivati '' = [32]
+18:08:43.460 >>>   =                 potvrdni okvir 'Ograniüi Áirinu zaglavlja kartice na:'
+18:08:43.469 >>>   =                 potvrdni okvir 'Sve kartice iste Áirine'
+18:08:43.479 >>>   =                 potvrdni okvir 'Kartice u viÁe redova'
+18:08:43.488 >>>   =             grupiranje 'Razdjelnici'
+18:08:43.498 >>>   =                 kombinirani okvir 'Decimale' = [<zadano>] collapsed
+18:08:43.507 >>>   =                     tekst koji se moße ure–ivati 'Decimale' = [<zadano>]
+18:08:43.516 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.525 >>>   =                     popis 'Decimale'
+18:08:43.534 >>>   =                 kombinirani okvir 'TisuÜice' = [<zadano>] collapsed
+18:08:43.543 >>>   =                     tekst koji se moße ure–ivati 'TisuÜice' = [<zadano>]
+18:08:43.554 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.563 >>>   =                     popis 'TisuÜice'
+18:08:43.571 >>>   =                 kombinirani okvir 'Vrijeme' = [<zadano>] collapsed
+18:08:43.581 >>>   =                     tekst koji se moße ure–ivati 'Vrijeme' = [<zadano>]
+18:08:43.592 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.601 >>>   =                     popis 'Vrijeme'
+18:08:43.611 >>>   =                 kombinirani okvir 'Datum' = [<zadano>] collapsed
+18:08:43.620 >>>   =                     tekst koji se moße ure–ivati 'Datum' = [<zadano>]
+18:08:43.629 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.639 >>>   =                     popis 'Datum'
+18:08:43.648 >>>   =             grupiranje ''
+18:08:43.658 >>>   =                 kombinirani okvir '' = [hh:mm] collapsed
+18:08:43.667 >>>   =                   tekst '' = [hh:mm]
+18:08:43.677 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.686 >>>   =                     popis ''
+18:08:43.695 >>>   =                 kombinirani okvir 'Format datuma' = [<zadano>] collapsed
+18:08:43.704 >>>   =                   tekst '' = [<zadano>]
+18:08:43.715 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.724 >>>   =                     popis 'Format datuma'
+18:08:43.734 >>>   =                 potvrdni okvir 'Prikaz broja mapa u podnoßju'
+18:08:43.744 >>>   =                 kombinirani okvir 'U zaglavlju/podnoßju' = [Kbajti] collapsed
+18:08:43.754 >>>   =                   tekst '' = [Kbajti]
+18:08:43.763 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:43.772 >>>   =                     popis 'U zaglavlju/podnoßju'
+18:08:43.782 >>>   =                 kombinirani okvir 'Prikaz veliüine' = [bajtovi] collapsed
+18:08:43.791 >>>   =                   tekst '' = [bajtovi]
+18:08:43.800 >>> KEY {DOWN}
+18:08:44.064     Korisniüki prikaz
+18:08:45.096 >>> RUN "=== page 9"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:45.191 >>>   = === page 9
+18:08:45.202 >>>   =     popis '' focused
+18:08:45.211 >>>   =             grupiranje 'Korisniüki prikazi'
+18:08:45.222 >>>   =                 kombinirani okvir 'Pozadina 2' = [0] collapsed unavailable
+18:08:45.232 >>>   =                   tekst '' = [0]
+18:08:45.241 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:45.251 >>>   =                     popis 'Pozadina 2' unavailable
+18:08:45.260 >>>   =                 kombinirani okvir 'Pozadina' = [0] collapsed unavailable
+18:08:45.269 >>>   =                   tekst '' = [0]
+18:08:45.279 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:45.288 >>>   =                     popis 'Pozadina' unavailable
+18:08:45.297 >>>   =                 kombinirani okvir 'Boje kartice i ikona' = [0] collapsed unavailable
+18:08:45.307 >>>   =                   tekst '' = [0]
+18:08:45.317 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:45.326 >>>   =                     popis 'Boje kartice i ikona' unavailable
+18:08:45.335 >>> KEY {DOWN}
+18:08:45.412     Automatsko prebacivanje
+18:08:46.623 >>> RUN "=== page 10"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:46.703 >>>   = === page 10
+18:08:46.714 >>>   =     popis '' focused
+18:08:46.724 >>>   =             potvrdni okvir 'Automatski prebaci korisniüki prikaz pri promjeni mape:'
+18:08:46.734 >>>   =             grupiranje 'Pravila'
+18:08:46.743 >>>   =                 kombinirani okvir 'Postavi ovaj naüin' collapsed unavailable
+18:08:46.753 >>>   =                   tekst ''
+18:08:46.763 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:46.774 >>>   =                     popis 'Postavi ovaj naüin' unavailable
+18:08:46.783 >>>   =                     gumb za pritiskanje 'Manje pod-pravila' unavailable
+18:08:46.792 >>>   =                     gumb za pritiskanje 'ViÁe pod-pravila' unavailable
+18:08:46.801 >>>   =                 gumb za pritiskanje 'IzbriÁi...' unavailable
+18:08:46.812 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:08:46.822 >>>   =                 popis ''
+18:08:46.831 >>>   =             grupiranje 'Korisniüki prikazi'
+18:08:46.841 >>>   =                 kombinirani okvir 'Pozadina 2' = [0] collapsed unavailable
+18:08:46.850 >>>   =                   tekst '' = [0]
+18:08:46.860 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:46.869 >>>   =                     popis 'Pozadina 2' unavailable
+18:08:46.879 >>>   =                 kombinirani okvir 'Pozadina' = [0] collapsed unavailable
+18:08:46.888 >>>   =                   tekst '' = [0]
+18:08:46.898 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:46.907 >>>   =                     popis 'Pozadina' unavailable
+18:08:46.916 >>>   =                 kombinirani okvir 'Boje kartice i ikona' = [0] collapsed unavailable
+18:08:46.927 >>>   =                   tekst '' = [0]
+18:08:46.935 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:46.945 >>>   =                     popis 'Boje kartice i ikona' unavailable
+18:08:46.954 >>> KEY {DOWN}
+18:08:47.025     Jezik (Language)
+18:08:48.243 >>> RUN "=== page 11"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:48.334 >>>   = === page 11
+18:08:48.346 >>>   =     popis '' focused
+18:08:48.357 >>>   =             grupiranje ''
+18:08:48.367 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:08:48.377 >>>   =                 gumb za pritiskanje 'Uredi'
+18:08:48.387 >>>   =                 gumb za pritiskanje '>>'
+18:08:48.396 >>>   =                 tekst koji se moße ure–ivati 'Datoteka glavnog izbornika' = [WCMD_HR.MNU]
+18:08:48.406 >>>   =                 popis 'Izbor jezika / Change the language / Sprache wechseln / Changer de langue'
+18:08:48.415 >>>   =             potvrdni okvir 'Automatski prebaci korisniüki prikaz pri promjeni mape:'
+18:08:48.424 >>>   =             grupiranje 'Pravila'
+18:08:48.434 >>>   =                 kombinirani okvir 'Postavi ovaj naüin' collapsed unavailable
+18:08:48.443 >>>   =                   tekst ''
+18:08:48.453 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:48.461 >>>   =                     popis 'Postavi ovaj naüin' unavailable
+18:08:48.471 >>>   =                     gumb za pritiskanje 'Manje pod-pravila' unavailable
+18:08:48.480 >>>   =                     gumb za pritiskanje 'ViÁe pod-pravila' unavailable
+18:08:48.489 >>>   =                 gumb za pritiskanje 'IzbriÁi...' unavailable
+18:08:48.498 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:08:48.507 >>>   =                 popis ''
+18:08:48.517 >>>   =             grupiranje 'Korisniüki prikazi'
+18:08:48.526 >>>   =                 kombinirani okvir 'Pozadina 2' = [0] collapsed unavailable
+18:08:48.535 >>>   =                   tekst '' = [0]
+18:08:48.545 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:48.554 >>>   =                     popis 'Pozadina 2' unavailable
+18:08:48.564 >>>   =                 kombinirani okvir 'Pozadina' = [0] collapsed unavailable
+18:08:48.574 >>>   =                   tekst '' = [0]
+18:08:48.584 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:48.593 >>>   =                     popis 'Pozadina' unavailable
+18:08:48.603 >>> KEY {DOWN}
+18:08:48.763     Upravljanje
+18:08:49.882 >>> RUN "=== page 12"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:49.991 >>>   = === page 12
+18:08:50.003 >>>   =     popis '' focused
+18:08:50.013 >>>   =             grupiranje 'Glavni program'
+18:08:50.023 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:08:50.033 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:08:50.042 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:08:50.050 >>>   =                 potvrdni okvir 'Automatski pridodaj predloßena imena'
+18:08:50.061 >>>   =                 potvrdni okvir 'Automatski dovrÁi staze'
+18:08:50.069 >>>   =                 potvrdni okvir 'Otvaraj datoteke i mape jednim klikom'
+18:08:50.079 >>>   =                 potvrdni okvir 'Odaberi samo imena datoteka pri preimenovanju (ne i nastavak)'
+18:08:50.089 >>>   =                 potvrdni okvir 'Uvijek idi na korijen diska prilikom mijenjanja pogona'
+18:08:50.099 >>>   =                 potvrdni okvir 'Kod smanjivanja prozora, stavi ikonu u sistemski tray'
+18:08:50.109 >>>   =                 potvrdni okvir 'Dopusti samo jednu kopiju Total Commandera odjednom'
+18:08:50.119 >>>   =             grupiranje 'Komentari datoteka'
+18:08:50.128 >>>   =                 kombinirani okvir '¶eljena vrsta' = [Obiüan tekst+UTF16] collapsed
+18:08:50.138 >>>   =                   tekst '' = [Obiüan tekst+UTF16]
+18:08:50.147 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:50.158 >>>   =                     popis '¶eljena vrsta'
+18:08:50.167 >>>   =                 potvrdni okvir 'DOS skup znakova'
+18:08:50.177 >>>   =                 potvrdni okvir 'Prekopiraj komentare s datotekama'
+18:08:50.187 >>>   =                 potvrdni okvir '¨itaj oboje'
+18:08:50.197 >>>   =             grupiranje 'Korekcija NTFS ljetnog vremena'
+18:08:50.207 >>>   =                 potvrdni okvir 'Zanemari 1 sat razlike'
+18:08:50.217 >>>   =             grupiranje 'Izraüunaj prostor kojeg zauzimaju podmape'
+18:08:50.225 >>>   =                 kombinirani okvir '' = [Ruüno: Alt+Shift+Enter] collapsed
+18:08:50.235 >>>   =                   tekst '' = [Ruüno: Alt+Shift+Enter]
+18:08:50.245 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:50.254 >>>   =                     popis ''
+18:08:50.262 >>>   =                 potvrdni okvir ''Everything''
+18:08:50.273 >>>   =                 potvrdni okvir 'prije kopiranja/brisanja'
+18:08:50.283 >>>   =                 potvrdni okvir 'kad oznaüavate s razmaknicom'
+18:08:50.292 >>>   =             grupiranje 'Spremi pri izlasku iz programa'
+18:08:50.301 >>>   =                 gumb za pritiskanje 'Povijest mapa'
+18:08:50.311 >>>   =                 potvrdni okvir 'Stare naredbe'
+18:08:50.321 >>>   =                 potvrdni okvir 'Postavke panela'
+18:08:50.330 >>>   =                 potvrdni okvir 'Otvorene mape'
+18:08:50.340 >>>   =             grupiranje 'Oznaüavanje (s Num +)'
+18:08:50.349 >>>   =                 izborni gumb 'Oznaüi i mape'
+18:08:50.358 >>>   =                 izborni gumb 'Oznaüi samo datoteke'
+18:08:50.368 >>>   =             grupiranje 'Naüin rada s miÁem'
+18:08:50.377 >>>   =                 potvrdni okvir 'Izbor lastikom'
+18:08:50.387 >>>   =                 potvrdni okvir 'Samo na dodirnom ekranu'
+18:08:50.396 >>>   =                 potvrdni okvir 'Klikom na ikonu'
+18:08:50.407 >>>   =                 izborni gumb 'Koristi lijevu tipku (Windows standard)'
+18:08:50.416 >>>   =                 izborni gumb 'Koristi desnu tipku (kao u NC) - kontekstni izbornik nakon 1 sekunde'
+18:08:50.426 >>>   =             grupiranje ''
+18:08:50.435 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:08:50.445 >>>   =                 gumb za pritiskanje 'Uredi'
+18:08:50.456 >>>   =                 gumb za pritiskanje '>>'
+18:08:50.466 >>>   =                 tekst koji se moße ure–ivati 'Datoteka glavnog izbornika' = [WCMD_HR.MNU]
+18:08:50.476 >>>   =                 popis 'Izbor jezika / Change the language / Sprache wechseln / Changer de langue'
+18:08:50.486 >>>   =             potvrdni okvir 'Automatski prebaci korisniüki prikaz pri promjeni mape:'
+18:08:50.496 >>>   =             grupiranje 'Pravila'
+18:08:50.505 >>>   =                 kombinirani okvir 'Postavi ovaj naüin' collapsed unavailable
+18:08:50.516 >>>   =                   tekst ''
+18:08:50.526 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:50.536 >>>   =                     popis 'Postavi ovaj naüin' unavailable
+18:08:50.546 >>>   =                     gumb za pritiskanje 'Manje pod-pravila' unavailable
+18:08:50.556 >>>   =                     gumb za pritiskanje 'ViÁe pod-pravila' unavailable
+18:08:50.566 >>> KEY {DOWN}
+18:08:50.657     Ure–ivanje/Pregled
+18:08:51.863 >>> RUN "=== page 13"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:51.957 >>>   = === page 13
+18:08:51.968 >>>   =     popis '' focused
+18:08:51.978 >>>   =             grupiranje ''
+18:08:51.988 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:08:51.998 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:08:52.007 >>>   =                 gumb za pritiskanje '>>'
+18:08:52.017 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:08:52.026 >>>   =             grupiranje 'Preglednik (F3)'
+18:08:52.036 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:08:52.046 >>>   =                   tekst '' = [Shift+F3]
+18:08:52.055 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:52.064 >>>   =                     popis 'Vanjski preglednik'
+18:08:52.074 >>>   =                 gumb za pritiskanje 'Podesite unutarnji preglednik...'
+18:08:52.084 >>>   =                 gumb za pritiskanje '>>'
+18:08:52.093 >>>   =                 tekst koji se moße ure–ivati 'Vanjski preglednik' = [none]
+18:08:52.102 >>>   =                 gumb za pritiskanje 'Asocijacije...'
+18:08:52.112 >>>   =             grupiranje 'Glavni program'
+18:08:52.123 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:08:52.133 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:08:52.144 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:08:52.154 >>>   =                 potvrdni okvir 'Automatski pridodaj predloßena imena'
+18:08:52.163 >>>   =                 potvrdni okvir 'Automatski dovrÁi staze'
+18:08:52.172 >>>   =                 potvrdni okvir 'Otvaraj datoteke i mape jednim klikom'
+18:08:52.181 >>>   =                 potvrdni okvir 'Odaberi samo imena datoteka pri preimenovanju (ne i nastavak)'
+18:08:52.191 >>>   =                 potvrdni okvir 'Uvijek idi na korijen diska prilikom mijenjanja pogona'
+18:08:52.202 >>>   =                 potvrdni okvir 'Kod smanjivanja prozora, stavi ikonu u sistemski tray'
+18:08:52.212 >>>   =                 potvrdni okvir 'Dopusti samo jednu kopiju Total Commandera odjednom'
+18:08:52.222 >>>   =             grupiranje 'Komentari datoteka'
+18:08:52.232 >>>   =                 kombinirani okvir '¶eljena vrsta' = [Obiüan tekst+UTF16] collapsed
+18:08:52.241 >>>   =                   tekst '' = [Obiüan tekst+UTF16]
+18:08:52.252 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:52.261 >>>   =                     popis '¶eljena vrsta'
+18:08:52.271 >>>   =                 potvrdni okvir 'DOS skup znakova'
+18:08:52.280 >>>   =                 potvrdni okvir 'Prekopiraj komentare s datotekama'
+18:08:52.290 >>>   =                 potvrdni okvir '¨itaj oboje'
+18:08:52.299 >>>   =             grupiranje 'Korekcija NTFS ljetnog vremena'
+18:08:52.310 >>>   =                 potvrdni okvir 'Zanemari 1 sat razlike'
+18:08:52.321 >>>   =             grupiranje 'Izraüunaj prostor kojeg zauzimaju podmape'
+18:08:52.331 >>>   =                 kombinirani okvir '' = [Ruüno: Alt+Shift+Enter] collapsed
+18:08:52.340 >>>   =                   tekst '' = [Ruüno: Alt+Shift+Enter]
+18:08:52.349 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:52.360 >>>   =                     popis ''
+18:08:52.370 >>>   =                 potvrdni okvir ''Everything''
+18:08:52.379 >>>   =                 potvrdni okvir 'prije kopiranja/brisanja'
+18:08:52.388 >>>   =                 potvrdni okvir 'kad oznaüavate s razmaknicom'
+18:08:52.399 >>>   =             grupiranje 'Spremi pri izlasku iz programa'
+18:08:52.408 >>>   =                 gumb za pritiskanje 'Povijest mapa'
+18:08:52.417 >>>   =                 potvrdni okvir 'Stare naredbe'
+18:08:52.427 >>>   =                 potvrdni okvir 'Postavke panela'
+18:08:52.436 >>>   =                 potvrdni okvir 'Otvorene mape'
+18:08:52.445 >>>   =             grupiranje 'Oznaüavanje (s Num +)'
+18:08:52.455 >>>   =                 izborni gumb 'Oznaüi i mape'
+18:08:52.464 >>>   =                 izborni gumb 'Oznaüi samo datoteke'
+18:08:52.474 >>>   =             grupiranje 'Naüin rada s miÁem'
+18:08:52.483 >>>   =                 potvrdni okvir 'Izbor lastikom'
+18:08:52.494 >>>   =                 potvrdni okvir 'Samo na dodirnom ekranu'
+18:08:52.504 >>>   =                 potvrdni okvir 'Klikom na ikonu'
+18:08:52.514 >>>   =                 izborni gumb 'Koristi lijevu tipku (Windows standard)'
+18:08:52.524 >>>   =                 izborni gumb 'Koristi desnu tipku (kao u NC) - kontekstni izbornik nakon 1 sekunde'
+18:08:52.534 >>>   =             grupiranje ''
+18:08:52.544 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:08:52.554 >>>   =                 gumb za pritiskanje 'Uredi'
+18:08:52.563 >>>   =                 gumb za pritiskanje '>>'
+18:08:52.574 >>>   =                 tekst koji se moße ure–ivati 'Datoteka glavnog izbornika' = [WCMD_HR.MNU]
+18:08:52.586 >>>   =                 popis 'Izbor jezika / Change the language / Sprache wechseln / Changer de langue'
+18:08:52.596 >>> KEY {DOWN}
+18:08:52.687     Kopiranje/Brisanje
+18:08:53.891 >>> RUN "=== page 14"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:53.995 >>>   = === page 14
+18:08:54.006 >>>   =     popis '' focused
+18:08:54.017 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:08:54.026 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:08:54.035 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:08:54.044 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:08:54.053 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin brisanja (brßi, bez komentara)'
+18:08:54.062 >>>   =                 potvrdni okvir 'Kopiraj datum i vrijeme mapa'
+18:08:54.071 >>>   =             grupiranje 'Naüin kopiranja (samo za iskusne!)' unavailable
+18:08:54.082 >>>   =                 potvrdni okvir 'USB ure–aji' unavailable
+18:08:54.093 >>>   =                 tekst koji se moße ure–ivati 'SljedeÜe oznake pogona su na istom fiziükom disku (npr. CDE,FGH)' = [C] unavailable
+18:08:54.102 >>>   =                 izborni gumb 'Koristi kopiraj/zalijepi kroz Eksplorer (samo u sluüaju problema s kopiranjem)' unavailable
+18:08:54.113 >>>   =                 izborni gumb 'Koristi i naüin kopiranja velikih datoteka (bez priüuve)' unavailable
+18:08:54.122 >>>   =                 izborni gumb 'Koristi samo zadani naüin (pouzdano, ne jako brzo)' unavailable
+18:08:54.132 >>>   =                 tekst koji se moße ure–ivati 'Unesite slova diskova, npr. CDEF, ili *' unavailable
+18:08:54.141 >>>   =                 potvrdni okvir 'Koristi kompatibilni naüin za sljedeÜe pogone:' unavailable
+18:08:54.151 >>>   =                 grupiranje 'Veliüina spremnika za velike datoteke:' unavailable
+18:08:54.160 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [64] unavailable
+18:08:54.170 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [10240] unavailable
+18:08:54.179 >>>   =                 grupiranje 'Veliüina spremnika za male datoteke:' unavailable
+18:08:54.189 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [32] unavailable
+18:08:54.199 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [32] unavailable
+18:08:54.207 >>>   =             grupiranje ''
+18:08:54.215 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:08:54.225 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:08:54.234 >>>   =                 gumb za pritiskanje '>>'
+18:08:54.244 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:08:54.253 >>>   =             grupiranje 'Preglednik (F3)'
+18:08:54.263 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:08:54.272 >>>   =                   tekst '' = [Shift+F3]
+18:08:54.282 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:54.290 >>>   =                     popis 'Vanjski preglednik'
+18:08:54.299 >>>   =                 gumb za pritiskanje 'Podesite unutarnji preglednik...'
+18:08:54.308 >>>   =                 gumb za pritiskanje '>>'
+18:08:54.316 >>>   =                 tekst koji se moße ure–ivati 'Vanjski preglednik' = [none]
+18:08:54.324 >>>   =                 gumb za pritiskanje 'Asocijacije...'
+18:08:54.333 >>>   =             grupiranje 'Glavni program'
+18:08:54.342 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:08:54.354 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:08:54.362 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:08:54.372 >>>   =                 potvrdni okvir 'Automatski pridodaj predloßena imena'
+18:08:54.382 >>>   =                 potvrdni okvir 'Automatski dovrÁi staze'
+18:08:54.390 >>>   =                 potvrdni okvir 'Otvaraj datoteke i mape jednim klikom'
+18:08:54.399 >>>   =                 potvrdni okvir 'Odaberi samo imena datoteka pri preimenovanju (ne i nastavak)'
+18:08:54.410 >>>   =                 potvrdni okvir 'Uvijek idi na korijen diska prilikom mijenjanja pogona'
+18:08:54.420 >>>   =                 potvrdni okvir 'Kod smanjivanja prozora, stavi ikonu u sistemski tray'
+18:08:54.429 >>>   =                 potvrdni okvir 'Dopusti samo jednu kopiju Total Commandera odjednom'
+18:08:54.439 >>>   =             grupiranje 'Komentari datoteka'
+18:08:54.449 >>>   =                 kombinirani okvir '¶eljena vrsta' = [Obiüan tekst+UTF16] collapsed
+18:08:54.458 >>>   =                   tekst '' = [Obiüan tekst+UTF16]
+18:08:54.468 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:54.478 >>>   =                     popis '¶eljena vrsta'
+18:08:54.487 >>>   =                 potvrdni okvir 'DOS skup znakova'
+18:08:54.497 >>>   =                 potvrdni okvir 'Prekopiraj komentare s datotekama'
+18:08:54.508 >>>   =                 potvrdni okvir '¨itaj oboje'
+18:08:54.517 >>>   =             grupiranje 'Korekcija NTFS ljetnog vremena'
+18:08:54.526 >>>   =                 potvrdni okvir 'Zanemari 1 sat razlike'
+18:08:54.536 >>>   =             grupiranje 'Izraüunaj prostor kojeg zauzimaju podmape'
+18:08:54.546 >>>   =                 kombinirani okvir '' = [Ruüno: Alt+Shift+Enter] collapsed
+18:08:54.555 >>>   =                   tekst '' = [Ruüno: Alt+Shift+Enter]
+18:08:54.567 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:54.576 >>>   =                     popis ''
+18:08:54.586 >>>   =                 potvrdni okvir ''Everything''
+18:08:54.596 >>>   =                 potvrdni okvir 'prije kopiranja/brisanja'
+18:08:54.606 >>>   =                 potvrdni okvir 'kad oznaüavate s razmaknicom'
+18:08:54.615 >>>   =             grupiranje 'Spremi pri izlasku iz programa'
+18:08:54.626 >>>   =                 gumb za pritiskanje 'Povijest mapa'
+18:08:54.636 >>>   =                 potvrdni okvir 'Stare naredbe'
+18:08:54.646 >>>   =                 potvrdni okvir 'Postavke panela'
+18:08:54.656 >>>   =                 potvrdni okvir 'Otvorene mape'
+18:08:54.666 >>>   =             grupiranje 'Oznaüavanje (s Num +)'
+18:08:54.677 >>>   =                 izborni gumb 'Oznaüi i mape'
+18:08:54.687 >>>   =                 izborni gumb 'Oznaüi samo datoteke'
+18:08:54.698 >>>   =             grupiranje 'Naüin rada s miÁem'
+18:08:54.708 >>>   =                 potvrdni okvir 'Izbor lastikom'
+18:08:54.719 >>>   =                 potvrdni okvir 'Samo na dodirnom ekranu'
+18:08:54.729 >>>   =                 potvrdni okvir 'Klikom na ikonu'
+18:08:54.739 >>>   =                 izborni gumb 'Koristi lijevu tipku (Windows standard)'
+18:08:54.748 >>>   =                 izborni gumb 'Koristi desnu tipku (kao u NC) - kontekstni izbornik nakon 1 sekunde'
+18:08:54.758 >>> KEY {DOWN}
+18:08:54.819     Osvjeßavanje
+18:08:56.056 >>> RUN "=== page 15"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:56.166 >>>   = === page 15
+18:08:56.178 >>>   =     popis '' focused
+18:08:56.188 >>>   =             grupiranje 'Automatsko osvjeßavanje kada se datoteüni sustav izmijeni'
+18:08:56.198 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone' unavailable
+18:08:56.208 >>>   =                 potvrdni okvir 'Osvjeßi zaglavlje (prazan prostor na disku)' unavailable
+18:08:56.218 >>>   =                 potvrdni okvir 'Osvjeßi podnoßje (ukupan broj datoteka)' unavailable
+18:08:56.227 >>>   =                 potvrdni okvir 'Ne reagiraj na izmjene dok radi u pozadini' unavailable
+18:08:56.237 >>>   =                 potvrdni okvir 'Stavi dodate datoteke na KRAJ popisa datoteka (standardno: sortirano)' unavailable
+18:08:56.247 >>>   =                 potvrdni okvir 'Tako–er i kada se promijene veliüina, datum ili atributi' unavailable
+18:08:56.256 >>>   =                 potvrdni okvir 'Osvjeßi kada su datoteke kreirane, izbrisane i preimenovane'
+18:08:56.267 >>>   =             grupiranje 'Automatsko osvjeßavanje prilikom pokretanja programa'
+18:08:56.276 >>>   =                 tekst koji se moße ure–ivati 'Ne pamti sljedeÜe pogone na izlazu iz programa'
+18:08:56.285 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone'
+18:08:56.294 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:08:56.303 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:08:56.312 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:08:56.321 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:08:56.330 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin brisanja (brßi, bez komentara)'
+18:08:56.339 >>>   =                 potvrdni okvir 'Kopiraj datum i vrijeme mapa'
+18:08:56.348 >>>   =             grupiranje 'Naüin kopiranja (samo za iskusne!)' unavailable
+18:08:56.357 >>>   =                 potvrdni okvir 'USB ure–aji' unavailable
+18:08:56.368 >>>   =                 tekst koji se moße ure–ivati 'SljedeÜe oznake pogona su na istom fiziükom disku (npr. CDE,FGH)' = [C] unavailable
+18:08:56.377 >>>   =                 izborni gumb 'Koristi kopiraj/zalijepi kroz Eksplorer (samo u sluüaju problema s kopiranjem)' unavailable
+18:08:56.387 >>>   =                 izborni gumb 'Koristi i naüin kopiranja velikih datoteka (bez priüuve)' unavailable
+18:08:56.395 >>>   =                 izborni gumb 'Koristi samo zadani naüin (pouzdano, ne jako brzo)' unavailable
+18:08:56.404 >>>   =                 tekst koji se moße ure–ivati 'Unesite slova diskova, npr. CDEF, ili *' unavailable
+18:08:56.413 >>>   =                 potvrdni okvir 'Koristi kompatibilni naüin za sljedeÜe pogone:' unavailable
+18:08:56.422 >>>   =                 grupiranje 'Veliüina spremnika za velike datoteke:' unavailable
+18:08:56.431 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [64] unavailable
+18:08:56.440 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [10240] unavailable
+18:08:56.448 >>>   =                 grupiranje 'Veliüina spremnika za male datoteke:' unavailable
+18:08:56.457 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [32] unavailable
+18:08:56.468 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [32] unavailable
+18:08:56.477 >>>   =             grupiranje ''
+18:08:56.487 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:08:56.497 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:08:56.506 >>>   =                 gumb za pritiskanje '>>'
+18:08:56.515 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:08:56.525 >>>   =             grupiranje 'Preglednik (F3)'
+18:08:56.534 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:08:56.544 >>>   =                   tekst '' = [Shift+F3]
+18:08:56.553 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:56.562 >>>   =                     popis 'Vanjski preglednik'
+18:08:56.571 >>>   =                 gumb za pritiskanje 'Podesite unutarnji preglednik...'
+18:08:56.580 >>>   =                 gumb za pritiskanje '>>'
+18:08:56.591 >>>   =                 tekst koji se moße ure–ivati 'Vanjski preglednik' = [none]
+18:08:56.601 >>>   =                 gumb za pritiskanje 'Asocijacije...'
+18:08:56.610 >>>   =             grupiranje 'Glavni program'
+18:08:56.620 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:08:56.630 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:08:56.639 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:08:56.648 >>>   =                 potvrdni okvir 'Automatski pridodaj predloßena imena'
+18:08:56.659 >>>   =                 potvrdni okvir 'Automatski dovrÁi staze'
+18:08:56.668 >>>   =                 potvrdni okvir 'Otvaraj datoteke i mape jednim klikom'
+18:08:56.679 >>>   =                 potvrdni okvir 'Odaberi samo imena datoteka pri preimenovanju (ne i nastavak)'
+18:08:56.689 >>>   =                 potvrdni okvir 'Uvijek idi na korijen diska prilikom mijenjanja pogona'
+18:08:56.698 >>>   =                 potvrdni okvir 'Kod smanjivanja prozora, stavi ikonu u sistemski tray'
+18:08:56.707 >>>   =                 potvrdni okvir 'Dopusti samo jednu kopiju Total Commandera odjednom'
+18:08:56.717 >>>   =             grupiranje 'Komentari datoteka'
+18:08:56.726 >>>   =                 kombinirani okvir '¶eljena vrsta' = [Obiüan tekst+UTF16] collapsed
+18:08:56.735 >>>   =                   tekst '' = [Obiüan tekst+UTF16]
+18:08:56.744 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:56.754 >>>   =                     popis '¶eljena vrsta'
+18:08:56.763 >>>   =                 potvrdni okvir 'DOS skup znakova'
+18:08:56.774 >>>   =                 potvrdni okvir 'Prekopiraj komentare s datotekama'
+18:08:56.783 >>>   =                 potvrdni okvir '¨itaj oboje'
+18:08:56.792 >>>   =             grupiranje 'Korekcija NTFS ljetnog vremena'
+18:08:56.802 >>>   =                 potvrdni okvir 'Zanemari 1 sat razlike'
+18:08:56.812 >>>   =             grupiranje 'Izraüunaj prostor kojeg zauzimaju podmape'
+18:08:56.822 >>>   =                 kombinirani okvir '' = [Ruüno: Alt+Shift+Enter] collapsed
+18:08:56.833 >>>   =                   tekst '' = [Ruüno: Alt+Shift+Enter]
+18:08:56.842 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:56.852 >>>   =                     popis ''
+18:08:56.862 >>>   =                 potvrdni okvir ''Everything''
+18:08:56.872 >>>   =                 potvrdni okvir 'prije kopiranja/brisanja'
+18:08:56.883 >>>   =                 potvrdni okvir 'kad oznaüavate s razmaknicom'
+18:08:56.892 >>>   =             grupiranje 'Spremi pri izlasku iz programa'
+18:08:56.901 >>>   =                 gumb za pritiskanje 'Povijest mapa'
+18:08:56.911 >>>   =                 potvrdni okvir 'Stare naredbe'
+18:08:56.920 >>> KEY {DOWN}
+18:08:56.970     Brzo traßenje
+18:08:58.198 >>> RUN "=== page 16"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:08:58.294 >>>   = === page 16
+18:08:58.307 >>>   =     popis '' focused
+18:08:58.317 >>>   =             grupiranje 'Po toünom imenu:'
+18:08:58.326 >>>   =                 potvrdni okvir 'ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati)'
+18:08:58.337 >>>   =                 potvrdni okvir 'Poüetak (ime mora poüeti sa prvo otipkanim slovom)'
+18:08:58.346 >>>   =             grupiranje 'Brzo pretraßivanje u izabranoj mapi'
+18:08:58.355 >>>   =                 izborni gumb 'OnemoguÜi'
+18:08:58.364 >>>   =                 izborni gumb 'Slova, s dijalogom za traßenje'
+18:08:58.375 >>>   =                 izborni gumb 'Samo slova'
+18:08:58.384 >>>   =                 izborni gumb 'Alt+slova'
+18:08:58.393 >>>   =                 izborni gumb 'Ctrl+Alt+slova'
+18:08:58.403 >>>   =             grupiranje 'Automatsko osvjeßavanje kada se datoteüni sustav izmijeni'
+18:08:58.413 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone' unavailable
+18:08:58.422 >>>   =                 potvrdni okvir 'Osvjeßi zaglavlje (prazan prostor na disku)' unavailable
+18:08:58.432 >>>   =                 potvrdni okvir 'Osvjeßi podnoßje (ukupan broj datoteka)' unavailable
+18:08:58.441 >>>   =                 potvrdni okvir 'Ne reagiraj na izmjene dok radi u pozadini' unavailable
+18:08:58.451 >>>   =                 potvrdni okvir 'Stavi dodate datoteke na KRAJ popisa datoteka (standardno: sortirano)' unavailable
+18:08:58.459 >>>   =                 potvrdni okvir 'Tako–er i kada se promijene veliüina, datum ili atributi' unavailable
+18:08:58.469 >>>   =                 potvrdni okvir 'Osvjeßi kada su datoteke kreirane, izbrisane i preimenovane'
+18:08:58.478 >>>   =             grupiranje 'Automatsko osvjeßavanje prilikom pokretanja programa'
+18:08:58.487 >>>   =                 tekst koji se moße ure–ivati 'Ne pamti sljedeÜe pogone na izlazu iz programa'
+18:08:58.497 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone'
+18:08:58.506 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:08:58.515 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:08:58.525 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:08:58.534 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:08:58.544 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin brisanja (brßi, bez komentara)'
+18:08:58.552 >>>   =                 potvrdni okvir 'Kopiraj datum i vrijeme mapa'
+18:08:58.563 >>>   =             grupiranje 'Naüin kopiranja (samo za iskusne!)' unavailable
+18:08:58.572 >>>   =                 potvrdni okvir 'USB ure–aji' unavailable
+18:08:58.581 >>>   =                 tekst koji se moße ure–ivati 'SljedeÜe oznake pogona su na istom fiziükom disku (npr. CDE,FGH)' = [C] unavailable
+18:08:58.591 >>>   =                 izborni gumb 'Koristi kopiraj/zalijepi kroz Eksplorer (samo u sluüaju problema s kopiranjem)' unavailable
+18:08:58.601 >>>   =                 izborni gumb 'Koristi i naüin kopiranja velikih datoteka (bez priüuve)' unavailable
+18:08:58.610 >>>   =                 izborni gumb 'Koristi samo zadani naüin (pouzdano, ne jako brzo)' unavailable
+18:08:58.620 >>>   =                 tekst koji se moße ure–ivati 'Unesite slova diskova, npr. CDEF, ili *' unavailable
+18:08:58.630 >>>   =                 potvrdni okvir 'Koristi kompatibilni naüin za sljedeÜe pogone:' unavailable
+18:08:58.640 >>>   =                 grupiranje 'Veliüina spremnika za velike datoteke:' unavailable
+18:08:58.649 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [64] unavailable
+18:08:58.659 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [10240] unavailable
+18:08:58.669 >>>   =                 grupiranje 'Veliüina spremnika za male datoteke:' unavailable
+18:08:58.679 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [32] unavailable
+18:08:58.688 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [32] unavailable
+18:08:58.698 >>>   =             grupiranje ''
+18:08:58.708 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:08:58.718 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:08:58.728 >>>   =                 gumb za pritiskanje '>>'
+18:08:58.737 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:08:58.747 >>>   =             grupiranje 'Preglednik (F3)'
+18:08:58.758 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:08:58.767 >>>   =                   tekst '' = [Shift+F3]
+18:08:58.777 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:58.788 >>>   =                     popis 'Vanjski preglednik'
+18:08:58.798 >>>   =                 gumb za pritiskanje 'Podesite unutarnji preglednik...'
+18:08:58.808 >>>   =                 gumb za pritiskanje '>>'
+18:08:58.818 >>>   =                 tekst koji se moße ure–ivati 'Vanjski preglednik' = [none]
+18:08:58.828 >>>   =                 gumb za pritiskanje 'Asocijacije...'
+18:08:58.839 >>>   =             grupiranje 'Glavni program'
+18:08:58.848 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:08:58.859 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:08:58.869 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:08:58.879 >>>   =                 potvrdni okvir 'Automatski pridodaj predloßena imena'
+18:08:58.889 >>>   =                 potvrdni okvir 'Automatski dovrÁi staze'
+18:08:58.900 >>>   =                 potvrdni okvir 'Otvaraj datoteke i mape jednim klikom'
+18:08:58.910 >>>   =                 potvrdni okvir 'Odaberi samo imena datoteka pri preimenovanju (ne i nastavak)'
+18:08:58.922 >>>   =                 potvrdni okvir 'Uvijek idi na korijen diska prilikom mijenjanja pogona'
+18:08:58.932 >>>   =                 potvrdni okvir 'Kod smanjivanja prozora, stavi ikonu u sistemski tray'
+18:08:58.942 >>>   =                 potvrdni okvir 'Dopusti samo jednu kopiju Total Commandera odjednom'
+18:08:58.951 >>>   =             grupiranje 'Komentari datoteka'
+18:08:58.962 >>>   =                 kombinirani okvir '¶eljena vrsta' = [Obiüan tekst+UTF16] collapsed
+18:08:58.973 >>>   =                   tekst '' = [Obiüan tekst+UTF16]
+18:08:58.983 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:58.993 >>>   =                     popis '¶eljena vrsta'
+18:08:59.004 >>>   =                 potvrdni okvir 'DOS skup znakova'
+18:08:59.014 >>>   =                 potvrdni okvir 'Prekopiraj komentare s datotekama'
+18:08:59.024 >>>   =                 potvrdni okvir '¨itaj oboje'
+18:08:59.034 >>>   =             grupiranje 'Korekcija NTFS ljetnog vremena'
+18:08:59.045 >>>   =                 potvrdni okvir 'Zanemari 1 sat razlike'
+18:08:59.054 >>>   =             grupiranje 'Izraüunaj prostor kojeg zauzimaju podmape'
+18:08:59.064 >>>   =                 kombinirani okvir '' = [Ruüno: Alt+Shift+Enter] collapsed
+18:08:59.073 >>>   =                   tekst '' = [Ruüno: Alt+Shift+Enter]
+18:08:59.088 >>>   =                   gumb za pritiskanje 'Otvori'
+18:08:59.097 >>>   =                     popis ''
+18:08:59.108 >>> KEY {DOWN}
+18:08:59.229     Oblici podataka
+18:09:00.397 >>> RUN "=== page 17"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:00.530 >>>   = === page 17
+18:09:00.543 >>>   =     popis '' focused
+18:09:00.553 >>>   =             grupiranje 'FTP'
+18:09:00.564 >>>   =                 tekst koji se moße ure–ivati '' unavailable
+18:09:00.574 >>>   =                 potvrdni okvir 'PORT naüin: vanjske adrese (IP/DNS/http):'
+18:09:00.584 >>>   =                 tekst koji se moße ure–ivati 's' = [30]
+18:09:00.594 >>>   =                 potvrdni okvir 'Automatski nastavi prijenos ukoliko nema primljenih podataka za:'
+18:09:00.604 >>>   =                 tekst koji se moße ure–ivati '-' = [11000] unavailable
+18:09:00.615 >>>   =                 tekst koji se moße ure–ivati '' = [10000] unavailable
+18:09:00.625 >>>   =                 potvrdni okvir 'PORT naüin: koristi samo portove iz ograniüenog opsega:'
+18:09:00.635 >>>   =                 potvrdni okvir 'Nije na LAN-u'
+18:09:00.644 >>>   =                 potvrdni okvir 'Saßmi tijekom prijenosa (MODE Z)'
+18:09:00.654 >>>   =                 potvrdni okvir 'Zadano koristi pasivni naüin'
+18:09:00.664 >>>   =                 potvrdni okvir 'Svi prijenosi/preuzimanja u pozadini'
+18:09:00.674 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:00.683 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\tcftp.log] unavailable
+18:09:00.693 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:00.704 >>>   =                 kombinirani okvir 'Otvori nove veze' = [u aktivnom panelu] collapsed
+18:09:00.714 >>>   =                   tekst '' = [u aktivnom panelu]
+18:09:00.725 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:00.734 >>>   =                     popis 'Otvori nove veze'
+18:09:00.744 >>>   =                 tekst koji se moße ure–ivati 'stanke izme–u pokuÁaja (u sekundama)' = [5]
+18:09:00.754 >>>   =                 kombinirani okvir 'Zadani naüin prijenosa' = [Binarni (arhive, dokumenti itd.)] collapsed
+18:09:00.763 >>>   =                   tekst '' = [Binarni (arhive, dokumenti itd.)]
+18:09:00.772 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:00.783 >>>   =                     popis 'Zadani naüin prijenosa'
+18:09:00.793 >>>   =                 tekst koji se moße ure–ivati 'broj pokuÁaja ako je FTP poslußitelj zauzet' = [10]
+18:09:00.804 >>>   =             grupiranje 'Po toünom imenu:'
+18:09:00.814 >>>   =                 potvrdni okvir 'ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati)'
+18:09:00.824 >>>   =                 potvrdni okvir 'Poüetak (ime mora poüeti sa prvo otipkanim slovom)'
+18:09:00.834 >>>   =             grupiranje 'Brzo pretraßivanje u izabranoj mapi'
+18:09:00.844 >>>   =                 izborni gumb 'OnemoguÜi'
+18:09:00.856 >>>   =                 izborni gumb 'Slova, s dijalogom za traßenje'
+18:09:00.865 >>>   =                 izborni gumb 'Samo slova'
+18:09:00.876 >>>   =                 izborni gumb 'Alt+slova'
+18:09:00.886 >>>   =                 izborni gumb 'Ctrl+Alt+slova'
+18:09:00.895 >>>   =             grupiranje 'Automatsko osvjeßavanje kada se datoteüni sustav izmijeni'
+18:09:00.906 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone' unavailable
+18:09:00.916 >>>   =                 potvrdni okvir 'Osvjeßi zaglavlje (prazan prostor na disku)' unavailable
+18:09:00.926 >>>   =                 potvrdni okvir 'Osvjeßi podnoßje (ukupan broj datoteka)' unavailable
+18:09:00.937 >>>   =                 potvrdni okvir 'Ne reagiraj na izmjene dok radi u pozadini' unavailable
+18:09:00.948 >>>   =                 potvrdni okvir 'Stavi dodate datoteke na KRAJ popisa datoteka (standardno: sortirano)' unavailable
+18:09:00.957 >>>   =                 potvrdni okvir 'Tako–er i kada se promijene veliüina, datum ili atributi' unavailable
+18:09:00.967 >>>   =                 potvrdni okvir 'Osvjeßi kada su datoteke kreirane, izbrisane i preimenovane'
+18:09:00.977 >>>   =             grupiranje 'Automatsko osvjeßavanje prilikom pokretanja programa'
+18:09:00.987 >>>   =                 tekst koji se moße ure–ivati 'Ne pamti sljedeÜe pogone na izlazu iz programa'
+18:09:00.998 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone'
+18:09:01.008 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:09:01.018 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:09:01.029 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:09:01.039 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:09:01.049 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin brisanja (brßi, bez komentara)'
+18:09:01.058 >>>   =                 potvrdni okvir 'Kopiraj datum i vrijeme mapa'
+18:09:01.068 >>>   =             grupiranje 'Naüin kopiranja (samo za iskusne!)' unavailable
+18:09:01.080 >>>   =                 potvrdni okvir 'USB ure–aji' unavailable
+18:09:01.091 >>>   =                 tekst koji se moße ure–ivati 'SljedeÜe oznake pogona su na istom fiziükom disku (npr. CDE,FGH)' = [C] unavailable
+18:09:01.101 >>>   =                 izborni gumb 'Koristi kopiraj/zalijepi kroz Eksplorer (samo u sluüaju problema s kopiranjem)' unavailable
+18:09:01.111 >>>   =                 izborni gumb 'Koristi i naüin kopiranja velikih datoteka (bez priüuve)' unavailable
+18:09:01.121 >>>   =                 izborni gumb 'Koristi samo zadani naüin (pouzdano, ne jako brzo)' unavailable
+18:09:01.131 >>>   =                 tekst koji se moße ure–ivati 'Unesite slova diskova, npr. CDEF, ili *' unavailable
+18:09:01.142 >>>   =                 potvrdni okvir 'Koristi kompatibilni naüin za sljedeÜe pogone:' unavailable
+18:09:01.152 >>>   =                 grupiranje 'Veliüina spremnika za velike datoteke:' unavailable
+18:09:01.162 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [64] unavailable
+18:09:01.173 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [10240] unavailable
+18:09:01.183 >>>   =                 grupiranje 'Veliüina spremnika za male datoteke:' unavailable
+18:09:01.193 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [32] unavailable
+18:09:01.203 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [32] unavailable
+18:09:01.213 >>>   =             grupiranje ''
+18:09:01.223 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:09:01.233 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:09:01.242 >>>   =                 gumb za pritiskanje '>>'
+18:09:01.253 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:09:01.263 >>>   =             grupiranje 'Preglednik (F3)'
+18:09:01.272 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:09:01.283 >>>   =                   tekst '' = [Shift+F3]
+18:09:01.294 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:01.304 >>>   =                     popis 'Vanjski preglednik'
+18:09:01.313 >>>   =                 gumb za pritiskanje 'Podesite unutarnji preglednik...'
+18:09:01.323 >>>   =                 gumb za pritiskanje '>>'
+18:09:01.334 >>>   =                 tekst koji se moße ure–ivati 'Vanjski preglednik' = [none]
+18:09:01.344 >>>   =                 gumb za pritiskanje 'Asocijacije...'
+18:09:01.355 >>>   =             grupiranje 'Glavni program'
+18:09:01.365 >>>   =                 tekst koji se moße ure–ivati '' = [4]
+18:09:01.376 >>>   =                 potvrdni okvir 'Dodatni redci ispod kursora:'
+18:09:01.386 >>>   =                 potvrdni okvir 'Provjeri ima li aßuriranja'
+18:09:01.397 >>> KEY {DOWN}
+18:09:01.452     Dodaci/Plugins
+18:09:02.678 >>> RUN "=== page 18"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:02.810 >>>   = === page 18
+18:09:02.823 >>>   =     popis '' focused
+18:09:02.834 >>>   =             grupiranje 'Preuzmite nove dodatke s www.ghisler.com'
+18:09:02.844 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:09:02.854 >>>   =             grupiranje 'Dodaci sadrßaja (.WDX)'
+18:09:02.863 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:02.873 >>>   =             grupiranje 'Dodaci Preglednika (.WLX)'
+18:09:02.883 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:02.893 >>>   =             grupiranje 'Dodaci datoteünog sustava (.WFX)'
+18:09:02.903 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:02.913 >>>   =             grupiranje 'Dodaci programa za saßimanje (.WCX)'
+18:09:02.922 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:02.932 >>>   =             grupiranje 'FTP'
+18:09:02.942 >>>   =                 tekst koji se moße ure–ivati '' unavailable
+18:09:02.952 >>>   =                 potvrdni okvir 'PORT naüin: vanjske adrese (IP/DNS/http):'
+18:09:02.963 >>>   =                 tekst koji se moße ure–ivati 's' = [30]
+18:09:02.972 >>>   =                 potvrdni okvir 'Automatski nastavi prijenos ukoliko nema primljenih podataka za:'
+18:09:02.983 >>>   =                 tekst koji se moße ure–ivati '-' = [11000] unavailable
+18:09:02.994 >>>   =                 tekst koji se moße ure–ivati '' = [10000] unavailable
+18:09:03.004 >>>   =                 potvrdni okvir 'PORT naüin: koristi samo portove iz ograniüenog opsega:'
+18:09:03.014 >>>   =                 potvrdni okvir 'Nije na LAN-u'
+18:09:03.026 >>>   =                 potvrdni okvir 'Saßmi tijekom prijenosa (MODE Z)'
+18:09:03.036 >>>   =                 potvrdni okvir 'Zadano koristi pasivni naüin'
+18:09:03.046 >>>   =                 potvrdni okvir 'Svi prijenosi/preuzimanja u pozadini'
+18:09:03.056 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:03.068 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\tcftp.log] unavailable
+18:09:03.078 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:03.088 >>>   =                 kombinirani okvir 'Otvori nove veze' = [u aktivnom panelu] collapsed
+18:09:03.098 >>>   =                   tekst '' = [u aktivnom panelu]
+18:09:03.109 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:03.119 >>>   =                     popis 'Otvori nove veze'
+18:09:03.130 >>>   =                 tekst koji se moße ure–ivati 'stanke izme–u pokuÁaja (u sekundama)' = [5]
+18:09:03.140 >>>   =                 kombinirani okvir 'Zadani naüin prijenosa' = [Binarni (arhive, dokumenti itd.)] collapsed
+18:09:03.151 >>>   =                   tekst '' = [Binarni (arhive, dokumenti itd.)]
+18:09:03.161 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:03.172 >>>   =                     popis 'Zadani naüin prijenosa'
+18:09:03.182 >>>   =                 tekst koji se moße ure–ivati 'broj pokuÁaja ako je FTP poslußitelj zauzet' = [10]
+18:09:03.192 >>>   =             grupiranje 'Po toünom imenu:'
+18:09:03.203 >>>   =                 potvrdni okvir 'ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati)'
+18:09:03.214 >>>   =                 potvrdni okvir 'Poüetak (ime mora poüeti sa prvo otipkanim slovom)'
+18:09:03.224 >>>   =             grupiranje 'Brzo pretraßivanje u izabranoj mapi'
+18:09:03.234 >>>   =                 izborni gumb 'OnemoguÜi'
+18:09:03.246 >>>   =                 izborni gumb 'Slova, s dijalogom za traßenje'
+18:09:03.256 >>>   =                 izborni gumb 'Samo slova'
+18:09:03.266 >>>   =                 izborni gumb 'Alt+slova'
+18:09:03.277 >>>   =                 izborni gumb 'Ctrl+Alt+slova'
+18:09:03.288 >>>   =             grupiranje 'Automatsko osvjeßavanje kada se datoteüni sustav izmijeni'
+18:09:03.298 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone' unavailable
+18:09:03.309 >>>   =                 potvrdni okvir 'Osvjeßi zaglavlje (prazan prostor na disku)' unavailable
+18:09:03.319 >>>   =                 potvrdni okvir 'Osvjeßi podnoßje (ukupan broj datoteka)' unavailable
+18:09:03.329 >>>   =                 potvrdni okvir 'Ne reagiraj na izmjene dok radi u pozadini' unavailable
+18:09:03.340 >>>   =                 potvrdni okvir 'Stavi dodate datoteke na KRAJ popisa datoteka (standardno: sortirano)' unavailable
+18:09:03.350 >>>   =                 potvrdni okvir 'Tako–er i kada se promijene veliüina, datum ili atributi' unavailable
+18:09:03.361 >>>   =                 potvrdni okvir 'Osvjeßi kada su datoteke kreirane, izbrisane i preimenovane'
+18:09:03.372 >>>   =             grupiranje 'Automatsko osvjeßavanje prilikom pokretanja programa'
+18:09:03.383 >>>   =                 tekst koji se moße ure–ivati 'Ne pamti sljedeÜe pogone na izlazu iz programa'
+18:09:03.393 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone'
+18:09:03.403 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:09:03.414 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:09:03.425 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:09:03.435 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:09:03.446 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin brisanja (brßi, bez komentara)'
+18:09:03.456 >>>   =                 potvrdni okvir 'Kopiraj datum i vrijeme mapa'
+18:09:03.467 >>>   =             grupiranje 'Naüin kopiranja (samo za iskusne!)' unavailable
+18:09:03.477 >>>   =                 potvrdni okvir 'USB ure–aji' unavailable
+18:09:03.487 >>>   =                 tekst koji se moße ure–ivati 'SljedeÜe oznake pogona su na istom fiziükom disku (npr. CDE,FGH)' = [C] unavailable
+18:09:03.498 >>>   =                 izborni gumb 'Koristi kopiraj/zalijepi kroz Eksplorer (samo u sluüaju problema s kopiranjem)' unavailable
+18:09:03.508 >>>   =                 izborni gumb 'Koristi i naüin kopiranja velikih datoteka (bez priüuve)' unavailable
+18:09:03.519 >>>   =                 izborni gumb 'Koristi samo zadani naüin (pouzdano, ne jako brzo)' unavailable
+18:09:03.530 >>>   =                 tekst koji se moße ure–ivati 'Unesite slova diskova, npr. CDEF, ili *' unavailable
+18:09:03.540 >>>   =                 potvrdni okvir 'Koristi kompatibilni naüin za sljedeÜe pogone:' unavailable
+18:09:03.551 >>>   =                 grupiranje 'Veliüina spremnika za velike datoteke:' unavailable
+18:09:03.561 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [64] unavailable
+18:09:03.571 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [10240] unavailable
+18:09:03.581 >>>   =                 grupiranje 'Veliüina spremnika za male datoteke:' unavailable
+18:09:03.592 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na razliüitim diskovima' = [32] unavailable
+18:09:03.603 >>>   =                     tekst koji se moße ure–ivati 'Izvor i odrediÁte na istom disku' = [32] unavailable
+18:09:03.613 >>>   =             grupiranje ''
+18:09:03.624 >>>   =                 potvrdni okvir 'Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke'
+18:09:03.635 >>>   =             grupiranje 'Ure–ivaü (F4)'
+18:09:03.647 >>>   =                 gumb za pritiskanje '>>'
+18:09:03.658 >>>   =                 tekst koji se moße ure–ivati 'Ure–ivaü' = [notepad.exe]
+18:09:03.668 >>>   =             grupiranje 'Preglednik (F3)'
+18:09:03.679 >>>   =                 kombinirani okvir 'Vanjski preglednik' = [Shift+F3] collapsed
+18:09:03.690 >>>   =                   tekst '' = [Shift+F3]
+18:09:03.700 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:03.710 >>>   =                     popis 'Vanjski preglednik'
+18:09:03.723 >>> KEY {DOWN}
+18:09:03.822     Sliüice/Thumbnails
+18:09:05.012 >>> RUN "=== page 19"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:05.124 >>>   = === page 19
+18:09:05.135 >>>   =     popis '' focused
+18:09:05.145 >>>   =             grupiranje 'Uüitavanje sliüica:'
+18:09:05.154 >>>   =                 tekst koji se moße ure–ivati '' = [*.jpg *.dng *.arw *.crw *.cr2 *.cr3 *.nef *.orf *.pef *.raf ...]
+18:09:05.164 >>>   =                 potvrdni okvir 'Interne sliüice iz slika:'
+18:09:05.175 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:05.185 >>>   =                 potvrdni okvir 'PomoÜu IrfanViewa/XnViewa za:'
+18:09:05.195 >>>   =                 tekst koji se moße ure–ivati '' = [*.txt *.ini]
+18:09:05.206 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:05.216 >>>   =                 tekst koji se moße ure–ivati '' = [*.* | *.htm *.html]
+18:09:05.227 >>>   =                 potvrdni okvir 'Sliüice obiünih tekstualnih datoteka za:'
+18:09:05.237 >>>   =                 potvrdni okvir 'PomoÜu Preglednikovih dodataka za:'
+18:09:05.248 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin (OLE2) za:'
+18:09:05.258 >>>   =             grupiranje 'Optimiziraj bazu sliüica'
+18:09:05.268 >>>   =                 potvrdni okvir 'Ukloni sliüice izva–enih CD-ova'
+18:09:05.278 >>>   =                 potvrdni okvir 'Ukloni sliüice nedostupnih pogona (npr. mreßa, USB)'
+18:09:05.288 >>>   =                 gumb za pritiskanje 'Poüni!'
+18:09:05.300 >>>   =                 potvrdni okvir 'Ukloni sliüice nepostojeÜih datoteka'
+18:09:05.310 >>>   =             grupiranje 'Sliüice: opÜenito'
+18:09:05.321 >>>   =                 gumb za pritiskanje 'Polja po vrsti'
+18:09:05.331 >>>   =                 tekst koji se moße ure–ivati '' = [96]
+18:09:05.342 >>>   =                 tekst koji se moße ure–ivati 'Veliüina sliüice' = [96]
+18:09:05.353 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:09:05.362 >>>   =                 tekst koji se moße ure–ivati ''
+18:09:05.373 >>>   =                 potvrdni okvir 'Prikazi vlastitih polja ispod sliüica (npr. veliüina):'
+18:09:05.384 >>>   =                 potvrdni okvir 'S datotekama kopiraj/izbriÁi i sliüice'
+18:09:05.394 >>>   =                 gumb za pritiskanje '>>'
+18:09:05.408 >>>   =                 gumb za pritiskanje 'Zadano'
+18:09:05.418 >>>   =                 tekst koji se moße ure–ivati 'Mjesto baze podataka (ostavite prazno za iskljuüivanje priüuve)' = [%$LOCAL_APPDATA%\GHISLER]
+18:09:05.427 >>>   =             grupiranje 'Preuzmite nove dodatke s www.ghisler.com'
+18:09:05.437 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:09:05.451 >>>   =             grupiranje 'Dodaci sadrßaja (.WDX)'
+18:09:05.460 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:05.471 >>>   =             grupiranje 'Dodaci Preglednika (.WLX)'
+18:09:05.482 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:05.493 >>>   =             grupiranje 'Dodaci datoteünog sustava (.WFX)'
+18:09:05.503 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:05.514 >>>   =             grupiranje 'Dodaci programa za saßimanje (.WCX)'
+18:09:05.523 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:05.533 >>>   =             grupiranje 'FTP'
+18:09:05.543 >>>   =                 tekst koji se moße ure–ivati '' unavailable
+18:09:05.553 >>>   =                 potvrdni okvir 'PORT naüin: vanjske adrese (IP/DNS/http):'
+18:09:05.563 >>>   =                 tekst koji se moße ure–ivati 's' = [30]
+18:09:05.573 >>>   =                 potvrdni okvir 'Automatski nastavi prijenos ukoliko nema primljenih podataka za:'
+18:09:05.583 >>>   =                 tekst koji se moße ure–ivati '-' = [11000] unavailable
+18:09:05.594 >>>   =                 tekst koji se moße ure–ivati '' = [10000] unavailable
+18:09:05.604 >>>   =                 potvrdni okvir 'PORT naüin: koristi samo portove iz ograniüenog opsega:'
+18:09:05.615 >>>   =                 potvrdni okvir 'Nije na LAN-u'
+18:09:05.624 >>>   =                 potvrdni okvir 'Saßmi tijekom prijenosa (MODE Z)'
+18:09:05.634 >>>   =                 potvrdni okvir 'Zadano koristi pasivni naüin'
+18:09:05.643 >>>   =                 potvrdni okvir 'Svi prijenosi/preuzimanja u pozadini'
+18:09:05.653 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:05.662 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\tcftp.log] unavailable
+18:09:05.672 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:05.682 >>>   =                 kombinirani okvir 'Otvori nove veze' = [u aktivnom panelu] collapsed
+18:09:05.692 >>>   =                   tekst '' = [u aktivnom panelu]
+18:09:05.703 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:05.713 >>>   =                     popis 'Otvori nove veze'
+18:09:05.723 >>>   =                 tekst koji se moße ure–ivati 'stanke izme–u pokuÁaja (u sekundama)' = [5]
+18:09:05.735 >>>   =                 kombinirani okvir 'Zadani naüin prijenosa' = [Binarni (arhive, dokumenti itd.)] collapsed
+18:09:05.744 >>>   =                   tekst '' = [Binarni (arhive, dokumenti itd.)]
+18:09:05.753 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:05.763 >>>   =                     popis 'Zadani naüin prijenosa'
+18:09:05.773 >>>   =                 tekst koji se moße ure–ivati 'broj pokuÁaja ako je FTP poslußitelj zauzet' = [10]
+18:09:05.782 >>>   =             grupiranje 'Po toünom imenu:'
+18:09:05.792 >>>   =                 potvrdni okvir 'ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati)'
+18:09:05.803 >>>   =                 potvrdni okvir 'Poüetak (ime mora poüeti sa prvo otipkanim slovom)'
+18:09:05.813 >>>   =             grupiranje 'Brzo pretraßivanje u izabranoj mapi'
+18:09:05.823 >>>   =                 izborni gumb 'OnemoguÜi'
+18:09:05.833 >>>   =                 izborni gumb 'Slova, s dijalogom za traßenje'
+18:09:05.843 >>>   =                 izborni gumb 'Samo slova'
+18:09:05.854 >>>   =                 izborni gumb 'Alt+slova'
+18:09:05.864 >>>   =                 izborni gumb 'Ctrl+Alt+slova'
+18:09:05.875 >>>   =             grupiranje 'Automatsko osvjeßavanje kada se datoteüni sustav izmijeni'
+18:09:05.885 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone' unavailable
+18:09:05.896 >>>   =                 potvrdni okvir 'Osvjeßi zaglavlje (prazan prostor na disku)' unavailable
+18:09:05.906 >>>   =                 potvrdni okvir 'Osvjeßi podnoßje (ukupan broj datoteka)' unavailable
+18:09:05.917 >>>   =                 potvrdni okvir 'Ne reagiraj na izmjene dok radi u pozadini' unavailable
+18:09:05.927 >>>   =                 potvrdni okvir 'Stavi dodate datoteke na KRAJ popisa datoteka (standardno: sortirano)' unavailable
+18:09:05.937 >>>   =                 potvrdni okvir 'Tako–er i kada se promijene veliüina, datum ili atributi' unavailable
+18:09:05.947 >>>   =                 potvrdni okvir 'Osvjeßi kada su datoteke kreirane, izbrisane i preimenovane'
+18:09:05.958 >>>   =             grupiranje 'Automatsko osvjeßavanje prilikom pokretanja programa'
+18:09:05.969 >>>   =                 tekst koji se moße ure–ivati 'Ne pamti sljedeÜe pogone na izlazu iz programa'
+18:09:05.980 >>>   =                 tekst koji se moße ure–ivati 'Bez osvjeßavanja za sljedeÜe pogone'
+18:09:05.990 >>>   =             potvrdni okvir 'Koristi standardnu metodu kopiranja (preporuüeno)'
+18:09:06.002 >>>   =             grupiranje 'OpÜe postavke kopiranja/brisanja'
+18:09:06.013 >>>   =                 potvrdni okvir 'Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj)'
+18:09:06.024 >>>   =                 potvrdni okvir 'F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje)'
+18:09:06.034 >>> KEY {DOWN}
+18:09:06.122     Datoteka zapisnika
+18:09:07.328 >>> RUN "=== page 20"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:07.436 >>>   = === page 20
+18:09:07.447 >>>   =     popis '' focused
+18:09:07.457 >>>   =             grupiranje 'Promjena datoteke zapisnika:'
+18:09:07.467 >>>   =                 tekst koji se moße ure–ivati '' = [30] unavailable
+18:09:07.477 >>>   =                 potvrdni okvir '¨uvaj najviÁe' unavailable
+18:09:07.487 >>>   =                 tekst koji se moße ure–ivati '' = [1000] unavailable
+18:09:07.498 >>>   =                 izborni gumb 'Kada zapisnik postane veÜi od' unavailable
+18:09:07.508 >>>   =                 izborni gumb 'Svaki dan poslije ponoÜi' unavailable
+18:09:07.518 >>>   =                 izborni gumb 'Nikada (uvijek koristi isti zapisnik)' unavailable
+18:09:07.528 >>>   =             grupiranje 'Status operacije'
+18:09:07.538 >>>   =                 potvrdni okvir 'Biljeßi preskoüene datoteke (pri izboru "Preskoüi" ili "Preskoüi sve")' unavailable
+18:09:07.548 >>>   =                 potvrdni okvir 'Biljeßi greÁke' unavailable
+18:09:07.558 >>>   =                 potvrdni okvir 'Biljeßi uspjeÁne operacije' unavailable
+18:09:07.569 >>>   =             grupiranje 'Biljeßi sljedeÜe postupke'
+18:09:07.579 >>>   =                 potvrdni okvir 'Dodaci datoteünog sustava' unavailable
+18:09:07.590 >>>   =                 potvrdni okvir 'Saßimanje/Raspakiravanje/Testiranje arhiva' unavailable
+18:09:07.599 >>>   =                 potvrdni okvir 'Kreiranje/Brisanje mapa' unavailable
+18:09:07.611 >>>   =                 potvrdni okvir 'Brisanje' unavailable
+18:09:07.621 >>>   =                 potvrdni okvir 'Kopiranje/PremjeÁtanje/Pravljenje preüaca' unavailable
+18:09:07.632 >>>   =             grupiranje 'Datoteka zapisnika rada sa datotekama'
+18:09:07.642 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:07.654 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\totalcmd.log] unavailable
+18:09:07.664 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:07.674 >>>   =             grupiranje 'Uüitavanje sliüica:'
+18:09:07.685 >>>   =                 tekst koji se moße ure–ivati '' = [*.jpg *.dng *.arw *.crw *.cr2 *.cr3 *.nef *.orf *.pef *.raf ...]
+18:09:07.696 >>>   =                 potvrdni okvir 'Interne sliüice iz slika:'
+18:09:07.706 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:07.717 >>>   =                 potvrdni okvir 'PomoÜu IrfanViewa/XnViewa za:'
+18:09:07.727 >>>   =                 tekst koji se moße ure–ivati '' = [*.txt *.ini]
+18:09:07.737 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:07.749 >>>   =                 tekst koji se moße ure–ivati '' = [*.* | *.htm *.html]
+18:09:07.759 >>>   =                 potvrdni okvir 'Sliüice obiünih tekstualnih datoteka za:'
+18:09:07.770 >>>   =                 potvrdni okvir 'PomoÜu Preglednikovih dodataka za:'
+18:09:07.780 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin (OLE2) za:'
+18:09:07.790 >>>   =             grupiranje 'Optimiziraj bazu sliüica'
+18:09:07.801 >>>   =                 potvrdni okvir 'Ukloni sliüice izva–enih CD-ova'
+18:09:07.811 >>>   =                 potvrdni okvir 'Ukloni sliüice nedostupnih pogona (npr. mreßa, USB)'
+18:09:07.822 >>>   =                 gumb za pritiskanje 'Poüni!'
+18:09:07.833 >>>   =                 potvrdni okvir 'Ukloni sliüice nepostojeÜih datoteka'
+18:09:07.843 >>>   =             grupiranje 'Sliüice: opÜenito'
+18:09:07.854 >>>   =                 gumb za pritiskanje 'Polja po vrsti'
+18:09:07.865 >>>   =                 tekst koji se moße ure–ivati '' = [96]
+18:09:07.875 >>>   =                 tekst koji se moße ure–ivati 'Veliüina sliüice' = [96]
+18:09:07.886 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:09:07.896 >>>   =                 tekst koji se moße ure–ivati ''
+18:09:07.906 >>>   =                 potvrdni okvir 'Prikazi vlastitih polja ispod sliüica (npr. veliüina):'
+18:09:07.917 >>>   =                 potvrdni okvir 'S datotekama kopiraj/izbriÁi i sliüice'
+18:09:07.927 >>>   =                 gumb za pritiskanje '>>'
+18:09:07.938 >>>   =                 gumb za pritiskanje 'Zadano'
+18:09:07.948 >>>   =                 tekst koji se moße ure–ivati 'Mjesto baze podataka (ostavite prazno za iskljuüivanje priüuve)' = [%$LOCAL_APPDATA%\GHISLER]
+18:09:07.958 >>>   =             grupiranje 'Preuzmite nove dodatke s www.ghisler.com'
+18:09:07.970 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:09:07.980 >>>   =             grupiranje 'Dodaci sadrßaja (.WDX)'
+18:09:07.990 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:08.000 >>>   =             grupiranje 'Dodaci Preglednika (.WLX)'
+18:09:08.011 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:08.021 >>>   =             grupiranje 'Dodaci datoteünog sustava (.WFX)'
+18:09:08.032 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:08.042 >>>   =             grupiranje 'Dodaci programa za saßimanje (.WCX)'
+18:09:08.053 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:08.063 >>>   =             grupiranje 'FTP'
+18:09:08.075 >>>   =                 tekst koji se moße ure–ivati '' unavailable
+18:09:08.086 >>>   =                 potvrdni okvir 'PORT naüin: vanjske adrese (IP/DNS/http):'
+18:09:08.096 >>>   =                 tekst koji se moße ure–ivati 's' = [30]
+18:09:08.107 >>>   =                 potvrdni okvir 'Automatski nastavi prijenos ukoliko nema primljenih podataka za:'
+18:09:08.117 >>>   =                 tekst koji se moße ure–ivati '-' = [11000] unavailable
+18:09:08.128 >>>   =                 tekst koji se moße ure–ivati '' = [10000] unavailable
+18:09:08.139 >>>   =                 potvrdni okvir 'PORT naüin: koristi samo portove iz ograniüenog opsega:'
+18:09:08.149 >>>   =                 potvrdni okvir 'Nije na LAN-u'
+18:09:08.161 >>>   =                 potvrdni okvir 'Saßmi tijekom prijenosa (MODE Z)'
+18:09:08.171 >>>   =                 potvrdni okvir 'Zadano koristi pasivni naüin'
+18:09:08.182 >>>   =                 potvrdni okvir 'Svi prijenosi/preuzimanja u pozadini'
+18:09:08.193 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:08.203 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\tcftp.log] unavailable
+18:09:08.215 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:08.225 >>>   =                 kombinirani okvir 'Otvori nove veze' = [u aktivnom panelu] collapsed
+18:09:08.235 >>>   =                   tekst '' = [u aktivnom panelu]
+18:09:08.246 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:08.263 >>>   =                     popis 'Otvori nove veze'
+18:09:08.277 >>>   =                 tekst koji se moße ure–ivati 'stanke izme–u pokuÁaja (u sekundama)' = [5]
+18:09:08.288 >>>   =                 kombinirani okvir 'Zadani naüin prijenosa' = [Binarni (arhive, dokumenti itd.)] collapsed
+18:09:08.299 >>>   =                   tekst '' = [Binarni (arhive, dokumenti itd.)]
+18:09:08.310 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:08.322 >>>   =                     popis 'Zadani naüin prijenosa'
+18:09:08.335 >>>   =                 tekst koji se moße ure–ivati 'broj pokuÁaja ako je FTP poslußitelj zauzet' = [10]
+18:09:08.346 >>>   =             grupiranje 'Po toünom imenu:'
+18:09:08.358 >>>   =                 potvrdni okvir 'ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati)'
+18:09:08.370 >>>   =                 potvrdni okvir 'Poüetak (ime mora poüeti sa prvo otipkanim slovom)'
+18:09:08.381 >>> KEY {DOWN}
+18:09:08.433     Popis ignoriranja
+18:09:09.676 >>> RUN "=== page 21"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:09.810 >>>   = === page 21
+18:09:09.825 >>>   =     popis '' focused
+18:09:09.837 >>>   =             tekst koji se moße ure–ivati ''
+18:09:09.847 >>>   =             gumb za pritiskanje '>>'
+18:09:09.856 >>>   =             tekst koji se moße ure–ivati 'Spremi u'
+18:09:09.867 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena sa punom stazom' unavailable
+18:09:09.877 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena' unavailable
+18:09:09.887 >>>   =             potvrdni okvir 'Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape:'
+18:09:09.897 >>>   =             grupiranje 'Promjena datoteke zapisnika:'
+18:09:09.906 >>>   =                 tekst koji se moße ure–ivati '' = [30] unavailable
+18:09:09.917 >>>   =                 potvrdni okvir '¨uvaj najviÁe' unavailable
+18:09:09.928 >>>   =                 tekst koji se moße ure–ivati '' = [1000] unavailable
+18:09:09.938 >>>   =                 izborni gumb 'Kada zapisnik postane veÜi od' unavailable
+18:09:09.948 >>>   =                 izborni gumb 'Svaki dan poslije ponoÜi' unavailable
+18:09:09.957 >>>   =                 izborni gumb 'Nikada (uvijek koristi isti zapisnik)' unavailable
+18:09:09.967 >>>   =             grupiranje 'Status operacije'
+18:09:09.977 >>>   =                 potvrdni okvir 'Biljeßi preskoüene datoteke (pri izboru "Preskoüi" ili "Preskoüi sve")' unavailable
+18:09:09.987 >>>   =                 potvrdni okvir 'Biljeßi greÁke' unavailable
+18:09:10.000 >>>   =                 potvrdni okvir 'Biljeßi uspjeÁne operacije' unavailable
+18:09:10.011 >>>   =             grupiranje 'Biljeßi sljedeÜe postupke'
+18:09:10.021 >>>   =                 potvrdni okvir 'Dodaci datoteünog sustava' unavailable
+18:09:10.031 >>>   =                 potvrdni okvir 'Saßimanje/Raspakiravanje/Testiranje arhiva' unavailable
+18:09:10.042 >>>   =                 potvrdni okvir 'Kreiranje/Brisanje mapa' unavailable
+18:09:10.052 >>>   =                 potvrdni okvir 'Brisanje' unavailable
+18:09:10.062 >>>   =                 potvrdni okvir 'Kopiranje/PremjeÁtanje/Pravljenje preüaca' unavailable
+18:09:10.074 >>>   =             grupiranje 'Datoteka zapisnika rada sa datotekama'
+18:09:10.084 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:10.095 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\totalcmd.log] unavailable
+18:09:10.105 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:10.116 >>>   =             grupiranje 'Uüitavanje sliüica:'
+18:09:10.127 >>>   =                 tekst koji se moße ure–ivati '' = [*.jpg *.dng *.arw *.crw *.cr2 *.cr3 *.nef *.orf *.pef *.raf ...]
+18:09:10.138 >>>   =                 potvrdni okvir 'Interne sliüice iz slika:'
+18:09:10.148 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:10.160 >>>   =                 potvrdni okvir 'PomoÜu IrfanViewa/XnViewa za:'
+18:09:10.170 >>>   =                 tekst koji se moße ure–ivati '' = [*.txt *.ini]
+18:09:10.181 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:10.191 >>>   =                 tekst koji se moße ure–ivati '' = [*.* | *.htm *.html]
+18:09:10.202 >>>   =                 potvrdni okvir 'Sliüice obiünih tekstualnih datoteka za:'
+18:09:10.212 >>>   =                 potvrdni okvir 'PomoÜu Preglednikovih dodataka za:'
+18:09:10.223 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin (OLE2) za:'
+18:09:10.233 >>>   =             grupiranje 'Optimiziraj bazu sliüica'
+18:09:10.244 >>>   =                 potvrdni okvir 'Ukloni sliüice izva–enih CD-ova'
+18:09:10.254 >>>   =                 potvrdni okvir 'Ukloni sliüice nedostupnih pogona (npr. mreßa, USB)'
+18:09:10.265 >>>   =                 gumb za pritiskanje 'Poüni!'
+18:09:10.276 >>>   =                 potvrdni okvir 'Ukloni sliüice nepostojeÜih datoteka'
+18:09:10.286 >>>   =             grupiranje 'Sliüice: opÜenito'
+18:09:10.297 >>>   =                 gumb za pritiskanje 'Polja po vrsti'
+18:09:10.307 >>>   =                 tekst koji se moße ure–ivati '' = [96]
+18:09:10.317 >>>   =                 tekst koji se moße ure–ivati 'Veliüina sliüice' = [96]
+18:09:10.328 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:09:10.338 >>>   =                 tekst koji se moße ure–ivati ''
+18:09:10.348 >>>   =                 potvrdni okvir 'Prikazi vlastitih polja ispod sliüica (npr. veliüina):'
+18:09:10.359 >>>   =                 potvrdni okvir 'S datotekama kopiraj/izbriÁi i sliüice'
+18:09:10.371 >>>   =                 gumb za pritiskanje '>>'
+18:09:10.381 >>>   =                 gumb za pritiskanje 'Zadano'
+18:09:10.392 >>>   =                 tekst koji se moße ure–ivati 'Mjesto baze podataka (ostavite prazno za iskljuüivanje priüuve)' = [%$LOCAL_APPDATA%\GHISLER]
+18:09:10.403 >>>   =             grupiranje 'Preuzmite nove dodatke s www.ghisler.com'
+18:09:10.415 >>>   =                 gumb za pritiskanje 'Preuzmi'
+18:09:10.426 >>>   =             grupiranje 'Dodaci sadrßaja (.WDX)'
+18:09:10.436 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:10.446 >>>   =             grupiranje 'Dodaci Preglednika (.WLX)'
+18:09:10.457 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:10.467 >>>   =             grupiranje 'Dodaci datoteünog sustava (.WFX)'
+18:09:10.478 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:10.490 >>>   =             grupiranje 'Dodaci programa za saßimanje (.WCX)'
+18:09:10.501 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:10.511 >>>   =             grupiranje 'FTP'
+18:09:10.522 >>>   =                 tekst koji se moße ure–ivati '' unavailable
+18:09:10.533 >>>   =                 potvrdni okvir 'PORT naüin: vanjske adrese (IP/DNS/http):'
+18:09:10.544 >>>   =                 tekst koji se moße ure–ivati 's' = [30]
+18:09:10.556 >>>   =                 potvrdni okvir 'Automatski nastavi prijenos ukoliko nema primljenih podataka za:'
+18:09:10.570 >>>   =                 tekst koji se moße ure–ivati '-' = [11000] unavailable
+18:09:10.581 >>>   =                 tekst koji se moße ure–ivati '' = [10000] unavailable
+18:09:10.591 >>>   =                 potvrdni okvir 'PORT naüin: koristi samo portove iz ograniüenog opsega:'
+18:09:10.602 >>>   =                 potvrdni okvir 'Nije na LAN-u'
+18:09:10.614 >>>   =                 potvrdni okvir 'Saßmi tijekom prijenosa (MODE Z)'
+18:09:10.625 >>>   =                 potvrdni okvir 'Zadano koristi pasivni naüin'
+18:09:10.637 >>>   =                 potvrdni okvir 'Svi prijenosi/preuzimanja u pozadini'
+18:09:10.648 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:10.659 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\tcftp.log] unavailable
+18:09:10.670 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:10.681 >>>   =                 kombinirani okvir 'Otvori nove veze' = [u aktivnom panelu] collapsed
+18:09:10.691 >>>   =                   tekst '' = [u aktivnom panelu]
+18:09:10.702 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:10.713 >>>   =                     popis 'Otvori nove veze'
+18:09:10.723 >>>   =                 tekst koji se moße ure–ivati 'stanke izme–u pokuÁaja (u sekundama)' = [5]
+18:09:10.734 >>>   =                 kombinirani okvir 'Zadani naüin prijenosa' = [Binarni (arhive, dokumenti itd.)] collapsed
+18:09:10.745 >>>   =                   tekst '' = [Binarni (arhive, dokumenti itd.)]
+18:09:10.756 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:10.767 >>>   =                     popis 'Zadani naüin prijenosa'
+18:09:10.778 >>> KEY {DOWN}
+18:09:10.907     Povijest
+18:09:12.057 >>> RUN "=== page 22"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:12.169 >>>   = === page 22
+18:09:12.182 >>>   =     popis '' focused
+18:09:12.193 >>>   =             tekst koji se moße ure–ivati 'Max. Áirina u znakovima (prosjeüno)' = [120]
+18:09:12.203 >>>   =             kombinirani okvir 'KlizeÜi popis' = [u zadnje posjeÜen direktorij] collapsed
+18:09:12.213 >>>   =               tekst '' = [u zadnje posjeÜen direktorij]
+18:09:12.223 >>>   =               gumb za pritiskanje 'Otvori'
+18:09:12.233 >>>   =                 popis 'KlizeÜi popis'
+18:09:12.243 >>>   =             grupiranje '¨esto koriÁtene mape'
+18:09:12.255 >>>   =                 potvrdni okvir 'Prikaßi najüeÁÜe posjeÜivane direktorije bliße sredini popisa'
+18:09:12.265 >>>   =                 kombinirani okvir 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)] collapsed
+18:09:12.274 >>>   =                     tekst koji se moße ure–ivati 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)]
+18:09:12.285 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:12.296 >>>   =                     popis 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija'
+18:09:12.305 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:12.316 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:12.326 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [30]
+18:09:12.335 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:12.344 >>>   =                 potvrdni okvir 'Snimi üesto koriÁtene mape pri izlazu'
+18:09:12.354 >>>   =             grupiranje 'Povijest (zadnje posjeÜene mape)'
+18:09:12.363 >>>   =                 potvrdni okvir 'Prikaßi zadnje posjeÜivane direktorije bliße sredini popisa'
+18:09:12.373 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:12.383 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:12.394 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [26]
+18:09:12.404 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:12.415 >>>   =                 potvrdni okvir 'Snimi povijest pri izlazu'
+18:09:12.426 >>>   =             kombinirani okvir 'Font' = [Isto kao popisi datoteka] collapsed
+18:09:12.437 >>>   =               tekst '' = [Isto kao popisi datoteka]
+18:09:12.448 >>>   =               gumb za pritiskanje 'Otvori'
+18:09:12.458 >>>   =                 popis 'Font'
+18:09:12.469 >>>   =             potvrdni okvir 'Ikone'
+18:09:12.480 >>>   =             potvrdni okvir 'Prorje–ivanje povijesti mapa'
+18:09:12.489 >>>   =             tekst koji se moße ure–ivati ''
+18:09:12.500 >>>   =             gumb za pritiskanje '>>'
+18:09:12.510 >>>   =             tekst koji se moße ure–ivati 'Spremi u'
+18:09:12.521 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena sa punom stazom' unavailable
+18:09:12.530 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena' unavailable
+18:09:12.540 >>>   =             potvrdni okvir 'Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape:'
+18:09:12.549 >>>   =             grupiranje 'Promjena datoteke zapisnika:'
+18:09:12.560 >>>   =                 tekst koji se moße ure–ivati '' = [30] unavailable
+18:09:12.570 >>>   =                 potvrdni okvir '¨uvaj najviÁe' unavailable
+18:09:12.581 >>>   =                 tekst koji se moße ure–ivati '' = [1000] unavailable
+18:09:12.593 >>>   =                 izborni gumb 'Kada zapisnik postane veÜi od' unavailable
+18:09:12.603 >>>   =                 izborni gumb 'Svaki dan poslije ponoÜi' unavailable
+18:09:12.613 >>>   =                 izborni gumb 'Nikada (uvijek koristi isti zapisnik)' unavailable
+18:09:12.625 >>>   =             grupiranje 'Status operacije'
+18:09:12.634 >>>   =                 potvrdni okvir 'Biljeßi preskoüene datoteke (pri izboru "Preskoüi" ili "Preskoüi sve")' unavailable
+18:09:12.646 >>>   =                 potvrdni okvir 'Biljeßi greÁke' unavailable
+18:09:12.656 >>>   =                 potvrdni okvir 'Biljeßi uspjeÁne operacije' unavailable
+18:09:12.668 >>>   =             grupiranje 'Biljeßi sljedeÜe postupke'
+18:09:12.682 >>>   =                 potvrdni okvir 'Dodaci datoteünog sustava' unavailable
+18:09:12.695 >>>   =                 potvrdni okvir 'Saßimanje/Raspakiravanje/Testiranje arhiva' unavailable
+18:09:12.706 >>>   =                 potvrdni okvir 'Kreiranje/Brisanje mapa' unavailable
+18:09:12.716 >>>   =                 potvrdni okvir 'Brisanje' unavailable
+18:09:12.726 >>>   =                 potvrdni okvir 'Kopiranje/PremjeÁtanje/Pravljenje preüaca' unavailable
+18:09:12.737 >>>   =             grupiranje 'Datoteka zapisnika rada sa datotekama'
+18:09:12.748 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:12.758 >>>   =                 tekst koji se moße ure–ivati '' = [%TEMP%\totalcmd.log] unavailable
+18:09:12.768 >>>   =                 potvrdni okvir 'Napravi zapis rada:'
+18:09:12.779 >>>   =             grupiranje 'Uüitavanje sliüica:'
+18:09:12.790 >>>   =                 tekst koji se moße ure–ivati '' = [*.jpg *.dng *.arw *.crw *.cr2 *.cr3 *.nef *.orf *.pef *.raf ...]
+18:09:12.799 >>>   =                 potvrdni okvir 'Interne sliüice iz slika:'
+18:09:12.810 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:12.820 >>>   =                 potvrdni okvir 'PomoÜu IrfanViewa/XnViewa za:'
+18:09:12.830 >>>   =                 tekst koji se moße ure–ivati '' = [*.txt *.ini]
+18:09:12.842 >>>   =                 tekst koji se moße ure–ivati '' = [*.*]
+18:09:12.852 >>>   =                 tekst koji se moße ure–ivati '' = [*.* | *.htm *.html]
+18:09:12.862 >>>   =                 potvrdni okvir 'Sliüice obiünih tekstualnih datoteka za:'
+18:09:12.872 >>>   =                 potvrdni okvir 'PomoÜu Preglednikovih dodataka za:'
+18:09:12.883 >>>   =                 potvrdni okvir 'Koristi Eksplorerov naüin (OLE2) za:'
+18:09:12.894 >>>   =             grupiranje 'Optimiziraj bazu sliüica'
+18:09:12.904 >>>   =                 potvrdni okvir 'Ukloni sliüice izva–enih CD-ova'
+18:09:12.915 >>>   =                 potvrdni okvir 'Ukloni sliüice nedostupnih pogona (npr. mreßa, USB)'
+18:09:12.925 >>>   =                 gumb za pritiskanje 'Poüni!'
+18:09:12.937 >>>   =                 potvrdni okvir 'Ukloni sliüice nepostojeÜih datoteka'
+18:09:12.947 >>>   =             grupiranje 'Sliüice: opÜenito'
+18:09:12.957 >>>   =                 gumb za pritiskanje 'Polja po vrsti'
+18:09:12.968 >>>   =                 tekst koji se moße ure–ivati '' = [96]
+18:09:12.979 >>>   =                 tekst koji se moße ure–ivati 'Veliüina sliüice' = [96]
+18:09:12.990 >>>   =                 gumb za pritiskanje 'Dodaj...'
+18:09:13.000 >>>   =                 tekst koji se moße ure–ivati ''
+18:09:13.011 >>>   =                 potvrdni okvir 'Prikazi vlastitih polja ispod sliüica (npr. veliüina):'
+18:09:13.021 >>>   =                 potvrdni okvir 'S datotekama kopiraj/izbriÁi i sliüice'
+18:09:13.032 >>> KEY {DOWN}
+18:09:13.128     Saßimanje
+18:09:14.325 >>> RUN "=== page 23"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:14.432 >>>   = === page 23
+18:09:14.444 >>>   =     popis '' focused
+18:09:14.456 >>>   =             potvrdni okvir 'Datum arhive po najnovijoj datoteci'
+18:09:14.466 >>>   =             grupiranje 'TAR'
+18:09:14.476 >>>   =                 potvrdni okvir 'Napravi TAR arhivu za Linux (neprovjereno: za SunOS)'
+18:09:14.488 >>>   =             grupiranje 'ACE'
+18:09:14.499 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-ACE' unavailable
+18:09:14.509 >>>   =                 gumb za pritiskanje '>>'
+18:09:14.520 >>>   =                 tekst koji se moße ure–ivati 'ACE (>= 2.04)' = [winace.exe]
+18:09:14.531 >>>   =             grupiranje 'UC2'
+18:09:14.543 >>>   =                 gumb za pritiskanje '>>'
+18:09:14.554 >>>   =                 tekst koji se moße ure–ivati 'UC2 program' = [uc.exe]
+18:09:14.565 >>>   =             grupiranje 'RAR'
+18:09:14.576 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-RAR'
+18:09:14.587 >>>   =                 gumb za pritiskanje '>>'
+18:09:14.598 >>>   =                 tekst koji se moße ure–ivati 'RAR program' = [rar.exe]
+18:09:14.609 >>>   =             grupiranje 'LHA'
+18:09:14.618 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-LHA'
+18:09:14.628 >>>   =                 gumb za pritiskanje '>>'
+18:09:14.639 >>>   =                 tekst koji se moße ure–ivati 'LHA program' = [lha32.exe]
+18:09:14.650 >>>   =             grupiranje 'ARJ'
+18:09:14.660 >>>   =                 potvrdni okvir 'Saüuvaj duga imena datoteka (potreban je ARJ 2.55 ili noviji)'
+18:09:14.670 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-ARJ'
+18:09:14.681 >>>   =                 gumb za pritiskanje '>>'
+18:09:14.691 >>>   =                 tekst koji se moße ure–ivati 'ARJ program' = [arj32.exe]
+18:09:14.701 >>>   =             grupiranje 'Dodatni programi za saßimanje'
+18:09:14.713 >>>   =                 gumb za pritiskanje 'Podesi WCX-ove dodataka'
+18:09:14.723 >>>   =             potvrdni okvir 'Tretiraj arhive kao mape'
+18:09:14.734 >>>   =             tekst koji se moße ure–ivati 'Max. Áirina u znakovima (prosjeüno)' = [120]
+18:09:14.745 >>>   =             kombinirani okvir 'KlizeÜi popis' = [u zadnje posjeÜen direktorij] collapsed
+18:09:14.755 >>>   =               tekst '' = [u zadnje posjeÜen direktorij]
+18:09:14.766 >>>   =               gumb za pritiskanje 'Otvori'
+18:09:14.778 >>>   =                 popis 'KlizeÜi popis'
+18:09:14.789 >>>   =             grupiranje '¨esto koriÁtene mape'
+18:09:14.800 >>>   =                 potvrdni okvir 'Prikaßi najüeÁÜe posjeÜivane direktorije bliße sredini popisa'
+18:09:14.810 >>>   =                 kombinirani okvir 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)] collapsed
+18:09:14.822 >>>   =                     tekst koji se moße ure–ivati 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)]
+18:09:14.832 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:14.844 >>>   =                     popis 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija'
+18:09:14.855 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:14.865 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:14.876 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [30]
+18:09:14.887 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:14.898 >>>   =                 potvrdni okvir 'Snimi üesto koriÁtene mape pri izlazu'
+18:09:14.909 >>>   =             grupiranje 'Povijest (zadnje posjeÜene mape)'
+18:09:14.919 >>>   =                 potvrdni okvir 'Prikaßi zadnje posjeÜivane direktorije bliße sredini popisa'
+18:09:14.930 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:14.941 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:14.952 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [26]
+18:09:14.964 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:14.975 >>>   =                 potvrdni okvir 'Snimi povijest pri izlazu'
+18:09:14.986 >>>   =             kombinirani okvir 'Font' = [Isto kao popisi datoteka] collapsed
+18:09:14.997 >>>   =               tekst '' = [Isto kao popisi datoteka]
+18:09:15.008 >>>   =               gumb za pritiskanje 'Otvori'
+18:09:15.018 >>>   =                 popis 'Font'
+18:09:15.029 >>>   =             potvrdni okvir 'Ikone'
+18:09:15.041 >>>   =             potvrdni okvir 'Prorje–ivanje povijesti mapa'
+18:09:15.052 >>>   =             tekst koji se moße ure–ivati ''
+18:09:15.063 >>>   =             gumb za pritiskanje '>>'
+18:09:15.074 >>>   =             tekst koji se moße ure–ivati 'Spremi u'
+18:09:15.084 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena sa punom stazom' unavailable
+18:09:15.095 >>>   =             gumb za pritiskanje 'Dodaj izabrana imena' unavailable
+18:09:15.106 >>>   =             potvrdni okvir 'Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape:'
+18:09:15.117 >>>   =             grupiranje 'Promjena datoteke zapisnika:'
+18:09:15.128 >>>   =                 tekst koji se moße ure–ivati '' = [30] unavailable
+18:09:15.138 >>>   =                 potvrdni okvir '¨uvaj najviÁe' unavailable
+18:09:15.149 >>>   =                 tekst koji se moße ure–ivati '' = [1000] unavailable
+18:09:15.160 >>>   =                 izborni gumb 'Kada zapisnik postane veÜi od' unavailable
+18:09:15.171 >>>   =                 izborni gumb 'Svaki dan poslije ponoÜi' unavailable
+18:09:15.181 >>>   =                 izborni gumb 'Nikada (uvijek koristi isti zapisnik)' unavailable
+18:09:15.191 >>>   =             grupiranje 'Status operacije'
+18:09:15.202 >>>   =                 potvrdni okvir 'Biljeßi preskoüene datoteke (pri izboru "Preskoüi" ili "Preskoüi sve")' unavailable
+18:09:15.214 >>>   =                 potvrdni okvir 'Biljeßi greÁke' unavailable
+18:09:15.225 >>>   =                 potvrdni okvir 'Biljeßi uspjeÁne operacije' unavailable
+18:09:15.236 >>>   =             grupiranje 'Biljeßi sljedeÜe postupke'
+18:09:15.246 >>>   =                 potvrdni okvir 'Dodaci datoteünog sustava' unavailable
+18:09:15.257 >>>   =                 potvrdni okvir 'Saßimanje/Raspakiravanje/Testiranje arhiva' unavailable
+18:09:15.267 >>>   =                 potvrdni okvir 'Kreiranje/Brisanje mapa' unavailable
+18:09:15.277 >>>   =                 potvrdni okvir 'Brisanje' unavailable
+18:09:15.289 >>>   =                 potvrdni okvir 'Kopiranje/PremjeÁtanje/Pravljenje preüaca' unavailable
+18:09:15.301 >>>   =             grupiranje 'Datoteka zapisnika rada sa datotekama'
+18:09:15.312 >>>   =                 gumb za pritiskanje '>>' unavailable
+18:09:15.323 >>> KEY {DOWN}
+18:09:15.432     Zip-program
+18:09:16.607 >>> RUN "=== page 24"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:16.699 >>>   = === page 24
+18:09:16.712 >>>   =     popis '' focused
+18:09:16.724 >>>   =             grupiranje 'Ostale postavke'
+18:09:16.735 >>>   =                 kombinirani okvir 'Pakiraj Unicode imena' = [Pitaj svaki put kada se pojavi Unicode ime] collapsed
+18:09:16.745 >>>   =                   tekst '' = [Pitaj svaki put kada se pojavi Unicode ime]
+18:09:16.755 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:16.765 >>>   =                     popis 'Pakiraj Unicode imena'
+18:09:16.775 >>>   =                 potvrdni okvir 'Zadrßi oÁteÜene datoteke (loÁ CRC)'
+18:09:16.785 >>>   =                 potvrdni okvir 'Otvori nepotpune ZIP datoteke'
+18:09:16.794 >>>   =                 potvrdni okvir 'Kratka (8.3) imena datoteka'
+18:09:16.805 >>>   =             grupiranje 'Mapa za privremene datoteke (unutarnji ZIP)'
+18:09:16.815 >>>   =                 tekst koji se moße ure–ivati ''
+18:09:16.826 >>>   =                 izborni gumb 'druga:'
+18:09:16.837 >>>   =                 izborni gumb 'zadana (upiÁite "cd %TEMP%" u naredbenom retku da vidite mapu)'
+18:09:16.848 >>>   =             grupiranje 'Stupanj unutarnjeg saßimanja (0-9)'
+18:09:16.860 >>>   =                 tekst koji se moße ure–ivati '' = [0]
+18:09:16.873 >>>   =                 izborni gumb 'drugo:'
+18:09:16.884 >>>   =                 izborni gumb 'najbrße saßimanje (1)'
+18:09:16.895 >>>   =                 izborni gumb 'maksimalno saßimanje (9)'
+18:09:16.905 >>>   =                 izborni gumb 'normalno saßimanje (6)'
+18:09:16.917 >>>   =             grupiranje 'ZIP'
+18:09:16.927 >>>   =                 potvrdni okvir '7Z'
+18:09:16.939 >>>   =                 potvrdni okvir 'Uvijek koristi unutarnji un-ZIP (ako je moguÜe)'
+18:09:16.950 >>>   =                 gumb za pritiskanje '>>'
+18:09:16.964 >>>   =                 tekst koji se moße ure–ivati 'UNZIP' = [pkunzip.exe]
+18:09:16.975 >>>   =                 potvrdni okvir 'Koristi ZIP-NT 2.01'
+18:09:16.986 >>>   =                 potvrdni okvir 'Upotrijebi unutarnji ZIP program'
+18:09:16.995 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.006 >>>   =                 tekst koji se moße ure–ivati 'ZIP program' = [pkzip.exe]
+18:09:17.016 >>>   =             potvrdni okvir 'Datum arhive po najnovijoj datoteci'
+18:09:17.026 >>>   =             grupiranje 'TAR'
+18:09:17.036 >>>   =                 potvrdni okvir 'Napravi TAR arhivu za Linux (neprovjereno: za SunOS)'
+18:09:17.046 >>>   =             grupiranje 'ACE'
+18:09:17.062 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-ACE' unavailable
+18:09:17.074 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.128 >>>   =                 tekst koji se moße ure–ivati 'ACE (>= 2.04)' = [winace.exe]
+18:09:17.204 >>>   =             grupiranje 'UC2'
+18:09:17.215 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.228 >>>   =                 tekst koji se moße ure–ivati 'UC2 program' = [uc.exe]
+18:09:17.239 >>>   =             grupiranje 'RAR'
+18:09:17.249 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-RAR'
+18:09:17.260 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.273 >>>   =                 tekst koji se moße ure–ivati 'RAR program' = [rar.exe]
+18:09:17.301 >>>   =             grupiranje 'LHA'
+18:09:17.313 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-LHA'
+18:09:17.327 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.343 >>>   =                 tekst koji se moße ure–ivati 'LHA program' = [lha32.exe]
+18:09:17.356 >>>   =             grupiranje 'ARJ'
+18:09:17.369 >>>   =                 potvrdni okvir 'Saüuvaj duga imena datoteka (potreban je ARJ 2.55 ili noviji)'
+18:09:17.382 >>>   =                 potvrdni okvir 'Po moguÜnosti, upotrijebi unutarnji un-ARJ'
+18:09:17.394 >>>   =                 gumb za pritiskanje '>>'
+18:09:17.417 >>>   =                 tekst koji se moße ure–ivati 'ARJ program' = [arj32.exe]
+18:09:17.429 >>>   =             grupiranje 'Dodatni programi za saßimanje'
+18:09:17.441 >>>   =                 gumb za pritiskanje 'Podesi WCX-ove dodataka'
+18:09:17.460 >>>   =             potvrdni okvir 'Tretiraj arhive kao mape'
+18:09:17.472 >>>   =             tekst koji se moße ure–ivati 'Max. Áirina u znakovima (prosjeüno)' = [120]
+18:09:17.487 >>>   =             kombinirani okvir 'KlizeÜi popis' = [u zadnje posjeÜen direktorij] collapsed
+18:09:17.507 >>>   =               tekst '' = [u zadnje posjeÜen direktorij]
+18:09:17.518 >>>   =               gumb za pritiskanje 'Otvori'
+18:09:17.529 >>>   =                 popis 'KlizeÜi popis'
+18:09:17.541 >>>   =             grupiranje '¨esto koriÁtene mape'
+18:09:17.558 >>>   =                 potvrdni okvir 'Prikaßi najüeÁÜe posjeÜivane direktorije bliße sredini popisa'
+18:09:17.569 >>>   =                 kombinirani okvir 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)] collapsed
+18:09:17.582 >>>   =                     tekst koji se moße ure–ivati 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija' = [Zadano (%$LOCAL_APPDATA%\GHISLER)]
+18:09:17.596 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:17.615 >>>   =                     popis 'Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija'
+18:09:17.628 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:17.645 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:17.658 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [30]
+18:09:17.670 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:17.682 >>>   =                 potvrdni okvir 'Snimi üesto koriÁtene mape pri izlazu'
+18:09:17.696 >>>   =             grupiranje 'Povijest (zadnje posjeÜene mape)'
+18:09:17.708 >>>   =                 potvrdni okvir 'Prikaßi zadnje posjeÜivane direktorije bliße sredini popisa'
+18:09:17.719 >>>   =                 gumb za pritiskanje 'IzbriÁi sada'
+18:09:17.732 >>>   =                 gumb za pritiskanje 'Snimi sada'
+18:09:17.743 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za prikaz' = [26]
+18:09:17.755 >>>   =                 tekst koji se moße ure–ivati 'Maksimalni broj stavki za snimanje' = [200]
+18:09:17.767 >>>   =                 potvrdni okvir 'Snimi povijest pri izlazu'
+18:09:17.784 >>> KEY {DOWN}
+18:09:18.096     7-Zip program
+18:09:19.077 >>> RUN "=== page 25"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:19.169 >>>   = === page 25
+18:09:19.182 >>>   =     popis '' focused
+18:09:19.194 >>>   =             grupiranje 'Postavke enkripcije'
+18:09:19.204 >>>   =                 potvrdni okvir 'Enkriptiraj i imena'
+18:09:19.215 >>>   =             grupiranje 'KoriÁtenje memorije'
+18:09:19.226 >>>   =             grupiranje 'Postavke saßimanja'
+18:09:19.236 >>>   =                 kombinirani okvir 'Broj CPU niti' = [2] collapsed
+18:09:19.248 >>>   =                   tekst '' = [2]
+18:09:19.259 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:19.269 >>>   =                     popis 'Broj CPU niti'
+18:09:19.280 >>>   =                 potvrdni okvir 'Kreiraj solidnu arhivu'
+18:09:19.290 >>>   =                 kombinirani okvir 'Veliüina solidnog bloka' = [16384 MB *] collapsed
+18:09:19.301 >>>   =                   tekst '' = [16384 MB *]
+18:09:19.311 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:19.323 >>>   =                     popis 'Veliüina solidnog bloka'
+18:09:19.334 >>>   =                 kombinirani okvir 'Veliüina rijeüi' = [zadano] collapsed
+18:09:19.345 >>>   =                   tekst '' = [zadano]
+18:09:19.355 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:19.365 >>>   =                     popis 'Veliüina rijeüi'
+18:09:19.375 >>>   =                 kombinirani okvir 'Veliüina rjeünika' = [zadano] collapsed
+18:09:19.384 >>>   =                   tekst '' = [zadano]
+18:09:19.394 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:19.404 >>>   =                     popis 'Veliüina rjeünika'
+18:09:19.415 >>> KEY {DOWN}
+18:09:19.618     Razno
+18:09:20.702 >>> RUN "=== page 26"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+18:09:20.787 >>>   = === page 26
+18:09:20.799 >>>   =     popis '' focused
+18:09:20.811 >>>   =             grupiranje 'Vlastiti zvukovi'
+18:09:20.823 >>>   =                 tekst koji se moße ure–ivati '' = [10] unavailable
+18:09:20.834 >>>   =                 potvrdni okvir 'Sviraj samo za dugotrajnih operacija:'
+18:09:20.845 >>>   =                 gumb za pritiskanje 'Podesi'
+18:09:20.855 >>>   =             grupiranje 'Promijeni tipkovne preüace (remapiranje tipkovnice):'
+18:09:20.867 >>>   =                 tekst koji se moße ure–ivati 'Parametri' unavailable
+18:09:20.877 >>>   =                 gumb za pritiskanje ''
+18:09:20.888 >>>   =                 potvrdni okvir 'Win +'
+18:09:20.898 >>>   =                 izborni gumb 'Alijas:'
+18:09:20.909 >>>   =                 izborni gumb 'Tipka:'
+18:09:20.920 >>>   =                 kombinirani okvir '' collapsed unavailable
+18:09:20.931 >>>   =                     tekst koji se moße ure–ivati '' unavailable
+18:09:20.941 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:20.953 >>>   =                     popis '' unavailable
+18:09:20.964 >>>   =                 gumb za pritiskanje '' unavailable
+18:09:20.975 >>>   =                 tekst koji se moße ure–ivati 'Naredba' = [Zadana naredba (bez remapiranja)] unavailable
+18:09:20.986 >>>   =                 gumb za pritiskanje '' unavailable
+18:09:20.996 >>>   =                 kombinirani okvir '' collapsed
+18:09:21.007 >>>   =                   tekst ''
+18:09:21.018 >>>   =                   gumb za pritiskanje 'Otvori'
+18:09:21.029 >>>   =                     popis ''
+18:09:21.040 >>> KEY {DOWN}
+18:09:22.342 >>> KEY {ESC}
+18:09:23.009     Total Commander
+18:09:23.028     LIJEVO  | popis
+18:09:23.032     .. proba
+18:09:25.933 >>> quitting nvda

@@ -4,6 +4,7 @@
 # Design and project: Nemoguća vizija. Code: Claude (Anthropic). GPL-2.0, see LICENSE.txt.
 
 import ctypes
+import re
 from ctypes import wintypes
 
 import addonHandler
@@ -40,8 +41,9 @@ def _left(hwnd):
 _BROWSE_CAPTION = ">>"  # TC's caption of its browse buttons (not a word)
 _QUICKSEARCH_CLASS = "TQUICKSEARCH"
 _GET_COMMAND_LINE = 20  # WM_USER+50: the command line combo box (measured 2026-11-26)
-# Where ">>" is not browsing (JAWS project: colours in Configuration; the attributes dialog).
-_NOT_BROWSE_ROOTS = ("TATTRIBDLG", "TDLGCONFIGALL")
+# Where ">>" is not browsing although a field is beside it (the attributes dialog); in
+# Configuration the colour buttons have no field beside them and get the label beside them.
+_NOT_BROWSE_ROOTS = ("TATTRIBDLG",)
 
 
 def _rect(hwnd):
@@ -66,6 +68,12 @@ def _fieldBefore(button):
 	for w in _allWindows(_root(button)):
 		if winUser.getClassName(w) not in ("Edit", "LCLComboBox") or not winUser.isWindowVisible(w):
 			continue
+		# A combo box without an edit field is a list of choices (the colours in Configuration),
+		# not a path: no browsing beside it (2026-11-28).
+		if winUser.getClassName(w) == "LCLComboBox" and not any(
+			winUser.getClassName(c) == "Edit" for c in _childWindows(w)
+		):
+			continue
 		r = _rect(w)
 		if r.top <= middle <= r.bottom and r.right <= b.left + 4:
 			gap = b.left - r.right
@@ -84,6 +92,24 @@ def _browseLabel(button):
 	if field:
 		obj = getNVDAObjectFromEvent(field, winUser.OBJID_CLIENT, 0)
 		name = (obj.name or "").strip() if obj else ""
+	if not field:
+		# No path field beside it (the colours in Configuration): not browsing. The name of the
+		# choice box to its left ("Boja slova"); the painted sample between them said "zadano".
+		b = _rect(button)
+		middle = (b.top + b.bottom) // 2
+		best, bestGap = 0, None
+		for w in _allWindows(_root(button)):
+			if winUser.getClassName(w) == "LCLComboBox" and winUser.isWindowVisible(w):
+				r = _rect(w)
+				if r.top <= middle <= r.bottom and r.right <= b.left + 4:
+					gap = b.left - r.right
+					if bestGap is None or gap < bestGap:
+						best, bestGap = w, gap
+		if best:
+			obj = getNVDAObjectFromEvent(best, winUser.OBJID_CLIENT, 0)
+			if obj and (obj.name or "").strip():
+				return obj.name.strip()
+		return _labelAt(button, _root(button))
 	# Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
 	# field beside it, e.g. "Search in, browse" (author, 2026-11-28).
 	return f"{name}, {_('browse')}" if name else _("Browse")
@@ -120,7 +146,7 @@ def controlLabel(obj):
 			# Translators: TC's command line, JAWS script's word.
 			return _("Command line")
 	if (
-		cls == "Button" and text == _BROWSE_CAPTION and obj.role == controlTypes.Role.BUTTON
+		cls == "Button" and text.replace("&", "") == _BROWSE_CAPTION and obj.role == controlTypes.Role.BUTTON
 		and root not in _NOT_BROWSE_ROOTS
 	):
 		return _browseLabel(hwnd)
@@ -151,7 +177,172 @@ def controlLabel(obj):
 				return _("Left folder")
 			# Translators: Synchronize dirs, the right folder field.
 			return _("Right folder")
+	return _layoutLabel(obj, hwnd, cls, root, text)
+
+
+# --- Labels by position, the general rule for TC's dialogs (JAWS script, 2026-11-24/25) ------
+
+_LAYOUT_LEFT_GAP = 300  # px: how far to the left a label may be
+_LAYOUT_ABOVE_GAP = 28  # px: how far above
+_LAYOUT_ROW_SLACK = 4
+_chunkCache = {}
+_NOT_LABEL_CLASSES = ("LCLListBox", "Edit", "LCLComboBox", "ScrollBar", "msctls_progress32", "ComboLBox")
+
+
+def _paintedChunks(root):
+	"""[((left, top, right, bottom), text)] of the painted text of a dialog, from NVDA's display
+	model; cached for a moment, as every control of the dialog asks for it."""
+	import time
+	cached = _chunkCache.get(root)
+	if cached and time.monotonic() - cached[0] < 2:
+		return cached[1]
+	import textInfos
+	from NVDAObjects.window import Window as _Window
+	from displayModel import DisplayModelTextInfo
+	# The model keeps text of pages no longer shown until the area is drawn again.
+	_user32.RedrawWindow(root, None, None, _RDW_INVALIDATE | _RDW_UPDATENOW | _RDW_ALLCHILDREN)
+	chunks = []
+	try:
+		window = _Window(windowHandle=root)  # kept alive: the TextInfo holds a weak reference
+		info = DisplayModelTextInfo(window, textInfos.POSITION_ALL)
+		offset = 0
+		visible = True
+		for field in info.getTextWithFields():
+			if isinstance(field, textInfos.FieldCommand) and field.command == "formatChange":
+				# The model keeps the text of pages no longer shown (Configuration); only text of
+				# visible windows counts (2026-11-28).
+				window_ = field.field.get("hwnd")
+				if window_:
+					# Only text of visible windows, and not the text inside lists and fields: the
+					# page list of Configuration lies beside the fields ("Datoteka zapisnika" was
+					# taken as the label of "32x32", 2026-11-28).
+					visible = bool(winUser.isWindowVisible(window_)) and winUser.getClassName(window_) not in _NOT_LABEL_CLASSES
+				continue
+			if not isinstance(field, str):
+				continue
+			text = " ".join(field.split())
+			if text and visible:
+				start = offset + len(field) - len(field.lstrip())
+				end = offset + len(field.rstrip()) - 1
+				try:
+					a = info._getBoundingRectFromOffset(start)
+					b = info._getBoundingRectFromOffset(end)
+					chunks.append(((a.left, min(a.top, b.top), b.right, max(a.bottom, b.bottom)), text))
+				except Exception:
+					pass
+			offset += len(field)
+	except Exception:
+		chunks = []
+	_chunkCache[root] = (time.monotonic(), chunks)
+	return chunks
+
+
+def _labelCandidates(root):
+	"""Check boxes and option buttons (their captions label the field after them), and painted
+	texts."""
+	result = []
+	for w in _allWindows(root):
+		if winUser.getClassName(w) == "Button" and winUser.isWindowVisible(w):
+			caption = winUser.getWindowText(w).replace("&", "").strip()
+			if caption and caption != _BROWSE_CAPTION and not _childWindows(w):
+				r = _rect(w)
+				result.append(((r.left, r.top, r.right, r.bottom), caption))
+	return result + _paintedChunks(root)
+
+
+def _groupCaption(hwnd):
+	"""The caption of the group box (a Button window with children) around a control."""
+	parent = winUser.getAncestor(hwnd, winUser.GA_PARENT)
+	for _i in range(10):
+		if not parent:
+			break
+		if winUser.getClassName(parent) == "Button":
+			caption = winUser.getWindowText(parent).replace("&", "").strip()
+			if caption:
+				return caption
+		parent = winUser.getAncestor(parent, winUser.GA_PARENT)
 	return ""
+
+
+def _labelAt(target, root):
+	t = _rect(target)
+	middle = (t.top + t.bottom) // 2
+	candidates = _labelCandidates(root)
+	best = None
+	for (left, top, right, bottom), text in candidates:
+		if (left, top, right, bottom) == (t.left, t.top, t.right, t.bottom):
+			continue
+		if top - _LAYOUT_ROW_SLACK <= middle <= bottom + _LAYOUT_ROW_SLACK and right <= t.left + 2:
+			gap = t.left - right
+			if gap <= _LAYOUT_LEFT_GAP and (best is None or gap < best[0]):
+				best = (gap, text)
+	if best:
+		return best[1]
+	for (left, top, right, bottom), text in candidates:
+		if bottom <= t.top + 2 and t.top - bottom <= _LAYOUT_ABOVE_GAP and left < t.right and right > t.left:
+			gap = t.top - bottom
+			if best is None or gap < best[0]:
+				best = (gap, text)
+	if best:
+		return best[1]
+	return _groupCaption(target)
+
+
+_TIME_FORMAT = re.compile(r"\bhh\b.*:")
+
+
+def _labelRight(target, root):
+	t = _rect(target)
+	middle = (t.top + t.bottom) // 2
+	best = None
+	for (left, top, right, bottom), text in _labelCandidates(root):
+		if top - _LAYOUT_ROW_SLACK <= middle <= bottom + _LAYOUT_ROW_SLACK and left >= t.right - 2:
+			gap = left - t.right
+			if gap <= _LAYOUT_LEFT_GAP and (best is None or gap < best[0]):
+				best = (gap, text)
+	return best[1] if best else ""
+
+
+def _layoutLabel(obj, hwnd, cls, root, text):
+	"""A label from the layout for a control of a TC dialog without a usable name: an edit field,
+	a combo box, a check box or button without text, or one with a single sign ("s", "-": the
+	units painted after the field)."""
+	if not root or root in (_MAIN_CLASS, _QUICKSEARCH_CLASS) or not root.startswith("T"):
+		return ""
+	if cls not in ("Edit", "LCLComboBox", "Button"):
+		return ""
+	try:
+		raw = (obj.IAccessibleObject.accName(obj.IAccessibleChildID) or "").strip()
+	except Exception:
+		raw = ""
+	if len(raw) > 1:
+		return ""
+	target = hwnd
+	if cls == "LCLComboBox":
+		# The focus is in its edit field when it has one; that field is labelled instead.
+		if any(winUser.getClassName(w) == "Edit" for w in _childWindows(hwnd)):
+			return ""
+	elif cls == "Edit":
+		parent = winUser.getAncestor(hwnd, winUser.GA_PARENT)
+		if winUser.getClassName(parent) == "LCLComboBox":
+			target = parent
+	elif cls == "Button" and text not in ("", "+"):
+		return ""
+	if cls == "LCLComboBox" and _TIME_FORMAT.search(obj.value or ""):
+		# Configuration, Columns: the time format box ("hh:mm") beside an unrelated check box
+		# (JAWS script, 2026-11-25).
+		# Translators: Configuration, Columns: the time format box.
+		return _("Time format")
+	if obj.role == controlTypes.Role.CHECKBOX and not text:
+		# A check box without a caption switches the button beside it on its right ("Odredi boju
+		# prema vrsti datoteke...", Colours; 2026-11-28).
+		label = _labelRight(target, _root(hwnd))
+		if label:
+			return label
+	label = _labelAt(target, _root(hwnd))
+	if cls == "Button" and text == "+" and label:
+		return f"{label} +"
+	return label
 
 
 class LabelledControl(IAccessible):

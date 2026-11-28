@@ -1,0 +1,57 @@
+# Configuration (cm_Config 490): every page, what a screen reader gets (MSAA), page by page.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(490)
+! Start-Sleep 3
+! "=== page 1"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 2"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 3"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 4"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 5"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 6"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 7"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 8"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 9"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 10"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 11"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 12"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 13"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 14"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 15"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 16"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 17"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 18"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 19"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 20"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 21"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 22"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 23"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 24"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 25"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+! "=== page 26"; [Msaa]::Dump([Fg]::Hwnd()) | Where-Object { $_ -notmatch "stavka popisa" }
+{DOWN} @1200
+{ESC} @2000

@@ -1,0 +1,268 @@
+# The other Configuration pages, by Tab.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 7} @1200  # page 8
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 8} @1200  # page 9
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 9} @1200  # page 10
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 10} @1200  # page 11
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 12} @1200  # page 13
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 13} @1200  # page 14
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 14} @1200  # page 15
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 15} @1200  # page 16
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 17} @1200  # page 18
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 20} @1200  # page 21
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 21} @1200  # page 22
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 22} @1200  # page 23
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 24} @1200  # page 25
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 25} @1200  # page 26
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{TAB} @400
+{ESC} @1500

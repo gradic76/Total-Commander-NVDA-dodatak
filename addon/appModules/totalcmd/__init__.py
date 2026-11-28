@@ -125,7 +125,7 @@ class AppModule(appModuleHandler.AppModule):
 			return
 		if (
 			isinstance(obj, IAccessible)
-			and obj.role in (controlTypes.Role.BUTTON, controlTypes.Role.EDITABLETEXT, controlTypes.Role.COMBOBOX)
+			and obj.role in (controlTypes.Role.BUTTON, controlTypes.Role.EDITABLETEXT, controlTypes.Role.COMBOBOX, controlTypes.Role.CHECKBOX)
 			and controlLabel(obj)
 		):
 			clsList.insert(0, LabelledControl)

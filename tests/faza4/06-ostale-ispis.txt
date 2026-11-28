@@ -1,0 +1,735 @@
+finished: True after 221 s
+nvda errors: 8 (see -LogFile for the full log)
+18:24:47.143 >>> disabled add-ons: addonupdater, extendedtotalcmd
+18:24:54.818     Radna povrÁina | popis
+18:24:59.282 >>> nvda running: True
+18:25:03.599     Total Commander
+18:25:03.600     LIJEVO  | popis
+18:25:03.602     .. proba
+18:25:06.552     .. proba
+18:25:07.158 >>> RUN Add-Type -Path C:\app\tc.cs
+18:25:07.239 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:25:07.441     OpÜa podeÁavanja
+18:25:07.443     popis
+18:25:07.446     Izgled
+18:25:09.288 >>> KEY {DOWN 7}  (page 8)
+18:25:09.874     Prikaz
+18:25:10.010     Vlastiti stupci
+18:25:10.979 >>> KEY {TAB}
+18:25:11.143     PodeÁavanje stupaca za datoteüni sustav | odabirni okvir | <OpÜenito> | sklopljeno
+18:25:11.514 >>> KEY {TAB}
+18:25:11.558     Postavke vlastitih stupaca (poredajte pomoÜu povuci i ispusti) | popis
+18:25:11.560     nepoznato
+18:25:11.565     nepoznato
+18:25:11.949 >>> KEY {TAB}
+18:25:11.990     Novi | gumb | Alt+ | n
+18:25:12.388 >>> KEY {TAB}
+18:25:12.427     Uredi | gumb | Alt+ | u
+18:25:12.813 >>> KEY {TAB}
+18:25:12.852     IzbriÁi | gumb | Alt+ | i
+18:25:13.251 >>> KEY {TAB}
+18:25:13.287     Kopiraj | gumb | Alt+ | k
+18:25:13.676 >>> KEY {TAB}
+18:25:13.712     Potvrdi | gumb
+18:25:14.101 >>> KEY {TAB}
+18:25:14.136     PoniÁti | gumb
+18:25:14.540 >>> KEY {TAB}
+18:25:14.578     PomoÜ | gumb
+18:25:14.966 >>> KEY {TAB}
+18:25:15.013     popis
+18:25:15.015     Vlastiti stupci
+18:25:15.022     Vlastiti stupci
+18:25:15.402 >>> KEY {TAB}
+18:25:15.459     PodeÁavanje stupaca za datoteüni sustav | odabirni okvir | <OpÜenito> | sklopljeno
+18:25:15.825 >>> KEY {TAB}
+18:25:15.867     Postavke vlastitih stupaca (poredajte pomoÜu povuci i ispusti) | popis
+18:25:15.871     nepoznato
+18:25:15.875     nepoznato
+18:25:16.265 >>> KEY {TAB}
+18:25:16.365     Novi | gumb | Alt+ | n
+18:25:16.753 >>> KEY {TAB}
+18:25:16.788     Uredi | gumb | Alt+ | u
+18:25:17.176 >>> KEY {TAB}
+18:25:17.213     IzbriÁi | gumb | Alt+ | i
+18:25:17.600 >>> KEY {TAB}
+18:25:17.637     Kopiraj | gumb | Alt+ | k
+18:25:18.027 >>> KEY {ESC}
+18:25:18.394     Total Commander
+18:25:18.396     LIJEVO  | popis
+18:25:18.399     .. proba
+18:25:19.556 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:25:19.760     OpÜa podeÁavanja
+18:25:19.762     popis
+18:25:19.764     Izgled
+18:25:21.589 >>> KEY {DOWN 8}  (page 9)
+18:25:21.675     Prikaz
+18:25:22.362     Ikone | nije odabrano
+18:25:22.427     Korisniüki prikaz
+18:25:23.338 >>> KEY {TAB}
+18:25:23.413     Korisniüki prikazi | grupiranje
+18:25:23.414     popis
+18:25:23.415     <zadano>
+18:25:23.778 >>> KEY {TAB}
+18:25:23.817     Dodaj... | gumb | Alt+ | d
+18:25:24.218 >>> KEY {TAB}
+18:25:24.256     Promijeni naslov... | gumb | Alt+ | n
+18:25:24.656 >>> KEY {TAB}
+18:25:24.689     Prikaz stupaca | odabirni okvir | Nepromijenjeno | sklopljeno
+18:25:25.084 >>> KEY {TAB}
+18:25:25.127     Redoslijed sortiranja | odabirni okvir | Nepromijenjeno | sklopljeno
+18:25:25.510 >>> KEY {TAB}
+18:25:25.548     PadajuÜe | potvrdni okvir | nije odabrano | Alt+ | p
+18:25:25.933 >>> KEY {TAB}
+18:25:25.975     Dodatni redoslijedi sortiranja | ure–ivanje | prazno
+18:25:26.357 >>> KEY {TAB}
+18:25:26.414     Dodatni redoslijedi sortiranja: + | gumb
+18:25:26.794 >>> KEY {TAB}
+18:25:26.838     Boje kartice i ikona | gumb
+18:25:27.216 >>> KEY {TAB}
+18:25:27.253     Prioritet | potvrdni okvir | nije odabrano | Alt+ | e
+18:25:27.642 >>> KEY {TAB}
+18:25:27.682     klizna traka | 0
+18:25:28.067 >>> KEY {TAB}
+18:25:28.107     Potvrdi | gumb
+18:25:28.494 >>> KEY {TAB}
+18:25:28.525     PoniÁti | gumb
+18:25:28.918 >>> KEY {TAB}
+18:25:28.958     PomoÜ | gumb
+18:25:29.358 >>> KEY {TAB}
+18:25:29.405     popis
+18:25:29.406     Korisniüki prikaz
+18:25:29.413     Korisniüki prikaz
+18:25:29.782 >>> KEY {TAB}
+18:25:29.848     Korisniüki prikazi | grupiranje
+18:25:29.849     popis
+18:25:29.850     <zadano>
+18:25:30.205 >>> KEY {ESC}
+18:25:30.464     Total Commander
+18:25:30.466     LIJEVO  | popis
+18:25:30.470     .. proba
+18:25:31.743 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:25:31.952     OpÜa podeÁavanja
+18:25:31.955     popis
+18:25:31.956     Izgled
+18:25:33.779 >>> KEY {DOWN 9}  (page 10)
+18:25:34.562     Prikaz | nije odabrano
+18:25:34.657     Automatsko prebacivanje
+18:25:35.591 >>> KEY {TAB}
+18:25:35.644     Automatski prebaci korisniüki prikaz pri promjeni mape: | potvrdni okvir | nije odabrano | Alt+ | a
+18:25:36.028 >>> KEY {TAB}
+18:25:36.073     Pravila | grupiranje
+18:25:36.074     popis
+18:25:36.076     nepoznato
+18:25:36.081     nepoznato
+18:25:36.452 >>> KEY {TAB}
+18:25:36.478     Dodaj... | gumb | Alt+ | d
+18:25:36.880 >>> KEY {TAB}
+18:25:36.923     klizna traka | 0
+18:25:37.320 >>> KEY {TAB}
+18:25:37.352     Potvrdi | gumb
+18:25:37.746 >>> KEY {TAB}
+18:25:37.780     PoniÁti | gumb
+18:25:38.184 >>> KEY {TAB}
+18:25:38.225     PomoÜ | gumb
+18:25:38.611 >>> KEY {TAB}
+18:25:38.649     popis
+18:25:38.651     Automatsko prebacivanje
+18:25:38.659     Automatsko prebacivanje
+18:25:39.039 >>> KEY {TAB}
+18:25:39.096     Automatski prebaci korisniüki prikaz pri promjeni mape: | potvrdni okvir | nije odabrano | Alt+ | a
+18:25:39.463 >>> KEY {TAB}
+18:25:39.504     Pravila | grupiranje
+18:25:39.505     popis
+18:25:39.506     nepoznato
+18:25:39.510     nepoznato
+18:25:39.889 >>> KEY {TAB}
+18:25:39.927     Dodaj... | gumb | Alt+ | d
+18:25:40.330 >>> KEY {TAB}
+18:25:40.368     klizna traka | 0
+18:25:40.755 >>> KEY {TAB}
+18:25:40.791     Potvrdi | gumb
+18:25:41.194 >>> KEY {TAB}
+18:25:41.228     PoniÁti | gumb
+18:25:41.634 >>> KEY {TAB}
+18:25:41.670     PomoÜ | gumb
+18:25:42.057 >>> KEY {TAB}
+18:25:42.097     popis
+18:25:42.099     Automatsko prebacivanje
+18:25:42.103     Automatsko prebacivanje
+18:25:42.474 >>> KEY {ESC}
+18:25:42.722     Total Commander
+18:25:42.724     LIJEVO  | popis
+18:25:42.728     .. proba
+18:25:44.016 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:25:44.225     OpÜa podeÁavanja
+18:25:44.227     popis
+18:25:44.229     Izgled
+18:25:46.051 >>> KEY {DOWN 10}  (page 11)
+18:25:46.945     Prikaz | nije odabrano
+18:25:46.983     Ikone | nije odabrano
+18:25:47.005     Jezik (Language)
+18:25:47.895 >>> KEY {TAB}
+18:25:47.961     Izbor jezika / Change the language / Sprache wechseln / Changer de langue | popis
+18:25:47.963     Hrvatski (Croatian) (WCMD_HR.LNG)
+18:25:48.325 >>> KEY {TAB}
+18:25:48.368     Datoteka glavnog izbornika | ure–ivanje | odabrano je WCMD_HR.MNU
+18:25:48.764 >>> KEY {TAB}
+18:25:48.798     >> | gumb | Alt+veÜe od
+18:25:49.187 >>> KEY {TAB}
+18:25:49.227     Uredi | gumb | Alt+ | u
+18:25:49.629 >>> KEY {TAB}
+18:25:49.666     Preuzmi | gumb
+18:25:50.069 >>> KEY {TAB}
+18:25:50.105     Potvrdi | gumb
+18:25:50.490 >>> KEY {TAB}
+18:25:50.522     PoniÁti | gumb
+18:25:50.927 >>> KEY {TAB}
+18:25:50.961     PomoÜ | gumb
+18:25:51.361 >>> KEY {TAB}
+18:25:51.414     popis
+18:25:51.415     Jezik (Language)
+18:25:51.420     Jezik (Language)
+18:25:51.799 >>> KEY {TAB}
+18:25:51.865     Izbor jezika / Change the language / Sprache wechseln / Changer de langue | popis
+18:25:51.867     Hrvatski (Croatian) (WCMD_HR.LNG)
+18:25:52.237 >>> KEY {TAB}
+18:25:52.282     Datoteka glavnog izbornika | ure–ivanje | odabrano je WCMD_HR.MNU
+18:25:52.666 >>> KEY {TAB}
+18:25:52.701     >> | gumb | Alt+veÜe od
+18:25:53.091 >>> KEY {TAB}
+18:25:53.129     Uredi | gumb | Alt+ | u
+18:25:53.516 >>> KEY {TAB}
+18:25:53.553     Preuzmi | gumb
+18:25:53.952 >>> KEY {TAB}
+18:25:53.995     Potvrdi | gumb
+18:25:54.381 >>> KEY {TAB}
+18:25:54.414     PoniÁti | gumb
+18:25:54.808 >>> KEY {ESC}
+18:25:55.045     Total Commander
+18:25:55.063     LIJEVO  | popis
+18:25:55.065     .. proba
+18:25:56.330 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:25:56.540     OpÜa podeÁavanja
+18:25:56.542     popis
+18:25:56.544     Izgled
+18:25:58.356 >>> KEY {DOWN 12}  (page 13)
+18:25:59.004     Prikaz
+18:25:59.472     Automatsko prebacivanje | nije odabrano
+18:25:59.504     Ure–ivanje/Pregled
+18:26:00.353 >>> KEY {TAB}
+18:26:00.408     Preglednik (F3)  | grupiranje
+18:26:00.409     Podesite unutarnji preglednik... | gumb | Alt+ | d
+18:26:00.790 >>> KEY {TAB}
+18:26:00.831     Vanjski preglednik | ure–ivanje | odabrano je none
+18:26:01.221 >>> KEY {TAB}
+18:26:01.264     Vanjski preglednik | pregledaj | gumb
+18:26:01.653 >>> KEY {TAB}
+18:26:01.688     Asocijacije... | gumb | Alt+ | a
+18:26:02.090 >>> KEY {TAB}
+18:26:02.134     Vanjski preglednik | odabirni okvir | Shift+F3 | sklopljeno
+18:26:02.532 >>> KEY {TAB}
+18:26:02.579     Ure–ivaü (F4)  | grupiranje
+18:26:02.580     Ure–ivaü | ure–ivanje | odabrano je notepad.exe
+18:26:02.967 >>> KEY {TAB}
+18:26:03.012     Ure–ivaü | pregledaj | gumb
+18:26:03.404 >>> KEY {TAB}
+18:26:03.441     Dodaci/FTP: Automatski ponovo podigni promijenjene datoteke | potvrdni okvir | nije odabrano | Alt+ | f
+18:26:03.841 >>> KEY {TAB}
+18:26:03.878     Potvrdi | gumb
+18:26:04.278 >>> KEY {TAB}
+18:26:04.310     PoniÁti | gumb
+18:26:04.716 >>> KEY {TAB}
+18:26:04.754     PomoÜ | gumb
+18:26:05.146 >>> KEY {TAB}
+18:26:05.194     popis
+18:26:05.195     Ure–ivanje/Pregled
+18:26:05.199     Ure–ivanje/Pregled
+18:26:05.574 >>> KEY {TAB}
+18:26:05.632     Preglednik (F3)  | grupiranje
+18:26:05.633     Podesite unutarnji preglednik... | gumb | Alt+ | d
+18:26:05.996 >>> KEY {TAB}
+18:26:06.035     Vanjski preglednik | ure–ivanje | odabrano je none
+18:26:06.430 >>> KEY {TAB}
+18:26:06.478     Vanjski preglednik | pregledaj | gumb
+18:26:06.871 >>> KEY {TAB}
+18:26:06.905     Asocijacije... | gumb | Alt+ | a
+18:26:07.298 >>> KEY {ESC}
+18:26:07.571     Total Commander
+18:26:07.573     LIJEVO  | popis
+18:26:07.579     .. proba
+18:26:08.831 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:26:09.046     OpÜa podeÁavanja
+18:26:09.049     popis
+18:26:09.052     Izgled
+18:26:10.866 >>> KEY {DOWN 13}  (page 14)
+18:26:11.462     Prikaz
+18:26:11.946     Automatsko prebacivanje | nije odabrano
+18:26:11.972     Kopiranje/Brisanje
+18:26:12.923 >>> KEY {TAB}
+18:26:12.975     Koristi standardnu metodu kopiranja (preporuüeno) | potvrdni okvir | odabrano | Alt+ | m
+18:26:13.346 >>> KEY {TAB}
+18:26:13.392     OpÜe postavke kopiranja/brisanja | grupiranje
+18:26:13.394     Kopiraj datum i vrijeme mapa | potvrdni okvir | nije odabrano | Alt+ | d
+18:26:13.773 >>> KEY {TAB}
+18:26:13.810     Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj) | potvrdni okvir | nije odabrano | Alt+ | v
+18:26:14.206 >>> KEY {TAB}
+18:26:14.243     Koristi Eksplorerov naüin brisanja (brßi | bez komentara) | potvrdni okvir | nije odabrano | Alt+ | e
+18:26:14.641 >>> KEY {TAB}
+18:26:14.681     F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje) | potvrdni okvir | odabrano | Alt+ | f
+18:26:15.069 >>> KEY {TAB}
+18:26:15.102     Potvrdi | gumb
+18:26:15.508 >>> KEY {TAB}
+18:26:15.541     PoniÁti | gumb
+18:26:15.944 >>> KEY {TAB}
+18:26:15.978     PomoÜ | gumb
+18:26:16.364 >>> KEY {TAB}
+18:26:16.410     popis
+18:26:16.411     Kopiranje/Brisanje
+18:26:16.417     Kopiranje/Brisanje
+18:26:16.799 >>> KEY {TAB}
+18:26:16.853     Koristi standardnu metodu kopiranja (preporuüeno) | potvrdni okvir | odabrano | Alt+ | m
+18:26:17.236 >>> KEY {TAB}
+18:26:17.277     OpÜe postavke kopiranja/brisanja | grupiranje
+18:26:17.278     Kopiraj datum i vrijeme mapa | potvrdni okvir | nije odabrano | Alt+ | d
+18:26:17.658 >>> KEY {TAB}
+18:26:17.698     Verificiraj nakon kopiranja (MD5/BLAKE3 kontrolni zbroj) | potvrdni okvir | nije odabrano | Alt+ | v
+18:26:18.092 >>> KEY {TAB}
+18:26:18.128     Koristi Eksplorerov naüin brisanja (brßi | bez komentara) | potvrdni okvir | nije odabrano | Alt+ | e
+18:26:18.523 >>> KEY {TAB}
+18:26:18.558     F8/Del briÁe u koÁ za smeÜe (Shift+F8/Del = potpuno brisanje) | potvrdni okvir | odabrano | Alt+ | f
+18:26:18.945 >>> KEY {TAB}
+18:26:18.979     Potvrdi | gumb
+18:26:19.371 >>> KEY {TAB}
+18:26:19.410     PoniÁti | gumb
+18:26:19.804 >>> KEY {ESC}
+18:26:20.083     Total Commander
+18:26:20.084     LIJEVO  | popis
+18:26:20.086     .. proba
+18:26:21.333 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:26:21.538     OpÜa podeÁavanja
+18:26:21.540     popis
+18:26:21.541     Izgled
+18:26:23.358 >>> KEY {DOWN 14}  (page 15)
+18:26:23.972     Prikaz
+18:26:24.520     Automatsko prebacivanje | nije odabrano
+18:26:24.559     Osvjeßavanje
+18:26:25.483 >>> KEY {TAB}
+18:26:25.543     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:26:25.546     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:26:25.906 >>> KEY {TAB}
+18:26:25.949     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:26:26.340 >>> KEY {TAB}
+18:26:26.387     Automatsko osvjeßavanje kada se datoteüni sustav izmijeni | grupiranje
+18:26:26.389     Osvjeßi kada su datoteke kreirane | izbrisane i preimenovane | potvrdni okvir | nije odabrano | Alt+ | o
+18:26:26.777 >>> KEY {TAB}
+18:26:26.810     Potvrdi | gumb
+18:26:27.200 >>> KEY {TAB}
+18:26:27.234     PoniÁti | gumb
+18:26:27.639 >>> KEY {TAB}
+18:26:27.677     PomoÜ | gumb
+18:26:28.066 >>> KEY {TAB}
+18:26:28.114     popis
+18:26:28.115     Osvjeßavanje
+18:26:28.122     Osvjeßavanje
+18:26:28.503 >>> KEY {TAB}
+18:26:28.564     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:26:28.566     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:26:28.933 >>> KEY {TAB}
+18:26:28.973     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:26:29.372 >>> KEY {TAB}
+18:26:29.416     Automatsko osvjeßavanje kada se datoteüni sustav izmijeni | grupiranje
+18:26:29.417     Osvjeßi kada su datoteke kreirane | izbrisane i preimenovane | potvrdni okvir | nije odabrano | Alt+ | o
+18:26:29.799 >>> KEY {TAB}
+18:26:29.837     Potvrdi | gumb
+18:26:30.239 >>> KEY {TAB}
+18:26:30.270     PoniÁti | gumb
+18:26:30.668 >>> KEY {TAB}
+18:26:30.711     PomoÜ | gumb
+18:26:31.094 >>> KEY {TAB}
+18:26:31.144     popis
+18:26:31.145     Osvjeßavanje
+18:26:31.150     Osvjeßavanje
+18:26:31.527 >>> KEY {TAB}
+18:26:31.598     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:26:31.600     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:26:31.970 >>> KEY {TAB}
+18:26:32.010     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:26:32.400 >>> KEY {ESC}
+18:26:32.693     Total Commander
+18:26:32.695     LIJEVO  | popis
+18:26:32.701     .. proba
+18:26:33.938 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:26:34.140     OpÜa podeÁavanja
+18:26:34.143     popis
+18:26:34.145     Izgled
+18:26:35.957 >>> KEY {DOWN 15}  (page 16)
+18:26:36.536     Prikaz
+18:26:37.090     Korisniüki prikaz | nije odabrano
+18:26:37.140     Brzo traßenje
+18:26:38.133 >>> KEY {TAB}
+18:26:38.199     Brzo pretraßivanje u izabranoj mapi  | grupiranje
+18:26:38.200     Slova | s dijalogom za traßenje | izborni gumb | odabrano | Alt+ | d
+18:26:38.560 >>> KEY {TAB}
+18:26:38.600     Po toünom imenu: | grupiranje
+18:26:38.601     Poüetak (ime mora poüeti sa prvo otipkanim slovom) | potvrdni okvir | odabrano | Alt+ | p
+18:26:38.993 >>> KEY {TAB}
+18:26:39.024     ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati) | potvrdni okvir | nije odabrano | Alt+ | z
+18:26:39.414 >>> KEY {TAB}
+18:26:39.453     Potvrdi | gumb
+18:26:39.840 >>> KEY {TAB}
+18:26:39.873     PoniÁti | gumb
+18:26:40.277 >>> KEY {TAB}
+18:26:40.315     PomoÜ | gumb
+18:26:40.699 >>> KEY {TAB}
+18:26:40.751     popis
+18:26:40.752     Brzo traßenje
+18:26:40.756     Brzo traßenje
+18:26:41.138 >>> KEY {TAB}
+18:26:41.194     Brzo pretraßivanje u izabranoj mapi  | grupiranje
+18:26:41.195     Slova | s dijalogom za traßenje | izborni gumb | odabrano | Alt+ | d
+18:26:41.559 >>> KEY {TAB}
+18:26:41.599     Po toünom imenu: | grupiranje
+18:26:41.600     Poüetak (ime mora poüeti sa prvo otipkanim slovom) | potvrdni okvir | odabrano | Alt+ | p
+18:26:41.996 >>> KEY {TAB}
+18:26:42.026     ZavrÁetak (zadnje slovo poslije toüke . mora odgovarati) | potvrdni okvir | nije odabrano | Alt+ | z
+18:26:42.421 >>> KEY {TAB}
+18:26:42.452     Potvrdi | gumb
+18:26:42.842 >>> KEY {TAB}
+18:26:42.876     PoniÁti | gumb
+18:26:43.279 >>> KEY {TAB}
+18:26:43.318     PomoÜ | gumb
+18:26:43.715 >>> KEY {TAB}
+18:26:43.756     popis
+18:26:43.758     Brzo traßenje
+18:26:44.142 >>> KEY {TAB}
+18:26:44.237     Brzo pretraßivanje u izabranoj mapi  | grupiranje
+18:26:44.239     Slova | s dijalogom za traßenje | izborni gumb | odabrano | Alt+ | d
+18:26:44.600 >>> KEY {TAB}
+18:26:44.642     Po toünom imenu: | grupiranje
+18:26:44.643     Poüetak (ime mora poüeti sa prvo otipkanim slovom) | potvrdni okvir | odabrano | Alt+ | p
+18:26:45.028 >>> KEY {ESC}
+18:26:45.310     Total Commander
+18:26:45.313     LIJEVO  | popis
+18:26:45.317     .. proba
+18:26:46.552 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:26:46.756     OpÜa podeÁavanja
+18:26:46.758     popis
+18:26:46.760     Izgled
+18:26:48.590 >>> KEY {DOWN 17}  (page 18)
+18:26:49.372     Prikaz
+18:26:49.797     Upravljanje | nije odabrano
+18:26:49.839     Dodaci/Plugins
+18:26:50.889 >>> KEY {TAB}
+18:26:50.949     Preuzmite nove dodatke s www.ghisler.com | grupiranje
+18:26:50.951     Preuzmi | gumb
+18:26:51.323 >>> KEY {TAB}
+18:26:51.367     Dodaci programa za saßimanje (.WCX) | grupiranje
+18:26:51.369     Podesi | gumb
+18:26:51.753 >>> KEY {TAB}
+18:26:51.795     Dodaci datoteünog sustava (.WFX) | grupiranje
+18:26:51.797     Podesi | gumb
+18:26:52.176 >>> KEY {TAB}
+18:26:52.219     Dodaci Preglednika (.WLX) | grupiranje
+18:26:52.220     Podesi | gumb
+18:26:52.606 >>> KEY {TAB}
+18:26:52.649     Dodaci sadrßaja (.WDX) | grupiranje
+18:26:52.650     Podesi | gumb
+18:26:53.043 >>> KEY {TAB}
+18:26:53.083     Potvrdi | gumb
+18:26:53.466 >>> KEY {TAB}
+18:26:53.502     PoniÁti | gumb
+18:26:53.898 >>> KEY {TAB}
+18:26:53.935     PomoÜ | gumb
+18:26:54.322 >>> KEY {TAB}
+18:26:54.371     popis
+18:26:54.372     Dodaci/Plugins
+18:26:54.376     Dodaci/Plugins
+18:26:54.746 >>> KEY {TAB}
+18:26:54.814     Preuzmite nove dodatke s www.ghisler.com | grupiranje
+18:26:54.816     Preuzmi | gumb
+18:26:55.184 >>> KEY {TAB}
+18:26:55.225     Dodaci programa za saßimanje (.WCX) | grupiranje
+18:26:55.226     Podesi | gumb
+18:26:55.621 >>> KEY {TAB}
+18:26:55.671     Dodaci datoteünog sustava (.WFX) | grupiranje
+18:26:55.672     Podesi | gumb
+18:26:56.058 >>> KEY {TAB}
+18:26:56.101     Dodaci Preglednika (.WLX) | grupiranje
+18:26:56.102     Podesi | gumb
+18:26:56.496 >>> KEY {TAB}
+18:26:56.539     Dodaci sadrßaja (.WDX) | grupiranje
+18:26:56.540     Podesi | gumb
+18:26:56.934 >>> KEY {TAB}
+18:26:56.963     Potvrdi | gumb
+18:26:57.357 >>> KEY {TAB}
+18:26:57.390     PoniÁti | gumb
+18:26:57.793 >>> KEY {ESC}
+18:26:58.076     Total Commander
+18:26:58.077     LIJEVO  | popis
+18:26:58.079     .. proba
+18:26:59.317 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:26:59.517     OpÜa podeÁavanja
+18:26:59.519     popis
+18:26:59.521     Izgled
+18:27:01.344 >>> KEY {DOWN 20}  (page 21)
+18:27:01.953     Prikaz
+18:27:02.530     Korisniüki prikaz | nije odabrano
+18:27:02.763     Sliüice/Thumbnails | nije odabrano
+18:27:02.793     Popis ignoriranja
+18:27:03.835 >>> KEY {TAB}
+18:27:03.885     Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape: | potvrdni okvir | nije odabrano | Alt+ | i
+18:27:04.262 >>> KEY {TAB}
+18:27:04.307     Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape: | ure–ivanje | viÁeredno | prazno
+18:27:04.687 >>> KEY {TAB}
+18:27:04.726     Spremi u | ure–ivanje | prazno
+18:27:05.117 >>> KEY {TAB}
+18:27:05.161     Spremi u | pregledaj | gumb
+18:27:05.550 >>> KEY {TAB}
+18:27:05.590     Potvrdi | gumb
+18:27:05.988 >>> KEY {TAB}
+18:27:06.019     PoniÁti | gumb
+18:27:06.418 >>> KEY {TAB}
+18:27:06.455     PomoÜ | gumb
+18:27:06.843 >>> KEY {TAB}
+18:27:06.894     popis
+18:27:06.895     Popis ignoriranja
+18:27:06.901     Popis ignoriranja
+18:27:07.279 >>> KEY {TAB}
+18:27:07.337     Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape: | potvrdni okvir | nije odabrano | Alt+ | i
+18:27:07.707 >>> KEY {TAB}
+18:27:07.760     Ignoriraj (ne prikazuj) sljedeÜe datoteke i mape: | ure–ivanje | viÁeredno | prazno
+18:27:08.144 >>> KEY {TAB}
+18:27:08.185     Spremi u | ure–ivanje | prazno
+18:27:08.579 >>> KEY {TAB}
+18:27:08.622     Spremi u | pregledaj | gumb
+18:27:09.004 >>> KEY {TAB}
+18:27:09.043     Potvrdi | gumb
+18:27:09.439 >>> KEY {TAB}
+18:27:09.473     PoniÁti | gumb
+18:27:09.863 >>> KEY {TAB}
+18:27:09.902     PomoÜ | gumb
+18:27:10.297 >>> KEY {TAB}
+18:27:10.348     popis
+18:27:10.350     Popis ignoriranja
+18:27:10.355     Popis ignoriranja
+18:27:10.737 >>> KEY {ESC}
+18:27:11.019     Total Commander
+18:27:11.037     LIJEVO  | popis
+18:27:11.040     .. proba
+18:27:12.260 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:27:12.470     OpÜa podeÁavanja
+18:27:12.473     popis
+18:27:12.475     Izgled
+18:27:14.290 >>> KEY {DOWN 21}  (page 22)
+18:27:14.886     Prikaz
+18:27:15.645     Jezik (Language) | nije odabrano
+18:27:15.678     Povijest
+18:27:16.839 >>> KEY {TAB}
+18:27:16.896     Prorje–ivanje povijesti mapa | potvrdni okvir | odabrano | Alt+ | –
+18:27:17.277 >>> KEY {TAB}
+18:27:17.317     Max. Áirina u znakovima (prosjeüno) | ure–ivanje | odabrano je 120
+18:27:17.716 >>> KEY {TAB}
+18:27:17.756     Ikone | potvrdni okvir | odabrano | Alt+ | o
+18:27:18.153 >>> KEY {TAB}
+18:27:18.195     Font | odabirni okvir | Isto kao popisi datoteka | sklopljeno
+18:27:18.590 >>> KEY {TAB}
+18:27:18.635     Povijest (zadnje posjeÜene mape) | grupiranje
+18:27:18.637     Snimi povijest pri izlazu | potvrdni okvir | odabrano | Alt+ | v
+18:27:19.027 >>> KEY {TAB}
+18:27:19.071     Maksimalni broj stavki za snimanje | ure–ivanje | odabrano je 200
+18:27:19.466 >>> KEY {TAB}
+18:27:19.509     Maksimalni broj stavki za prikaz | ure–ivanje | odabrano je 26
+18:27:19.902 >>> KEY {TAB}
+18:27:19.937     Prikaßi zadnje posjeÜivane direktorije bliße sredini popisa | potvrdni okvir | nije odabrano | Alt+ | z
+18:27:20.326 >>> KEY {TAB}
+18:27:20.368     Snimi sada | gumb | Alt+ | a
+18:27:20.758 >>> KEY {TAB}
+18:27:20.798     IzbriÁi sada | gumb | Alt+ | i
+18:27:21.194 >>> KEY {TAB}
+18:27:21.239     ¨esto koriÁtene mape | grupiranje
+18:27:21.240     Snimi üesto koriÁtene mape pri izlazu | potvrdni okvir | odabrano | Alt+ | e
+18:27:21.633 >>> KEY {TAB}
+18:27:21.676     Maksimalni broj stavki za snimanje | ure–ivanje | odabrano je 200
+18:27:22.060 >>> KEY {TAB}
+18:27:22.106     Maksimalni broj stavki za prikaz | ure–ivanje | odabrano je 30
+18:27:22.498 >>> KEY {TAB}
+18:27:22.534     Prikaßi najüeÁÜe posjeÜivane direktorije bliße sredini popisa | potvrdni okvir | nije odabrano | Alt+ | n
+18:27:22.934 >>> KEY {TAB}
+18:27:22.991     Lokacija za spremanje popisa najüeÁÜe posjeÜivanih direktorija | odabirni okvir | sklopljeno
+18:27:22.993     ure–ivanje | odabrano je Zadano (%$LOCAL_APPDATA%\\GHISLER)
+18:27:23.372 >>> KEY {TAB}
+18:27:23.414     Snimi sada | gumb | Alt+ | d
+18:27:23.809 >>> KEY {ESC}
+18:27:24.128     Total Commander
+18:27:24.130     LIJEVO  | popis
+18:27:24.131     .. proba
+18:27:25.331 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:27:25.539     OpÜa podeÁavanja
+18:27:25.541     popis
+18:27:25.543     Izgled
+18:27:27.364 >>> KEY {DOWN 22}  (page 23)
+18:27:28.137     Prikaz
+18:27:28.712     Upravljanje | nije odabrano
+18:27:28.826     Saßimanje
+18:27:29.988 >>> KEY {TAB}
+18:27:30.049     Tretiraj arhive kao mape | potvrdni okvir | odabrano | Alt+ | m
+18:27:30.419 >>> KEY {TAB}
+18:27:30.460     Datum arhive po najnovijoj datoteci | potvrdni okvir | nije odabrano | Alt+ | c
+18:27:30.859 >>> KEY {TAB}
+18:27:30.912     ARJ  | grupiranje
+18:27:30.913     ARJ program | ure–ivanje | odabrano je arj32.exe
+18:27:31.285 >>> KEY {TAB}
+18:27:31.333     ARJ program | pregledaj | gumb
+18:27:31.715 >>> KEY {TAB}
+18:27:31.751     Po moguÜnosti | upotrijebi unutarnji un-ARJ | potvrdni okvir | odabrano | Alt+ | a
+18:27:32.152 >>> KEY {TAB}
+18:27:32.190     Saüuvaj duga imena datoteka (potreban je ARJ 2.55 ili noviji) | potvrdni okvir | nije odabrano | Alt+ | s
+18:27:32.590 >>> KEY {TAB}
+18:27:32.643     LHA  | grupiranje
+18:27:32.644     LHA program | ure–ivanje | odabrano je lha32.exe
+18:27:33.029 >>> KEY {TAB}
+18:27:33.071     LHA program | pregledaj | gumb
+18:27:33.466 >>> KEY {TAB}
+18:27:33.500     Po moguÜnosti | upotrijebi unutarnji un-LHA | potvrdni okvir | odabrano | Alt+ | l
+18:27:33.902 >>> KEY {TAB}
+18:27:33.956     RAR  | grupiranje
+18:27:33.957     RAR program | ure–ivanje | odabrano je rar.exe
+18:27:34.340 >>> KEY {TAB}
+18:27:34.383     RAR program | pregledaj | gumb
+18:27:34.764 >>> KEY {TAB}
+18:27:34.807     Po moguÜnosti | upotrijebi unutarnji un-RAR | potvrdni okvir | odabrano
+18:27:35.192 >>> KEY {TAB}
+18:27:35.242     UC2  | grupiranje
+18:27:35.243     UC2 program | ure–ivanje | odabrano je uc.exe
+18:27:35.617 >>> KEY {TAB}
+18:27:35.661     UC2 program | pregledaj | gumb
+18:27:36.043 >>> KEY {TAB}
+18:27:36.090     ACE  | grupiranje
+18:27:36.091     ACE (>= 2.04) | ure–ivanje | odabrano je winace.exe
+18:27:36.466 >>> KEY {TAB}
+18:27:36.508     ACE (>= 2.04) | pregledaj | gumb
+18:27:36.903 >>> KEY {ESC}
+18:27:37.209     Total Commander
+18:27:37.211     LIJEVO  | popis
+18:27:37.217     .. proba
+18:27:38.433 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:27:38.564     Radna povrÁina | popis
+18:27:38.570     KoÁ za smeÜe | nije odabrano | 1 od 4
+18:27:40.471 >>> activating; foreground was: Program Manager
+18:27:40.528     OpÜa podeÁavanja
+18:27:40.553     popis
+18:27:40.555     Izgled
+18:27:40.935 >>> KEY {DOWN 24}  (page 25)
+18:27:41.016     Prikaz
+18:27:42.243     Radna povrÁina | popis
+18:27:42.245     Microsoft Edge | 3 od 4
+18:27:43.686 >>> activating; foreground was: Program Manager
+18:27:43.747     OpÜa podeÁavanja
+18:27:43.761     popis
+18:27:43.763     Osvjeßavanje
+18:27:43.774     Osvjeßavanje
+18:27:44.143 >>> KEY {TAB}
+18:27:44.203     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:27:44.206     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:27:44.581 >>> KEY {TAB}
+18:27:44.657     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:27:45.043 >>> KEY {TAB}
+18:27:45.119     Automatsko osvjeßavanje kada se datoteüni sustav izmijeni | grupiranje
+18:27:45.121     Osvjeßi kada su datoteke kreirane | izbrisane i preimenovane | potvrdni okvir | nije odabrano | Alt+ | o
+18:27:45.499 >>> KEY {TAB}
+18:27:45.534     Potvrdi | gumb
+18:27:45.922 >>> KEY {TAB}
+18:27:45.956     PoniÁti | gumb
+18:27:46.346 >>> KEY {TAB}
+18:27:46.387     PomoÜ | gumb
+18:27:46.789 >>> KEY {TAB}
+18:27:46.840     popis
+18:27:46.841     Osvjeßavanje
+18:27:46.845     Osvjeßavanje
+18:27:47.215 >>> KEY {TAB}
+18:27:47.279     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:27:47.281     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:27:47.653 >>> KEY {TAB}
+18:27:47.691     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:27:48.079 >>> KEY {TAB}
+18:27:48.127     Automatsko osvjeßavanje kada se datoteüni sustav izmijeni | grupiranje
+18:27:48.129     Osvjeßi kada su datoteke kreirane | izbrisane i preimenovane | potvrdni okvir | nije odabrano | Alt+ | o
+18:27:48.518 >>> KEY {TAB}
+18:27:48.554     Potvrdi | gumb
+18:27:48.954 >>> KEY {TAB}
+18:27:48.988     PoniÁti | gumb
+18:27:49.392 >>> KEY {TAB}
+18:27:49.430     PomoÜ | gumb
+18:27:49.793     Prelazak s jednog zadatka na druge | prozor
+18:27:49.802     Pokrenute aplikacije | popis
+18:27:49.808     Total Commander (x64) 11.56 - V-H°d Zrt
+18:27:49.823 >>> KEY {TAB}
+18:27:49.866     OpÜa podeÁavanja
+18:27:49.868     popis
+18:27:49.870     Osvjeßavanje
+18:27:49.883     Automatsko osvjeßavanje prilikom pokretanja programa | grupiranje
+18:27:49.886     Bez osvjeßavanja za sljedeÜe pogone | ure–ivanje | prazno
+18:27:50.246 >>> KEY {TAB}
+18:27:50.288     Ne pamti sljedeÜe pogone na izlazu iz programa | ure–ivanje | prazno
+18:27:50.684 >>> KEY {TAB}
+18:27:50.727     Automatsko osvjeßavanje kada se datoteüni sustav izmijeni | grupiranje
+18:27:50.728     Osvjeßi kada su datoteke kreirane | izbrisane i preimenovane | potvrdni okvir | nije odabrano | Alt+ | o
+18:27:51.122 >>> KEY {ESC}
+18:27:51.357     Total Commander
+18:27:52.654 >>> RUN [Tc]::Cmd(490); Start-Sleep 2
+18:27:52.853     OpÜa podeÁavanja
+18:27:52.856     popis
+18:27:52.859     Izgled
+18:27:54.689 >>> KEY {DOWN 25}  (page 26)
+18:27:55.291     Prikaz
+18:27:56.307     Jezik (Language) | nije odabrano
+18:27:56.594     Razno
+18:27:57.492 >>> KEY {TAB}
+18:27:57.546     Zahtijevaj potvrdu prije  | grupiranje
+18:27:57.548     Brisanja mapa koji nisu prazne | potvrdni okvir | odabrano | Alt+ | b
+18:27:57.926 >>> KEY {TAB}
+18:27:57.967     Prepisivanja postojeÜih datoteka | potvrdni okvir | odabrano | Alt+ | p
+18:27:58.365 >>> KEY {TAB}
+18:27:58.399     Prepisivanja ili brisanja zaÁtiÜenih datoteka | potvrdni okvir | odabrano | Alt+ | z
+18:27:58.788 >>> KEY {TAB}
+18:27:58.823     Prepisivanja ili brisanja skrivenih ili sistemskih datoteka | potvrdni okvir | odabrano | Alt+ | s
+18:27:59.215 >>> KEY {TAB}
+18:27:59.250     Povuci i ispusti rad (kopiranje miÁem) | potvrdni okvir | odabrano | Alt+ | v
+18:27:59.652 >>> KEY {TAB}
+18:27:59.687     "Povuci i ispusti na F8 IzbriÁi gumb" | potvrdni okvir | odabrano | Alt+ | u
+18:28:00.090 >>> KEY {TAB}
+18:28:00.133     Promijeni tipkovne preüace (remapiranje tipkovnice):  | grupiranje
+18:28:00.134     Tipka: | izborni gumb | odabrano | Alt+ | t
+18:28:00.518 >>> KEY {TAB}
+18:28:00.589     popis
+18:28:00.592     Izgled
+18:28:00.949 >>> KEY {TAB}
+18:28:00.993     Prikaz
+18:28:01.387 >>> KEY {TAB}
+18:28:01.447     Prikaz datoteka  | grupiranje
+18:28:01.448     Prikaßi skrivene datoteke | potvrdni okvir | odabrano | Alt+ | v
+18:28:01.823 >>> KEY {TAB}
+18:28:01.860     Prikaßi sistemske datoteke | potvrdni okvir | odabrano | Alt+ | s
+18:28:02.262 >>> KEY {TAB}
+18:28:02.299     Koristi duga imena datoteka | potvrdni okvir | odabrano | Alt+ | k
+18:28:02.456     Prikaßi sistemske datoteke | potvrdni okvir | odabrano | Alt+ | s
+18:28:02.689 >>> KEY {TAB}
+18:28:02.726     Koristi duga imena datoteka | potvrdni okvir | odabrano | Alt+ | k
+18:28:03.018     Prikaz starih imena (8.3) malim slovima (kao u Eksploreru) | potvrdni okvir | nije odabrano | Alt+ | 8
+18:28:03.121 >>> KEY {TAB}
+18:28:03.158     Prikaz roditeljske mape [..] i u korijenu pogona | potvrdni okvir | nije odabrano | Alt+ | r
+18:28:03.554 >>> KEY {TAB}
+18:28:03.621     popis
+18:28:03.624     Ikone
+18:28:03.981 >>> KEY {TAB}
+18:28:04.042     Prikaz ikona lijevo od imena datoteke  | grupiranje
+18:28:04.043     Svih povezanih + EXE/LNK (sporije) | izborni gumb | odabrano | Alt+ | s
+18:28:04.406 >>> KEY {ESC}
+18:28:04.887     Total Commander
+18:28:05.115     Prelazak s jednog zadatka na druge | prozor
+18:28:05.120     okno
+18:28:05.135     Pokrenute aplikacije | popis
+18:28:05.143     Total Commander (x64) 11.56 - V-H°d Zrt | 1 od 1
+18:28:05.290     LIJEVO  | popis
+18:28:05.293     .. proba
+18:28:07.444 >>> quitting nvda

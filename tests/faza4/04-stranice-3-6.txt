@@ -1,0 +1,77 @@
+# Pages 3, 5 and 6 after the fixes.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 2} @1200  # page 3
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 4} @1200  # page 5
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{ESC} @1500
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 5} @1200  # page 6
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{TAB} @450
+{ESC} @1500

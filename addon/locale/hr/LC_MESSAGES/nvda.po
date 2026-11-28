@@ -324,3 +324,7 @@ msgstr "Traka s tipkama"
 #. Translators: TC's command line history (Alt+F8), JAWS script's word.
 msgid "Command line history"
 msgstr "Povijest naredbenog retka"
+
+#. Translators: Configuration, Columns: the time format box.
+msgid "Time format"
+msgstr "Format vremena"
