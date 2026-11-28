@@ -1,0 +1,22 @@
+# Small controls without labels: quick search, command line, its history, button bars.
+! Add-Type -Path C:\app\tc.cs
+{DOWN}
+r @1500  # quick search
+! [Tc]::Fg() | Select-Object -First 3
+NVDA+{TAB}
+{ESC} @1500
+! [Tc]::Cmd(4003)
+! Start-Sleep 1
+NVDA+{TAB}  # command line
+{ESC} @1500
+%{F8} @1500  # command history
+NVDA+{TAB}
+{ESC} @1500
+%+{F11} @1500  # button bar
+NVDA+{TAB}
+{RIGHT}
+{ESC} @1500
+%+{F12} @1500  # vertical button bar
+NVDA+{TAB}
+{DOWN}
+{ESC} @1500

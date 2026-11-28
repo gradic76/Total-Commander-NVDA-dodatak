@@ -60,6 +60,8 @@ class AppModule(appModuleHandler.AppModule):
 		# The comparison being watched, and its current difference as last said.
 		self._compareWindow = None
 		self._compareDiff = ""
+		# The button bar last entered (its kind is said on entering).
+		self._lastBar = None
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -97,12 +99,15 @@ class AppModule(appModuleHandler.AppModule):
 				ui.message(counts)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
+		if isBarButton(obj):
+			clsList.insert(0, BarButton)
+			return
 		if isinstance(obj, IAccessible) and isMultiRenameRow(obj):
 			clsList.insert(0, MultiRenameRow)
 			return
 		if (
 			isinstance(obj, IAccessible)
-			and obj.role in (controlTypes.Role.BUTTON, controlTypes.Role.EDITABLETEXT)
+			and obj.role in (controlTypes.Role.BUTTON, controlTypes.Role.EDITABLETEXT, controlTypes.Role.COMBOBOX)
 			and controlLabel(obj)
 		):
 			clsList.insert(0, LabelledControl)
@@ -361,6 +366,8 @@ class AppModule(appModuleHandler.AppModule):
 	# --- TC's own dialogs (phase 2) -------------------------------------------------------
 
 	def event_gainFocus(self, obj, nextHandler):
+		if not isinstance(obj, BarButton):
+			self._lastBar = None
 		root = winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT) if obj.windowHandle else 0
 		cls = winUser.getClassName(root) if root else ""
 		if cls in _MESSAGE_CLASSES or cls == _OVERWRITE_CLASS:
@@ -415,6 +422,12 @@ class AppModule(appModuleHandler.AppModule):
 		if text:
 			ui.message(text)
 		core.callLater(_PROGRESS_INTERVAL_MS, self._progressReport, hwnd)
+
+	def event_foreground(self, obj, nextHandler):
+		# The quick search window's title is TC's internal "QUICKSEARCH"; its field is named instead.
+		if obj.windowClassName == "TQUICKSEARCH":
+			return
+		nextHandler()
 
 	def event_valueChange(self, obj, nextHandler):
 		# The automatic percentages of TC's progress windows jumped between the bars and cut each

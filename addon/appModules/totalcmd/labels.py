@@ -8,8 +8,10 @@ from ctypes import wintypes
 
 import addonHandler
 import controlTypes
+import speech
 import winUser
 from NVDAObjects.IAccessible import IAccessible
+from NVDAObjects.window import Window
 
 from .tc import *  # noqa: F401,F403
 
@@ -36,6 +38,8 @@ def _left(hwnd):
 
 
 _BROWSE_CAPTION = ">>"  # TC's caption of its browse buttons (not a word)
+_QUICKSEARCH_CLASS = "TQUICKSEARCH"
+_GET_COMMAND_LINE = 20  # WM_USER+50: the command line combo box (measured 2026-11-26)
 # Where ">>" is not browsing (JAWS project: colours in Configuration; the attributes dialog).
 _NOT_BROWSE_ROOTS = ("TATTRIBDLG", "TDLGCONFIGALL")
 
@@ -91,6 +95,17 @@ def controlLabel(obj):
 	cls = winUser.getClassName(hwnd)
 	root = _rootClass(hwnd)
 	text = winUser.getWindowText(hwnd)
+	if root == _QUICKSEARCH_CLASS and cls == "Edit":
+		# Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
+		return _("Quick search")
+	if root == _MAIN_CLASS and cls == "Edit":
+		# The command line: the edit field of the combo box TC names with WM_USER+50 (20). Only
+		# the field, which has the focus; on the combo box too it was said twice (2026-11-28).
+		combo = winUser.getAncestor(hwnd, winUser.GA_PARENT)
+		main = _root(hwnd)
+		if combo and combo == _tcGet(main, _GET_COMMAND_LINE):
+			# Translators: TC's command line (also its history, Alt+F8), JAWS script's word.
+			return _("Command line")
 	if (
 		cls == "Button" and text == _BROWSE_CAPTION and obj.role == controlTypes.Role.BUTTON
 		and root not in _NOT_BROWSE_ROOTS
@@ -157,4 +172,33 @@ def isMultiRenameRow(obj):
 	)
 
 
-__all__ = ["LabelledControl", "MultiRenameRow", "controlLabel", "isMultiRenameRow"]
+
+class BarButton(Window):
+	"""A button of TC's button bars (Alt+Shift+F11, Alt+Shift+F12): MSAA gives its description
+	but no role (NVDA said "unknown"). On entering a bar its kind is said first (JAWS script)."""
+
+	role = controlTypes.Role.BUTTON
+
+	def reportFocus(self):
+		app = self.appModule
+		if app._lastBar != self.windowHandle:
+			app._lastBar = self.windowHandle
+			r = _rect(self.windowHandle)
+			if r.bottom - r.top > r.right - r.left:
+				# Translators: TC's vertical button bar, said on entering it (JAWS script's word).
+				speech.speakMessage(_("Vertical button bar"))
+			else:
+				# Translators: TC's button bar, said on entering it (JAWS script's word).
+				speech.speakMessage(_("Button bar"))
+		super().reportFocus()
+
+
+def isBarButton(obj):
+	"""The bar window holds the name of its bar file ("DEFAULT.BAR"): a file name, not a word."""
+	return (
+		obj.windowClassName == "Window"
+		and winUser.getWindowText(obj.windowHandle).upper().endswith(".BAR")
+	)
+
+
+__all__ = ["BarButton", "isBarButton", "LabelledControl", "MultiRenameRow", "controlLabel", "isMultiRenameRow"]

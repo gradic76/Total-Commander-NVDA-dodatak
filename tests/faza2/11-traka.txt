@@ -1,0 +1,4 @@
+# Button bar objects.
+%+{F11} @1500
+{RIGHT}
+{ESC} @1500

@@ -304,3 +304,19 @@ msgstr "pregledaj"
 
 msgid "Browse"
 msgstr "Pregledaj"
+
+#. Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
+msgid "Quick search"
+msgstr "Brza pretraga"
+
+#. Translators: TC's command line (also its history, Alt+F8), JAWS script's word.
+msgid "Command line"
+msgstr "Naredbeni redak"
+
+#. Translators: TC's vertical button bar, said on entering it (JAWS script's word).
+msgid "Vertical button bar"
+msgstr "Okomita traka s tipkama"
+
+#. Translators: TC's button bar, said on entering it (JAWS script's word).
+msgid "Button bar"
+msgstr "Traka s tipkama"

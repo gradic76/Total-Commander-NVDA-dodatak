@@ -38,6 +38,12 @@ Tipke (NVDA; u zagradi JAWS skripta):
 
 Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total Commander.
 
+## Male kontrole
+
+- Brza pretraga (slovo u ploči): "Brza pretraga", bez TC-ova internog naslova "QUICKSEARCH".
+- Naredbeni redak i njegova povijest (Alt+F8): "Naredbeni redak".
+- Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Traka s tipkama" ili "Okomita traka s tipkama"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)
+
 ## Dijalozi
 
 - Potvrde i pitanja (npr. brisanje, F8): naslov prozora i pitanje, koje TC samo iscrtava, čuju se odmah pri otvaranju, prije gumba. NVDA+B čita pitanje i gumbe.
