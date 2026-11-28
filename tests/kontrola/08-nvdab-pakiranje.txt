@@ -1,46 +1,45 @@
 ﻿finished: True after 72 s
-nvda errors: 6 (see -LogFile for the full log)
-19:01:38.244 >>> disabled add-ons: addonupdater, extendedtotalcmd
-19:01:45.646     Radna površina | popis
-19:01:50.391 >>> nvda running: True
-19:01:54.662     Total Commander (x64) 11.56 - V-Híd Zrt
-19:01:54.663     LIJEVO  | popis
-19:01:54.665     .. proba
-19:01:57.321     .. proba
-19:01:58.185 >>> KEY {HOME}
-19:01:58.225     .. proba
-19:01:59.899 >>> KEY {DOWN 3}  (citaj.txt)
-19:01:59.951     Mapa A | 1 od 5
-19:02:00.001     Mapa B | 2 od 5
-19:02:00.074     citaj.txt | 3 od 5
-19:02:01.739 >>> KEY %{F5}  (pack)
-19:02:02.019     Pakiraj datoteke
-19:02:02.024     Pakiraj 1 datoteka u arhivu | uređivanje | odabrano je zip:C:\\app\\proba\\desno\\citaj.zip
-19:02:04.495 >>> KEY NVDA+b
-19:02:04.680     Pakiraj datoteke | Pakiraj 1 datoteka u arhivu Stupanj sažimanja: 0 Program zip:C:\\app\\proba\\desno\\citaj.zip ZIP RAR* TAR Pohrani i nazive staza ARJ* 7-ZIP GZ Rekurzivno pohrani i podmape LHA* ACE* TGZ Arhiva na više diskova (ZIP | 7-ZIP | ARJ | RAR | ACE) * treba vanjski program Premjesti u arhivu Podešavanje... Napravi samoraspakirajuću arhivu Napravi odvojene arhive | po jednu za svaku izabranu datoteku/mapu Izostavi osnovni direktorij pri pakiranju mapa Enkriptiraj Potvrdi Stablo Poništi Pomoć
-19:02:10.740 >>> KEY +{TAB}
-19:02:10.855     Program | grupiranje
-19:02:10.856     Podešavanje... | gumb | Alt+ | š
-19:02:12.563 >>> KEY +{TAB}
-19:02:12.651     ZIP | izborni gumb | odabrano | Alt+ | z
-19:02:14.377 >>> KEY +{TAB}  (towards the compression button)
-19:02:14.463     Stupanj sažimanja 0 | gumb
-19:02:16.194 >>> KEY +{TAB}
-19:02:16.282     Pomoć | gumb
-19:02:18.008 >>> KEY +{TAB}
-19:02:18.113     Poništi | gumb
-19:02:19.834 >>> KEY {ESC}
-19:02:20.048     Total Commander (x64) 11.56 - V-Híd Zrt
-19:02:20.069     LIJEVO  | popis
-19:02:20.071     citaj.txt | 3 od 5
-19:02:21.362 >>> KEY {F7}
-19:02:21.504     Total Commander
-19:02:21.505     Nova mapa | odabirni okvir | sklopljeno
-19:02:21.509     uređivanje | odabrano je citaj
-19:02:23.398 >>> KEY NVDA+b
-19:02:23.470     Total Commander | Nova mapa + citaj Potvrdi Poništi
-19:02:26.514 >>> KEY {ESC}
-19:02:26.579     Total Commander (x64) 11.56 - V-Híd Zrt
-19:02:26.595     LIJEVO  | popis
-19:02:26.597     citaj.txt | 3 od 5
-19:02:29.557 >>> quitting nvda
+nvda errors: 7 (see -LogFile for the full log)
+15:42:43.195 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:42:51.085     Radna površina | popis
+15:42:55.340 >>> nvda running: True
+15:42:59.634     Total Commander
+15:42:59.635     LIJEVO  | popis
+15:42:59.637     .. proba
+15:43:02.913     .. proba
+15:43:03.212 >>> KEY {HOME}
+15:43:04.920 >>> KEY {DOWN 3}  (citaj.txt)
+15:43:04.956     Mapa A | 1 od 5
+15:43:05.033     Mapa B | 2 od 5
+15:43:05.113     citaj.txt | 3 od 5
+15:43:06.773 >>> KEY %{F5}  (pack)
+15:43:07.055     Pakiraj datoteke
+15:43:07.059     Pakiraj 1 datoteka u arhivu | uređivanje | odabrano je zip:C:\\app\\proba\\desno\\citaj.zip
+15:43:09.523 >>> KEY NVDA+b
+15:43:09.675     Pakiraj datoteke | Pakiraj 1 datoteka u arhivu Stupanj sažimanja: 0 Program zip:C:\\app\\proba\\desno\\citaj.zip ZIP RAR* TAR Pohrani i nazive staza ARJ* 7-ZIP GZ Rekurzivno pohrani i podmape LHA* ACE* TGZ Arhiva na više diskova (ZIP | 7-ZIP | ARJ | RAR | ACE) * treba vanjski program Premjesti u arhivu Podešavanje... Napravi samoraspakirajuću arhivu Napravi odvojene arhive | po jednu za svaku izabranu datoteku/mapu Izostavi osnovni direktorij pri pakiranju mapa Enkriptiraj Potvrdi Stablo Poništi Pomoć
+15:43:15.732 >>> KEY +{TAB}
+15:43:15.849     Program | grupiranje
+15:43:15.850     Podešavanje... | gumb | Alt+ | š
+15:43:17.561 >>> KEY +{TAB}
+15:43:17.667     ZIP | izborni gumb | odabrano | Alt+ | z
+15:43:19.391 >>> KEY +{TAB}  (towards the compression button)
+15:43:19.473     Stupanj sažimanja 0 | gumb
+15:43:21.203 >>> KEY +{TAB}
+15:43:21.289     Pomoć | gumb
+15:43:23.022 >>> KEY +{TAB}
+15:43:23.115     Poništi | gumb
+15:43:24.838 >>> KEY {ESC}
+15:43:25.056     Total Commander
+15:43:25.082     LIJEVO  | popis
+15:43:25.083     citaj.txt | 3 od 5
+15:43:26.368 >>> KEY {F7}
+15:43:26.499     Total Commander
+15:43:26.500     Nova mapa | odabirni okvir | sklopljeno
+15:43:26.503     uređivanje | odabrano je citaj
+15:43:28.398 >>> KEY NVDA+b
+15:43:28.469     Total Commander | Nova mapa + citaj Potvrdi Poništi
+15:43:31.521 >>> KEY {ESC}
+15:43:31.604     Total Commander
+15:43:31.629     LIJEVO  | popis
+15:43:31.631     citaj.txt | 3 od 5
+15:43:34.563 >>> quitting nvda

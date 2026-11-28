@@ -1,74 +1,71 @@
-﻿finished: True after 84 s
-nvda errors: 9 (see -LogFile for the full log)
-19:05:31.326 >>> disabled add-ons: addonupdater, extendedtotalcmd
-19:05:38.695     Radna površina | popis
-19:05:43.469 >>> nvda running: True
-19:05:47.825     Total Commander (x64) 11.56 - V-Híd Zrt
-19:05:47.826     LIJEVO  | popis
-19:05:47.828     .. proba
-19:05:50.780     terminal
-19:05:50.804     Total Commander (x64) 11.56 - V-Híd Zrt
-19:05:50.806     LIJEVO  | popis
-19:05:50.807     .. proba
-19:05:51.357 >>> RUN Add-Type -Path C:\app\tc.cs
-19:05:51.461 >>> KEY {TAB}
-19:05:51.569     DESNO  | popis
-19:05:51.571     .. proba
-19:05:53.145 >>> KEY {HOME}
-19:05:53.182     .. proba
-19:05:54.839 >>> KEY {DOWN 3}  (right: razlika.txt)
-19:05:54.874     Mapa A | 1 od 4
-19:05:54.956     isto.txt | 2 od 4
-19:05:55.031     razlika.txt | 3 od 4
-19:05:56.700 >>> KEY {TAB}
-19:05:56.751     LIJEVO  | popis
-19:05:56.753     .. proba
-19:05:58.339 >>> KEY {HOME}
-19:05:58.375     .. proba
-19:06:00.037 >>> KEY {DOWN 5}  (left: razlika.txt)
-19:06:00.069     Mapa A | 1 od 5
-19:06:00.151     Mapa B | 2 od 5
-19:06:00.215     citaj.txt | 3 od 5
-19:06:00.293     isto.txt | 4 od 5
-19:06:00.378     razlika.txt | 5 od 5
-19:06:02.041 >>> RUN [Tc]::Cmd(2022)
-19:06:02.062 >>> RUN Start-Sleep 3
-19:06:02.524     Usporedi sadržaj
-19:06:02.537     C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
-19:06:02.542     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
-19:06:02.568     1:Jedan | 2:Dva | 3:Tri | 4:Cetiri | 5:
-19:06:05.094 >>> KEY {TAB}  (right pane)
-19:06:05.132     1:Jedan | 2:Dva i pol | 3:Tri | 4:Cetiri | 5:Pet | 6:
-19:06:06.718 >>> KEY {TAB}  (difference pane)
-19:06:06.766     2:Dva | 2:Dva i pol
-19:06:08.356 >>> KEY {TAB}
-19:06:08.403     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
-19:06:09.977 >>> KEY {TAB}
-19:06:10.022     >> | gumb
-19:06:11.611 >>> KEY {TAB}
-19:06:11.655     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
-19:06:13.245 >>> KEY {TAB}
-19:06:13.288     >> | gumb
-19:06:14.875 >>> KEY {TAB}
-19:06:14.949     Usporedi | gumb | Alt+ | u
-19:06:16.530 >>> KEY {TAB}  (Sljedeća razlika)
-19:06:16.570     Sljedeća razlika | gumb | Alt+ | s
-19:06:18.170 >>> KEY {SPACE}
-19:06:18.216     pritisnuto
-19:06:18.476     5: | 5:Pet | pronađeno je 2 razlika
-19:06:20.300 >>> KEY +{TAB}  (Usporedi... back to Prethodna? (Tab order: Usporedi, Sljedeća, Prethodna))
-19:06:20.410     Usporedi | gumb | Alt+ | u
-19:06:22.156 >>> KEY {TAB}
-19:06:22.197     Sljedeća razlika | gumb | Alt+ | s
-19:06:23.781 >>> KEY {TAB}  (Prethodna razlika)
-19:06:23.824     Prethodna razlika | gumb | Alt+ | r
-19:06:25.406 >>> KEY {SPACE}
-19:06:25.439     pritisnuto
-19:06:25.826     2:Dva | 2:Dva i pol | pronađeno je 2 razlika
-19:06:27.532 >>> KEY NVDA+b
-19:06:27.602     Usporedi sadržaj | C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
-19:06:30.658 >>> KEY {ESC}
-19:06:30.752     Total Commander (x64) 11.56 - V-Híd Zrt
-19:06:30.759     LIJEVO  | popis
-19:06:30.761     razlika.txt | 5 od 5
-19:06:34.205 >>> quitting nvda
+﻿finished: True after 82 s
+nvda errors: 6 (see -LogFile for the full log)
+15:46:31.873 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:46:39.723     Radna površina | popis
+15:46:44.008 >>> nvda running: True
+15:46:48.378     Total Commander
+15:46:48.379     LIJEVO  | popis
+15:46:48.381     .. proba
+15:46:51.614     .. proba
+15:46:51.892 >>> RUN Add-Type -Path C:\app\tc.cs
+15:46:51.985 >>> KEY {TAB}
+15:46:52.102     DESNO  | popis
+15:46:52.103     .. proba
+15:46:53.676 >>> KEY {HOME}
+15:46:53.706     .. proba
+15:46:55.381 >>> KEY {DOWN 3}  (right: razlika.txt)
+15:46:55.420     Mapa A | 1 od 4
+15:46:55.499     isto.txt | 2 od 4
+15:46:55.573     razlika.txt | 3 od 4
+15:46:57.236 >>> KEY {TAB}
+15:46:57.287     LIJEVO  | popis
+15:46:57.289     .. proba
+15:46:58.874 >>> KEY {HOME}
+15:46:58.908     .. proba
+15:47:00.579 >>> KEY {DOWN 5}  (left: razlika.txt)
+15:47:00.613     Mapa A | 1 od 5
+15:47:00.693     Mapa B | 2 od 5
+15:47:00.772     citaj.txt | 3 od 5
+15:47:00.856     isto.txt | 4 od 5
+15:47:00.935     razlika.txt | 5 od 5
+15:47:02.598 >>> RUN [Tc]::Cmd(2022)
+15:47:02.616 >>> RUN Start-Sleep 3
+15:47:03.087     Usporedi sadržaj
+15:47:03.102     C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
+15:47:03.104     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+15:47:03.143     1:Jedan | 2:Dva | 3:Tri | 4:Cetiri | 5:
+15:47:05.643 >>> KEY {TAB}  (right pane)
+15:47:05.683     1:Jedan | 2:Dva i pol | 3:Tri | 4:Cetiri | 5:Pet | 6:
+15:47:07.268 >>> KEY {TAB}  (difference pane)
+15:47:07.309     2:Dva | 2:Dva i pol
+15:47:08.893 >>> KEY {TAB}
+15:47:08.940     uređivanje | odabrano je C:\\app\\proba\\lijevo\\razlika.txt
+15:47:10.522 >>> KEY {TAB}
+15:47:10.565     Pregledaj | gumb
+15:47:12.156 >>> KEY {TAB}
+15:47:12.206     uređivanje | odabrano je C:\\app\\proba\\desno\\razlika.txt
+15:47:13.795 >>> KEY {TAB}
+15:47:13.833     Pregledaj | gumb
+15:47:15.417 >>> KEY {TAB}
+15:47:15.457     Usporedi | gumb | Alt+ | u
+15:47:17.039 >>> KEY {TAB}  (Sljedeća razlika)
+15:47:17.078     Sljedeća razlika | gumb | Alt+ | s
+15:47:18.677 >>> KEY {SPACE}
+15:47:18.725     pritisnuto
+15:47:19.048     5: | 5:Pet
+15:47:20.815 >>> KEY +{TAB}  (Usporedi... back to Prethodna? (Tab order: Usporedi, Sljedeća, Prethodna))
+15:47:20.944     Usporedi | gumb | Alt+ | u
+15:47:22.688 >>> KEY {TAB}
+15:47:22.732     Sljedeća razlika | gumb | Alt+ | s
+15:47:24.328 >>> KEY {TAB}  (Prethodna razlika)
+15:47:24.369     Prethodna razlika | gumb | Alt+ | r
+15:47:25.968 >>> KEY {SPACE}
+15:47:25.999     pritisnuto
+15:47:26.355     2:Dva | 2:Dva i pol
+15:47:28.101 >>> KEY NVDA+b
+15:47:28.167     Usporedi sadržaj | C:\\app\\proba\\lijevo\\razlika.txt | C:\\app\\proba\\desno\\razlika.txt | pronađeno je 2 razlika
+15:47:31.215 >>> KEY {ESC}
+15:47:31.300     Total Commander
+15:47:31.320     LIJEVO  | popis
+15:47:31.324     razlika.txt | 5 od 5
+15:47:34.746 >>> quitting nvda

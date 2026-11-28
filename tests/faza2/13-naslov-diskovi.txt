@@ -1,0 +1,5 @@
+# Drive menu and returning from a dialog: the short title only when coming back.
+%{F1} @2000
+{ESC} @1500
+{F7} @2000
+{ESC} @2000

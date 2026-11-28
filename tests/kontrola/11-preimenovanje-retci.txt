@@ -1,66 +1,66 @@
 ﻿finished: True after 76 s
 nvda errors: 6 (see -LogFile for the full log)
-19:10:00.735 >>> disabled add-ons: addonupdater, extendedtotalcmd
-19:10:08.028     Radna površina | popis
-19:10:12.889 >>> nvda running: True
-19:10:17.165     Total Commander (x64) 11.56 - V-Híd Zrt
-19:10:17.166     LIJEVO  | popis
-19:10:17.167     .. proba
-19:10:20.222     .. proba
-19:10:20.708 >>> RUN Add-Type -Path C:\app\tc.cs
-19:10:20.806 >>> KEY {HOME}
-19:10:20.846     .. proba
-19:10:22.510 >>> KEY {DOWN 3}
-19:10:22.542     Mapa A | 1 od 5
-19:10:22.625     Mapa B | 2 od 5
-19:10:22.705     citaj.txt | 3 od 5
-19:10:24.364 >>> RUN [Tc]::Cmd(2400)
-19:10:24.395 >>> RUN Start-Sleep 3
-19:10:24.736     Višestruko preimenovanje
-19:10:24.746     Maska za preimenovanje: Ime | grupiranje
-19:10:24.747     odabirni okvir | sklopljeno
-19:10:24.751     uređivanje | odabrano je [N]
-19:10:27.410 >>> KEY {TAB}
-19:10:27.535     Nastavak | grupiranje
-19:10:27.537     uređivanje | odabrano je [E]
-19:10:29.113 >>> KEY {TAB}
-19:10:29.166     Pronađi i zamijeni | grupiranje
-19:10:29.167     Traži | odabirni okvir | sklopljeno
-19:10:29.170     uređivanje | prazno
-19:10:30.734 >>> KEY {TAB}
-19:10:30.789     Zamijeni s | odabirni okvir | sklopljeno
-19:10:30.791     uređivanje | prazno
-19:10:32.356 >>> KEY {TAB}
-19:10:32.393     ^ | potvrdni okvir | nije odabrano | Alt+krović
-19:10:33.981 >>> KEY {TAB}
-19:10:34.018     1x | potvrdni okvir | nije odabrano | Alt+ | 1
-19:10:35.619 >>> KEY {TAB}
-19:10:35.651     [E] | potvrdni okvir | odabrano
-19:10:37.256 >>> KEY {TAB}
-19:10:37.285     Reg. izraz | potvrdni okvir | nije odabrano | Alt+ | g
-19:10:38.878 >>> KEY {TAB}
-19:10:38.927     Velika/mala slova | grupiranje
-19:10:38.929     odabirni okvir | Nepromijenjeno | sklopljeno
-19:10:40.515 >>> KEY {TAB}
-19:10:40.559     Učitaj ili uredi imena | gumb
-19:10:42.155 >>> KEY {TAB}
-19:10:42.204     Definiraj brojač [C] | grupiranje
-19:10:42.206     Početni broj | uređivanje | odabrano je 1
-19:10:43.781 >>> KEY {TAB}
-19:10:43.846     Korak | uređivanje | odabrano je 1
-19:10:45.430 >>> KEY {TAB}
-19:10:45.471     Br. znamenki | odabirni okvir | 1 | sklopljeno
-19:10:47.067 >>> KEY {TAB}
-19:10:47.111     odabirni okvir | F2 Učitaj/spremi postavke | sklopljeno
-19:10:48.701 >>> KEY {TAB}
-19:10:48.742     ? | gumb
-19:10:50.344 >>> KEY {TAB}
-19:10:50.393     popis
-19:10:50.395     citaj.txt | citaj.txt
-19:10:51.984 >>> KEY NVDA+{TAB}
-19:10:52.074     citaj.txt | citaj.txt | stavka popisa | fokusirano
-19:10:53.732 >>> KEY {ESC}
-19:10:53.992     Total Commander (x64) 11.56 - V-Híd Zrt
-19:10:54.020     LIJEVO  | popis
-19:10:54.021     citaj.txt | 3 od 5
-19:10:57.267 >>> quitting nvda
+15:50:58.951 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:51:06.929     Radna površina | popis
+15:51:11.102 >>> nvda running: True
+15:51:15.461     Total Commander
+15:51:15.462     LIJEVO  | popis
+15:51:15.464     .. proba
+15:51:18.331     .. proba
+15:51:18.993 >>> RUN Add-Type -Path C:\app\tc.cs
+15:51:19.085 >>> KEY {HOME}
+15:51:19.124     .. proba
+15:51:20.797 >>> KEY {DOWN 3}
+15:51:20.839     Mapa A | 1 od 5
+15:51:20.905     Mapa B | 2 od 5
+15:51:20.991     citaj.txt | 3 od 5
+15:51:22.655 >>> RUN [Tc]::Cmd(2400)
+15:51:22.677 >>> RUN Start-Sleep 3
+15:51:23.022     Višestruko preimenovanje
+15:51:23.031     Maska za preimenovanje: Ime | grupiranje
+15:51:23.032     odabirni okvir | sklopljeno
+15:51:23.035     uređivanje | odabrano je [N]
+15:51:25.699 >>> KEY {TAB}
+15:51:25.814     Nastavak | grupiranje
+15:51:25.816     uređivanje | odabrano je [E]
+15:51:27.404 >>> KEY {TAB}
+15:51:27.460     Pronađi i zamijeni | grupiranje
+15:51:27.462     Traži | odabirni okvir | sklopljeno
+15:51:27.464     uređivanje | prazno
+15:51:29.031 >>> KEY {TAB}
+15:51:29.088     Zamijeni s | odabirni okvir | sklopljeno
+15:51:29.090     uređivanje | prazno
+15:51:30.655 >>> KEY {TAB}
+15:51:30.696     ^ | potvrdni okvir | nije odabrano | Alt+krović
+15:51:32.295 >>> KEY {TAB}
+15:51:32.327     1x | potvrdni okvir | nije odabrano | Alt+ | 1
+15:51:33.922 >>> KEY {TAB}
+15:51:33.956     [E] | potvrdni okvir | odabrano
+15:51:35.562 >>> KEY {TAB}
+15:51:35.601     Reg. izraz | potvrdni okvir | nije odabrano | Alt+ | g
+15:51:37.190 >>> KEY {TAB}
+15:51:37.240     Velika/mala slova | grupiranje
+15:51:37.241     odabirni okvir | Nepromijenjeno | sklopljeno
+15:51:38.829 >>> KEY {TAB}
+15:51:38.869     Učitaj ili uredi imena | gumb
+15:51:40.467 >>> KEY {TAB}
+15:51:40.516     Definiraj brojač [C] | grupiranje
+15:51:40.517     Početni broj | uređivanje | odabrano je 1
+15:51:42.106 >>> KEY {TAB}
+15:51:42.159     Korak | uređivanje | odabrano je 1
+15:51:43.743 >>> KEY {TAB}
+15:51:43.782     Br. znamenki | odabirni okvir | 1 | sklopljeno
+15:51:45.379 >>> KEY {TAB}
+15:51:45.426     odabirni okvir | F2 Učitaj/spremi postavke | sklopljeno
+15:51:47.019 >>> KEY {TAB}
+15:51:47.055     ? | gumb
+15:51:48.657 >>> KEY {TAB}
+15:51:48.705     popis
+15:51:48.706     citaj.txt | citaj.txt
+15:51:50.293 >>> KEY NVDA+{TAB}
+15:51:50.361     citaj.txt | citaj.txt | stavka popisa | fokusirano
+15:51:52.018 >>> KEY {ESC}
+15:51:52.254     Total Commander
+15:51:52.280     LIJEVO  | popis
+15:51:52.283     citaj.txt | 3 od 5
+15:51:55.557 >>> quitting nvda

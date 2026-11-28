@@ -1,108 +1,105 @@
 ﻿finished: True after 115 s
 nvda errors: 8 (see -LogFile for the full log)
-18:51:09.599 >>> disabled add-ons: addonupdater, extendedtotalcmd
-18:51:17.424     Radna površina | popis
-18:51:21.758 >>> nvda running: True
-18:51:26.013     Total Commander (x64) 11.56 - V-Híd Zrt
-18:51:26.015     LIJEVO  | popis
-18:51:26.016     .. proba
-18:51:29.230     .. proba
-18:51:29.547 >>> KEY {DOWN}  (Mapa A)
-18:51:29.580     Mapa A | 1 od 5
-18:51:31.240 >>> KEY {DOWN 2}  (citaj.txt)
-18:51:31.278     Mapa B | 2 od 5
-18:51:31.348     citaj.txt | 3 od 5
-18:51:33.016 >>> KEY {UP}  (Mapa B)
-18:51:33.052     Mapa B | 2 od 5
-18:51:34.719 >>> KEY {END}  (last)
-18:51:34.752     razlika.txt | 5 od 5
-18:51:36.417 >>> KEY {HOME}  (.. (top of the sample folder))
-18:51:36.455     .. proba
-18:51:38.119 >>> KEY {DOWN}  (Mapa A)
-18:51:38.150     Mapa A | 1 od 5
-18:51:39.824 >>> KEY {ENTER}  (into Mapa A: path, then ..)
-18:51:39.929     c:\\app\\proba\\lijevo\\Mapa A
-18:51:39.931     .. lijevo
-18:51:41.509 >>> KEY {DOWN}  (a1.txt)
-18:51:41.532     a1.txt | 1 od 2
-18:51:43.199 >>> KEY {BACKSPACE}  (back up: path, then Mapa A)
-18:51:43.360     c:\\app\\proba\\lijevo
-18:51:43.361     .. proba
-18:51:43.371     Mapa A | 1 od 5
-18:51:44.836 >>> KEY {DOWN 2}  (citaj.txt)
-18:51:44.871     Mapa B | 2 od 5
-18:51:44.948     citaj.txt | 3 od 5
-18:51:46.619 >>> KEY {SPACE}  (mark)
-18:51:46.660     odabrano citaj.txt | 3 od 5
-18:51:48.358 >>> KEY {SPACE}  (unmark)
-18:51:48.384     citaj.txt | 3 od 5
-18:51:50.076 >>> KEY {DOWN}  (isto.txt)
-18:51:50.113     isto.txt | 4 od 5
-18:51:51.781 >>> KEY {SPACE}  (mark isto.txt)
-18:51:51.817     odabrano isto.txt | 4 od 5
-18:51:53.514 >>> KEY {UP}  (citaj.txt)
-18:51:53.548     citaj.txt | 3 od 5
-18:51:55.224 >>> KEY {DOWN}  (isto.txt, marked)
-18:51:55.283     odabrano isto.txt | 4 od 5
-18:51:56.940 >>> KEY NVDA+{UP}  (whole row and position)
-18:51:57.024     isto.txt | 29 | 26.11.2026 18:50 | -a-- | 4 od 5
-18:51:58.758 >>> KEY %1  (size)
-18:51:58.867     Veličina: 29
-18:52:00.633 >>> KEY %2  (date)
-18:52:00.705     Vrijeme: 26.11.2026 18:50
-18:52:02.444 >>> KEY %3  (attributes)
-18:52:02.516     Atribut: -a--
-18:52:04.257 >>> KEY %4  (nothing there)
-18:52:04.346     Nije dostupno
-18:52:06.081 >>> KEY ^{F6}  (sort by size: its title is drawn lower now)
-18:52:06.333     Po veličini
-18:52:07.889 >>> KEY %1  (size)
-18:52:07.961     Veličina: 29
-18:52:09.708 >>> KEY %3  (attributes)
-18:52:09.779     Atribut: -a--
-18:52:11.521 >>> KEY ^{F3}  (sort by name again)
-18:52:11.790     Po imenu
-18:52:13.347 >>> KEY %1  (twice: all columns)
-18:52:13.420     Veličina: 29
-18:52:13.708 >>> KEY %1
-18:52:14.069     Total Commander | dijaloški okvir
-18:52:14.100     Total Commander | dokument
-18:52:14.101     isto.txt /
-18:52:16.425 >>> activating; foreground was: Total Commander
-18:52:16.518     Total Commander (x64) 11.56 - V-Híd Zrt
-18:52:16.552     LIJEVO  | popis
-18:52:16.557     odabrano isto.txt | 4 od 5
-18:52:16.900 >>> KEY {ESC}  (close the message)
-18:52:18.923 >>> KEY %+p  (path)
-18:52:19.044     c:\\app\\proba\\lijevo
-18:52:20.833 >>> KEY %+a  (active panel)
-18:52:20.953     Aktivna ploča LIJEVO
-18:52:22.740 >>> KEY NVDA+{END}  (status bar of the active panel)
-18:52:22.812     0 KB / 0 KB u 1 / 3 datoteka | 0 / 2 mape
-18:52:24.536 >>> KEY {TAB}  (right panel)
-18:52:24.581     DESNO  | popis
-18:52:24.583     .. proba
-18:52:26.152 >>> KEY %+a
-18:52:26.292     Aktivna ploča DESNO
-18:52:28.083 >>> KEY NVDA+{END}
-18:52:28.146     0 KB / 0 KB u 0 / 3 datoteka | 0 / 1 mape
-18:52:29.865 >>> KEY %+p
-18:52:29.984     c:\\app\\proba\\desno
-18:52:31.758 >>> KEY {TAB}  (back to left)
-18:52:31.811     LIJEVO  | popis
-18:52:31.813     odabrano isto.txt | 4 od 5
-18:52:33.394 >>> KEY {F5}  (dialog)
-18:52:33.624     Total Commander
-18:52:33.625     Kopiraj "isto.txt" u | odabirni okvir | sklopljeno
-18:52:33.627     uređivanje | odabrano je C:\\app\\proba\\desno\\isto.txt
-18:52:35.426 >>> KEY NVDA+{END}  (status bar in a dialog: NVDA's own)
-18:52:35.505     Potvrdi F2 Red Stablo Poništi Opcije >>
-18:52:37.210 >>> KEY {ESC}  (back from the dialog)
-18:52:37.329     Total Commander (x64) 11.56 - V-Híd Zrt
-18:52:37.330     LIJEVO  | popis
-18:52:37.332     odabrano isto.txt | 4 od 5
-18:52:39.233 >>> KEY {HOME}  (..)
-18:52:39.264     .. proba
-18:52:40.943 >>> KEY NVDA+{UP}
-18:52:41.012     .. | DIR | 26.11.2026 18:51 | ----
-18:52:44.238 >>> quitting nvda
+15:32:16.770 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:32:28.933 >>> nvda running: True
+15:32:36.854 >>> KEY {DOWN}  (Mapa A)
+15:32:36.896     Total Commander
+15:32:37.075     LIJEVO  | popis
+15:32:37.077     Mapa A | 1 od 5
+15:32:38.550 >>> KEY {DOWN 2}  (citaj.txt)
+15:32:38.588     Mapa B | 2 od 5
+15:32:38.663     citaj.txt | 3 od 5
+15:32:40.333 >>> KEY {UP}  (Mapa B)
+15:32:40.370     Mapa B | 2 od 5
+15:32:42.039 >>> KEY {END}  (last)
+15:32:42.072     razlika.txt | 5 od 5
+15:32:43.740 >>> KEY {HOME}  (.. (top of the sample folder))
+15:32:43.777     .. proba
+15:32:45.435 >>> KEY {DOWN}  (Mapa A)
+15:32:45.470     Mapa A | 1 od 5
+15:32:47.140 >>> KEY {ENTER}  (into Mapa A: path, then ..)
+15:32:47.243     c:\\app\\proba\\lijevo\\Mapa A
+15:32:47.245     .. lijevo
+15:32:48.832 >>> KEY {DOWN}  (a1.txt)
+15:32:48.866     a1.txt | 1 od 2
+15:32:50.537 >>> KEY {BACKSPACE}  (back up: path, then Mapa A)
+15:32:50.703     c:\\app\\proba\\lijevo
+15:32:50.704     .. proba
+15:32:50.716     Mapa A | 1 od 5
+15:32:52.166 >>> KEY {DOWN 2}  (citaj.txt)
+15:32:52.200     Mapa B | 2 od 5
+15:32:52.279     citaj.txt | 3 od 5
+15:32:53.930 >>> KEY {SPACE}  (mark)
+15:32:53.969     odabrano citaj.txt | 3 od 5
+15:32:55.667 >>> KEY {SPACE}  (unmark)
+15:32:55.704     citaj.txt | 3 od 5
+15:32:57.399 >>> KEY {DOWN}  (isto.txt)
+15:32:57.433     isto.txt | 4 od 5
+15:32:59.103 >>> KEY {SPACE}  (mark isto.txt)
+15:32:59.137     odabrano isto.txt | 4 od 5
+15:33:00.842 >>> KEY {UP}  (citaj.txt)
+15:33:00.874     citaj.txt | 3 od 5
+15:33:02.543 >>> KEY {DOWN}  (isto.txt, marked)
+15:33:02.577     odabrano isto.txt | 4 od 5
+15:33:04.241 >>> KEY NVDA+{UP}  (whole row and position)
+15:33:04.325     isto.txt | 29 | 28.11.2026 15:32 | -a-- | 4 od 5
+15:33:06.055 >>> KEY %1  (size)
+15:33:06.163     Veličina: 29
+15:33:07.924 >>> KEY %2  (date)
+15:33:08.013     Vrijeme: 28.11.2026 15:32
+15:33:09.195     Prelazak s jednog zadatka na druge | prozor
+15:33:09.199     Pokrenute aplikacije | popis
+15:33:09.206     Total Commander (x64) 11.56 - V-Híd Zrt | 1 od 1
+15:33:09.274     Total Commander
+15:33:09.320     Total Commander
+15:33:09.322     LIJEVO  | popis
+15:33:09.323     odabrano isto.txt | 4 od 5
+15:33:09.748 >>> KEY %3  (attributes)
+15:33:09.837     Atribut: -a--
+15:33:11.573 >>> KEY %4  (nothing there)
+15:33:11.644     Nije dostupno
+15:33:13.390 >>> KEY ^{F6}  (sort by size: its title is drawn lower now)
+15:33:13.642     Po veličini
+15:33:15.222 >>> KEY %1  (size)
+15:33:15.293     Veličina: 29
+15:33:17.039 >>> KEY %3  (attributes)
+15:33:17.129     Atribut: -a--
+15:33:18.860 >>> KEY ^{F3}  (sort by name again)
+15:33:19.112     Po imenu
+15:33:20.668 >>> KEY %1  (twice: all columns)
+15:33:20.736     Veličina: 29
+15:33:21.022 >>> KEY %1
+15:33:23.741 >>> KEY {ESC}  (close the message)
+15:33:25.767 >>> KEY %+p  (path)
+15:33:25.886     c:\\app\\proba\\lijevo
+15:33:27.680 >>> KEY %+a  (active panel)
+15:33:27.803     Aktivna ploča LIJEVO
+15:33:29.595 >>> KEY NVDA+{END}  (status bar of the active panel)
+15:33:29.694     0 KB / 0 KB u 1 / 3 datoteka | 0 / 2 mape
+15:33:31.423 >>> KEY {TAB}  (right panel)
+15:33:31.473     DESNO  | popis
+15:33:31.474     .. proba
+15:33:33.048 >>> KEY %+a
+15:33:33.172     Aktivna ploča DESNO
+15:33:34.955 >>> KEY NVDA+{END}
+15:33:35.040     0 KB / 0 KB u 0 / 3 datoteka | 0 / 1 mape
+15:33:36.761 >>> KEY %+p
+15:33:36.870     c:\\app\\proba\\desno
+15:33:38.659 >>> KEY {TAB}  (back to left)
+15:33:38.711     LIJEVO  | popis
+15:33:38.712     odabrano isto.txt | 4 od 5
+15:33:40.284 >>> KEY {F5}  (dialog)
+15:33:40.497     Total Commander
+15:33:40.498     Kopiraj "isto.txt" u | odabirni okvir | sklopljeno
+15:33:40.501     uređivanje | odabrano je C:\\app\\proba\\desno\\isto.txt
+15:33:42.315 >>> KEY NVDA+{END}  (status bar in a dialog: NVDA's own)
+15:33:42.396     Potvrdi F2 Red Stablo Poništi Opcije >>
+15:33:44.101 >>> KEY {ESC}  (back from the dialog)
+15:33:44.231     Total Commander
+15:33:44.232     LIJEVO  | popis
+15:33:44.238     odabrano isto.txt | 4 od 5
+15:33:46.132 >>> KEY {HOME}  (..)
+15:33:46.159     .. proba
+15:33:47.829 >>> KEY NVDA+{UP}
+15:33:47.899     .. | DIR | 28.11.2026 15:32 | ----
+15:33:51.132 >>> quitting nvda

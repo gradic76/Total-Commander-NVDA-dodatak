@@ -1,18 +1,18 @@
-﻿finished: True after 50 s
+﻿finished: True after 48 s
 nvda errors: 6 (see -LogFile for the full log)
-18:54:07.665 >>> disabled add-ons: addonupdater, extendedtotalcmd
-18:54:15.155     Radna površina | popis
-18:54:19.810 >>> nvda running: True
-18:54:24.153     Total Commander (x64) 11.56 - V-Híd Zrt
-18:54:24.155     LIJEVO  | popis
-18:54:24.157     .. proba
-18:54:26.879     .. proba
-18:54:27.667 >>> KEY {DOWN}  (Mapa A)
-18:54:27.714     Mapa A | 1 od 5
-18:54:29.364 >>> KEY %3  (attributes "----": blank)
-18:54:29.470     Atribut: prazno
-18:54:31.235 >>> KEY %1  (size: DIR)
-18:54:31.309     Veličina: DIR
-18:54:33.043 >>> KEY %4  (no such column: not available)
-18:54:33.120     Nije dostupno
-18:54:36.369 >>> quitting nvda
+15:35:11.633 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:35:18.955     Radna površina | popis
+15:35:23.778 >>> nvda running: True
+15:35:28.054     Total Commander
+15:35:28.055     LIJEVO  | popis
+15:35:28.056     .. proba
+15:35:31.455     .. proba
+15:35:31.626 >>> KEY {DOWN}  (Mapa A)
+15:35:31.666     Mapa A | 1 od 5
+15:35:33.330 >>> KEY %3  (attributes "----": blank)
+15:35:33.436     Atribut: prazno
+15:35:35.185 >>> KEY %1  (size: DIR)
+15:35:35.258     Veličina: DIR
+15:35:37.000 >>> KEY %4  (no such column: not available)
+15:35:37.089     Nije dostupno
+15:35:40.341 >>> quitting nvda

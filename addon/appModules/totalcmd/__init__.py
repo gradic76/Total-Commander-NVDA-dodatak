@@ -75,6 +75,8 @@ class AppModule(appModuleHandler.AppModule):
 		self._compareDiff = ""
 		# The button bar last entered (its kind is said on entering).
 		self._lastBar = None
+		# The last window that came to the foreground (the short title is said on coming back).
+		self._lastForeground = None
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -446,9 +448,14 @@ class AppModule(appModuleHandler.AppModule):
 		# The main window on entering TC and on returning from a dialog: only the program's name,
 		# not "<user>^ - Total Commander (x64) 11.56 - <licensee>"; NVDA+T still reads the whole
 		# title (JAWS script, author's decision 2026-11-18).
+		previous = self._lastForeground
+		self._lastForeground = obj.windowHandle
 		if obj.windowClassName == _MAIN_CLASS and _PRODUCT_NAME in (obj.name or ""):
-			speech.cancelSpeech()
-			speech.speakMessage(_PRODUCT_NAME)
+			# Only when coming from another window: opening the drive menu (Alt+F1) raised the
+			# main window again and "Total Commander" was heard there too (2026-11-28).
+			if previous != obj.windowHandle:
+				speech.cancelSpeech()
+				speech.speakMessage(_PRODUCT_NAME)
 			return
 		nextHandler()
 

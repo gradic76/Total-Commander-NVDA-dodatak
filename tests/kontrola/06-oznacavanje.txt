@@ -1,33 +1,32 @@
-﻿finished: True after 60 s
+﻿finished: True after 58 s
 nvda errors: 6 (see -LogFile for the full log)
-18:53:06.062 >>> disabled add-ons: addonupdater, extendedtotalcmd
-18:53:13.358     Radna površina | popis
-18:53:18.203 >>> nvda running: True
-18:53:22.533     Total Commander (x64) 11.56 - V-Híd Zrt
-18:53:22.535     LIJEVO  | popis
-18:53:22.537     .. proba
-18:53:25.296     .. proba
-18:53:26.067 >>> KEY {DOWN}  (Mapa A)
-18:53:26.101     Mapa A | 1 od 5
-18:53:27.759 >>> KEY %1  (size: DIR without angle brackets)
-18:53:27.871     Veličina: DIR
-18:53:29.631 >>> KEY {DOWN 2}  (citaj.txt)
-18:53:29.671     Mapa B | 2 od 5
-18:53:29.742     citaj.txt | 3 od 5
-18:53:31.408 >>> KEY {SPACE}  (mark: state word before the name)
-18:53:31.446     odabrano citaj.txt | 3 od 5
-18:53:33.140 >>> KEY {SPACE}  (unmark)
-18:53:33.173     citaj.txt | 3 od 5
-18:53:34.858 >>> KEY {INSERT}  (mark and move: counts, then isto.txt)
-18:53:34.895     1 / 3 datoteka | 0 / 2 mape
-18:53:34.900     isto.txt | 4 od 5
-18:53:36.560 >>> KEY {INSERT}  (mark isto.txt and move: counts, then razlika.txt)
-18:53:36.602     2 / 3 datoteka | 0 / 2 mape
-18:53:36.608     razlika.txt | 5 od 5
-18:53:38.263 >>> KEY {END}
-18:53:38.299     razlika.txt | 5 od 5
-18:53:39.964 >>> KEY {INSERT}  (last item: TC does not move; counts anyway)
-18:53:39.997     3 / 3 datoteka | 0 / 2 mape
-18:53:41.665 >>> KEY {UP}  (isto.txt, marked)
-18:53:41.699     odabrano isto.txt | 4 od 5
-18:53:44.882 >>> quitting nvda
+15:34:11.949 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:34:19.382     Radna površina | popis
+15:34:24.096 >>> nvda running: True
+15:34:28.453     Total Commander
+15:34:28.455     LIJEVO  | popis
+15:34:28.456     .. proba
+15:34:31.994 >>> KEY {DOWN}  (Mapa A)
+15:34:32.029     Mapa A | 1 od 5
+15:34:33.689 >>> KEY %1  (size: DIR without angle brackets)
+15:34:33.803     Veličina: DIR
+15:34:35.564 >>> KEY {DOWN 2}  (citaj.txt)
+15:34:35.605     Mapa B | 2 od 5
+15:34:35.674     citaj.txt | 3 od 5
+15:34:37.345 >>> KEY {SPACE}  (mark: state word before the name)
+15:34:37.378     odabrano citaj.txt | 3 od 5
+15:34:39.062 >>> KEY {SPACE}  (unmark)
+15:34:39.097     citaj.txt | 3 od 5
+15:34:40.798 >>> KEY {INSERT}  (mark and move: counts, then isto.txt)
+15:34:40.833     1 / 3 datoteka | 0 / 2 mape
+15:34:40.842     isto.txt | 4 od 5
+15:34:42.494 >>> KEY {INSERT}  (mark isto.txt and move: counts, then razlika.txt)
+15:34:42.530     2 / 3 datoteka | 0 / 2 mape
+15:34:42.540     razlika.txt | 5 od 5
+15:34:44.194 >>> KEY {END}
+15:34:44.229     razlika.txt | 5 od 5
+15:34:45.893 >>> KEY {INSERT}  (last item: TC does not move; counts anyway)
+15:34:45.925     3 / 3 datoteka | 0 / 2 mape
+15:34:47.598 >>> KEY {UP}  (isto.txt, marked)
+15:34:47.633     odabrano isto.txt | 4 od 5
+15:34:50.814 >>> quitting nvda

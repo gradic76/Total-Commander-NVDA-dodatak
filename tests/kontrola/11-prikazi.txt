@@ -1,54 +1,51 @@
 ﻿finished: True after 82 s
-nvda errors: 9 (see -LogFile for the full log)
-18:56:09.140 >>> disabled add-ons: addonupdater, extendedtotalcmd
-18:56:16.645     Radna površina | popis
-18:56:21.284 >>> nvda running: True
-18:56:25.610     Total Commander (x64) 11.56 - V-Híd Zrt
-18:56:25.611     LIJEVO  | popis
-18:56:25.613     .. proba
-18:56:28.138     terminal
-18:56:28.162     Total Commander (x64) 11.56 - V-Híd Zrt
-18:56:28.163     LIJEVO  | popis
-18:56:28.171     .. proba
-18:56:29.178 >>> KEY {DOWN 3}  (citaj.txt)
-18:56:29.220     Mapa A | 1 od 5
-18:56:29.299     Mapa B | 2 od 5
-18:56:29.383     citaj.txt | 3 od 5
-18:56:31.045 >>> KEY ^{F1}  (brief)
-18:56:31.360     Samo imena datoteka
-18:56:33.827 >>> KEY {DOWN}  (a brief row: name and position)
-18:56:33.861     isto.txt | 4 od 5
-18:56:35.526 >>> KEY ^{F2}  (full)
-18:56:35.762     Svi atributi datoteka
-18:56:38.237 >>> KEY +^{F1}  (thumbnails)
-18:56:38.536     Prikaz sličicama
-18:56:41.061 >>> KEY ^{F2}
-18:56:41.296     Svi atributi datoteka
-18:56:43.777 >>> KEY ^{F6}  (by size)
-18:56:44.011     Po veličini
-18:56:46.484 >>> KEY ^{F3}  (by name)
-18:56:46.721     Po imenu
-18:56:49.198 >>> KEY ^{F8}  (tree)
-18:56:49.435     Stablo mapa
-18:56:51.910 >>> KEY {UP}
-18:56:51.946     razina 3 | proba | rasklopljeno
-18:56:53.608 >>> KEY ^{F2}  (full again)
-18:56:53.862     Svi atributi datoteka
-18:56:56.336 >>> KEY {DOWN}
-18:56:56.373     addon-ro | 2 od 23
-18:56:58.039 >>> KEY %{F10}  (tree dialog)
-18:56:58.350     Total Commander
-18:56:58.351     Zaustavi | gumb
-18:56:58.357     Total Commander
-18:56:58.385     Stablo mapa
-18:57:01.248 >>> KEY {ESC}  (stop the scan)
-18:57:02.096     Stablo mapa
-18:57:02.117     popis
-18:57:02.119     razina 1 | C:
-18:57:04.349 >>> KEY {UP}
-18:57:06.047 >>> KEY {LEFT}  (moves, no branch state)
-18:57:07.815 >>> KEY {ESC}
-18:57:07.914     Total Commander (x64) 11.56 - V-Híd Zrt
-18:57:07.941     LIJEVO  | popis
-18:57:07.943     addon-ro | 2 od 23
-18:57:11.360 >>> quitting nvda
+nvda errors: 6 (see -LogFile for the full log)
+15:37:11.181 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:37:18.522     Radna površina | popis
+15:37:23.325 >>> nvda running: True
+15:37:27.690     Total Commander
+15:37:27.691     LIJEVO  | popis
+15:37:27.693     .. proba
+15:37:30.361     .. proba
+15:37:31.214 >>> KEY {DOWN 3}  (citaj.txt)
+15:37:31.250     Mapa A | 1 od 5
+15:37:31.319     Mapa B | 2 od 5
+15:37:31.397     citaj.txt | 3 od 5
+15:37:33.067 >>> KEY ^{F1}  (brief)
+15:37:33.364     Samo imena datoteka
+15:37:35.841 >>> KEY {DOWN}  (a brief row: name and position)
+15:37:35.872     isto.txt | 4 od 5
+15:37:37.540 >>> KEY ^{F2}  (full)
+15:37:37.806     Svi atributi datoteka
+15:37:40.269 >>> KEY +^{F1}  (thumbnails)
+15:37:40.569     Prikaz sličicama
+15:37:43.093 >>> KEY ^{F2}
+15:37:43.344     Svi atributi datoteka
+15:37:45.819 >>> KEY ^{F6}  (by size)
+15:37:46.056     Po veličini
+15:37:48.528 >>> KEY ^{F3}  (by name)
+15:37:48.784     Po imenu
+15:37:51.246 >>> KEY ^{F8}  (tree)
+15:37:51.498     Stablo mapa
+15:37:53.959 >>> KEY {UP}
+15:37:53.996     razina 3 | proba | rasklopljeno
+15:37:55.658 >>> KEY ^{F2}  (full again)
+15:37:55.894     Svi atributi datoteka
+15:37:58.366 >>> KEY {DOWN}
+15:37:58.400     addon-ro | 2 od 23
+15:38:00.066 >>> KEY %{F10}  (tree dialog)
+15:38:00.377     Total Commander
+15:38:00.380     Zaustavi | gumb
+15:38:00.384     Total Commander
+15:38:00.397     Stablo mapa
+15:38:03.277 >>> KEY {ESC}  (stop the scan)
+15:38:04.118     Stablo mapa
+15:38:04.139     popis
+15:38:04.141     razina 1 | C:
+15:38:06.374 >>> KEY {UP}
+15:38:08.098 >>> KEY {LEFT}  (moves, no branch state)
+15:38:09.867 >>> KEY {ESC}
+15:38:09.969     Total Commander
+15:38:09.989     LIJEVO  | popis
+15:38:09.994     addon-ro | 2 od 23
+15:38:13.398 >>> quitting nvda

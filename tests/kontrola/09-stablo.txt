@@ -1,39 +1,39 @@
 ﻿finished: True after 68 s
 nvda errors: 6 (see -LogFile for the full log)
-18:54:59.247 >>> disabled add-ons: addonupdater, extendedtotalcmd
-18:55:06.967     Radna površina | popis
-18:55:11.389 >>> nvda running: True
-18:55:15.658     Total Commander (x64) 11.56 - V-Híd Zrt
-18:55:15.659     LIJEVO  | popis
-18:55:15.661     .. proba
-18:55:18.401     .. proba
-18:55:19.192 >>> KEY ^{F8}  (tree in the panel)
-18:55:19.561     Stablo mapa
-18:55:22.451 >>> KEY NVDA+{TAB}  (focus)
-18:55:22.613     razina 4 | desno | stavka stablastog prikaza | fokusirano | sklopljeno
-18:55:24.266 >>> KEY {DOWN}  (lijevo)
-18:55:24.310     lijevo | sklopljeno | razina 4
-18:55:25.971 >>> KEY {UP}  (desno)
-18:55:26.005     desno | sklopljeno | razina 4
-18:55:27.674 >>> KEY {UP}  (proba: open, level 3)
-18:55:27.706     razina 3 | proba | rasklopljeno
-18:55:29.375 >>> KEY {LEFT}  (close proba)
-18:55:29.627     proba sklopljeno | razina 3
-18:55:31.075 >>> KEY {RIGHT}  (open proba: moves to desno)
-18:55:31.113     proba rasklopljeno
-18:55:31.114     razina 4 | desno | sklopljeno
-18:55:32.780 >>> KEY {UP}  (proba)
-18:55:32.815     razina 3 | proba | rasklopljeno
-18:55:34.483 >>> KEY {UP}  (C:\app)
-18:55:34.515     Data | sklopljeno | razina 3
-18:55:36.185 >>> KEY {UP}
-18:55:36.218     App | sklopljeno | razina 3
-18:55:37.890 >>> KEY {LEFT}  (to the parent (closed) or close)
-18:55:37.924     razina 2 | app | rasklopljeno
-18:55:39.591 >>> KEY {DOWN}
-18:55:39.627     razina 3 | App | sklopljeno
-18:55:41.300 >>> KEY {DOWN}
-18:55:41.335     Data | sklopljeno | razina 3
-18:55:43.001 >>> KEY ^{F8}  (back to the file list)
-18:55:43.254     Stablo mapa
-18:55:47.212 >>> quitting nvda
+15:36:01.125 >>> disabled add-ons: addonupdater, extendedtotalcmd
+15:36:09.237     Radna površina | popis
+15:36:13.259 >>> nvda running: True
+15:36:17.616     Total Commander
+15:36:17.617     LIJEVO  | popis
+15:36:17.619     .. proba
+15:36:20.934     .. proba
+15:36:21.186 >>> KEY ^{F8}  (tree in the panel)
+15:36:21.561     Stablo mapa
+15:36:24.445 >>> KEY NVDA+{TAB}  (focus)
+15:36:24.574     razina 4 | desno | stavka stablastog prikaza | fokusirano | sklopljeno
+15:36:26.228 >>> KEY {DOWN}  (lijevo)
+15:36:26.269     lijevo | sklopljeno | razina 4
+15:36:27.923 >>> KEY {UP}  (desno)
+15:36:27.958     desno | sklopljeno | razina 4
+15:36:29.630 >>> KEY {UP}  (proba: open, level 3)
+15:36:29.667     razina 3 | proba | rasklopljeno
+15:36:31.334 >>> KEY {LEFT}  (close proba)
+15:36:31.570     proba sklopljeno | razina 3
+15:36:33.039 >>> KEY {RIGHT}  (open proba: moves to desno)
+15:36:33.077     proba rasklopljeno
+15:36:33.078     razina 4 | desno | sklopljeno
+15:36:34.744 >>> KEY {UP}  (proba)
+15:36:34.780     razina 3 | proba | rasklopljeno
+15:36:36.443 >>> KEY {UP}  (C:\app)
+15:36:36.476     Data | sklopljeno | razina 3
+15:36:38.148 >>> KEY {UP}
+15:36:38.182     App | sklopljeno | razina 3
+15:36:39.847 >>> KEY {LEFT}  (to the parent (closed) or close)
+15:36:39.879     razina 2 | app | rasklopljeno
+15:36:41.551 >>> KEY {DOWN}
+15:36:41.587     razina 3 | App | sklopljeno
+15:36:43.256 >>> KEY {DOWN}
+15:36:43.289     Data | sklopljeno | razina 3
+15:36:44.961 >>> KEY ^{F8}  (back to the file list)
+15:36:45.215     Stablo mapa
+15:36:49.189 >>> quitting nvda
