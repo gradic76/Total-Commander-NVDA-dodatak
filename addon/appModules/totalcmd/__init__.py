@@ -77,6 +77,9 @@ class AppModule(appModuleHandler.AppModule):
 		self._lastBar = None
 		# The last window that came to the foreground (the short title is said on coming back).
 		self._lastForeground = None
+		# The colour box last read, and TC's painted word for its default item.
+		self._colorBox = None
+		self._colorDefaultWord = ""
 		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
@@ -121,6 +124,11 @@ class AppModule(appModuleHandler.AppModule):
 			and obj.IAccessibleChildID == 0 and obj.role in (controlTypes.Role.WINDOW, controlTypes.Role.PANE)
 		):
 			clsList.insert(0, MainWindow)
+			return
+		if isinstance(obj, IAccessible) and obj.role == controlTypes.Role.COMBOBOX and isColorBox(obj):
+			clsList.insert(0, ColorBox)
+		if isinstance(obj, IAccessible) and isColorItem(obj, self):
+			clsList.insert(0, ColorItem)
 			return
 		if isBarButton(obj):
 			clsList.insert(0, BarButton)

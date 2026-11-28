@@ -87,7 +87,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Polja, odabirni okviri i gumbi bez imena dobivaju natpis po položaju (opće pravilo, kao u JAWS-u): potvrdni okvir ili iscrtani tekst lijevo u istom retku, inače natpis neposredno iznad, inače ime grupe. Npr. "Ograniči širinu zaglavlja kartice na: uređivanje 32", "Automatski nastavi prijenos... za: uređivanje 30" (TC je davao samo "s"), "Veličina ikona 32x32". Tekst popisa stranica i drugih polja ne uzima se kao natpis.
 - Gumb ">>" uz polje s putanjom: ime polja i "pregledaj". Gumbi ">>" uz boje (bez polja s putanjom): ime okvira boje ("Boja slova"). Gumb "+": natpis lijevo i "+".
 - Potvrdni okvir bez natpisa (Boje): ime gumba desno od njega ("Odredi boju prema vrsti datoteke..."). Okvir formata vremena ("hh:mm"): "Format vremena".
-- Još nije: imena boja umjesto brojeva u okvirima boja (paleta je izmjerena u JAWS projektu).
+- Okviri boja (Boje, Korisnički prikaz): umjesto broja stavke TC-ova riječ za zadano ("zadano"), za stavke 1 do 16 ime standardne boje NVDA-ovim riječima (paleta izmjerena u JAWS projektu), a za zadnju stavku (vlastita boja) "prazno". Isto u otvorenom popisu.
 
 ## Poznato
 

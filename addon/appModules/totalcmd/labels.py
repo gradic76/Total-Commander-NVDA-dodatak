@@ -427,4 +427,74 @@ def isBarButton(obj):
 	)
 
 
-__all__ = ["BarButton", "isBarButton", "LabelledControl", "MultiRenameRow", "controlLabel", "isMultiRenameRow"]
+
+# --- Colour boxes of Configuration (Colours, Custom view) -------------------------------------
+
+# TC's colour combo boxes give a screen reader only the item number. Item 0 is the default,
+# painted as a word in TC's language ("zadano"); items 1 to 16 are the standard colours, below
+# (measured from outside for the JAWS script, 2026-11-25); the last item paints nothing (the place
+# for a colour of one's own). NVDA names the colours in its own language.
+_PALETTE = (
+	(255, 255, 255), (192, 192, 192), (128, 128, 128), (0, 0, 0), (255, 0, 0), (128, 0, 0),
+	(0, 255, 0), (0, 128, 0), (0, 0, 255), (0, 0, 128), (255, 255, 0), (128, 128, 0),
+	(0, 255, 255), (0, 128, 128), (255, 0, 255), (128, 0, 128),
+)
+
+
+def _colorName(number, defaultWord):
+	import colors
+	if number == 0:
+		return defaultWord or str(number)
+	if 1 <= number <= len(_PALETTE):
+		return colors.RGB(*_PALETTE[number - 1]).name
+	return _nvdaBlank()
+
+
+def isColorBox(obj):
+	"""A colour box: a combo box without an edit field whose painted text is not its number (an
+	ordinary number box such as the DPI one paints its number, "144")."""
+	hwnd = obj.windowHandle
+	if winUser.getClassName(hwnd) != "LCLComboBox" or any(
+		winUser.getClassName(c) == "Edit" for c in _childWindows(hwnd)
+	):
+		return False
+	value = (obj.value or "").strip()
+	if not value.isdigit():
+		return False
+	return value not in " ".join(_windowLines(hwnd, redraw=True)).split()
+
+
+class ColorBox(IAccessible):
+
+	def _get_value(self):
+		raw = (super().value or "").strip()
+		if not raw.isdigit():
+			return raw
+		painted = " ".join(_windowLines(self.windowHandle, redraw=True))
+		if raw == "0" and painted:
+			# The default word, as TC paints it; remembered for the open list.
+			self.appModule._colorDefaultWord = painted
+		self.appModule._colorBox = self.windowHandle
+		return _colorName(int(raw), painted if raw == "0" else self.appModule._colorDefaultWord)
+
+
+class ColorItem(IAccessible):
+	"""An item of a colour box's open list: the same names."""
+
+	def _get_name(self):
+		raw = (super().name or "").strip()
+		if not raw.isdigit():
+			return raw
+		return _colorName(int(raw), self.appModule._colorDefaultWord)
+
+
+def isColorItem(obj, app):
+	if obj.role != controlTypes.Role.LISTITEM or not app._colorBox:
+		return False
+	if not (obj.name or "").strip().isdigit():
+		return False
+	# The open list belongs to the colour box last read (its drop-down list).
+	return _user32.IsWindow(app._colorBox) and winUser.isWindowVisible(app._colorBox) and _droppedDown(app._colorBox)
+
+
+__all__ = ["ColorBox", "ColorItem", "isColorBox", "isColorItem", "BarButton", "isBarButton", "LabelledControl", "MultiRenameRow", "controlLabel", "isMultiRenameRow"]

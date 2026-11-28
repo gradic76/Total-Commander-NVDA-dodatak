@@ -1,0 +1,20 @@
+# Colour boxes of Configuration, Colours (page 5): closed box and open list.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN 4} @1200  # page 5, Boje
+{TAB}
+{TAB}  # Boja slova: default
+%{DOWN} @1200  # open the list
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{END}  # the last item
+{ESC} @1000
+{TAB}
+{TAB}  # Boja pozadine
+{ESC} @1500  # cancel, nothing saved
+! [Tc]::Cmd(490); Start-Sleep 2
+{DOWN} @1200  # page 2: an ordinary number box stays a number? (none tabbable; page 4 DPI is disabled)
+{ESC} @1500
