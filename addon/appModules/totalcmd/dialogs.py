@@ -97,6 +97,21 @@ _SPEED_TIME = re.compile(r"/s\s*,\s*(.+)$")
 _PERCENT = re.compile(r"^\d{1,3} ?%$")
 
 
+def _progressBars(hwnd):
+	"""Values of the visible progress bars, top to bottom ("15 %")."""
+	bars = []
+	for child in _childWindows(hwnd):
+		if winUser.getClassName(child) == "msctls_progress32" and winUser.isWindowVisible(child):
+			obj = getNVDAObjectFromEvent(child, winUser.OBJID_CLIENT, 0)
+			value = ((obj.value if obj else "") or "").replace("%", "").strip()
+			if value:
+				r = wintypes.RECT()
+				ctypes.windll.user32.GetWindowRect(child, ctypes.byref(r))
+				bars.append((r.top, f"{value} %"))
+	bars.sort()
+	return [value for _top, value in bars]
+
+
 def _progressParts(hwnd):
 	"""(total percent, file percent, counts, time left, current file name), from the painted
 	lines, only in their exact forms (author, 2026-11-28: the reading mixed up percents, counts
@@ -105,6 +120,10 @@ def _progressParts(hwnd):
 	is left out rather than guessed."""
 	percents = []
 	counts = timeLeft = fileName = ""
+	# On the author's machine the display model held only part of the window during a copy
+	# (paths and counts, not the operation line or the percents; 2026-11-28): the whole window is
+	# drawn again before reading.
+	_user32.RedrawWindow(hwnd, None, None, _RDW_INVALIDATE | _RDW_UPDATENOW | _RDW_ALLCHILDREN)
 	for line in _windowLines(hwnd, redraw=True):
 		if _PERCENT.match(line):
 			percents.append(line)
@@ -121,6 +140,11 @@ def _progressParts(hwnd):
 	# author, 2026-11-28). Two percent lines: the current file, then the total (JAWS script).
 	totalPct = _sizePercent(counts) or (percents[1] if len(percents) > 1 else "")
 	filePct = percents[0] if len(percents) > 1 else ""
+	if not filePct:
+		bars = _progressBars(hwnd)
+		if len(bars) > 1:
+			# Two visible bars: the upper is the current file's.
+			filePct = bars[0]
 	return totalPct, filePct, counts, timeLeft, fileName
 
 

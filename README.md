@@ -45,7 +45,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Prepisivanje: pri otvaranju sažetak, npr. "Zamijeni razlika.txt. Postojeća: 36 bajta, datum. Nova: 25 bajta, datum.", pa gumb. NVDA+B: obje datoteke s punim putanjama. (Isto u JAWS-u.)
 - NVDA+B u svim TC-ovim dijalozima (osim glavnog prozora i Listera) čita naslov i sav tekst prozora, i iscrtani; NVDA-ova naredba čitala je samo naslov.
 - Pakiranje (Alt+F5): gumb koji pokazuje samo stupanj sažimanja zove se "Stupanj sažimanja 0". (Isto u JAWS-u.)
-- Napredak kopiranja, premještanja i brisanja: automatski postoci traka su utišani (Gordan, 2026-11-26); svakih 25 sekundi čuje se trenutna datoteka i ukupni postotak ("datoteka 1732.bin, Ukupno 14 %"). NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 100 %, 872 / 6.001, ..."), NVDA+B sve retke prozora. (JAWS: Insert+Page Down i Insert+B.)
+- Napredak kopiranja, premještanja i brisanja: automatski postoci traka su utišani (Gordan, 2026-11-26); svakih 25 sekundi čuje se trenutna datoteka i ukupni postotak ("datoteka 1732.bin, Ukupno 14 %"). NVDA+End kaže sažetak ("Ukupno 15 %, datoteka 32 %, 3.662 / 18.232 11.868,6 MB / 77.280,5 MB, preostalo 32 m"), NVDA+B sve retke prozora. Ukupni postotak računa se iz veličina, jer iscrtani postoci nisu pouzdani; prije čitanja TC prozor iscrta ponovno, inače NVDA ima samo dio teksta (izmjereno 2026-11-28). (JAWS: Insert+Page Down i Insert+B.)
 
 ## Lister (F3)
 
