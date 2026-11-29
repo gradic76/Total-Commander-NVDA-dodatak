@@ -1,0 +1,40 @@
+# Compare by content, Edit mode flow: next difference, Copy ->, the review after copying, saving on close.
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -TypeDefinition 'using System;using System.Text;using System.Runtime.InteropServices;public static class Btn{delegate bool EP(IntPtr h,IntPtr l);[DllImport("user32.dll")]static extern bool EnumChildWindows(IntPtr p,EP f,IntPtr l);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern int GetWindowText(IntPtr h,StringBuilder s,int n);[DllImport("user32.dll")]static extern IntPtr PostMessage(IntPtr h,int m,IntPtr w,IntPtr l);public static string Click(string t){string r="none";EnumChildWindows(GetForegroundWindow(),(h,l)=>{var s=new StringBuilder(200);GetWindowText(h,s,200);if(s.ToString()==t){PostMessage(h,0xF5,IntPtr.Zero,IntPtr.Zero);r="clicked "+t;return false;}return true;},IntPtr.Zero);return r;}}'
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\1-utf8\', 'C:\app\proba\usporedba\desno\1-utf8\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%e @2500  # Edit mode
+%s @2500  # next difference
+%s @2500  # next difference
+%r @2500  # previous difference
+! [Btn]::Click('Kopiraj -&>')
+! Start-Sleep 2
+! Get-Content -Encoding UTF8 C:\app\proba\usporedba\lijevo\1-utf8\pjesma.txt | ForEach-Object { 'L: ' + $_ }; Get-Content -Encoding UTF8 C:\app\proba\usporedba\desno\1-utf8\pjesma.txt | ForEach-Object { 'D: ' + $_ }
+%+v @6000
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{ESC} @1500
+{ESC} @2500  # close: save?
+! [Tc]::Fg() | Select-Object -First 15
+NVDA+b @3000
+{ENTER} @3000
+! [Tc]::Fg() | Select-Object -First 3
+! Get-Content -Encoding UTF8 C:\app\proba\usporedba\lijevo\1-utf8\pjesma.txt | ForEach-Object { 'L: ' + $_ }; Get-Content -Encoding UTF8 C:\app\proba\usporedba\desno\1-utf8\pjesma.txt | ForEach-Object { 'D: ' + $_ }

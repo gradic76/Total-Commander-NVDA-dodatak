@@ -203,8 +203,10 @@ def _fullText(row, lines):
 	"""The whole line from the file, or the pane's (possibly cut) text when the file is not
 	readable."""
 	number, text, _parts = row
-	if lines:
-		return lines[number - 1] if 0 < number <= len(lines) else ""
+	# A row changed in Edit mode (Copy <- or ->) has the number 0 and is not saved yet: the pane's
+	# text then (measured 2026-11-29, tests\faza3\39).
+	if lines and number > 0:
+		return lines[number - 1] if number <= len(lines) else ""
 	return text
 
 
@@ -212,6 +214,10 @@ def _side(label, row, lines):
 	if not row:
 		return f"<p>{html.escape(label)}: {html.escape(_nvdaBlank())}</p>"
 	text = _fullText(row, lines)
+	if row[0] == 0:
+		# Translators: a side of the compare review whose row was changed in Edit mode and not saved yet.
+		label = _("{side}, changed").format(side=label)
+		return f"<p>{html.escape(label)}: {html.escape(text.strip() or _nvdaBlank())}</p>"
 	return f"<p>{html.escape(label)} {row[0]}: {html.escape(text.strip() or _nvdaBlank())}</p>"
 
 
@@ -284,7 +290,10 @@ def _showReview(collector):
 		for leftRow, rightRow in group:
 			body += _side(leftLabel, leftRow, leftLines) + _side(rightLabel, rightRow, rightLines)
 			bothTexts = leftRow and rightRow and _fullText(leftRow, leftLines).strip() and _fullText(rightRow, rightLines).strip()
-			change = _changes(_fullText(leftRow, leftLines), _fullText(rightRow, rightLines)) if bothTexts else ""
+			# The same text on both sides after Copy in Edit mode: TC marks the row until the next
+			# comparison, but nothing differs any more.
+			same = bothTexts and _fullText(leftRow, leftLines) == _fullText(rightRow, rightLines)
+			change = _changes(_fullText(leftRow, leftLines), _fullText(rightRow, rightLines)) if bothTexts and not same else ""
 			if change:
 				body += f"<p>{html.escape(change)}</p>"
 	ui.browseableMessage(body, title, isHtml=True)
