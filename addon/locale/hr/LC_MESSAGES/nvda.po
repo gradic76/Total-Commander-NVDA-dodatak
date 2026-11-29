@@ -410,6 +410,10 @@ msgstr "Što će se dogoditi pri usklađivanju:"
 msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
 msgstr "Asimetrično: {right} postaje kopija mape {left}. Čega nema u mapi {left}, to se briše u mapi {right}. Po zadanome se mapa {left} ne mijenja."
 
+#. Translators: when TC's "by content" check box is on (author, 2026-11-29).
+msgid "The content of the files is compared too."
+msgstr "Uspoređuje se i sadržaj datoteka."
+
 #. Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
 msgid "The action for each file is changed with the space bar in the list; this review shows the current choice."
 msgstr "Radnja za svaku datoteku mijenja se razmaknicom u popisu, a ovaj pregled pokazuje trenutni izbor."

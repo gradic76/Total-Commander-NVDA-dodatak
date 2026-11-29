@@ -48,6 +48,13 @@ Stanje 2026-11-26.
 
 Čitaju se, ali je praćenje razlika i redaka konfuzno (koje okno, skače li fokus, ponavljanje). Gordan ima ideje za NVDA i JAWS; radi se zajedno, kasnije.
 
+- Usklađivanje (2026-11-29): pregled po radnji (kopira se, briše se, preskače se, ništa se ne radi, jednake), rečenica o simetričnom i asimetričnom načinu, o razmaknici i o kvačici "po sadržaju", ćelije samo s onim što razlikuje datoteke, datum riječima. Simetrično provjereno uhom; asimetrično i zadnje izmjene čekaju uho.
+- Kvačica "po sadržaju" ima gumb ">>" s dijalogom "Korisnički definirana funkcija uspoređivanja po vrsti datoteke" (pluginovi; Gordanova snimka 2026-11-29). Nije izmjereno; pregled ga ne spominje.
+
+## Sys Info (Gordan, 2026-11-29)
+
+U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije čitljiv. Nije izmjereno. Isto treba riješiti u JAWS skripti (napomena u njezinu docs\zadaci.md). Na redu prije pregleda usporedbe po sadržaju.
+
 ## Odluke 2026-11-28
 
 - Gumbi ">>": ime polja uz koje stoje i "pregledaj" (napravljeno; u atributima i Konfiguraciji nisu pregledavanje).

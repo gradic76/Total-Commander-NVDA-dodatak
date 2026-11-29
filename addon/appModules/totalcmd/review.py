@@ -177,6 +177,36 @@ def _isAsymmetric(root):
 	return bool(winUser.sendMessage(min(candidates)[2], BM_GETCHECK, 0, 0))
 
 
+def _byContent(root):
+	"""The state of TC's "by content" check box, found by structure (tests\\faza3\\26): the check
+	box with a ">>" button on its row, to its right (that button opens the compare functions by
+	file type). None when not found."""
+	import ctypes
+	from ctypes import wintypes
+	BS_TYPEMASK, BS_AUTOCHECKBOX, BM_GETCHECK = 0xF, 5, 0xF0
+
+	def rect(hwnd):
+		r = wintypes.RECT()
+		ctypes.windll.user32.GetWindowRect(hwnd, ctypes.byref(r))
+		return r
+
+	buttons = [w for w in _allWindowsOf(root)
+		if winUser.getClassName(w) == "Button" and winUser.isWindowVisible(w)]
+	boxes = [(w, rect(w)) for w in buttons if winUser.getWindowStyle(w) & BS_TYPEMASK == BS_AUTOCHECKBOX]
+	arrows = [rect(w) for w in buttons if winUser.getWindowText(w).strip() == ">>"]
+	# The nearest pair on one row: rows lie closer than a check box is high (Empty folders sits
+	# just below the ">>" row), so half the height is the limit.
+	pairs = []
+	for box, b in boxes:
+		height = max(b.bottom - b.top, 2)
+		for a in arrows:
+			if a.left >= b.left and abs(a.top - b.top) < height / 2:
+				pairs.append((a.left - b.left, box))
+	if not pairs:
+		return None
+	return bool(winUser.sendMessage(min(pairs)[1], BM_GETCHECK, 0, 0))
+
+
 def _fileTime(folder, place):
 	"""The file's modification time on disk, or None (not there, or not a local path: FTP)."""
 	import os
@@ -323,6 +353,9 @@ def syncReview(root):
 		# Translators: the outcome of a symmetric Synchronize, in plain words.
 		lines.append(_("Symmetric: copying goes both ways. What is on one side only is copied to the other, "
 			"the newer version replaces the older one. Nothing is deleted."))
+	if _byContent(root):
+		# Translators: when TC's "by content" check box is on (author, 2026-11-29).
+		lines.append(_("The content of the files is compared too."))
 	# Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
 	lines.append(_("The action for each file is changed with the space bar in the list; this review shows "
 		"the current choice."))
