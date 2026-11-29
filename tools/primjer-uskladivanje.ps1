@@ -56,6 +56,10 @@ F $Desno  'Glazba\Film - Zamisli zivot u ritmu muzike za ples.mp3' 'ples ' 3200 
 F $Lijevo 'Glazba\Leb i sol - Aber dojdi.mp3' 'aber ' 3000 $old
 F $Desno  'Glazba\Leb i sol - Aber dojdi.mp3' 'abex ' 3000 $old
 
+# Same date, different size (a cut-off copy): only the sizes tell them apart.
+F $Lijevo 'Glazba\Novi fosili - Za dobra stara vremena.mp3' 'fosili ' 3000 $old
+F $Desno  'Glazba\Novi fosili - Za dobra stara vremena.mp3' 'fosili ' 1800 $old
+
 # Photos: one in both, one only on the laptop.
 F $Lijevo 'Fotografije\More 2025\Plaza u Bolu 001.jpg' 'bol1 ' 5000 $old
 F $Desno  'Fotografije\More 2025\Plaza u Bolu 001.jpg' 'bol1 ' 5000 $old

@@ -158,30 +158,79 @@ def _table(headers, rows):
 	)
 
 
-def _sideCell(date, size):
-	"""A side's cell: TC's date and size, or that the file is not on that side."""
-	if not date:
-		# Translators: a review cell: the file does not exist on that side.
-		return _("no file")
-	return f"{date}, {size}"
-
-
-def _newer(row, leftPath, rightPath, place, left, right):
-	"""Which side's file is newer, from the files' own times on disk (TC's row only shows
-	the date, and its code changes with the space bar)."""
+def _fileTime(folder, place):
+	"""The file's modification time on disk, or None (not there, or not a local path: FTP)."""
 	import os
-	if not row["ldate"] or not row["rdate"]:
-		# Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
-		return _("only in {side}").format(side=left if row["ldate"] else right)
+	if not folder:
+		return None
 	try:
-		lt = os.path.getmtime(os.path.join(leftPath, place))
-		rt = os.path.getmtime(os.path.join(rightPath, place))
+		return os.path.getmtime(os.path.join(folder, place))
 	except (OSError, ValueError):
-		return _("Not available")
-	if abs(lt - rt) < 2:
-		# Translators: a review cell: both files have the same date and time.
-		return _("same date")
-	return left if lt > rt else right
+		return None
+
+
+def _friendlyTime(timestamp):
+	"""A date in words, e.g. "2. ožujka 2026. u 21:15" (author, 2026-11-29): Windows writes the
+	month in the language of NVDA (in Croatian in the genitive, as after a day)."""
+	import ctypes
+	import datetime
+	import languageHandler
+	from ctypes import wintypes
+
+	class SYSTEMTIME(ctypes.Structure):
+		_fields_ = [(n, wintypes.WORD) for n in (
+			"wYear", "wMonth", "wDayOfWeek", "wDay", "wHour", "wMinute", "wSecond", "wMilliseconds")]
+
+	t = datetime.datetime.fromtimestamp(timestamp)
+	st = SYSTEMTIME(t.year, t.month, 0, t.day, t.hour, t.minute, t.second, 0)
+	# Translators: the date picture for Windows (d day, MMMM month name, yyyy year), e.g. "2 March 2026".
+	picture = _("d MMMM yyyy")
+	buf = ctypes.create_unicode_buffer(100)
+	date = ""
+	for name in (languageHandler.getLanguage().replace("_", "-"), None):
+		if ctypes.windll.kernel32.GetDateFormatEx(name, 0, ctypes.byref(st), picture, buf, 100, None):
+			date = buf.value
+			break
+	if not date:
+		date = t.strftime("%d.%m.%Y.")
+	# Translators: a date with the time of day, e.g. "2 March 2026 at 21:15".
+	return _("{date} at {time}").format(date=date, time=f"{t:%H:%M}")
+
+
+def _syncCells(row, leftPath, rightPath, place, left, right):
+	"""The side cells and the newer side of a row, with only what tells the files apart (author,
+	2026-11-29): different times, the times only; the same time, the sizes only; on one side
+	only, its time."""
+	lt, rt = _fileTime(leftPath, place), _fileTime(rightPath, place)
+
+	def timeOf(ts, tcDate):
+		return _friendlyTime(ts) if ts is not None else tcDate
+
+	# Translators: a review cell: the file does not exist on that side.
+	missing = _("no file")
+	if not row["ldate"] or not row["rdate"]:
+		if row["ldate"]:
+			cells = (timeOf(lt, row["ldate"]), missing)
+		else:
+			cells = (missing, timeOf(rt, row["rdate"]))
+		# Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+		return cells + (_("only in {side}").format(side=left if row["ldate"] else right),)
+	if lt is not None and rt is not None:
+		sameTime = abs(lt - rt) < 2
+	else:
+		sameTime = row["ldate"] == row["rdate"]
+	if not sameTime:
+		if lt is not None and rt is not None:
+			newer = left if lt > rt else right
+		else:
+			newer = _("Not available")
+		return timeOf(lt, row["ldate"]), timeOf(rt, row["rdate"]), newer
+	# Translators: a review cell: both files have the same date and time.
+	same = _("same date")
+	if row["lsize"] != row["rsize"]:
+		# Translators: a file size in the review, e.g. "33.000 bytes" (the number as TC writes it).
+		return _("{size} bytes").format(size=row["lsize"]), _("{size} bytes").format(size=row["rsize"]), same
+	return timeOf(lt, row["ldate"]), timeOf(rt, row["rdate"]), same
 
 
 def syncReview(root):
@@ -208,10 +257,7 @@ def syncReview(root):
 			code = "DEL L" if row["side"] == "L" else "DEL R"
 		elif code not in actions:
 			code = "UNEQ"
-		actions[code].append((
-			place, _sideCell(row["ldate"], row["lsize"]), _sideCell(row["rdate"], row["rsize"]),
-			_newer(row, leftPath, rightPath, place, left, right),
-		))
+		actions[code].append((place,) + _syncCells(row, leftPath, rightPath, place, left, right))
 	numbers = _statusNumbers(syncStatus(root))
 	lines = []
 	if leftPath:
