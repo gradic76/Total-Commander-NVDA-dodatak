@@ -14,7 +14,9 @@ param(
     [string]$LogFile,
     [int]$TimeoutSeconds = 280,
     # "relative path=content" written into the NVDA settings copy inside; a literal \n in content is a line break.
-    [string[]]$NvdaFile = @()
+    [string[]]$NvdaFile = @(),
+    # The panels on the vivid example for Synchronize dirs (tools\primjer-uskladivanje.ps1) instead of the samples.
+    [switch]$Uskladivanje
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
@@ -28,8 +30,10 @@ foreach ($d in 'App', 'Data') { Copy-Item -LiteralPath (Join-Path $Tc $d) -Desti
 $ini = Join-Path $stage 'Data\TotalCommander\TotalCommander.ini'
 $enc = [Text.Encoding]::GetEncoding(28591)
 $t = [IO.File]::ReadAllText($ini, $enc)
-$t = [regex]::Replace($t, '(?ms)^(\[left\].*?^path=)[^\r\n]*', '${1}C:\app\proba\lijevo\')
-$t = [regex]::Replace($t, '(?ms)^(\[right\].*?^path=)[^\r\n]*', '${1}C:\app\proba\desno\')
+$leftDir = if ($Uskladivanje) { 'Laptop' } else { 'lijevo' }
+$rightDir = if ($Uskladivanje) { 'Backup' } else { 'desno' }
+$t = [regex]::Replace($t, '(?ms)^(\[left\].*?^path=)[^\r\n]*', ('${1}C:\app\proba\' + $leftDir + '\'))
+$t = [regex]::Replace($t, '(?ms)^(\[right\].*?^path=)[^\r\n]*', ('${1}C:\app\proba\' + $rightDir + '\'))
 $t = [regex]::Replace($t, '(?m)^sortorder=\d+', 'sortorder=0')
 $t = [regex]::Replace($t, '(?m)^negative Sortorder=\d+', 'negative Sortorder=0')
 $t = [regex]::Replace($t, '(?m)^InstallDir=[^\r\n]*', 'InstallDir=C:\app\App\TotalCommander')
@@ -60,6 +64,9 @@ W 'desno\Mapa A\a1.txt' "a1`r`n"
 W 'desno\samo desno.txt' "Samo u desnoj ploci.`r`n"
 # Helper for "! Add-Type -Path C:\app\tc.cs" in the steps (TC commands, WM_USER+50, child windows).
 Copy-Item -LiteralPath (Join-Path $root 'tests\faza0\tc.cs') -Destination $stage
+if ($Uskladivanje) {
+    & (Join-Path $PSScriptRoot 'primjer-uskladivanje.ps1') -Lijevo (Join-Path $stage ('proba\' + $leftDir)) -Desno (Join-Path $stage ('proba\' + $rightDir)) | Out-Null
+}
 
 $a = @{
     AppFolder = $stage; Exe = 'App\TotalCommander\TOTALCMD64.EXE'; Title = 'Total Commander'; Steps = $Steps

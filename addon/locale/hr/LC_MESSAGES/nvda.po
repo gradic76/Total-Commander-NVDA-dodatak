@@ -362,3 +362,68 @@ msgstr "Veličina desno"
 
 msgid "Right date"
 msgstr "Datum desno"
+
+#. Translators: the left and right side of Synchronize dirs, when no folder name tells them apart.
+msgid "left"
+msgstr "lijevo"
+
+msgid "right"
+msgstr "desno"
+
+#. Translators: the copy direction in the review, e.g. "from Laptop to Backup".
+msgid "from {source} to {target}"
+msgstr "{source} na {target}"
+
+#. Translators: the review's count lines; {side} is the folder name of a side.
+msgid "Files in {side}: {count}"
+msgstr "{side}: ukupno datoteka {count}"
+
+msgid "Differences found: {count}"
+msgstr "Pronađeno razlika: {count}"
+
+msgid "Only in {side}: {count}"
+msgstr "{side}: samo ovdje {count}"
+
+#. Translators: when TC's Show equal button is off.
+msgid "Equal files not shown: {count}"
+msgstr "Jednake datoteke nisu prikazane: {count}"
+
+#. Translators: the main heading of the Synchronize dirs review.
+msgid "Comparison result"
+msgstr "Rezultat usporedbe"
+
+#. Translators: column headers of the review tables.
+msgid "Folder and name"
+msgstr "Mapa i ime"
+
+msgid "Newer in"
+msgstr "Novija"
+
+msgid "Copy"
+msgstr "Kopiranje"
+
+msgid "Size in {side}"
+msgstr "Veličina, {side}"
+
+msgid "Only in"
+msgstr "Postoji samo u"
+
+#. Translators: review section: files on both sides with different dates.
+msgid "Date and time"
+msgstr "Datum i vrijeme"
+
+#. Translators: review section: same date, different content or size; no direction.
+msgid "Content (same date, direction not set)"
+msgstr "Sadržaj (isti datum, smjer nije određen)"
+
+#. Translators: review section: files on one side only.
+msgid "Only on one side"
+msgstr "Samo na jednoj strani"
+
+#. Translators: review section: rows switched off with the space bar.
+msgid "Skipped"
+msgstr "Preskočeno"
+
+#. Translators: review section: equal files (when TC shows them).
+msgid "Equal"
+msgstr "Jednake"
