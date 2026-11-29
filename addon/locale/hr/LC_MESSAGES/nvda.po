@@ -407,8 +407,12 @@ msgid "What happens on Synchronize:"
 msgstr "Što će se dogoditi pri usklađivanju:"
 
 #. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
-msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. Folder {left} changes only where copying from right to left is chosen with the space bar."
-msgstr "Asimetrično: {right} postaje kopija mape {left}. Čega nema u mapi {left}, to se briše u mapi {right}. Mapa {left} mijenja se samo gdje je razmaknicom odabrano kopiranje s desna na lijevo."
+msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
+msgstr "Asimetrično: {right} postaje kopija mape {left}. Čega nema u mapi {left}, to se briše u mapi {right}. Po zadanome se mapa {left} ne mijenja."
+
+#. Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
+msgid "The action for each file is changed with the space bar in the list; this review shows the current choice."
+msgstr "Radnja za svaku datoteku mijenja se razmaknicom u popisu, a ovaj pregled pokazuje trenutni izbor."
 
 #. Translators: the outcome of a symmetric Synchronize, in plain words.
 msgid "Symmetric: copying goes both ways. What is on one side only is copied to the other, the newer version replaces the older one. Nothing is deleted."

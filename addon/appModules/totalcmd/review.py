@@ -318,12 +318,14 @@ def syncReview(root):
 	if asymmetric is True:
 		# Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
 		lines.append(_("Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} "
-			"is deleted in folder {right}. Folder {left} changes only where copying from right to left "
-			"is chosen with the space bar.").format(left=left, right=right))
+			"is deleted in folder {right}. By default, folder {left} does not change.").format(left=left, right=right))
 	elif asymmetric is False:
 		# Translators: the outcome of a symmetric Synchronize, in plain words.
 		lines.append(_("Symmetric: copying goes both ways. What is on one side only is copied to the other, "
 			"the newer version replaces the older one. Nothing is deleted."))
+	# Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
+	lines.append(_("The action for each file is changed with the space bar in the list; this review shows "
+		"the current choice."))
 	lines.extend(f"{heading}: {len(rows)}" for heading, rows in sections if rows)
 	# Translators: the main heading of the Synchronize dirs review.
 	body = f"<h1>{html.escape(_('Comparison result'))}</h1>"
