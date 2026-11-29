@@ -69,7 +69,7 @@ S extendedTotalCMD:
 - Kod u MSAA imenu retka je radnja koju će TC izvesti: "L to R", "R to L", "DEL" (briše se na desnoj strani), "OFF" (preskače se), "UNEQ" (različit sadržaj, isti datum: nema radnje), "EQ".
 - Simetrično (zadano): noviji ide preko starijeg, jednostrane datoteke kopiraju se na drugu stranu, UNEQ se ne kopira. Dijalog Uskladi (TSyncStartForm) to zbraja: "S lijeva na desno: Kopiraj 4 datoteka...", "S desna na lijevo: Kopiraj 4...", "Desno: izbriši 0 datoteka".
 - Asimetrično (Alt+A, pa ponovna usporedba): samo s lijeva na desno; ono što je novije desno dobiva OFF (zato je kod Gordana ugovor bio "preskočen"), ono što je samo desno dobiva DEL. Dijalog: "S desna na lijevo: Kopiraj 0", "Desno: izbriši 1 datoteka"; nakon Potvrdi TC pita Da/Ne (TCheckMsgBox) prije brisanja.
-- Razmaknica na retku "R to L" mijenja OFF i natrag (izmjereno pet puta). Gordan kaže da se kod njega vrti kroz više radnji; to još nije izmjereno.
+- Razmaknica vrti radnje ovisno o vrsti retka (tests\faza3\24): datoteka s predloženim smjerom (noviji, samo lijevo, samo desno u simetričnom) predloženo i OFF; UNEQ: L to R, R to L, UNEQ; samo desno u asimetričnom: DEL, OFF, R to L. EQ nije mjeren (skriven).
 - "po sadržaju" ne izjednačuje datoteke istog sadržaja i različita datuma (Film: "R to L"), suprotno komentaru u primjeru.
 
 ## Zaključak za plan
