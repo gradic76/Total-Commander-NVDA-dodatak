@@ -1,0 +1,82 @@
+# Compare by content, the JAWS project's pair: the review with 'Changed' always; then the Edit mode (Alt+E): does a pane become a real edit field with the whole text?
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -TypeDefinition 'using System;using System.Text;using System.Runtime.InteropServices;public static class Txt{[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern IntPtr SendMessage(IntPtr h,int m,IntPtr w,StringBuilder l);public static string Get(long h){var b=new StringBuilder(100000);SendMessage((IntPtr)h,0x0D,(IntPtr)100000,b);var s=b.ToString();return s.Length+" chars: "+(s.Length>300?s.Substring(0,300):s);}}'
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\7-jaws\', 'C:\app\proba\usporedba\desno\7-jaws\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%+v @7000
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{DOWN} @200
+~{ESC} @1500
+%e @2500  # Edit mode
+! [Tc]::Fg() | Select-Object -First 12
+! [Tc]::Fg() | Select-Object -Skip 1 -First 6 | ForEach-Object { $h = [Convert]::ToInt64($_.Split(' ')[0], 16); $_ + ' => ' + [Txt]::Get($h) }
+{TAB} @1000
+{DOWN} @700
+{DOWN} @700
+{DOWN} @700
+%e @1500
+{ESC} @2000

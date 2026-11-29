@@ -65,6 +65,15 @@ W 'desno\samo desno.txt' "Samo u desnoj ploci.`r`n"
 # Helper for "! Add-Type -Path C:\app\tc.cs" in the steps (TC commands, WM_USER+50, child windows).
 Copy-Item -LiteralPath (Join-Path $root 'tests\faza0\tc.cs') -Destination $stage
 & (Join-Path $PSScriptRoot 'primjer-usporedba.ps1') -Lijevo (Join-Path $stage 'proba\usporedba\lijevo') -Desno (Join-Path $stage 'proba\usporedba\desno') | Out-Null
+# 7-jaws: the JAWS project's pair with deliberate traps (author's screenshot, 2026-11-29: 9 differences).
+$jawsPair = 'D:\Claude\Total Commander Jaws skripta\tests\usporedba'
+if (Test-Path -LiteralPath $jawsPair) {
+    foreach ($p in @(@('lijevo', 'izmjena.txt'), @('desno', 'original.txt'))) {
+        $d = Join-Path $stage ('proba\usporedba\' + $p[0] + '\7-jaws'); [void][IO.Directory]::CreateDirectory($d)
+        # The same name on both sides: with different names TC opened only the left file (2026-11-29).
+        Copy-Item -LiteralPath (Join-Path $jawsPair $p[1]) -Destination (Join-Path $d 'tekst.txt')
+    }
+}
 if ($Uskladivanje) {
     & (Join-Path $PSScriptRoot 'primjer-uskladivanje.ps1') -Lijevo (Join-Path $stage ('proba\' + $leftDir)) -Desno (Join-Path $stage ('proba\' + $rightDir)) | Out-Null
 }

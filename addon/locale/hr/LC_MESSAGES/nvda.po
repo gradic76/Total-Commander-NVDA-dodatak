@@ -435,17 +435,25 @@ msgstr "retci {first} do {last}"
 msgid "Difference {n}, {where}"
 msgstr "Razlika {n}, {where}"
 
-#. Translators: the changed words of a row, e.g. "Changed: brod, to: nova rijec".
-msgid "Changed: {old}, to: {new}"
-msgstr "Promijenjeno: {old}, u: {new}"
+#. Translators: one change within a row, e.g. "brod, to: nova rijec".
+msgid "{old}, to: {new}"
+msgstr "{old}, u: {new}"
 
-#. Translators: words only in the right line, e.g. "Only on the right: ali drukcije".
-msgid "Only on the right: {words}"
-msgstr "Samo desno: {words}"
+#. Translators: words only in the right line, e.g. "only on the right: ali drukcije".
+msgid "only on the right: {words}"
+msgstr "samo desno: {words}"
 
 #. Translators: words only in the left line.
-msgid "Only on the left: {words}"
-msgstr "Samo lijevo: {words}"
+msgid "only on the left: {words}"
+msgstr "samo lijevo: {words}"
+
+#. Translators: a row TC marks although its words and signs are the same.
+msgid "spaces only"
+msgstr "samo razmaci"
+
+#. Translators: the changes within a row, e.g. "Changed: brod, to: nova rijec".
+msgid "Changed: {changes}"
+msgstr "Promijenjeno: {changes}"
 
 #. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
 msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."

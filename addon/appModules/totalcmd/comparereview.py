@@ -106,26 +106,6 @@ def _fileLines(path):
 		return data.decode("mbcs", "replace").splitlines()
 
 
-def _changedParts(chunks, diffColour):
-	"""The chunks in the difference colour after the row number, when they are whole words;
-	None when the row is changed throughout (TC marks single characters then: noise)."""
-	text = "".join(c for _col, c in chunks)
-	numberEnd = text.find(":") + 1
-	parts, pos = [], 0
-	for col, c in chunks:
-		start, pos = pos, pos + len(c)
-		if pos <= numberEnd or col != diffColour or not c.strip():
-			continue
-		before = text[start - 1] if start > 0 else " "
-		after = text[pos] if pos < len(text) else " "
-		if (before.isalnum() and c[0].isalnum()) or (after.isalnum() and c[-1].isalnum()):
-			return None  # a piece of a word
-		parts.append(c.strip(" ,.;:"))
-	if not parts or len(parts) > 3:
-		return None
-	return parts
-
-
 class _Collector:
 	"""Scrolls the panes from the top to the end, collects the differing rows, puts the panes
 	back and shows the review."""
@@ -193,8 +173,8 @@ class _Collector:
 				continue
 			diff = next(x[3] for x in (l, r) if x and x[3] != ordinary)
 			self.rows[key] = (
-				(l[1], l[2], _changedParts(l[4], diff)) if l else None,
-				(r[1], r[2], _changedParts(r[4], diff)) if r else None,
+				(l[1], l[2], None) if l else None,
+				(r[1], r[2], None) if r else None,
 			)
 
 	def _finish(self):
@@ -235,21 +215,37 @@ def _side(label, row, lines):
 	return f"<p>{html.escape(label)} {row[0]}: {html.escape(text.strip() or _nvdaBlank())}</p>"
 
 
-def _changes(leftRow, rightRow):
-	"""The changed words of a row present on both sides, from TC's marking."""
-	if not leftRow or not rightRow:
-		return ""
-	lp, rp = leftRow[2], rightRow[2]
-	if lp and rp:
-		# Translators: the changed words of a row, e.g. "Changed: brod, to: nova rijec".
-		return _("Changed: {old}, to: {new}").format(old=", ".join(lp), new=", ".join(rp))
-	if rp:
-		# Translators: words only in the right line, e.g. "Only on the right: ali drukcije".
-		return _("Only on the right: {words}").format(words=", ".join(rp))
-	if lp:
-		# Translators: words only in the left line.
-		return _("Only on the left: {words}").format(words=", ".join(lp))
-	return ""
+_TOKEN = re.compile(r"\w+|[^\w\s]")
+
+
+def _changes(leftText, rightText):
+	"""What differs within a row TC marked, always said (author, 2026-11-29: always or never,
+	no rules; case and punctuation are what the ear misses). TC decides which rows differ; here
+	only words and signs of the two lines are compared, spaces left out."""
+	import difflib
+	lt, rt = list(_TOKEN.finditer(leftText)), list(_TOKEN.finditer(rightText))
+
+	def span(text, tokens, i, j):
+		return text[tokens[i].start():tokens[j - 1].end()] if j > i else ""
+
+	parts = []
+	matcher = difflib.SequenceMatcher(None, [t.group() for t in lt], [t.group() for t in rt], autojunk=False)
+	for op, i1, i2, j1, j2 in matcher.get_opcodes():
+		old, new = span(leftText, lt, i1, i2), span(rightText, rt, j1, j2)
+		if op == "replace":
+			# Translators: one change within a row, e.g. "brod, to: nova rijec".
+			parts.append(_("{old}, to: {new}").format(old=old, new=new))
+		elif op == "insert":
+			# Translators: words only in the right line, e.g. "only on the right: ali drukcije".
+			parts.append(_("only on the right: {words}").format(words=new))
+		elif op == "delete":
+			# Translators: words only in the left line.
+			parts.append(_("only on the left: {words}").format(words=old))
+	if not parts:
+		# Translators: a row TC marks although its words and signs are the same.
+		parts.append(_("spaces only"))
+	# Translators: the changes within a row, e.g. "Changed: brod, to: nova rijec".
+	return _("Changed: {changes}").format(changes="; ".join(parts))
 
 
 def _showReview(collector):
@@ -288,7 +284,7 @@ def _showReview(collector):
 		for leftRow, rightRow in group:
 			body += _side(leftLabel, leftRow, leftLines) + _side(rightLabel, rightRow, rightLines)
 			bothTexts = leftRow and rightRow and _fullText(leftRow, leftLines).strip() and _fullText(rightRow, rightLines).strip()
-			change = _changes(leftRow, rightRow) if bothTexts else ""
+			change = _changes(_fullText(leftRow, leftLines), _fullText(rightRow, rightLines)) if bothTexts else ""
 			if change:
 				body += f"<p>{html.escape(change)}</p>"
 	ui.browseableMessage(body, title, isHtml=True)
