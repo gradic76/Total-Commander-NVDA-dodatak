@@ -51,6 +51,8 @@ Stanje 2026-11-26.
 - Usklađivanje (2026-11-29): pregled po radnji (kopira se, briše se, preskače se, ništa se ne radi, jednake), rečenica o simetričnom i asimetričnom načinu, o razmaknici i o kvačici "po sadržaju", ćelije samo s onim što razlikuje datoteke, datum riječima. Simetrično provjereno uhom; asimetrično i zadnje izmjene čekaju uho.
 - Kvačica "po sadržaju" ima gumb ">>" s dijalogom "Korisnički definirana funkcija uspoređivanja po vrsti datoteke" (pluginovi; Gordanova snimka 2026-11-29). Nije izmjereno; pregled ga ne spominje.
 
+- Usporedba po sadržaju (2026-11-29, tests\faza3\32-37): Alt+Shift+V pregled (comparereview.py). Odluka: razlike određuje TC (boja u modelu prikaza, okna se pomiču WM_VSCROLL i vraćaju), dodatak ne uspoređuje sam (Gordan: bez nesuglasja s TC-ovim opcijama); cijeli redak s diska po TC-ovu broju retka (okno reže duge retke). Binarne datoteke samo broj. TC-ova memorija nije dostupna (nema sučelja). Gotovo u Sandboxu, čeka uho. Otvoreno: brzina na vrlo dugim datotekama (oko 0,3 s po stranici, granica 400 stranica).
+
 ## Sys Info (Gordan, 2026-11-29)
 
 U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije čitljiv. Izmjereno (tests\faza3\29-31): podaci samo iscrtani, Tab ide samo Potvrdi, Pomoć, kartice. NVDA nema ugrađeno virtualiziranje prozora kao JAWS Insert+Alt+W; pregled zaslona daje vrijednosti bez natpisa. Gordanova odluka: čitanje pri otvaranju i promjeni kartice, i Alt+Shift+V (sysinfo.py). Gotovo u Sandboxu, čeka uho. Isto u JAWS skripti (ondje vjerojatno dovoljan Insert+Alt+W uz čitanje pri otvaranju).

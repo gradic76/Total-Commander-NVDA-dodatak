@@ -1,0 +1,14 @@
+# Compare by content, UTF-8 pair: a picture of the window (base64 PNG in the log) to see whether TC itself shows the Croatian letters garbled, or only NVDA's display model does.
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -AssemblyName System.Drawing
+! Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;public static class Shot{[StructLayout(LayoutKind.Sequential)]public struct R{public int L,T,Rt,B;}[DllImport("user32.dll")]public static extern IntPtr GetForegroundWindow();[DllImport("user32.dll")]public static extern bool GetWindowRect(IntPtr h,out R r);}'
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\1-utf8\', 'C:\app\proba\usporedba\desno\1-utf8\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! $r = New-Object Shot+R; [void][Shot]::GetWindowRect([Shot]::GetForegroundWindow(), [ref]$r); $b = New-Object Drawing.Bitmap ($r.Rt - $r.L), ([Math]::Min(300, $r.B - $r.T)); $g = [Drawing.Graphics]::FromImage($b); $g.CopyFromScreen($r.L, $r.T, 0, 0, $b.Size); $m = New-Object IO.MemoryStream; $b.Save($m, [Drawing.Imaging.ImageFormat]::Png); 'PNG ' + [Convert]::ToBase64String($m.ToArray())
+{ESC} @2000

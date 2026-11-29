@@ -382,6 +382,10 @@ def reviewWindow(root):
 	from .sysinfo import _SYSINFO_CLASS, sysInfoReview
 	if cls == _SYSINFO_CLASS:
 		return sysInfoReview(root)
+	from .compare import _COMPARE_CLASS
+	if cls == _COMPARE_CLASS:
+		from .comparereview import compareReview
+		return compareReview(root)
 	return False
 
 

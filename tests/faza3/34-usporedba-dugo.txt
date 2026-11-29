@@ -1,0 +1,17 @@
+# Compare by content on a long pair (300 lines): display model with colours, without and with 'Show only differences'.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\6-dugo\', 'C:\app\proba\usporedba\desno\6-dugo\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+NVDA+b @2500
+NVDA+%+d @2000  # probe: all lines
+%p @3000  # Show only differences on
+NVDA+b @2500
+NVDA+%+d @2000  # probe: only differences
+%p @2000
+{ESC} @2000

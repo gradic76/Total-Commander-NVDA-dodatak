@@ -1,0 +1,77 @@
+# Compare by content: the review on UTF-8 text, an image and the long pair.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\1-utf8\', 'C:\app\proba\usporedba\desno\1-utf8\')
+! Start-Sleep 2
+{DOWN} @600  # 1-utf8
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%+v @7000
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{ESC} @1500
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\3-slika\', 'C:\app\proba\usporedba\desno\3-slika\')
+! Start-Sleep 2
+{DOWN} @600  # 3-slika
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%+v @7000
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{ESC} @1500
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\6-dugo\', 'C:\app\proba\usporedba\desno\6-dugo\')
+! Start-Sleep 2
+{DOWN} @600  # 6-dugo
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%+v @7000
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{DOWN} @250
+~{ESC} @1500
+{ESC} @2000

@@ -24,6 +24,7 @@ addonHandler.initTranslation()
 _COMPARE_CLASS = "TFileCompForm"
 _AFTER_KEY_MS = 300
 _COMPARE_WATCH_MS = 400  # how often the current difference is checked
+_MIN_PANE_WIDTH = 40  # the splitter between the panes is 5 pixels wide (100 %)
 
 
 def _rect(hwnd):
@@ -48,10 +49,16 @@ def _compareParts(hwnd):
 		if winUser.getClassName(w) == "Window" and not winUser.getWindowText(w)
 		and not _childWindows(w)
 	]
-	# The difference pane is the lowest of the painted panes; the file panes are the others.
+	# The difference pane is the lowest of the painted panes; the file panes are the others,
+	# without the narrow splitter between them (taken for the right pane before, measured
+	# 2026-11-29; a pane has a scroll bar only when the file does not fit, so not that).
 	painted.sort(key=lambda w: (_rect(w).top, _rect(w).left))
 	diff = painted[-1] if len(painted) >= 3 else 0
-	panes = sorted([w for w in painted if w != diff and _rect(w).top < _rect(diff).top], key=lambda w: _rect(w).left)[:2] if diff else []
+	panes = sorted(
+		[w for w in painted if w != diff and _rect(w).top < _rect(diff).top
+			and _rect(w).right - _rect(w).left > _MIN_PANE_WIDTH],
+		key=lambda w: _rect(w).left,
+	)[:2] if diff else []
 	status = next((w for w in windows if winUser.getClassName(w) == "Window" and winUser.getWindowText(w).strip()), 0)
 	edits = sorted([w for w in windows if winUser.getClassName(w) == "Edit"], key=lambda w: _rect(w).left)
 	return panes, diff, status, edits

@@ -72,6 +72,8 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Okna (lijevo, desno, trenutna razlika) čitaju se redak po redak; NVDA ih je čitao kao slijepljen tekst ("1:Jedan2:Dva").
 - Sljedeća i Prethodna razlika (tipkom ili gumbom, na bilo kojem jeziku TC-a): redak lijeve, pa desne datoteke, pa statusni redak. Dodatak prati okno trenutne razlike dok je usporedba otvorena. (Kao JAWS skripta, bez načina Uređivanje.)
 
+- Alt+Shift+V: virtualni prozor s razlikama (2026-11-29). Koji se retci razlikuju određuje TC, sa svojim postavkama (zanemarivanje razmaka, čestih redaka, malih i velikih slova): dodatak čita TC-ovu boju razlike u oknima, pomiče okna kroz cijelu datoteku porukama i vraća ih na mjesto (trenutna razlika se ne miče). Za svaku razliku podnaslov s retkom, pa "Lijevo N:" i "Desno N:" s cijelim retkom (iz datoteke na disku po TC-ovu broju retka, jer okno reže duge retke; strana bez retka "prazno") i, kad je TC označio cijele riječi, "Promijenjeno: ..., u: ..." ili "Samo desno: ...". Binarne datoteke (slike, Word, arhive): samo TC-ov broj razlika. Uz kvačicu "Prikaži samo razlike" isti rezultat, brže.
+
 ## Usklađivanje mapa
 
 - Retci rezultata: ime i odnos ("razlika.txt, različito"; jednako, slijeva nadesno, zdesna nalijevo, samo lijevo, samo desno, još nije uspoređeno, preskoči). NVDA+strelica gore: cijeli redak s veličinama i datumima. (Isto u JAWS-u.)

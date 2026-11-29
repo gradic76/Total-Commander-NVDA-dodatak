@@ -333,7 +333,7 @@ class AppModule(appModuleHandler.AppModule):
 
 	@script(
 		# Translators: input help for NVDA+Shift+V.
-		description=_("In Multi-Rename, Synchronize dirs and System information, shows everything in a virtual window for detailed review"),
+		description=_("In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"),
 		# NVDA+Shift+V turned out to be taken (formatting information, author 2026-11-28); for now ours.
 		gesture="kb:alt+shift+v",
 	)

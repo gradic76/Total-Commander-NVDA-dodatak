@@ -341,8 +341,8 @@ msgid "{changed} of {total} names change"
 msgstr "Mijenja se {changed} od {total} imena"
 
 #. Translators: input help for the review key.
-msgid "In Multi-Rename, Synchronize dirs and System information, shows everything in a virtual window for detailed review"
-msgstr "U višestrukom preimenovanju, usklađivanju mapa i sistemskim informacijama prikazuje sve u virtualnom prozoru za detaljan pregled"
+msgid "In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"
+msgstr "U višestrukom preimenovanju, usklađivanju mapa, usporedbi po sadržaju i sistemskim informacijama prikazuje sve u virtualnom prozoru za detaljan pregled"
 
 #. Translators: column headers of the Synchronize dirs review table.
 msgid "Name"
@@ -405,6 +405,47 @@ msgstr "Desno: {path}"
 #. Translators: the heading of the count lines for what TC will do.
 msgid "What happens on Synchronize:"
 msgstr "Što će se dogoditi pri usklađivanju:"
+
+#. Translators: under the count of the compare review: the rows are read from TC's panes.
+msgid "The differences are the ones Total Commander marks, with its options."
+msgstr "Razlike su one koje označava Total Commander, s njegovim postavkama."
+
+#. Translators: the compare review of binary files (images, documents, archives).
+msgid "Binary files: Total Commander compares them byte by byte; the differences are not shown here."
+msgstr "Binarne datoteke: Total Commander ih uspoređuje bajt po bajt; razlike se ovdje ne prikazuju."
+
+#. Translators: when the file was too long to be read to the end.
+msgid "Only the beginning of the files was read."
+msgstr "Pročitan je samo početak datoteka."
+
+#. Translators: the sides in the compare review.
+msgid "Left"
+msgstr "Lijevo"
+
+msgid "Right"
+msgstr "Desno"
+
+#. Translators: a heading of the compare review, e.g. "Difference 2, line 45" or "lines 45 to 47".
+msgid "line {n}"
+msgstr "redak {n}"
+
+msgid "lines {first} to {last}"
+msgstr "retci {first} do {last}"
+
+msgid "Difference {n}, {where}"
+msgstr "Razlika {n}, {where}"
+
+#. Translators: the changed words of a row, e.g. "Changed: brod, to: nova rijec".
+msgid "Changed: {old}, to: {new}"
+msgstr "Promijenjeno: {old}, u: {new}"
+
+#. Translators: words only in the right line, e.g. "Only on the right: ali drukcije".
+msgid "Only on the right: {words}"
+msgstr "Samo desno: {words}"
+
+#. Translators: words only in the left line.
+msgid "Only on the left: {words}"
+msgstr "Samo lijevo: {words}"
 
 #. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
 msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."

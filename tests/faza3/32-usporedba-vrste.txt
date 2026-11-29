@@ -1,0 +1,72 @@
+# Compare by content on pairs beyond plain txt (tools\primjer-usporedba.ps1): UTF-8, UTF-16, image, Word, many differences.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\1-utf8\', 'C:\app\proba\usporedba\desno\1-utf8\')
+! Start-Sleep 2
+{DOWN} @600  # 1-utf8 left file
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! [Tc]::Fg() | Select-Object -First 30
+NVDA+b @3000
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\2-utf16\', 'C:\app\proba\usporedba\desno\2-utf16\')
+! Start-Sleep 2
+{DOWN} @600  # 2-utf16 left file
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! [Tc]::Fg() | Select-Object -First 30
+NVDA+b @3000
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\3-slika\', 'C:\app\proba\usporedba\desno\3-slika\')
+! Start-Sleep 2
+{DOWN} @600  # 3-slika left file
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! [Tc]::Fg() | Select-Object -First 30
+NVDA+b @3000
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\4-word\', 'C:\app\proba\usporedba\desno\4-word\')
+! Start-Sleep 2
+{DOWN} @600  # 4-word left file
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! [Tc]::Fg() | Select-Object -First 30
+NVDA+b @3000
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @2000
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\5-puno\', 'C:\app\proba\usporedba\desno\5-puno\')
+! Start-Sleep 2
+{DOWN} @600  # 5-puno left file
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+! [Tc]::Fg() | Select-Object -First 30
+NVDA+b @3000
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @2000

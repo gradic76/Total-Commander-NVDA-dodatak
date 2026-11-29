@@ -64,6 +64,7 @@ W 'desno\Mapa A\a1.txt' "a1`r`n"
 W 'desno\samo desno.txt' "Samo u desnoj ploci.`r`n"
 # Helper for "! Add-Type -Path C:\app\tc.cs" in the steps (TC commands, WM_USER+50, child windows).
 Copy-Item -LiteralPath (Join-Path $root 'tests\faza0\tc.cs') -Destination $stage
+& (Join-Path $PSScriptRoot 'primjer-usporedba.ps1') -Lijevo (Join-Path $stage 'proba\usporedba\lijevo') -Desno (Join-Path $stage 'proba\usporedba\desno') | Out-Null
 if ($Uskladivanje) {
     & (Join-Path $PSScriptRoot 'primjer-uskladivanje.ps1') -Lijevo (Join-Path $stage ('proba\' + $leftDir)) -Desno (Join-Path $stage ('proba\' + $rightDir)) | Out-Null
 }

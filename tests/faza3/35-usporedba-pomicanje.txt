@@ -1,0 +1,12 @@
+# Compare by content, long pair: can the panes be scrolled by messages and put back (probe in the NVDA log)?
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\6-dugo\', 'C:\app\proba\usporedba\desno\6-dugo\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+NVDA+%+d @8000  # probe
+{ESC} @2000

@@ -24,6 +24,15 @@ public static class Tc {
     foreach (int w in ws) o.Add(w + " -> " + U50(w));
     return o;
   }
+  // Both panels to these folders (TC's WM_COPYDATA "CD": left, CR, right; ASCII paths).
+  [StructLayout(LayoutKind.Sequential)] struct COPYDATA { public IntPtr dwData; public int cbData; public IntPtr lpData; }
+  [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h, int m, IntPtr w, ref COPYDATA l);
+  public static void CD(string left, string right) {
+    byte[] b = Encoding.Default.GetBytes(left + "\r" + right + "\0\0");
+    IntPtr p = Marshal.AllocHGlobal(b.Length); Marshal.Copy(b, 0, p, b.Length);
+    var d = new COPYDATA { dwData = (IntPtr)('C' + 256 * 'D'), cbData = b.Length, lpData = p };
+    SendMessage(Top(), 0x4A, IntPtr.Zero, ref d); Marshal.FreeHGlobal(p);
+  }
   [DllImport("user32.dll")] static extern IntPtr GetForegroundWindow();
   // Class and title of the foreground window and of its child windows.
   public static List<string> Fg() { return Tree(GetForegroundWindow()); }
