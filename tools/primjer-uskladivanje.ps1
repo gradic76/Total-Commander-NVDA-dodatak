@@ -47,7 +47,8 @@ F $Lijevo 'Glazba\Azra - Balkan.mp3' 'balkan ' 2500 $new
 # Only on the right: deleted on the laptop, still in the backup.
 F $Desno  'Glazba\Haustor - Moja prva ljubav.mp3' 'ljubav ' 2800 $old
 
-# Same content, different dates (copied without keeping the date): "by content" finds them equal.
+# Same content, different dates (copied without keeping the date): TC still goes by the date,
+# even with "by content" (measured 2026-11-29, tests\faza3\20).
 F $Lijevo 'Glazba\Film - Zamisli zivot u ritmu muzike za ples.mp3' 'ples ' 3200 $old
 F $Desno  'Glazba\Film - Zamisli zivot u ritmu muzike za ples.mp3' 'ples ' 3200 $new
 

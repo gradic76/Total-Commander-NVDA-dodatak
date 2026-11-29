@@ -370,10 +370,6 @@ msgstr "lijevo"
 msgid "right"
 msgstr "desno"
 
-#. Translators: the copy direction in the review, e.g. "from Laptop to Backup".
-msgid "from {source} to {target}"
-msgstr "{source} na {target}"
-
 #. Translators: the review's count lines; {side} is the folder name of a side.
 msgid "Files in {side}: {count}"
 msgstr "{side}: ukupno datoteka {count}"
@@ -399,19 +395,6 @@ msgstr "Mjesto"
 msgid "Newer in"
 msgstr "Novija"
 
-msgid "Copy"
-msgstr "Kopiranje"
-
-msgid "Direction"
-msgstr "Smjer"
-
-#. Translators: the copy direction by side, as TC's dialog names the directions (author, 2026-11-29).
-msgid "Left to right"
-msgstr "S lijeva na desno"
-
-msgid "Right to left"
-msgstr "S desna na lijevo"
-
 #. Translators: the full paths of the two sides, at the top of the review.
 msgid "Left: {path}"
 msgstr "Lijevo: {path}"
@@ -419,28 +402,47 @@ msgstr "Lijevo: {path}"
 msgid "Right: {path}"
 msgstr "Desno: {path}"
 
-msgid "Size in {side}"
-msgstr "Veličina, {side}"
+#. Translators: the heading of the count lines for what TC will do.
+msgid "What happens on Synchronize:"
+msgstr "Što će se dogoditi pri usklađivanju:"
 
-msgid "Only in"
-msgstr "Postoji samo u"
+#. Translators: review section and count line: files TC copies to the right side;
+#. {source} and {target} are the folder names, e.g. "Laptop to Backup".
+msgid "Copied from left to right, {source} to {target}"
+msgstr "Kopira se s lijeva na desno, {source} na {target}"
 
-#. Translators: review section: files on both sides with different dates.
-msgid "Date and time"
-msgstr "Datum i vrijeme"
+#. Translators: review section and count line: files TC copies to the left side.
+msgid "Copied from right to left, {source} to {target}"
+msgstr "Kopira se s desna na lijevo, {source} na {target}"
 
-#. Translators: review section: same date, different content or size; no direction.
-msgid "Content (same date, direction not set)"
-msgstr "Sadržaj (isti datum, smjer nije određen)"
+#. Translators: review section and count line: files TC deletes on the right side.
+msgid "Deleted on the right, in folder {side}"
+msgstr "Briše se desno, u mapi {side}"
 
-#. Translators: review section: files on one side only.
-msgid "Only on one side"
-msgstr "Samo na jednoj strani"
+#. Translators: review section and count line: files TC deletes on the left side.
+msgid "Deleted on the left, in folder {side}"
+msgstr "Briše se lijevo, u mapi {side}"
 
-#. Translators: review section: rows switched off with the space bar.
+#. Translators: review section and count line: rows set to skip (space bar).
 msgid "Skipped"
-msgstr "Preskočeno"
+msgstr "Preskače se"
 
-#. Translators: review section: equal files (when TC shows them).
+#. Translators: review section and count line: same date, different content; TC does nothing.
+msgid "No action (same date, different content)"
+msgstr "Ništa se ne radi (isti datum, različit sadržaj)"
+
+#. Translators: review section and count line: equal files (when TC shows them).
 msgid "Equal"
 msgstr "Jednake"
+
+#. Translators: a review cell: the file does not exist on that side.
+msgid "no file"
+msgstr "nema datoteke"
+
+#. Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+msgid "only in {side}"
+msgstr "samo u {side}"
+
+#. Translators: a review cell: both files have the same date and time.
+msgid "same date"
+msgstr "isti datum"

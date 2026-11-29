@@ -158,6 +158,32 @@ def _table(headers, rows):
 	)
 
 
+def _sideCell(date, size):
+	"""A side's cell: TC's date and size, or that the file is not on that side."""
+	if not date:
+		# Translators: a review cell: the file does not exist on that side.
+		return _("no file")
+	return f"{date}, {size}"
+
+
+def _newer(row, leftPath, rightPath, place, left, right):
+	"""Which side's file is newer, from the files' own times on disk (TC's row only shows
+	the date, and its code changes with the space bar)."""
+	import os
+	if not row["ldate"] or not row["rdate"]:
+		# Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+		return _("only in {side}").format(side=left if row["ldate"] else right)
+	try:
+		lt = os.path.getmtime(os.path.join(leftPath, place))
+		rt = os.path.getmtime(os.path.join(rightPath, place))
+	except (OSError, ValueError):
+		return _("Not available")
+	if abs(lt - rt) < 2:
+		# Translators: a review cell: both files have the same date and time.
+		return _("same date")
+	return left if lt > rt else right
+
+
 def syncReview(root):
 	"""The result of Synchronize dirs sorted by what differs (author's layout, 2026-11-29): a
 	heading, the counts line by line, then a table per kind of difference."""
@@ -166,9 +192,10 @@ def syncReview(root):
 	if not listHwnd:
 		return False
 	left, right, leftPath, rightPath = _sideNames(root)
-	# Translators: the copy direction by side, as TC's dialog names the directions (author, 2026-11-29).
-	toRight, toLeft = _("Left to right"), _("Right to left")
-	byDate, byContent, oneSide, equal, skipped = [], [], [], [], []
+	# Rows by what TC will do with them (the code in the row, changed by the space bar):
+	# "L to R", "R to L", "DEL" (on the side the file is on), "OFF" (skipped), "UNEQ" (no
+	# action: same date, different content), "EQ" (measured, tests\faza3\20-24).
+	actions = {key: [] for key in ("L to R", "R to L", "DEL R", "DEL L", "OFF", "UNEQ", "EQ")}
 	folder = ""
 	for raw in _listRows(listHwnd):
 		row = _syncRow(raw.replace("\t", " "))
@@ -176,24 +203,15 @@ def syncReview(root):
 			folder = raw.strip().rstrip("\\")
 			continue
 		place = f"{folder}\\{row['name']}" if folder else row["name"]
-		code, side = row["code"], row["side"]
-		if code == "OFF":
-			skipped.append((place,))
-		elif side in ("L", "R"):
-			only = left if side == "L" else right
-			# Translators: the copy direction in the review, e.g. "from Laptop to Backup".
-			direction = _("from {source} to {target}").format(
-				source=only, target=right if side == "L" else left)
-			oneSide.append((place, only, direction, toRight if side == "L" else toLeft))
-		elif code == "EQ":
-			equal.append((place,))
-		elif code in ("L to R", "R to L"):
-			newer, older = (left, right) if code == "L to R" else (right, left)
-			byDate.append((place, newer, _("from {source} to {target}").format(source=newer, target=older),
-				toRight if code == "L to R" else toLeft))
-		else:
-			# UNEQ (or not compared yet): the same date, different content or size; no direction.
-			byContent.append((place, row["lsize"], row["rsize"]))
+		code = row["code"]
+		if code == "DEL":
+			code = "DEL L" if row["side"] == "L" else "DEL R"
+		elif code not in actions:
+			code = "UNEQ"
+		actions[code].append((
+			place, _sideCell(row["ldate"], row["lsize"]), _sideCell(row["rdate"], row["rsize"]),
+			_newer(row, leftPath, rightPath, place, left, right),
+		))
 	numbers = _statusNumbers(syncStatus(root))
 	lines = []
 	if leftPath:
@@ -212,25 +230,32 @@ def syncReview(root):
 		if numbers[1][1] is not None and numbers[1][0] < numbers[1][1]:
 			# Translators: when TC's Show equal button is off.
 			lines.append(_("Equal files not shown: {count}").format(count=numbers[1][1] - numbers[1][0]))
+	sections = (
+		# Translators: review section and count line: files TC copies to the right side;
+		# {source} and {target} are the folder names, e.g. "Laptop to Backup".
+		(_("Copied from left to right, {source} to {target}").format(source=left, target=right), actions["L to R"]),
+		# Translators: review section and count line: files TC copies to the left side.
+		(_("Copied from right to left, {source} to {target}").format(source=right, target=left), actions["R to L"]),
+		# Translators: review section and count line: files TC deletes on the right side.
+		(_("Deleted on the right, in folder {side}").format(side=right), actions["DEL R"]),
+		# Translators: review section and count line: files TC deletes on the left side.
+		(_("Deleted on the left, in folder {side}").format(side=left), actions["DEL L"]),
+		# Translators: review section and count line: rows set to skip (space bar).
+		(_("Skipped"), actions["OFF"]),
+		# Translators: review section and count line: same date, different content; TC does nothing.
+		(_("No action (same date, different content)"), actions["UNEQ"]),
+		# Translators: review section and count line: equal files (when TC shows them).
+		(_("Equal"), actions["EQ"]),
+	)
+	# Translators: the heading of the count lines for what TC will do.
+	lines.append(_("What happens on Synchronize:"))
+	lines.extend(f"{heading}: {len(rows)}" for heading, rows in sections if rows)
 	# Translators: the main heading of the Synchronize dirs review.
 	body = f"<h1>{html.escape(_('Comparison result'))}</h1>"
 	body += "".join(f"<p>{html.escape(line)}</p>" for line in lines)
-	# Translators: column headers of the review tables.
-	place, newerH, copyH, directionH = _("Location"), _("Newer in"), _("Copy"), _("Direction")
-	sections = (
-		# Translators: review section: files on both sides with different dates.
-		(_("Date and time"), (place, newerH, copyH, directionH), byDate),
-		# Translators: review section: same date, different content or size; no direction.
-		(_("Content (same date, direction not set)"), (place, _("Size in {side}").format(side=left),
-			_("Size in {side}").format(side=right)), byContent),
-		# Translators: review section: files on one side only.
-		(_("Only on one side"), (place, _("Only in"), copyH, directionH), oneSide),
-		# Translators: review section: rows switched off with the space bar.
-		(_("Skipped"), (place,), skipped),
-		# Translators: review section: equal files (when TC shows them).
-		(_("Equal"), (place,), equal),
-	)
-	for heading, headers, rows in sections:
+	# Translators: column headers of the review tables; the sides are headed by their folder names.
+	headers = (_("Location"), left, right, _("Newer in"))
+	for heading, rows in sections:
 		if rows:
 			body += f"<h2>{html.escape(heading)} ({len(rows)})</h2>" + _table(headers, rows)
 	ui.browseableMessage(body, winUser.getWindowText(root).strip(), isHtml=True)
