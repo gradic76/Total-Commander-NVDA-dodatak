@@ -402,6 +402,23 @@ msgstr "Novija"
 msgid "Copy"
 msgstr "Kopiranje"
 
+msgid "Direction"
+msgstr "Smjer"
+
+#. Translators: the copy direction by side, as TC's dialog names the directions (author, 2026-11-29).
+msgid "Left to right"
+msgstr "S lijeva na desno"
+
+msgid "Right to left"
+msgstr "S desna na lijevo"
+
+#. Translators: the full paths of the two sides, at the top of the review.
+msgid "Left: {path}"
+msgstr "Lijevo: {path}"
+
+msgid "Right: {path}"
+msgstr "Desno: {path}"
+
 msgid "Size in {side}"
 msgstr "Veličina, {side}"
 

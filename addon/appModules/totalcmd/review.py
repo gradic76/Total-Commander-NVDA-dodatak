@@ -166,6 +166,8 @@ def syncReview(root):
 	if not listHwnd:
 		return False
 	left, right, leftPath, rightPath = _sideNames(root)
+	# Translators: the copy direction by side, as TC's dialog names the directions (author, 2026-11-29).
+	toRight, toLeft = _("Left to right"), _("Right to left")
 	byDate, byContent, oneSide, equal, skipped = [], [], [], [], []
 	folder = ""
 	for raw in _listRows(listHwnd):
@@ -182,20 +184,22 @@ def syncReview(root):
 			# Translators: the copy direction in the review, e.g. "from Laptop to Backup".
 			direction = _("from {source} to {target}").format(
 				source=only, target=right if side == "L" else left)
-			oneSide.append((place, only, direction))
+			oneSide.append((place, only, direction, toRight if side == "L" else toLeft))
 		elif code == "EQ":
 			equal.append((place,))
 		elif code in ("L to R", "R to L"):
 			newer, older = (left, right) if code == "L to R" else (right, left)
-			byDate.append((place, newer, _("from {source} to {target}").format(source=newer, target=older)))
+			byDate.append((place, newer, _("from {source} to {target}").format(source=newer, target=older),
+				toRight if code == "L to R" else toLeft))
 		else:
 			# UNEQ (or not compared yet): the same date, different content or size; no direction.
 			byContent.append((place, row["lsize"], row["rsize"]))
 	numbers = _statusNumbers(syncStatus(root))
 	lines = []
 	if leftPath:
-		lines.append(f"{left}: {leftPath}")
-		lines.append(f"{right}: {rightPath}")
+		# Translators: the full paths of the two sides, at the top of the review.
+		lines.append(_("Left: {path}").format(path=leftPath))
+		lines.append(_("Right: {path}").format(path=rightPath))
 	if len(numbers) >= 5:
 		equalAll = numbers[1][1] if numbers[1][1] is not None else numbers[1][0]
 		different, onlyLeft, onlyRight = numbers[2][0], numbers[3][0], numbers[4][0]
@@ -212,15 +216,15 @@ def syncReview(root):
 	body = f"<h1>{html.escape(_('Comparison result'))}</h1>"
 	body += "".join(f"<p>{html.escape(line)}</p>" for line in lines)
 	# Translators: column headers of the review tables.
-	place, newerH, copyH = _("Location"), _("Newer in"), _("Copy")
+	place, newerH, copyH, directionH = _("Location"), _("Newer in"), _("Copy"), _("Direction")
 	sections = (
 		# Translators: review section: files on both sides with different dates.
-		(_("Date and time"), (place, newerH, copyH), byDate),
+		(_("Date and time"), (place, newerH, copyH, directionH), byDate),
 		# Translators: review section: same date, different content or size; no direction.
 		(_("Content (same date, direction not set)"), (place, _("Size in {side}").format(side=left),
 			_("Size in {side}").format(side=right)), byContent),
 		# Translators: review section: files on one side only.
-		(_("Only on one side"), (place, _("Only in"), copyH), oneSide),
+		(_("Only on one side"), (place, _("Only in"), copyH, directionH), oneSide),
 		# Translators: review section: rows switched off with the space bar.
 		(_("Skipped"), (place,), skipped),
 		# Translators: review section: equal files (when TC shows them).
