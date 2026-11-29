@@ -379,6 +379,9 @@ def reviewWindow(root):
 		return multiRenameReview(root)
 	if cls == "TCmpForm":
 		return syncReview(root)
+	from .sysinfo import _SYSINFO_CLASS, sysInfoReview
+	if cls == _SYSINFO_CLASS:
+		return sysInfoReview(root)
 	return False
 
 

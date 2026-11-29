@@ -1,0 +1,27 @@
+# Sys Info with NVDA's own screen review (desktop layout): is NVDA's built-in review enough?
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(506)
+! Start-Sleep 3
+NVDA+{KP7} @1200  # review mode: next (towards screen)
+NVDA+{KP7} @1200
+{KP8} @900
+{KP7} @700
+{KP7} @700
+{KP7} @700
+{KP7} @700
+{KP7} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+{KP9} @700
+NVDA+{KP1} @1200
+NVDA+{KP1} @1200
+{ESC} @1500

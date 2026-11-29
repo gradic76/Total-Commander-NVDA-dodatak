@@ -341,8 +341,8 @@ msgid "{changed} of {total} names change"
 msgstr "Mijenja se {changed} od {total} imena"
 
 #. Translators: input help for the review key.
-msgid "In Multi-Rename and Synchronize dirs, shows all rows in a virtual window for detailed review"
-msgstr "U višestrukom preimenovanju i usklađivanju mapa prikazuje sve retke u virtualnom prozoru za detaljan pregled"
+msgid "In Multi-Rename, Synchronize dirs and System information, shows everything in a virtual window for detailed review"
+msgstr "U višestrukom preimenovanju, usklađivanju mapa i sistemskim informacijama prikazuje sve u virtualnom prozoru za detaljan pregled"
 
 #. Translators: column headers of the Synchronize dirs review table.
 msgid "Name"

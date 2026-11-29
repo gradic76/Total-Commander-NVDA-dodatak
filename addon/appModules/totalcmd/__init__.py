@@ -34,6 +34,7 @@ from .compare import *  # noqa: F401,F403
 from .sync import *  # noqa: F401,F403
 from .labels import *  # noqa: F401,F403
 from .review import *  # noqa: F401,F403
+from .sysinfo import *  # noqa: F401,F403
 
 
 class MainWindow(IAccessible):
@@ -74,6 +75,9 @@ class AppModule(appModuleHandler.AppModule):
 		# The comparison being watched, and its current difference as last said.
 		self._compareWindow = None
 		self._compareDiff = ""
+		# System information being watched, and the tab last read.
+		self._sysInfoWindow = None
+		self._sysInfoTab = None
 		# The button bar last entered (its kind is said on entering).
 		self._lastBar = None
 		# The last window that came to the foreground (the short title is said on coming back).
@@ -329,7 +333,7 @@ class AppModule(appModuleHandler.AppModule):
 
 	@script(
 		# Translators: input help for NVDA+Shift+V.
-		description=_("In Multi-Rename and Synchronize dirs, shows all rows in a virtual window for detailed review"),
+		description=_("In Multi-Rename, Synchronize dirs and System information, shows everything in a virtual window for detailed review"),
 		# NVDA+Shift+V turned out to be taken (formatting information, author 2026-11-28); for now ours.
 		gesture="kb:alt+shift+v",
 	)
@@ -436,7 +440,30 @@ class AppModule(appModuleHandler.AppModule):
 			if summary:
 				speech.speakMessage(summary)
 			core.callLater(_COMPARE_WATCH_MS, self._watchCompare, root)
+		if cls == _SYSINFO_CLASS and self._sysInfoWindow != root:
+			# Opening: the selected tab is read after the focused button; then a new tab is read
+			# whenever it changes (Ctrl+Tab, arrows on the tabs), like NVDA's dialog text.
+			self._sysInfoWindow = root
+			self._sysInfoTab = None
+			core.callLater(_SYSINFO_WATCH_MS, self._watchSysInfo, root)
 		nextHandler()
+
+	def _watchSysInfo(self, hwnd):
+		"""System information: the data are only painted and Tab never reaches them (measured
+		2026-11-29); the selected tab's lines are said on opening and on every change of tab."""
+		if self._sysInfoWindow != hwnd:
+			return
+		if not _user32.IsWindow(hwnd):
+			self._sysInfoWindow = None
+			return
+		if api.getForegroundObject().windowHandle == hwnd:
+			index, _name = sysInfoTab(hwnd)
+			if index != self._sysInfoTab:
+				self._sysInfoTab = index
+				lines = sysInfoSpeech(hwnd)
+				if lines:
+					ui.message(". ".join(line.rstrip(".") for line in lines))
+		core.callLater(_SYSINFO_WATCH_MS, self._watchSysInfo, hwnd)
 
 	def _watchCompare(self, hwnd):
 		"""While the comparison is in the foreground: a new current difference (Next difference,

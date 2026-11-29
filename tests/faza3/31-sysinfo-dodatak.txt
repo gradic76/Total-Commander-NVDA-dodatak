@@ -1,0 +1,22 @@
+# Sys Info with the add-on: the tab read on opening and on Ctrl+Tab; Alt+Shift+V review.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(506)
+! Start-Sleep 4
+^{TAB} @3000
+^{TAB} @3000
+^{TAB} @3000
+%+v @3000
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{DOWN} @300
+~{ESC} @1500
+{ESC} @1500

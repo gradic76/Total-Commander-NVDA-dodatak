@@ -53,7 +53,7 @@ Stanje 2026-11-26.
 
 ## Sys Info (Gordan, 2026-11-29)
 
-U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije čitljiv. Nije izmjereno. Isto treba riješiti u JAWS skripti (napomena u njezinu docs\zadaci.md). Na redu prije pregleda usporedbe po sadržaju.
+U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije čitljiv. Izmjereno (tests\faza3\29-31): podaci samo iscrtani, Tab ide samo Potvrdi, Pomoć, kartice. NVDA nema ugrađeno virtualiziranje prozora kao JAWS Insert+Alt+W; pregled zaslona daje vrijednosti bez natpisa. Gordanova odluka: čitanje pri otvaranju i promjeni kartice, i Alt+Shift+V (sysinfo.py). Gotovo u Sandboxu, čeka uho. Isto u JAWS skripti (ondje vjerojatno dovoljan Insert+Alt+W uz čitanje pri otvaranju).
 
 ## Odluke 2026-11-28
 

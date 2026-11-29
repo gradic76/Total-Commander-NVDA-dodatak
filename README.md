@@ -86,6 +86,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - Ispravljanje pojedinih novih imena: gumb "Učitaj ili uredi imena", pa uređivanje imena. TC otvori sva nova imena u uređivaču teksta (zadano Notepad), svako u svom retku; nakon spremanja i zatvaranja TC preuzme popis. Tada TC isprazni polja maske i traženja i zamjene, ali ono što je bilo primijenjeno ostaje u popisu (TC-ovo ponašanje, Gordan 2026-11-28). Prije Preimenuj provjeriti s Alt+Shift+V.
 - U usklađivanju mapa polja i gumbi bez imena: "Lijeva mapa", "Desna mapa", "Maska datoteka", "Filter datoteka", "Spremljene usporedbe". (Isto u JAWS-u.)
 
+## Sistemske informacije (izbornik Naredbe)
+
+- TC-ovi podaci su samo iscrtani, a Tab do njih ne dolazi (Gordan 2026-11-29: nečitljivo; NVDA-ov pregled zaslona daje vrijednosti bez natpisa). Dodatak čita podatke odabrane kartice pri otvaranju i pri svakoj promjeni kartice, redak po redak ("Ugrađeno RAM-a: 4.094 MB"); prazan podatak "prazno". Fokus se ne pomiče.
+- Alt+Shift+V: podaci odabrane kartice u virtualnom prozoru (kartica kao naslov, grupe kao podnaslovi).
+
 ## Konfiguracija i drugi TC-ovi dijalozi
 
 - Polja, odabirni okviri i gumbi bez imena dobivaju natpis po položaju (opće pravilo, kao u JAWS-u): potvrdni okvir ili iscrtani tekst lijevo u istom retku, inače natpis neposredno iznad, inače ime grupe. Npr. "Ograniči širinu zaglavlja kartice na: uređivanje 32", "Automatski nastavi prijenos... za: uređivanje 30" (TC je davao samo "s"), "Veličina ikona 32x32". Tekst popisa stranica i drugih polja ne uzima se kao natpis.

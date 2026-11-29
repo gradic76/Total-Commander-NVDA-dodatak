@@ -1,0 +1,17 @@
+# Sys Info (cm_SysInfo=506): the window's structure and what NVDA says (Gordan 2026-11-29: not readable).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(506)
+! Start-Sleep 3
+! [Tc]::Fg() | Select-Object -First 60
+NVDA+{TAB} @1500
+{TAB} @800
+{TAB} @800
+{TAB} @800
+{TAB} @800
+{TAB} @800
+NVDA+b @3000
+{DOWN} @600
+{DOWN} @600
+{DOWN} @600
+{DOWN} @600
+{ESC} @1500
