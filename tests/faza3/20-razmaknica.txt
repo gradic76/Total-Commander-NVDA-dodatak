@@ -1,0 +1,21 @@
+# Synchronize dirs on the vivid example: what the space bar does to a row (raw rows after each press).
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -ReferencedAssemblies Accessibility -TypeDefinition 'using System;using System.Runtime.InteropServices;using Accessibility;public static class Rows{[DllImport("oleacc.dll")]static extern int AccessibleObjectFromWindow(IntPtr h,uint id,ref Guid g,[MarshalAs(UnmanagedType.Interface)]out IAccessible o);[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern IntPtr FindWindowEx(IntPtr p,IntPtr a,string c,string t);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();public static string[] Get(){var l=FindWindowEx(GetForegroundWindow(),IntPtr.Zero,"LCLListBox",null);var g=new Guid("618736E0-3C3D-11CF-810C-00AA00389B71");IAccessible a;AccessibleObjectFromWindow(l,0xFFFFFFFC,ref g,out a);int n=a.accChildCount;var r=new string[n];for(int i=1;i<=n;i++){r[i-1]=a.get_accName(i).Replace("\t","<TAB>");}return r;}}'
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @5000
+! [Rows]::Get()
+NVDA+{TAB} @1000
+{HOME} @700
+{DOWN} @700
+{SPACE} @1000
+! [Rows]::Get() | Select-Object -First 3
+{SPACE} @1000
+! [Rows]::Get() | Select-Object -First 3
+{SPACE} @1000
+! [Rows]::Get() | Select-Object -First 3
+{SPACE} @1000
+! [Rows]::Get() | Select-Object -First 3
+{SPACE} @1000
+! [Rows]::Get() | Select-Object -First 3
+{ESC} @1500

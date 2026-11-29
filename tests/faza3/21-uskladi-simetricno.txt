@@ -1,0 +1,14 @@
+# Synchronize dirs on the vivid example, symmetric (default): the Synchronize dialog, then the files on disk.
+! Add-Type -Path C:\app\tc.cs
+! function Files { foreach ($s in 'Laptop','Backup') { Get-ChildItem C:\app\proba\$s -Recurse -File | ForEach-Object { "$s | $($_.FullName.Substring(15 + $s.Length)) | $($_.Length) | $($_.LastWriteTime.ToString('yyyy-MM-dd HH:mm')) | $([IO.File]::ReadAllText($_.FullName).Substring(0,12))" } } }
+! Files
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @5000
+%s @3000
+! [Tc]::Fg() | Select-Object -First 40
+{ENTER} @6000
+! [Tc]::Fg() | Select-Object -First 20
+! Files
+{ESC} @1500
+{ESC} @1500

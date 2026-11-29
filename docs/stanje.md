@@ -64,6 +64,14 @@ S extendedTotalCMD:
 - Usklađivanje mapa, Višestruko preimenovanje, Konfiguracija, Pretraga: kontrole se čitaju s imenima, vrstama i prečacima. Iznimke: gumbi ">>" bez imena, potvrdni okvir "^" u preimenovanju (vidi JAWS stanje, Konfiguracija). Popis stranica Konfiguracije: "popis", pa ime stranice.
 - extendedTotalCMD tu ne mijenja ništa.
 
+## Usklađivanje: radnje po retku (tests\faza3\20-23, primjer Laptop/Backup, 2026-11-29)
+
+- Kod u MSAA imenu retka je radnja koju će TC izvesti: "L to R", "R to L", "DEL" (briše se na desnoj strani), "OFF" (preskače se), "UNEQ" (različit sadržaj, isti datum: nema radnje), "EQ".
+- Simetrično (zadano): noviji ide preko starijeg, jednostrane datoteke kopiraju se na drugu stranu, UNEQ se ne kopira. Dijalog Uskladi (TSyncStartForm) to zbraja: "S lijeva na desno: Kopiraj 4 datoteka...", "S desna na lijevo: Kopiraj 4...", "Desno: izbriši 0 datoteka".
+- Asimetrično (Alt+A, pa ponovna usporedba): samo s lijeva na desno; ono što je novije desno dobiva OFF (zato je kod Gordana ugovor bio "preskočen"), ono što je samo desno dobiva DEL. Dijalog: "S desna na lijevo: Kopiraj 0", "Desno: izbriši 1 datoteka"; nakon Potvrdi TC pita Da/Ne (TCheckMsgBox) prije brisanja.
+- Razmaknica na retku "R to L" mijenja OFF i natrag (izmjereno pet puta). Gordan kaže da se kod njega vrti kroz više radnji; to još nije izmjereno.
+- "po sadržaju" ne izjednačuje datoteke istog sadržaja i različita datuma (Film: "R to L"), suprotno komentaru u primjeru.
+
 ## Zaključak za plan
 
 1. NVDA bez dodatka daje osnovu. Rupe: opširan redak stavke bez položaja, nema putanje pri promjeni mape, dvostruko čitanje nakon Taba, statusna traka (NVDA+End), dijalog prepisivanja, pitanje F8, usporedba, Lister (Ctrl+kretanje, čitaj sve), Insert kao NVDA tipka.
