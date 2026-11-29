@@ -340,6 +340,25 @@ msgstr "Novo ime"
 msgid "{changed} of {total} names change"
 msgstr "Mijenja se {changed} od {total} imena"
 
-#. Translators: input help for NVDA+Shift+V.
-msgid "In Multi-Rename, shows all old and new names in a virtual window for detailed review"
-msgstr "U višestrukom preimenovanju prikazuje sva stara i nova imena u virtualnom prozoru za detaljan pregled"
+#. Translators: input help for the review key.
+msgid "In Multi-Rename and Synchronize dirs, shows all rows in a virtual window for detailed review"
+msgstr "U višestrukom preimenovanju i usklađivanju mapa prikazuje sve retke u virtualnom prozoru za detaljan pregled"
+
+#. Translators: column headers of the Synchronize dirs review table.
+msgid "Name"
+msgstr "Ime"
+
+msgid "Relation"
+msgstr "Odnos"
+
+msgid "Left size"
+msgstr "Veličina lijevo"
+
+msgid "Left date"
+msgstr "Datum lijevo"
+
+msgid "Right size"
+msgstr "Veličina desno"
+
+msgid "Right date"
+msgstr "Datum desno"

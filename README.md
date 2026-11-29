@@ -76,6 +76,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 - Retci rezultata: ime i odnos ("razlika.txt, različito"; jednako, slijeva nadesno, zdesna nalijevo, samo lijevo, samo desno, još nije uspoređeno, preskoči). NVDA+strelica gore: cijeli redak s veličinama i datumima. (Isto u JAWS-u.)
 - Ctrl+Shift+L, E, N, R, D, S (TC-ovi gumbi Prikaži, koji su samo iscrtani): ime gumba i statusni redak, iz kojeg se vidi koliko je skriveno.
+- Alt+Shift+V: virtualni prozor s tablicom svih redaka (ime, odnos, veličina i datum lijevo i desno; mape kao zasebni retci; prazna ćelija "prazno") i TC-ovim statusnim retkom. Escape vraća u usklađivanje.
 
 ## Višestruko preimenovanje
 

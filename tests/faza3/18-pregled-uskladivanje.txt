@@ -1,0 +1,22 @@
+# Synchronize dirs review (Alt+Shift+V).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+{ENTER} @4000
+%+v @3000
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{DOWN}
+~{ESC} @1500
+{ESC} @1500
