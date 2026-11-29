@@ -101,10 +101,28 @@ def currentDifference(root):
 	return ", ".join(lines[:2] or [_nvdaBlank()])
 
 
+class _GUITHREADINFO(ctypes.Structure):
+	_fields_ = [("cbSize", wintypes.DWORD), ("flags", wintypes.DWORD), ("hwndActive", wintypes.HWND),
+		("hwndFocus", wintypes.HWND), ("hwndCapture", wintypes.HWND), ("hwndMenuOwner", wintypes.HWND),
+		("hwndMoveSize", wintypes.HWND), ("hwndCaret", wintypes.HWND), ("rcCaret", wintypes.RECT)]
+
+
+def _hasCaret(hwnd):
+	"""In Edit mode the pane has a caret (none outside it)."""
+	tid = ctypes.windll.user32.GetWindowThreadProcessId(hwnd, None)
+	gti = _GUITHREADINFO(cbSize=ctypes.sizeof(_GUITHREADINFO))
+	return bool(ctypes.windll.user32.GetGUIThreadInfo(tid, ctypes.byref(gti))) and gti.hwndCaret == hwnd
+
+
 class ComparePane(IAccessible):
-	"""A pane of the comparison: its visible lines one by one instead of one glued string."""
+	"""A pane of the comparison: its visible lines one by one instead of one glued string; in
+	Edit mode only the line at the caret (author, 2026-11-29: the whole pane after Copy <- was
+	noise, and the "0:" of the copied line was lost in it)."""
 
 	def _get_name(self):
+		if _hasCaret(self.windowHandle):
+			# NVDA itself says the line at the caret there (measured: it was said twice).
+			return ""
 		lines = _windowLines(self.windowHandle, redraw=True)
 		return ", ".join(lines) if lines else super().name
 

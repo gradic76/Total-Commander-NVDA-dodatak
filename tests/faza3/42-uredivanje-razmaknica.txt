@@ -1,0 +1,33 @@
+# Compare, Edit mode: Space on Copy <- by keyboard, then Tab and Escape (author 2026-11-29: Tab + Space, a list started being read).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\7-jaws\', 'C:\app\proba\usporedba\desno\7-jaws\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%e @2500
+{TAB} @800  # left pane
+{DOWN 5} @1200
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{SPACE} @3000  # Copy <-
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{ESC} @2500
+! [Tc]::Fg() | Select-Object -First 2
+NVDA+b @2500
+%n @2000
