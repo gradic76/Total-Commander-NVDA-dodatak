@@ -212,7 +212,7 @@ def syncReview(root):
 	body = f"<h1>{html.escape(_('Comparison result'))}</h1>"
 	body += "".join(f"<p>{html.escape(line)}</p>" for line in lines)
 	# Translators: column headers of the review tables.
-	place, newerH, copyH = _("Folder and name"), _("Newer in"), _("Copy")
+	place, newerH, copyH = _("Location"), _("Newer in"), _("Copy")
 	sections = (
 		# Translators: review section: files on both sides with different dates.
 		(_("Date and time"), (place, newerH, copyH), byDate),

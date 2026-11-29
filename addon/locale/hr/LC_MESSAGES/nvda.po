@@ -393,8 +393,8 @@ msgid "Comparison result"
 msgstr "Rezultat usporedbe"
 
 #. Translators: column headers of the review tables.
-msgid "Folder and name"
-msgstr "Mapa i ime"
+msgid "Location"
+msgstr "Mjesto"
 
 msgid "Newer in"
 msgstr "Novija"
