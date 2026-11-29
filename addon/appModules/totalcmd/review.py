@@ -158,6 +158,25 @@ def _table(headers, rows):
 	)
 
 
+def _isAsymmetric(root):
+	"""The state of TC's Asymmetric check box, found by structure (tests\\faza3\\26): the topmost
+	check box of the window (the default button cannot be the anchor: it loses its default style
+	when the focus leaves it). None when not found."""
+	import ctypes
+	from ctypes import wintypes
+	BS_TYPEMASK, BS_AUTOCHECKBOX, BM_GETCHECK = 0xF, 5, 0xF0
+	candidates = []
+	for w in _allWindowsOf(root):
+		if (winUser.getClassName(w) == "Button" and winUser.isWindowVisible(w)
+				and winUser.getWindowStyle(w) & BS_TYPEMASK == BS_AUTOCHECKBOX):
+			r = wintypes.RECT()
+			ctypes.windll.user32.GetWindowRect(w, ctypes.byref(r))
+			candidates.append((r.top, r.left, w))
+	if not candidates:
+		return None
+	return bool(winUser.sendMessage(min(candidates)[2], BM_GETCHECK, 0, 0))
+
+
 def _fileTime(folder, place):
 	"""The file's modification time on disk, or None (not there, or not a local path: FTP)."""
 	import os
@@ -295,6 +314,16 @@ def syncReview(root):
 	)
 	# Translators: the heading of the count lines for what TC will do.
 	lines.append(_("What happens on Synchronize:"))
+	asymmetric = _isAsymmetric(root)
+	if asymmetric is True:
+		# Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
+		lines.append(_("Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} "
+			"is deleted in folder {right}. Folder {left} changes only where copying from right to left "
+			"is chosen with the space bar.").format(left=left, right=right))
+	elif asymmetric is False:
+		# Translators: the outcome of a symmetric Synchronize, in plain words.
+		lines.append(_("Symmetric: copying goes both ways. What is on one side only is copied to the other, "
+			"the newer version replaces the older one. Nothing is deleted."))
 	lines.extend(f"{heading}: {len(rows)}" for heading, rows in sections if rows)
 	# Translators: the main heading of the Synchronize dirs review.
 	body = f"<h1>{html.escape(_('Comparison result'))}</h1>"

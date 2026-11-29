@@ -1,0 +1,23 @@
+# Synchronize dirs: how to read the Asymmetric check box (button style, check state, position), and the space bar on a row newer on the right in asymmetric mode.
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -ReferencedAssemblies Accessibility -TypeDefinition 'using System;using System.Runtime.InteropServices;using Accessibility;public static class Rows{[DllImport("oleacc.dll")]static extern int AccessibleObjectFromWindow(IntPtr h,uint id,ref Guid g,[MarshalAs(UnmanagedType.Interface)]out IAccessible o);[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern IntPtr FindWindowEx(IntPtr p,IntPtr a,string c,string t);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();public static string[] Get(){var l=FindWindowEx(GetForegroundWindow(),IntPtr.Zero,"LCLListBox",null);var g=new Guid("618736E0-3C3D-11CF-810C-00AA00389B71");IAccessible a;AccessibleObjectFromWindow(l,0xFFFFFFFC,ref g,out a);int n=a.accChildCount;var r=new string[n];for(int i=1;i<=n;i++){r[i-1]=a.get_accName(i).Replace("\t","<TAB>");}return r;}}'
+! Add-Type -TypeDefinition 'using System;using System.Text;using System.Collections.Generic;using System.Runtime.InteropServices;public static class Boxes{delegate bool EnumProc(IntPtr h,IntPtr l);[DllImport("user32.dll")]static extern bool EnumChildWindows(IntPtr p,EnumProc f,IntPtr l);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern int GetClassName(IntPtr h,StringBuilder s,int n);[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern int GetWindowText(IntPtr h,StringBuilder s,int n);[DllImport("user32.dll")]static extern int GetWindowLong(IntPtr h,int i);[DllImport("user32.dll")]static extern IntPtr SendMessage(IntPtr h,int m,IntPtr w,IntPtr l);[StructLayout(LayoutKind.Sequential)]struct RECT{public int L,T,R,B;}[DllImport("user32.dll")]static extern bool GetWindowRect(IntPtr h,out RECT r);public static List<string> Get(){var o=new List<string>();int i=0;EnumChildWindows(GetForegroundWindow(),(h,l)=>{var c=new StringBuilder(64);GetClassName(h,c,64);if(c.ToString()=="Button"){var t=new StringBuilder(200);GetWindowText(h,t,200);RECT r;GetWindowRect(h,out r);o.Add(i+" style="+(GetWindowLong(h,-16)&0xF)+" check="+SendMessage(h,0xF0,IntPtr.Zero,IntPtr.Zero)+" rect="+r.L+","+r.T+" "+t);}i++;return true;},IntPtr.Zero);return o;}}'
+! [Tc]::Cmd(2020)
+! Start-Sleep 3
+! [Boxes]::Get()
+%a @1000
+! [Boxes]::Get()
+%u @5000
+! [Rows]::Get()
+NVDA+{TAB} @1000
+{HOME} @700
+{DOWN} @700
+{SPACE} @900
+! [Rows]::Get()[1]
+{SPACE} @900
+! [Rows]::Get()[1]
+{SPACE} @900
+! [Rows]::Get()[1]
+{SPACE} @900
+! [Rows]::Get()[1]
+{ESC} @1500
