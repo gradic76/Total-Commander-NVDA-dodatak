@@ -24,6 +24,14 @@ msgstr "Nije dostupno"
 msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
 msgstr "Kaže aktivnu ploču i njezinu putanju; pritisnuto dvaput brzo, kopira putanju u međuspremnik"
 
+#. Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
+msgid "Switches to the folder tab with that number in the active panel"
+msgstr "Prelazi na karticu mape s tim brojem u aktivnoj ploči"
+
+#. Translators: input help for Alt+Shift+T in Total Commander's main window.
+msgid "Opens the menu of the folder tabs (duplicate, rename, lock, save, load, recently closed)"
+msgstr "Otvara izbornik kartica mapa (udvostruči, preimenuj, zaključaj, spremi, učitaj, nedavno zatvorene)"
+
 #. Translators: the active panel in Alt+Shift+P, before its path.
 msgid "Left panel"
 msgstr "Lijeva ploča"

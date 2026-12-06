@@ -1,0 +1,17 @@
+# Tabs: Ctrl+1..9 and Alt+Shift+T (add-on, 2026-12-06).
+^t @1500
+^t @1500  # three tabs, on the third
+{HOME} @700
+{DOWN} @700
+{ENTER} @1500  # third tab into Mapa A
+^1 @2000  # first tab
+^3 @2000  # third tab (Mapa A)
+^3 @2000  # already there
+^5 @1500  # no such tab
+%+t @2000  # tabs menu
+{DOWN} @700
+{DOWN} @700
+{ESC} @1500
+{TAB} @1200  # right panel, one tab
+^2 @1500
+^1 @1500

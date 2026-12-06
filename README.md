@@ -45,6 +45,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 ## Male kontrole
 
 - Brza pretraga (slovo u ploči): "Brza pretraga", bez TC-ova internog naslova "QUICKSEARCH".
+- Kartice mapa (2026-12-06): Ctrl+1 do Ctrl+9 prelaze na tu karticu aktivne ploče (TC ima naredbe, ali ne i tipke; dodatak šalje TC-ovu naredbu, TC-ove postavke se ne diraju); čuje se nova mapa kao na Ctrl+Tab, na već aktivnoj kartici putanja, a kartice kojih nema "Nije dostupno" (broj kartica iz TC-ove trake kartica, standardne Windowsove kontrole). Alt+Shift+T: izbornik kartica (udvostruči, preimenuj ili zaključaj, spremi, učitaj, nedavno zatvorene), koji TC inače otvara samo desnim klikom. TC-ove tipke: Ctrl+T nova, Ctrl+W zatvori, Ctrl+Tab i Ctrl+Shift+Tab sljedeća i prethodna, Ctrl+Shift+A popis kartica, Ctrl+strelica gore mapa pod kursorom u novoj kartici. (Isto u JAWS skripti pri prijenosu.)
 - Povijest mapa (Alt+strelica dolje) i popis otvorenih kartica: "popis", bez TC-ova internog naslova "PathSelForm"; stavke na strelicama (2026-12-06).
 - Naredbeni redak: "Naredbeni redak"; s otvorenom povijesti (Alt+F8): "Povijest naredbenog retka".
 - Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Traka s tipkama" ili "Okomita traka s tipkama"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)

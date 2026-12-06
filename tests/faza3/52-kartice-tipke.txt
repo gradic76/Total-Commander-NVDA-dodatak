@@ -1,0 +1,10 @@
+# Tabs: does TC use Alt+Shift+T or Ctrl+1 by itself? The tab header window and its MSAA children, with three tabs.
+! Add-Type -Path C:\app\tc.cs
+%+t @2000  # Alt+Shift+T, nothing from the add-on yet
+{ESC} @1000
+^1 @1500  # Ctrl+1 by itself
+^t @1500
+^t @1500
+! [Tc]::Children() | Where-Object { $_ -notmatch 'hidden' } | Select-Object -First 40
+! Add-Type -ReferencedAssemblies Accessibility -TypeDefinition 'using System;using System.Runtime.InteropServices;using Accessibility;public static class Acc{[DllImport("oleacc.dll")]static extern int AccessibleObjectFromWindow(IntPtr h,uint id,ref Guid g,[MarshalAs(UnmanagedType.Interface)]out IAccessible o);public static string Get(long h){var g=new Guid("618736E0-3C3D-11CF-810C-00AA00389B71");IAccessible a;AccessibleObjectFromWindow((IntPtr)h,0xFFFFFFFC,ref g,out a);int n=a.accChildCount;var s=a.get_accRole(0)+" n="+n+":";for(int i=1;i<=n&&i<20;i++){s+=" ["+a.get_accName(i)+"/"+a.get_accRole(i)+"/"+a.get_accState(i)+"]";}return s;}}'
+! [Tc]::Children() | Where-Object { $_ -notmatch 'hidden' -and $_ -match 'Tab|Window ''' } | ForEach-Object { $h=[Convert]::ToInt64($_.Split(' ')[0],16); try { $_ + ' => ' + [Acc]::Get($h) } catch { $_ + ' => err' } }

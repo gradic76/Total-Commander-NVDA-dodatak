@@ -35,6 +35,7 @@ from .sync import *  # noqa: F401,F403
 from .labels import *  # noqa: F401,F403
 from .review import *  # noqa: F401,F403
 from .sysinfo import *  # noqa: F401,F403
+from .tabs import *  # noqa: F401,F403
 
 
 class MainWindow(IAccessible):
@@ -388,6 +389,42 @@ class AppModule(appModuleHandler.AppModule):
 		# Translators: the active panel in Alt+Shift+P, before its path.
 		side = (_("Left panel"), _("Right panel"))[panel]
 		ui.message(f"{side}, {path}")
+
+	@script(
+		# Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
+		description=_("Switches to the folder tab with that number in the active panel"),
+		gestures=[f"kb:control+{n}" for n in range(1, 10)],
+	)
+	def script_activateTab(self, gesture):
+		# TC has commands for this but no keys (author, 2026-12-06: Ctrl+number, as in browsers;
+		# free in TC, NVDA and JAWS). TC's settings are not touched: the command is sent directly.
+		if not self._inMainWindow():
+			gesture.send()
+			return
+		number = int(gesture.mainKeyName)
+		main, panel = _activePanel(api.getForegroundObject().windowHandle)
+		count, current = panelTabs(main, panel)
+		if panel is None or number > count:
+			ui.message(_("Not available"))
+			return
+		if number - 1 == current:
+			# Already there: TC changes nothing, so the path is said to confirm it.
+			ui.message(_panelPath(main, panel) or _("Not available"))
+			return
+		# The new folder is said by the panel itself, as after Ctrl+Tab.
+		tcCommand(main, CM_ACTIVATE_TAB_FIRST + number - 1)
+
+	@script(
+		# Translators: input help for Alt+Shift+T in Total Commander's main window.
+		description=_("Opens the menu of the folder tabs (duplicate, rename, lock, save, load, recently closed)"),
+		gesture="kb:alt+shift+t",
+	)
+	def script_tabsMenu(self, gesture):
+		# TC opens this menu only with a right click on a tab (author, 2026-12-06).
+		if not self._inMainWindow():
+			gesture.send()
+			return
+		tcCommand(api.getForegroundObject().windowHandle, CM_TABS_MENU)
 
 	@script(
 		# Translators: input help for NVDA+End in Total Commander's main window.
