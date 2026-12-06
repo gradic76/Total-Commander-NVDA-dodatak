@@ -1,0 +1,52 @@
+# Compare, Edit mode: which line does Copy take? A: left pane at line 8, then Copy. B: left pane at line 8, Tab on to the right pane (caret at line 1), then Copy.
+! Add-Type -Path C:\app\tc.cs
+! Add-Type -TypeDefinition 'using System;using System.Text;using System.Runtime.InteropServices;public static class Btn{delegate bool EP(IntPtr h,IntPtr l);[DllImport("user32.dll")]static extern bool EnumChildWindows(IntPtr p,EP f,IntPtr l);[DllImport("user32.dll")]static extern IntPtr GetForegroundWindow();[DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern int GetWindowText(IntPtr h,StringBuilder s,int n);[DllImport("user32.dll")]static extern IntPtr PostMessage(IntPtr h,int m,IntPtr w,IntPtr l);public static string Click(string t){string r="none";EnumChildWindows(GetForegroundWindow(),(h,l)=>{var s=new StringBuilder(200);GetWindowText(h,s,200);if(s.ToString()==t){PostMessage(h,0xF5,IntPtr.Zero,IntPtr.Zero);r="clicked "+t;return false;}return true;},IntPtr.Zero);return r;}}'
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\7-jaws\', 'C:\app\proba\usporedba\desno\7-jaws\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%e @2500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{DOWN 7} @1500  # left pane, line 8
+! [Btn]::Click('Kopiraj &<-')  # A
+! Start-Sleep 2
+{ESC} @2500
+%n @2500  # do not save
+! [Tc]::CD('C:\app\proba\usporedba\lijevo\7-jaws\', 'C:\app\proba\usporedba\desno\7-jaws\')
+! Start-Sleep 2
+{DOWN} @600
+{TAB} @600
+{DOWN} @600
+{TAB} @600
+! [Tc]::Cmd(2022)
+! Start-Sleep 4
+%e @2500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{TAB} @500
+{DOWN 7} @1500  # left pane, line 8
+{TAB} @1200  # B: on to the right pane
+! [Btn]::Click('Kopiraj &<-')
+! Start-Sleep 2
+{ESC} @2500
+%n @2500
