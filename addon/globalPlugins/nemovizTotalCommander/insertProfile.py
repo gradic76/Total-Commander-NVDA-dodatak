@@ -23,7 +23,9 @@ EXTENDED_INSERT = 4
 # Which Insert marks items in TC, as in the JAWS script's Quick Settings.
 EXTENDED, NUMPAD, BOTH, NEITHER = "extended", "numpad", "both", "neither"
 CHOICES = (EXTENDED, NUMPAD, BOTH, NEITHER)
-DEFAULT_CHOICE = EXTENDED
+# Space is the usual way to mark; Insert is an advanced choice, off by default (JAWS script,
+# author 2026-12-01). A choice the user saved stays: it is read from the profile.
+DEFAULT_CHOICE = NEITHER
 
 
 def _configPath():

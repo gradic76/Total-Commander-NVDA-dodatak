@@ -27,11 +27,11 @@ class TotalCommanderSettingsPanel(SettingsPanel):
 			# Translators: a choice for the Insert key that marks items in Total Commander.
 			insertProfile.BOTH: _("Both Inserts (Caps Lock becomes the NVDA key)"),
 			# Translators: a choice for the Insert key that marks items in Total Commander.
-			insertProfile.NEITHER: _("Neither (press the NVDA key twice quickly to mark)"),
+			insertProfile.NEITHER: _("Neither"),
 		}
 		self._insertChoice = helper.addLabeledControl(
 			# Translators: label of the choice of the Insert key in the add-on settings.
-			_("&Insert key that marks items in Total Commander:"),
+			_("Advanced &selection with Insert in Total Commander (Space always marks):"),
 			wx.Choice,
 			choices=[self._labels[c] for c in insertProfile.CHOICES],
 		)

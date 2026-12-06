@@ -112,14 +112,14 @@ class AppModule(appModuleHandler.AppModule):
 			speech.speak(seq)
 
 	def _endPendingMark(self, listHwnd):
+		"""Space, or Insert on the last item (TC does not move): the item and its new state."""
 		pending = self._pendingMark
-		if not pending or pending[0] != listHwnd:
+		if not pending or pending["hwnd"] != listHwnd:
 			return
 		self._pendingMark = None
-		if not pending[2]:
-			counts = _markCounts(_statusText(_mainWindow(listHwnd), _panelIndex(listHwnd)))
-			if counts:
-				ui.message(counts)
+		text = markReport(pending)
+		if text:
+			ui.message(text)
 
 	def chooseNVDAObjectOverlayClasses(self, obj, clsList):
 		# Only the main window itself (its frame and pane), not its menu bar and menu items: those

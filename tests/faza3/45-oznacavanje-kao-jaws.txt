@@ -1,0 +1,18 @@
+# Selection, as the JAWS script (2026-12-06): Space on a file, on a folder (size computed), again to unmark; Insert.
+{HOME} @800
+{DOWN} @800  # Mapa A
+{SPACE} @2500  # mark folder
+{SPACE} @2000  # unmark folder
+{DOWN 3} @1200  # a file
+{SPACE} @2000  # mark file
+{SPACE} @2000  # unmark file
+{HOME} @800
+{DOWN} @800
+{INSERT} @2000  # Insert on folder
+{INSERT} @2000
+{INSERT} @2000
+{END} @800
+{INSERT} @2500  # Insert on the last item
+{HOME} @800
+{INSERT} @2000  # Insert on ..
+{SPACE} @2000  # Space on ..

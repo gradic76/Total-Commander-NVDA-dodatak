@@ -27,6 +27,45 @@ addonHandler.initTranslation()
 from .tc import *  # noqa: F401,F403
 
 
+_STATE_SYSTEM_SELECTED = 0x2
+_SPACE_REPORT_MS = 150  # after Space, before reading the item's new state
+
+
+def _stateWord(marked):
+	"""NVDA's own words for a marked or unmarked item ("odabrano", "nije odabrano")."""
+	state = controlTypes.State.SELECTED
+	if marked:
+		return state.displayString
+	negative = getattr(state, "negativeDisplayString", "")
+	if negative:
+		return negative
+	import builtins
+	return builtins._("not selected")
+
+
+def _isMarkedNow(pending):
+	try:
+		acc = getNVDAObjectFromEvent(pending["hwnd"], winUser.OBJID_CLIENT, 0).IAccessibleObject
+		return bool(acc.accState(pending["child"]) & _STATE_SYSTEM_SELECTED)
+	except Exception:
+		return None
+
+
+def markReport(pending):
+	"""What is said for an item just marked or unmarked (as the JAWS script, author 2026-12-01):
+	Insert: the item, then its new state, so the state is not heard as belonging to the next item;
+	Space: the state, then the item, as on any marked item."""
+	marked = _isMarkedNow(pending)
+	if marked is None:
+		return pending["name"]
+	if marked == pending["was"]:
+		# Nothing changed: Space typed into TC's command line (text already there), or Insert on
+		# the last item that was already handled. Silence then, not a wrong state.
+		return ""
+	word = _stateWord(marked)
+	return f"{pending['name']} {word}" if pending["kind"] == "insert" else f"{word} {pending['name']}"
+
+
 class FileItem(IAccessible):
 	"""A row in a file panel: TC gives the columns separated by tabs."""
 
@@ -106,27 +145,27 @@ class FileItem(IAccessible):
 		if path and previous is not None and previous != path and app._lastList == self.windowHandle:
 			speech.speakMessage(path)
 		app._lastList = self.windowHandle
-		# After Insert: how many items are marked now, then the item TC moved to. TC first raises
-		# focus again on the item it just marked (measured 2026-11-26); that one is not said.
+		# After Insert: the item just marked and its new state, then the item TC moved to; no
+		# counts from the status bar and no waiting for it (JAWS script, author 2026-12-01: that
+		# slowed down runs of 30 Inserts; the counts stay on NVDA+End). TC first raises focus again
+		# on the item it just marked (measured 2026-11-26); that one is not said.
 		pending = app._pendingMark
-		if pending and pending[0] == self.windowHandle:
-			if not pending[2]:
-				counts = _markCounts(_statusText(main, panel))
-				if counts:
-					speech.speakMessage(counts)
-				app._pendingMark = (pending[0], pending[1], True)
-			if self.IAccessibleChildID == pending[1]:
+		if pending and pending["hwnd"] == self.windowHandle:
+			if self.IAccessibleChildID == pending["child"] or pending["kind"] == "space":
 				return
 			app._pendingMark = None
+			text = markReport(pending)
+			if text:
+				speech.speakMessage(text)
 		super().reportFocus()
 
 	def _isPendingMark(self):
 		pending = self.appModule._pendingMark
-		return bool(pending) and pending[0] == self.windowHandle
+		return bool(pending) and pending["hwnd"] == self.windowHandle
 
 	def event_nameChange(self):
-		# The item Insert just marked changes its name (the state word); after Insert only the
-		# counts and the next item are said. With Space this is how the mark is heard.
+		# The item just marked changes its name (the state word); the add-on says the item and
+		# its state itself. A folder whose size TC computes on Space changes its name too.
 		if self._isPendingMark():
 			return
 		super().event_nameChange()
@@ -136,17 +175,34 @@ class FileItem(IAccessible):
 			return
 		super().event_stateChange()
 
+	def _startMark(self, kind, gesture):
+		app = self.appModule
+		if self.isUpDir:
+			# ".." is never marked: only the item TC moves to is said.
+			gesture.send()
+			return
+		app._pendingMark = {
+			"hwnd": self.windowHandle, "child": self.IAccessibleChildID, "name": self.columns[0], "kind": kind,
+			"was": self.isMarked,
+		}
+		gesture.send()
+		# Space does not move; Insert on the last item does not either: said after a moment.
+		delay = _SPACE_REPORT_MS if kind == "space" else _MARK_COUNT_FALLBACK_MS
+		core.callLater(delay, app._endPendingMark, self.windowHandle)
+
 	@script(
-		# Translators: input help for the extended Insert in a file panel.
-		description=_("Marks the item and moves to the next one, reporting how many items are marked"),
+		# Translators: input help for Insert in a file panel (when Insert marks, see the add-on settings).
+		description=_("Marks the item and moves to the next one, saying the item and its new state"),
 		gestures=("kb:insert", "kb:numpadInsert"),
 	)
 	def script_markAndMove(self, gesture):
-		app = self.appModule
-		app._pendingMark = (self.windowHandle, self.IAccessibleChildID, False)
-		gesture.send()
-		# On the last item TC may not raise focus at all: say the counts anyway, then stop waiting.
-		core.callLater(_MARK_COUNT_FALLBACK_MS, app._endPendingMark, self.windowHandle)
+		self._startMark("insert", gesture)
+
+	@script(gesture="kb:space")
+	def script_markSpace(self, gesture):
+		# Space marks without moving (the usual way, author 2026-12-01): the state and the item;
+		# without the position, and "not selected" when the mark is removed (it was silent).
+		self._startMark("space", gesture)
 
 	def _atEdge(self, toEnd):
 		try:
@@ -232,4 +288,4 @@ class PanelList(IAccessible):
 
 
 
-__all__ = ["FileItem", "PanelList"]
+__all__ = ["FileItem", "PanelList", "markReport"]

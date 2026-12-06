@@ -37,8 +37,8 @@ msgid "Reports the status bar of the active panel"
 msgstr "Čita statusni redak aktivne ploče"
 
 #. Translators: input help for the extended Insert in a file panel.
-msgid "Marks the item and moves to the next one, reporting how many items are marked"
-msgstr "Označava stavku i prelazi na sljedeću, uz broj označenih stavki"
+msgid "Marks the item and moves to the next one, saying the item and its new state"
+msgstr "Označava stavku i prelazi na sljedeću, uz stavku i njezino novo stanje"
 
 #. Translators: a choice for the Insert key that marks items in Total Commander.
 msgid "Extended Insert (the numeric Insert stays the NVDA key)"
@@ -53,12 +53,12 @@ msgid "Both Inserts (Caps Lock becomes the NVDA key)"
 msgstr "Oba Inserta (NVDA tipka postaje Caps Lock)"
 
 #. Translators: a choice for the Insert key that marks items in Total Commander.
-msgid "Neither (press the NVDA key twice quickly to mark)"
-msgstr "Nijedan (označava se dvostrukim brzim pritiskom NVDA tipke)"
+msgid "Neither"
+msgstr "Nijedan"
 
 #. Translators: label of the choice of the Insert key in the add-on settings.
-msgid "&Insert key that marks items in Total Commander:"
-msgstr "&Insert tipka koja označava stavke u Total Commanderu:"
+msgid "Advanced &selection with Insert in Total Commander (Space always marks):"
+msgstr "Napredno o&značavanje Insertom u Total Commanderu (razmaknica uvijek označava):"
 
 #. Translators: button in the add-on settings.
 msgid "&Restore the Total Commander profile to the add-on's defaults"
