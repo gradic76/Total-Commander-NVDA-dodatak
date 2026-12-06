@@ -15,7 +15,7 @@ Ploča s datotekama:
 - Položaj se broji bez "..", npr. "3 od 5". Čuje se ako je u NVDA-u uključeno izgovaranje položaja objekta.
 - Označena stavka: "odabrano" prije imena (NVDA-ova riječ za stanje).
 - Razmaknica (osnovni način): označi ili makne oznaku, kursor ostaje; kaže "odabrano Mapa A" ili "nije odabrano Mapa A", bez položaja. Ako se ništa ne promijeni (razmaknica upisuje razmak u TC-ov naredbeni redak u kojem već ima teksta), ne kaže ništa. (Isto u JAWS-u, 2026-12-01.)
-- Insert (napredna mogućnost, zadano isključen): označi stavku i prijeđe na sljedeću; kaže stavku i njezino novo stanje, pa stavku na koju je kursor sletio ("Mapa A odabrano", "Mapa B 2 od 5"). Bez broja označenih i bez čekanja na statusni redak (broj je na NVDA+End). Na ".." ne označava. (Isto u JAWS-u.)
+- Insert pritisnut dvaput brzo (oba Inserta ostaju NVDA tipke; NVDA dvostruki pritisak sam propušta TC-u): označi stavku i prijeđe na sljedeću; kaže stavku i njezino novo stanje, pa stavku na koju je kursor sletio ("Mapa A odabrano", "Mapa B 2 od 5"). Bez broja označenih i bez čekanja na statusni redak (broj je na NVDA+End). Na ".." ne označava. (Isto u JAWS-u.)
 - Stupci bez TC-ovih šiljastih zagrada: "DIR", a ne "<DIR>".
 - Ulazak u drugu mapu (Enter, Backspace): najprije nova putanja, pa stavka. Ulazak u ploču (Tab, povratak iz dijaloga): samo ploča i stavka, jednom.
 
@@ -104,7 +104,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 ## Poznato
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.
-- Insert: dodatak pri prvom pokretanju TC-a napravi NVDA-ov konfiguracijski profil "Total Commander" koji se sam uključuje u TC-u. U njemu Insert koji označava nije NVDA tipka. Izbor je u NVDA-ovim postavkama, kategorija Total Commander (kao Quick Settings u JAWS-u): nijedan (zadano od 2026-12-01; oba Inserta ostaju NVDA tipke, označava razmaknica), prošireni Insert (numerički ostaje NVDA tipka), numerički Insert ili oba (NVDA tipka postaje Caps Lock). Izbor koji je korisnik već spremio ostaje. Ondje je i gumb koji profil vraća na zadane postavke dodatka, ako ga promijenite ili obrišete. Profil mijenja samo NVDA tipke; sve ostalo ostaje iz vaših postavki.
+- Insert (Gordan, 2026-12-06, isto u JAWS skripti): bez postavke i bez konfiguracijskog profila. Oba Inserta ostaju NVDA tipke, a dvostruki brzi pritisak (NVDA ga sam propušta programu) označava u TC-u; dodatak tada kaže stavku i stanje. Razmaknica je osnovni način. Tko ima samo Caps Lock kao NVDA tipku, označava i jednim Insertom.
 - Kad TC radi s administratorskim pravima, dodatak vjerojatno treba instalirani NVDA, jer se povišenom programu poruke smiju slati samo iz povlaštenog procesa. Još nije provjereno.
 
 ## Razvoj

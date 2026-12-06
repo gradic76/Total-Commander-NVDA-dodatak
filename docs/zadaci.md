@@ -59,6 +59,8 @@ U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije 
 
 ## Iz JAWS projekta: označavanje (Gordan, 2026-12-01; u JAWS skripti napravljeno i provjereno uhom)
 
+NOVA ODLUKA (Gordan, 2026-12-06, za oba čitača): bez postavke za Insert. Razmaknica je osnovni način; oba Inserta ostaju tipke čitača; dvostruki brzi pritisak na Insert označava i prelazi dalje. U NVDA-u napravljeno (tests\faza3\46: NVDA sam propušta dvostruki pritisak, skripta dodatka i dalje govori "Mapa A odabrano"); globalPlugins (postavka i profil) uklonjen; Gordanov profil "Total Commander" briše se ručno (NVDA+Ctrl+P). ZA JAWS (prijenos na kraju): ukloniti Quick Settings "Advanced selection key" i "Usage", fiksno oba Inserta JAWS tipke i označavanje dvostrukim pritiskom; provjeriti propušta li JAWS sam dvostruki Insert ili to radi skripta.
+
 PRENESENO u dodatak 2026-12-06 (9912cce, tests\faza3\44-45): točke 1 i 2 napravljene; točka 3 u NVDA-u nije potrebna (izmjereno: NVDA ne izgovara redak s "?", jer ime stavke je samo prvi stupac); točka 4 ide u priručnik. Čeka Gordanovo uho.
 
 Gordan je u dužem radu s TC-om ocijenio da je dosadašnji Insert usporavao. Isto prenijeti u dodatak (stanje dodatka provjeriti prije izmjene):

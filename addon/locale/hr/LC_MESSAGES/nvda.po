@@ -36,41 +36,9 @@ msgstr "Aktivna ploča {panel}"
 msgid "Reports the status bar of the active panel"
 msgstr "Čita statusni redak aktivne ploče"
 
-#. Translators: input help for the extended Insert in a file panel.
-msgid "Marks the item and moves to the next one, saying the item and its new state"
-msgstr "Označava stavku i prelazi na sljedeću, uz stavku i njezino novo stanje"
-
-#. Translators: a choice for the Insert key that marks items in Total Commander.
-msgid "Extended Insert (the numeric Insert stays the NVDA key)"
-msgstr "Prošireni Insert (numerički Insert ostaje NVDA tipka)"
-
-#. Translators: a choice for the Insert key that marks items in Total Commander.
-msgid "Numeric Insert (the extended Insert stays the NVDA key)"
-msgstr "Numerički Insert (prošireni Insert ostaje NVDA tipka)"
-
-#. Translators: a choice for the Insert key that marks items in Total Commander.
-msgid "Both Inserts (Caps Lock becomes the NVDA key)"
-msgstr "Oba Inserta (NVDA tipka postaje Caps Lock)"
-
-#. Translators: a choice for the Insert key that marks items in Total Commander.
-msgid "Neither"
-msgstr "Nijedan"
-
-#. Translators: label of the choice of the Insert key in the add-on settings.
-msgid "Advanced &selection with Insert in Total Commander (Space always marks):"
-msgstr "Napredno o&značavanje Insertom u Total Commanderu (razmaknica uvijek označava):"
-
-#. Translators: button in the add-on settings.
-msgid "&Restore the Total Commander profile to the add-on's defaults"
-msgstr "&Vrati profil Total Commander na zadane postavke dodatka"
-
-#. Translators: question before the Total Commander profile is restored.
-msgid ""
-"All settings in the Total Commander configuration profile will be replaced "
-"by the add-on's defaults. Continue?"
-msgstr ""
-"Sve postavke u konfiguracijskom profilu Total Commander bit će zamijenjene "
-"zadanim postavkama dodatka. Nastaviti?"
+#. Translators: input help for Insert in a file panel (pressed twice quickly, NVDA passes it to TC).
+msgid "Pressed twice quickly, marks the item and moves to the next one, saying the item and its new state"
+msgstr "Pritisnuto dvaput brzo, označava stavku i prelazi na sljedeću, uz stavku i njezino novo stanje"
 
 #. Translators: input help for TC's view and sort keys.
 msgid "Changes the panel view or sorting as Total Commander does, and says the new one"

@@ -1,0 +1,14 @@
+# Selection: double Insert with both Inserts as NVDA keys, no add-on profile any more: does NVDA pass it to TC, and what is said? (author's idea 2026-12-06)
+{HOME} @800
+{DOWN} @800  # Mapa A
+{INSERT 2} @2500  # double extended Insert
+{INSERT 2} @2500
+{KP0 2} @2500  # double numeric Insert
+{UP} @800
+{UP} @800
+{UP} @800
+NVDA+{END} @2000  # status bar: how many marked
+{HOME} @800
+{DOWN} @800
+{INSERT} @1500  # single Insert: NVDA key, nothing
+{SPACE} @1500

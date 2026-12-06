@@ -85,7 +85,6 @@ class AppModule(appModuleHandler.AppModule):
 		# The colour box last read, and TC's painted word for its default item.
 		self._colorBox = None
 		self._colorDefaultWord = ""
-		_ensureInsertProfile()
 
 	def _afterTreeKey(self, listHwnd):
 		"""After Right or Left Arrow in the tree: if the focus stayed on the item, TC opened or

@@ -191,11 +191,15 @@ class FileItem(IAccessible):
 		core.callLater(delay, app._endPendingMark, self.windowHandle)
 
 	@script(
-		# Translators: input help for Insert in a file panel (when Insert marks, see the add-on settings).
-		description=_("Marks the item and moves to the next one, saying the item and its new state"),
+		# Translators: input help for Insert in a file panel (pressed twice quickly, NVDA passes it to TC).
+		description=_("Pressed twice quickly, marks the item and moves to the next one, saying the item and its new state"),
 		gestures=("kb:insert", "kb:numpadInsert"),
 	)
 	def script_markAndMove(self, gesture):
+		# Both Inserts stay NVDA keys; NVDA passes a double press to TC, and the script still runs
+		# then (measured 2026-12-06, tests\faza3\46). No setting and no configuration profile any
+		# more (author, 2026-12-06: the same for both screen readers). With another NVDA key
+		# (Caps Lock only), a single Insert reaches TC and is handled here too.
 		self._startMark("insert", gesture)
 
 	@script(gesture="kb:space")
