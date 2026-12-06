@@ -106,6 +106,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 - Ovaj dodatak ne može raditi istovremeno s dodatkom extendedTotalCMD: oba zamjenjuju NVDA-ov modul za Total Commander. Prije instalacije onemogućite extendedTotalCMD.
 - Insert (Gordan, 2026-12-06, isto u JAWS skripti): bez postavke i bez konfiguracijskog profila. Oba Inserta ostaju NVDA tipke, a dvostruki brzi pritisak (NVDA ga sam propušta programu) označava u TC-u; dodatak tada kaže stavku i stanje. Razmaknica je osnovni način. Tko ima samo Caps Lock kao NVDA tipku, označava i jednim Insertom.
+- Uređivač vlastitih stupaca (Konfiguracija, Vlastiti stupci, Novi ili Uredi): naslov, sadržaj polja, poravnanje i gumb "+" svakog stupca nisu u TC-ovu redoslijedu Taba, pa se pogled bez miša ne može složiti; do njih se dolazi samo NVDA-ovim pregledom objekata. Planirano za sljedeću verziju: tipke dodatka za kretanje po stupcima i poljima te pregled pogleda na Alt+Shift+V (2026-12-06, tests\faza3\50).
 - Kad TC radi s administratorskim pravima, dodatak vjerojatno treba instalirani NVDA, jer se povišenom programu poruke smiju slati samo iz povlaštenog procesa. Još nije provjereno.
 
 ## Razvoj
