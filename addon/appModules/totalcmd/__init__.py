@@ -50,6 +50,22 @@ class MainWindow(IAccessible):
 		pass
 
 
+_HISTORY_CLASS = "THistoryForm"  # folder history (Alt+Down) and the list of tabs
+
+
+class HistoryList(IAccessible):
+	"""TC's history window: its title is TC's internal "PathSelForm" and its role a pane
+	(measured 2026-12-06); it is a list of folders or tabs, so NVDA's word for a list, no name."""
+
+	def _get_name(self):
+		# TC reports the chosen item as the window's new name; only the caption itself is hidden.
+		name = super()._get_name() or ""
+		return "" if name == winUser.getWindowText(self.windowHandle) else name
+
+	def _get_role(self):
+		return controlTypes.Role.LIST
+
+
 class AppModule(appModuleHandler.AppModule):
 
 	scriptCategory = CATEGORY
@@ -128,6 +144,9 @@ class AppModule(appModuleHandler.AppModule):
 			and obj.IAccessibleChildID == 0 and obj.role in (controlTypes.Role.WINDOW, controlTypes.Role.PANE)
 		):
 			clsList.insert(0, MainWindow)
+			return
+		if obj.windowClassName == _HISTORY_CLASS and isinstance(obj, IAccessible) and obj.IAccessibleChildID == 0:
+			clsList.insert(0, HistoryList)
 			return
 		if isinstance(obj, IAccessible) and obj.role == controlTypes.Role.COMBOBOX and isColorBox(obj):
 			clsList.insert(0, ColorBox)

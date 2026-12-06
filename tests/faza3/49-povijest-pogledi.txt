@@ -1,0 +1,32 @@
+# History form (THistoryForm 'PathSelForm'): folder history (Alt+Down) and list of tabs (5515): what is said on opening, NVDA+Tab, items.
+! Add-Type -Path C:\app\tc.cs
+{HOME} @700
+{DOWN} @700
+{ENTER} @1500  # into Mapa A
+{BACKSPACE} @1500
+%{DOWN} @2000  # folder history
+NVDA+{TAB} @1500
+{DOWN} @800
+{ESC} @1500
+^t @1500
+! [Tc]::Cmd(5515)
+! Start-Sleep 2
+NVDA+{TAB} @1500
+{DOWN} @800
+{ESC} @1500
+^w @1500
+! [Tc]::Cmd(270)
+! Start-Sleep 2
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{DOWN} @500
+{ESC} @1500

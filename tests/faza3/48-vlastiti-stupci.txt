@@ -1,0 +1,25 @@
+# Custom columns: the dialog to change the current custom columns (cm_CustomColumnDlg 2920), the custom view menu (270).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(2920)
+! Start-Sleep 3
+! [Tc]::Fg() | Select-Object -First 40
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+NVDA+b @3000
+{ESC} @2000
+! [Tc]::Cmd(270)
+! Start-Sleep 2
+{DOWN} @800
+{DOWN} @800
+{DOWN} @800
+{ESC} @1500

@@ -46,6 +46,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 ## Male kontrole
 
 - Brza pretraga (slovo u ploči): "Brza pretraga", bez TC-ova internog naslova "QUICKSEARCH".
+- Povijest mapa (Alt+strelica dolje) i popis otvorenih kartica: "popis", bez TC-ova internog naslova "PathSelForm"; stavke na strelicama (2026-12-06).
 - Naredbeni redak: "Naredbeni redak"; s otvorenom povijesti (Alt+F8): "Povijest naredbenog retka".
 - Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Traka s tipkama" ili "Okomita traka s tipkama"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)
 

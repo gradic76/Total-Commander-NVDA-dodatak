@@ -1,0 +1,29 @@
+# Custom columns editor: Configuration, custom columns page (483), New: the column editing dialog; structure and Tab order.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(483)
+! Start-Sleep 3
+{TAB} @700
+{TAB} @700
+{TAB} @700  # Novi?
+{ENTER} @3000
+! [Tc]::Fg() | Select-Object -First 45
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+{TAB} @700
+NVDA+b @3000
+{ESC} @2000
+{ESC} @2000
+{ESC} @2000

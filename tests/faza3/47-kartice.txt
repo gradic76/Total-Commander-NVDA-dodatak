@@ -1,0 +1,28 @@
+# Folder tabs in the panels: new tab, change folder, switch tabs, the tab menu, list of tabs, rename, close (2026-12-06).
+! Add-Type -Path C:\app\tc.cs
+^t @2000  # new tab
+{HOME} @700
+{DOWN} @700
+{ENTER} @2000  # into Mapa A
+^{TAB} @2000  # next tab
+^+{TAB} @2000  # previous tab
+^{TAB} @2000
+! [Tc]::Cmd(3009)
+! Start-Sleep 2
+{DOWN} @800
+{DOWN} @800
+{DOWN} @800
+{ESC} @1500  # tab menu
+! [Tc]::Cmd(5515)
+! Start-Sleep 2
+! [Tc]::Fg() | Select-Object -First 8
+{DOWN} @800
+{DOWN} @800
+{ESC} @1500  # list of tabs
+! [Tc]::Cmd(3024)
+! Start-Sleep 2
+! [Tc]::Fg() | Select-Object -First 8
+{TAB} @800
+{TAB} @800
+{ESC} @1500  # rename tab
+^w @2000  # close tab
