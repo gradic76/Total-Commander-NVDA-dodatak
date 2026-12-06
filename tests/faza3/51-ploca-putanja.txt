@@ -1,0 +1,8 @@
+# Alt+Shift+P: the active panel and its path (Alt+Shift+A gone, 2026-12-06); pressed twice copies.
+%+p @2000  # left
+{TAB} @1200
+%+p @2000  # right
+%+a @1500  # gone: nothing from the add-on
+%+p @150
+%+p @2000  # twice: copy
+! Get-Clipboard

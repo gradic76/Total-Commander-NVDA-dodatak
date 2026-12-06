@@ -367,10 +367,13 @@ class AppModule(appModuleHandler.AppModule):
 
 	@script(
 		# Translators: input help for Alt+Shift+P.
-		description=_("Reports the path of the active panel; pressed twice, copies it to the clipboard"),
+		description=_("Reports the active panel and its path; pressed twice, copies the path to the clipboard"),
 		gesture="kb:alt+shift+p",
 	)
 	def script_reportPath(self, gesture):
+		# One command for the active panel and its path (author, 2026-12-06; Alt+Shift+A, which
+		# said only the panel, is gone). The side comes from TC's interface as a number, so it
+		# does not depend on the language of TC's interface; the words are the add-on's.
 		if not self._inMainWindow():
 			gesture.send()
 			return
@@ -381,29 +384,10 @@ class AppModule(appModuleHandler.AppModule):
 			return
 		if scriptHandler.getLastScriptRepeatCount() == 1:
 			api.copyToClip(path, notify=True)
-		else:
-			ui.message(path)
-
-	@script(
-		# Translators: input help for Alt+Shift+A.
-		description=_("Reports which panel is active"),
-		gesture="kb:alt+shift+a",
-	)
-	def script_reportActivePanel(self, gesture):
-		if not self._inMainWindow():
-			gesture.send()
 			return
-		main, panel = _activePanel(api.getForegroundObject().windowHandle)
-		listHwnd = _tcGet(main, _GET_LIST[panel]) if panel is not None else 0
-		name = ""
-		if listHwnd:
-			obj = getNVDAObjectFromEvent(listHwnd, winUser.OBJID_CLIENT, 0)
-			name = (obj.name or "").strip() if obj else ""
-		if not name:
-			ui.message(_("Not available"))
-			return
-		# Translators: {panel} is TC's own panel name, e.g. LEFT.
-		ui.message(_("Active panel {panel}").format(panel=name))
+		# Translators: the active panel in Alt+Shift+P, before its path.
+		side = (_("Left panel"), _("Right panel"))[panel]
+		ui.message(f"{side}, {path}")
 
 	@script(
 		# Translators: input help for NVDA+End in Total Commander's main window.

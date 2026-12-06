@@ -21,16 +21,15 @@ msgid "Not available"
 msgstr "Nije dostupno"
 
 #. Translators: input help for Alt+Shift+P.
-msgid "Reports the path of the active panel; pressed twice, copies it to the clipboard"
-msgstr "Čita putanju aktivne ploče; pritisnuto dvaput brzo, kopira je u međuspremnik"
+msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
+msgstr "Kaže aktivnu ploču i njezinu putanju; pritisnuto dvaput brzo, kopira putanju u međuspremnik"
 
-#. Translators: input help for Alt+Shift+A.
-msgid "Reports which panel is active"
-msgstr "Kaže koja je ploča aktivna"
+#. Translators: the active panel in Alt+Shift+P, before its path.
+msgid "Left panel"
+msgstr "Lijeva ploča"
 
-#. Translators: {panel} is TC's own panel name, e.g. LEFT.
-msgid "Active panel {panel}"
-msgstr "Aktivna ploča {panel}"
+msgid "Right panel"
+msgstr "Desna ploča"
 
 #. Translators: input help for NVDA+End in Total Commander's main window.
 msgid "Reports the status bar of the active panel"
