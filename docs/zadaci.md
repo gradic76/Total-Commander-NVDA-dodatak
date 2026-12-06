@@ -59,6 +59,8 @@ U izborniku Naredbe odmah uz Usklađivanje mapa; Gordan na njega nailazi i nije 
 
 ## Iz JAWS projekta: označavanje (Gordan, 2026-12-01; u JAWS skripti napravljeno i provjereno uhom)
 
+PRENESENO u dodatak 2026-12-06 (9912cce, tests\faza3\44-45): točke 1 i 2 napravljene; točka 3 u NVDA-u nije potrebna (izmjereno: NVDA ne izgovara redak s "?", jer ime stavke je samo prvi stupac); točka 4 ide u priručnik. Čeka Gordanovo uho.
+
 Gordan je u dužem radu s TC-om ocijenio da je dosadašnji Insert usporavao. Isto prenijeti u dodatak (stanje dodatka provjeriti prije izmjene):
 1. Insert: kaže označenu stavku pa njezino novo stanje, pa stavku na koju je kursor sletio ("Datoteka 1 odabrano, Datoteka 2"; kod micanja "nije odabrano"). Bez brojeva iz statusne trake i bez čekanja na nju; brojevi ostaju na naredbi za statusnu traku (NVDA+End). Razlozi: stanje izrečeno ispred sljedećeg imena zvučalo je kao da je označena sljedeća stavka; bez sljedećeg imena nije se znalo što slijedi; brojevi i čekanje usporavali su nizove od 30 Inserta. Insert se ponaša kao strelica dolje koja usput označava. Na ".." Insert ne označava, kaže se samo stavka na koju je sletio.
 2. Razmaknica je osnovni način označavanja (poznat, ne pomiče kursor). Insert je napredna mogućnost: u JAWS-u Quick Settings "Advanced selection key", zadano None (oba Inserta ostaju tipke čitača); stavka "None (use Space)" je sada samo "None", jer razmaknica radi neovisno o postavci. Spremljeni izbor korisnika ostaje. U dodatku isto: zadano bez Insert označavanja, Insert u postavkama dodatka kao napredna mogućnost.
