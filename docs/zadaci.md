@@ -77,6 +77,21 @@ Gordan je u dužem radu s TC-om ocijenio da je dosadašnji Insert usporavao. Ist
 3. Razmaknica na neizračunatoj mapi: TC javi promjenu imena stavke (NameChange, novo ime je cijeli redak s "?" i tabulatorima, ručka prozora 0), a JAWS ga je izgovarao. Utišano: u ploči se promjena imena s tabulatorom ne izgovara; izgovara se samo "odabrano"/"nije odabrano" i ime. Izračunata veličina se više ne izgovara (Gordan: tišina; veličina je na Alt+1). U NVDA-u izmjeriti dolazi li isti događaj (nameChange) i izgovara li ga NVDA.
 4. Za priručnik oba čitača: razmaknica na mapi računa veličinu ako je to uključeno u TC-ovoj Konfiguraciji (Upravljanje, tvornički uključeno); kad u naredbenom retku ima teksta, razmaknica vjerojatno upisuje razmak (nije izmjereno).
 
+## Iz JAWS projekta: kartice, konačno (Gordan, 2026-12-07; zamjenjuje odlomak niže)
+
+Načelo: kartica predstavlja putanju, a ne stavku u fokusu, pa se stavka nakon radnji s karticama ne govori (JAWS ju je govorio nedosljedno, stavku u fokusu ili prvu).
+- Ctrl+1..9, Ctrl+Tab, Ctrl+Shift+Tab: "Kartica 2" (i "zaključana"); dvaput brzo Ctrl+broj: "Kartica 2" i puna putanja.
+- Alt+Shift+T: "Kartica 2 od 3", "zaključana", puna putanja; dvaput brzo izbornik kartica (cm_DirTabsShowMenu). S jednom karticom TC nema traku ni izbornik: dvaput brzo kaže "Nije dostupno".
+- Otvaranje (Ctrl+T, Ctrl+strelica gore, izbornik): "Otvorena kartica, 3 od 3" (i "zaključana"), bez stavke.
+- Zatvaranje (Ctrl+W, izbornik): "Kartica 5 zatvorena, Kartica 4 od 4", "zaključana", puna putanja. Broj zatvorene kartice je ona koja je bila otvorena pri zadnjoj provjeri; brojevi kartica obiju ploča pamte se i uspoređuju nakon tipki i pri povratku fokusa u ploču (promjene iz izbornika).
+- Druga ploča: "Otvorena/Zatvorena kartica u drugoj ploči".
+- Zaključana: TC crta "*" ispred imena kartice (MSAA ime kartice iz trake SysTabControl32).
+- Zamke: Ctrl+W zatvori karticu prije nego skripta vidi tipku, pa se polazni broj ne smije uzimati na pritisak; odmah nakon zatvaranja pretposljednje kartice traka je još vidljiva, a prazna ("Kartica 1 od 0").
+
+## Iz JAWS projekta: nova kartica (Gordan, 2026-12-07)
+
+Ctrl+strelica gore (mapa pod kursorom u novoj kartici) bila je u JAWS-u tiha. JAWS skripta sad nakon Ctrl+T i Ctrl+strelice gore usporedi broj kartica prije i poslije; ako je porastao, kaže TC-ovu riječ "Otvori novu karticu" (izbornik, M3001), putanju i stavku; inače ništa (npr. na datoteci). Gordan ne zna kako je u NVDA dodatku: izmjeriti i uskladiti. Također: nakon Ctrl+broja JAWS skripta kaže uvijek putanju pa stavku (prije je stavka ponekad izostala ili došla prva).
+
 ## Odluke 2026-11-28
 
 - Gumbi ">>": ime polja uz koje stoje i "pregledaj" (napravljeno; u atributima i Konfiguraciji nisu pregledavanje).
