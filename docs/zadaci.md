@@ -88,6 +88,14 @@ Načelo: kartica predstavlja putanju, a ne stavku u fokusu, pa se stavka nakon r
 - Zaključana: TC crta "*" ispred imena kartice (MSAA ime kartice iz trake SysTabControl32).
 - Zamke: Ctrl+W zatvori karticu prije nego skripta vidi tipku, pa se polazni broj ne smije uzimati na pritisak; odmah nakon zatvaranja pretposljednje kartice traka je još vidljiva, a prazna ("Kartica 1 od 0").
 
+## Iz JAWS projekta: popis kartica i povijest mapa (Gordan, 2026-12-08; u JAWS skripti napravljeno i provjereno uhom)
+
+- Pri otvaranju "Kartice" (Ctrl+Shift+A) ili "Povijest mapa" (Alt+strelica dolje), po tipki, umjesto NVDA-ova "popis"; poruke msgTcTabList, msgTcFolderHistory.
+- Na svakoj strelici stavka, i kad je ista kao prethodna (npr. tri kartice "c:"): TC tada ne mijenja ime prozora, pa nema obavijesti; govoriti na tipku.
+- Popis kartica: stavka i položaj u svojem dijelu ("c, 2 od 4"); na prelasku u zatvorene kartice TC-ov natpis "Nedavno zatvorene kartice" (zaseban redak, prvi u svojem dijelu), pri povratku "Kartice".
+- Povijest mapa: bez položaja (vidljivi su samo neki retci); gornji dio "Najčešće posjećene" (redak završava brojem posjeta), uz stavku i broj posjeta; donji "Nedavne". Poruke msgTcMostVisited, msgTcRecentFolders.
+- Izvedba u JAWS-u: istaknuti redak po drugoj boji pozadine u modelu ekrana, dijelovi po većem razmaku među retcima (39 prema 26 točaka). NVDA nema JAWS-ov model ekrana; izmjeriti što daje NVDA-ov displayModel.
+
 ## Iz JAWS projekta: nova kartica (Gordan, 2026-12-07)
 
 Ctrl+strelica gore (mapa pod kursorom u novoj kartici) bila je u JAWS-u tiha. JAWS skripta sad nakon Ctrl+T i Ctrl+strelice gore usporedi broj kartica prije i poslije; ako je porastao, kaže TC-ovu riječ "Otvori novu karticu" (izbornik, M3001), putanju i stavku; inače ništa (npr. na datoteci). Gordan ne zna kako je u NVDA dodatku: izmjeriti i uskladiti. Također: nakon Ctrl+broja JAWS skripta kaže uvijek putanju pa stavku (prije je stavka ponekad izostala ili došla prva).
