@@ -77,7 +77,7 @@ Gordan je u dužem radu s TC-om ocijenio da je dosadašnji Insert usporavao. Ist
 3. Razmaknica na neizračunatoj mapi: TC javi promjenu imena stavke (NameChange, novo ime je cijeli redak s "?" i tabulatorima, ručka prozora 0), a JAWS ga je izgovarao. Utišano: u ploči se promjena imena s tabulatorom ne izgovara; izgovara se samo "odabrano"/"nije odabrano" i ime. Izračunata veličina se više ne izgovara (Gordan: tišina; veličina je na Alt+1). U NVDA-u izmjeriti dolazi li isti događaj (nameChange) i izgovara li ga NVDA.
 4. Za priručnik oba čitača: razmaknica na mapi računa veličinu ako je to uključeno u TC-ovoj Konfiguraciji (Upravljanje, tvornički uključeno); kad u naredbenom retku ima teksta, razmaknica vjerojatno upisuje razmak (nije izmjereno).
 
-## Preneseno iz JAWS projekta u dodatak (2026-12-09), čeka veliki pregled uhom
+## Preneseno iz JAWS projekta u dodatak (2026-12-09), PROVJERENO UHOM 2026-12-09 (Gordan: "sve radi sad kako treba", s ispravcima iz 567cfd9: dvostruki Ctrl+broj, brzo traženje, vrpca s gumbima, kartica uz ime ploče)
 
 Napravljeno i izmjereno u Sandboxu (tests\faza3\54-57): kartice konačno (bb1fa2e), popis kartica i povijest mapa (e6af83a), Izaberi naredbu (03d2e42), TC-ovi tekstovi u hrvatskom prijevodu (4d53c81), "Razlika:" u pregledu usporedbe (4c1d15f). Nije preneseno jer nije bilo u bilješkama, a JAWS ga ima: uređivač vrpce s gumbima (TBUTTONCHANGEDLG: popis gumba i ikona; JAWS commit 3b99c3e) - provjeriti u velikom pregledu.
 
