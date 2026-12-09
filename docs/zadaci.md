@@ -57,6 +57,10 @@ Stanje 2026-11-26.
 
 Alt+Shift+P kaže "Lijeva ploča, <putanja>" / "Desna ploča, <putanja>" (strana iz WM_USER+50 kao broj, riječi dodatka u prijevodu); dvaput kopira putanju. Alt+Shift+A ukinut (sad ide TC-u, koji otvara izbornik Podešavanje). Gotovo i izmjereno (tests\faza3\51). ZA JAWS (prijenos na kraju): isto, Alt+Shift+A ukinuti.
 
+## Ideja: hrvatski prijevod TC-a (Gordan, 2026-12-09, samo ideja)
+
+TC-ov hr prijevod je loš (npr. "Rad sa datotekama", miješanje izraza). Obujam: WCMD_HR.LNG 2.126 nizova (~9.300 riječi), WCMD_HR.INC 579 (~2.500), WCMD_HR.MNU 109 (~440); engleski je ugrađen u program, pa bi se uređivao postojeći hr uz njemački ili drugi jezik kao provjeru. Gordan bi prije toga provjerio s Ghislerom (da prijevod bude globalno koristan). Nakon toga uskladiti TC-ove riječi u oba projekta. Otom potom.
+
 ## Za sljedeću verziju (Gordan, 2026-12-06)
 
 - Uređivač vlastitih stupaca (TCustomColumnForm, tests\faza3\50): po stupcu naslov, širina, sadržaj polja, poravnanje, "+"; Tab dolazi samo do širine i klizača. Ideja: tipke dodatka za kretanje po stupcima i poljima (prvo izmjeriti može li dodatak dati fokus tim kontrolama), Alt+Shift+V pregled pogleda kao tablica. U README i pomoći kao poznato ograničenje. Isto u JAWS skripti (ondje možda dodatni kursori i radnje na prečac; gumb "+" ondje je već bio zabilježen kao nečitljiv).
