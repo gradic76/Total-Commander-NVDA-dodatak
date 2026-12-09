@@ -46,6 +46,9 @@ _GET_COMMAND_LINE = 20  # WM_USER+50: the command line combo box (measured 2026-
 _NOT_BROWSE_ROOTS = ("TATTRIBDLG",)
 
 
+_TOUCH_GAP = 4  # a button "touching" the field on its left: at most this many pixels between
+
+
 def _rect(hwnd):
 	r = wintypes.RECT()
 	ctypes.windll.user32.GetWindowRect(hwnd, ctypes.byref(r))
@@ -350,6 +353,14 @@ def _layoutLabel(obj, hwnd, cls, root, text):
 			target = parent
 	elif cls == "Button" and text not in ("", "+"):
 		return ""
+	if cls == "Button" and not text and not _childWindows(hwnd):
+		field = _fieldBefore(hwnd)
+		if field and winUser.getClassName(field) == "Edit" and _rect(hwnd).left - _rect(field).right <= _TOUCH_GAP:
+			# The picture button touching a Command field (Start menu, button bar) opens TC's
+			# Choose command dialog, but has no name (JAWS script, 2026-12-09; measured here
+			# 2026-12-09: NVDA said only "button"). TC's own title of that dialog.
+			# Translators: the picture button beside a Command field; TC's title of the dialog it opens.
+			return _("Choose command")
 	if cls == "LCLComboBox" and _TIME_FORMAT.search(obj.value or ""):
 		# Configuration, Columns: the time format box ("hh:mm") beside an unrelated check box
 		# (JAWS script, 2026-11-25).

@@ -36,6 +36,7 @@ from .labels import *  # noqa: F401,F403
 from .review import *  # noqa: F401,F403
 from .sysinfo import *  # noqa: F401,F403
 from .tabs import *  # noqa: F401,F403
+from .cmdselect import *  # noqa: F401,F403
 from .history import describe as describeHistory, partName as historyPartName, title as historyTitle
 from .history import FOLDERS as HISTORY_FOLDERS, TABS as HISTORY_TABS
 
@@ -194,6 +195,9 @@ class AppModule(appModuleHandler.AppModule):
 			return
 		if obj.windowClassName == _HISTORY_CLASS and isinstance(obj, IAccessible) and obj.IAccessibleChildID == 0:
 			clsList.insert(0, HistoryList)
+			return
+		if isCmdSelectItem(obj):
+			clsList.insert(0, CmdSelectItem)
 			return
 		if isinstance(obj, IAccessible) and obj.role == controlTypes.Role.COMBOBOX and isColorBox(obj):
 			clsList.insert(0, ColorBox)

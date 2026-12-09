@@ -95,6 +95,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 - TC-ovi podaci su samo iscrtani, a Tab do njih ne dolazi (Gordan 2026-11-29: nečitljivo; NVDA-ov pregled zaslona daje vrijednosti bez natpisa). Dodatak čita podatke odabrane kartice pri otvaranju i pri svakoj promjeni kartice, redak po redak ("Ugrađeno RAM-a: 4.094 MB"); prazan podatak "prazno". Fokus se ne pomiče.
 - Alt+Shift+V: podaci odabrane kartice u virtualnom prozoru (kartica kao naslov, grupe kao podnaslovi).
 
+## Izaberi naredbu (2026-12-09, isto u JAWS skripti)
+
+- Gumb sa slikom uz polje Naredba (izbornik Start, gumbna traka) TC nije imenovao; dodatak ga zove TC-ovim naslovom dijaloga koji otvara, "Izaberi naredbu" (prepoznaje se po polju za uređivanje koje ga dodiruje slijeva).
+- U dijalogu popisi Kategorija i Naredba: stavka jednom (NVDA ju je na ulasku u popis govorio dvaput), s položajem; naredba kao "cm_LeftShort, Lijevo: Samo imena datoteka", bez TC-ova internog broja; na rubu popisa zvuk. NVDA, za razliku od JAWS-a, ovdje nije gubio fokus.
+
 ## Konfiguracija i drugi TC-ovi dijalozi
 
 - Polja, odabirni okviri i gumbi bez imena dobivaju natpis po položaju (opće pravilo, kao u JAWS-u): potvrdni okvir ili iscrtani tekst lijevo u istom retku, inače natpis neposredno iznad, inače ime grupe. Npr. "Ograniči širinu zaglavlja kartice na: uređivanje 32", "Automatski nastavi prijenos... za: uređivanje 30" (TC je davao samo "s"), "Veličina ikona 32x32". Tekst popisa stranica i drugih polja ne uzima se kao natpis.

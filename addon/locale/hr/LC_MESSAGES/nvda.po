@@ -60,6 +60,10 @@ msgstr "Nedavne"
 msgid "Folder history"
 msgstr "Povijest mapa"
 
+#. Translators: the picture button beside a Command field; TC's title of the dialog it opens.
+msgid "Choose command"
+msgstr "Izaberi naredbu"
+
 #. Translators: a folder tab after switching to it, e.g. "Tab 2".
 msgid "Tab {number}"
 msgstr "Kartica {number}"

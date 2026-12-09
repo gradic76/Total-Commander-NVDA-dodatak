@@ -1,0 +1,19 @@
+# Choose command (TCmdSelForm): the named picture button, then the dialog: categories, commands, Tab, filter.
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(700)
+! Start-Sleep 3
+{TAB} @800
+{TAB} @1000  # picture button
+{ENTER} @3000
+! [Tc]::Fg() | Select-Object -First 16
+{DOWN} @1200
+{DOWN} @1200
+{DOWN} @1200
+{TAB} @1200
+{DOWN} @1200
+{DOWN} @1200
+{TAB} @1200
+{TAB} @1200
+{TAB} @1200
+{ESC} @1500
+{ESC} @1500

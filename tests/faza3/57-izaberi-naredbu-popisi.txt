@@ -1,0 +1,22 @@
+# Choose command (TCmdSelForm): categories and commands lists, false focus on refilling (JAWS lost the focus).
+! Add-Type -Path C:\app\tc.cs
+! [Tc]::Cmd(700)
+! Start-Sleep 3
+{TAB} @800
+{TAB} @1000
+{ENTER} @3000
+{TAB} @900
+{TAB} @900
+{TAB} @1200  # Kategorija
+{DOWN} @1200
+{DOWN} @1200
+{DOWN} @1200
+{UP} @1200
+{TAB} @1200  # Naredba
+{DOWN} @1200
+{DOWN} @1200
+{END} @1200
+{DOWN} @1200
+{TAB} @1200
+{ESC} @1500
+{ESC} @1500
