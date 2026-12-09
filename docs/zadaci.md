@@ -88,6 +88,10 @@ Načelo: kartica predstavlja putanju, a ne stavku u fokusu, pa se stavka nakon r
 - Zaključana: TC crta "*" ispred imena kartice (MSAA ime kartice iz trake SysTabControl32).
 - Zamke: Ctrl+W zatvori karticu prije nego skripta vidi tipku, pa se polazni broj ne smije uzimati na pritisak; odmah nakon zatvaranja pretposljednje kartice traka je još vidljiva, a prazna ("Kartica 1 od 0").
 
+## Iz JAWS projekta: Izaberi naredbu (2026-12-09)
+
+Dijalog Izaberi naredbu (TCmdSelForm; gumb sa slikom bez imena uz polje Naredba u izborniku Start, gumbnoj traci i sl.): pri svakoj promjeni kategorije TC puni popis naredbi i šalje lažni događaj fokusa za njega, a Windows-fokus ostaje u kategorijama. JAWS je zbog toga "gubio fokus"; u JAWS skripti riješeno (lažni događaj se zanemaruje, stavku i položaj kaže skripta). Izmjeriti radi li NVDA isto. Gumbu sa slikom dati ime (oba čitača, ista riječ).
+
 ## Iz JAWS projekta: popis kartica i povijest mapa (Gordan, 2026-12-08; u JAWS skripti napravljeno i provjereno uhom)
 
 - Pri otvaranju "Kartice" (Ctrl+Shift+A) ili "Povijest mapa" (Alt+strelica dolje), po tipki, umjesto NVDA-ova "popis"; poruke msgTcTabList, msgTcFolderHistory.
