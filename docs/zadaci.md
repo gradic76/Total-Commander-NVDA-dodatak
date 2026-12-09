@@ -118,3 +118,7 @@ Ctrl+strelica gore (mapa pod kursorom u novoj kartici) bila je u JAWS-u tiha. JA
 5. Faza 4: Konfiguracija (natpisi po položaju, boje, format vremena; nalazi iz JAWS projekta).
 6. Faza 5: pomoć (cjelovita), prijevodi na ostale jezike, pakiranje .nvda-addon, objava.
 7. WM_USER+50 prema povišenom TC-u na Gordanovu računalu (TC sada ne radi povišen).
+
+## Iz JAWS projekta: tekstovi prema TC-ovim jezičnim datotekama (Gordan, 2026-12-09)
+
+Pravilo za oba čitača: naša poruka koja ponavlja TC-ov tekst uzima ga iz TC-a u svakom jeziku (WCMD_<jezik>.MNU, .LNG, .INC). U JAWS skripti promijenjeno: gumbi Prikaži u usklađivanju mapa sad govore TC-ove opise (LNG 1316 "Datoteke za kopiranje s lijeva na desno", 1317 "Jednake datoteke", 1353 "Različite datoteke", 1318 "Datoteke za kopiranje s desna na lijevo", 1319 "Datoteke koje postoje na obje strane", 1320 "Datoteke koje postoje samo na jednoj strani"); hr "Vrpca s gumbima", "Okomita vrpca s gumbima", "Brzo traženje", "Brzi pregled u panelu", "Pokaži tekstni kursor". Uskladiti prijevode NVDA dodatka (locale) prema istim izvorima; pojedinosti u JAWS projektu, docs\zadaci.md.
