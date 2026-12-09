@@ -29,8 +29,44 @@ msgid "Switches to the folder tab with that number in the active panel"
 msgstr "Prelazi na karticu mape s tim brojem u aktivnoj ploči"
 
 #. Translators: input help for Alt+Shift+T in Total Commander's main window.
-msgid "Opens the menu of the folder tabs (duplicate, rename, lock, save, load, recently closed)"
-msgstr "Otvara izbornik kartica mapa (udvostruči, preimenuj, zaključaj, spremi, učitaj, nedavno zatvorene)"
+msgid "Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"
+msgstr "Kaže karticu mape aktivne ploče i njezinu putanju; pritisnuto dvaput brzo, otvara izbornik kartica mapa"
+
+#. Translators: input help for Ctrl+Tab and Ctrl+Shift+Tab in Total Commander's main window.
+msgid "Switches to the next or previous folder tab, as Total Commander does, and says its number"
+msgstr "Prelazi na sljedeću ili prethodnu karticu mape, kao Total Commander, i kaže njezin broj"
+
+#. Translators: input help for Ctrl+T, Ctrl+Up Arrow and Ctrl+W in Total Commander's main window.
+msgid "Opens or closes a folder tab, as Total Commander does, and says which one"
+msgstr "Otvara ili zatvara karticu mape, kao Total Commander, i kaže koju"
+
+#. Translators: a folder tab after switching to it, e.g. "Tab 2".
+msgid "Tab {number}"
+msgstr "Kartica {number}"
+
+#. Translators: a folder tab and the number of tabs, e.g. "Tab 2 of 3".
+msgid "Tab {number} of {count}"
+msgstr "Kartica {number} od {count}"
+
+#. Translators: a folder tab just opened, e.g. "Opened tab, 3 of 3".
+msgid "Opened tab, {number} of {count}"
+msgstr "Otvorena kartica, {number} od {count}"
+
+#. Translators: a folder tab just closed, e.g. "Tab 5 closed".
+msgid "Tab {number} closed"
+msgstr "Kartica {number} zatvorena"
+
+#. Translators: said after a locked folder tab (TC marks it with "*").
+msgid "locked"
+msgstr "zaključana"
+
+#. Translators: a folder tab was opened in the inactive panel (e.g. from the tab menu).
+msgid "Opened tab in the other panel"
+msgstr "Otvorena kartica u drugoj ploči"
+
+#. Translators: a folder tab was closed in the inactive panel.
+msgid "Closed tab in the other panel"
+msgstr "Zatvorena kartica u drugoj ploči"
 
 #. Translators: the active panel in Alt+Shift+P, before its path.
 msgid "Left panel"
@@ -98,10 +134,6 @@ msgstr "Nesortirano"
 #. Translators: TC's command, said after Ctrl+Q.
 msgid "Quick View Panel"
 msgstr "Brzi pregled u ploči"
-
-#. Translators: TC's command, said after Ctrl+T.
-msgid "New Folder Tab"
-msgstr "Otvori novu karticu"
 
 #. Translators: TC's filter, said after Ctrl+F10.
 msgid "All Files"

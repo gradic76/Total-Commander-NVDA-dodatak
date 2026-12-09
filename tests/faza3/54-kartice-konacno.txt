@@ -1,0 +1,30 @@
+# Folder tabs, final speech (author 2026-12-07, as the JAWS script): numbers, locked, open, close, other panel.
+! Add-Type -Path C:\app\tc.cs
+^t @1500  # open: 2 of 2
+{HOME} @700
+{DOWN} @700
+{ENTER} @1500  # into Mapa A
+^t @1500  # open: 3 of 3
+^1 @1500  # Tab 1
+^1 @150
+^1 @1500  # twice: Tab 1 and path
+^{TAB} @1500  # Tab 2
+^+{TAB} @1500  # Tab 1
+%+t @1500  # Tab 1 of 3, path
+%+t @150
+%+t @2000  # twice: menu
+{DOWN} @600
+{DOWN} @600
+{DOWN} @600  # Lock this tab
+{ENTER} @1500
+^2 @1500
+^1 @1500  # Tab 1, locked
+{HOME} @700
+{DOWN} @700
+^{UP} @1500  # Mapa A in a new tab in the background
+^3 @1500
+^w @2000  # close tab 3
+! [Tc]::Cmd(3027)
+! Start-Sleep 1
+{DOWN} @1500  # focus event: other panel
+^w @2000

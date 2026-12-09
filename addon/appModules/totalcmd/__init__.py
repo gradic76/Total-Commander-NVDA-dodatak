@@ -85,6 +85,10 @@ class AppModule(appModuleHandler.AppModule):
 		self._treePrevious = {}  # list window -> (path, child ID)
 		self._treeKey = None
 		self._viewQuietUntil = 0.0
+		# Folder tabs: the last known (count, active tab, locked) of each panel, and whether a tab
+		# key is being handled now.
+		self._tabMemory = {}
+		self._tabBusy = False
 		# The TC dialog whose painted question or summary was already said.
 		self._announcedDialog = None
 		# The progress window being reported periodically.
@@ -270,8 +274,6 @@ class AppModule(appModuleHandler.AppModule):
 			"f7": _("Unsorted"),
 			# Translators: TC's command, said after Ctrl+Q.
 			"q": _("Quick View Panel"),
-			# Translators: TC's command, said after Ctrl+T.
-			"t": _("New Folder Tab"),
 			# Translators: TC's filter, said after Ctrl+F10.
 			"f10": _("All Files"),
 			# Translators: TC's filter, said after Ctrl+F11.
@@ -285,7 +287,7 @@ class AppModule(appModuleHandler.AppModule):
 		gestures=(
 			"kb:control+f1", "kb:control+f2", "kb:control+shift+f1", "kb:control+shift+f2",
 			"kb:control+f8", "kb:control+shift+f8", "kb:control+f3", "kb:control+f4",
-			"kb:control+f5", "kb:control+f6", "kb:control+f7", "kb:control+q", "kb:control+t",
+			"kb:control+f5", "kb:control+f6", "kb:control+f7", "kb:control+q",
 			"kb:control+f10", "kb:control+f11",
 		),
 	)
@@ -403,28 +405,130 @@ class AppModule(appModuleHandler.AppModule):
 			return
 		number = int(gesture.mainKeyName)
 		main, panel = _activePanel(api.getForegroundObject().windowHandle)
-		count, current = panelTabs(main, panel)
+		count, current, locked = panelTabs(main, panel)
 		if panel is None or number > count:
 			ui.message(_("Not available"))
 			return
-		if number - 1 == current:
-			# Already there: TC changes nothing, so the path is said to confirm it.
-			ui.message(_panelPath(main, panel) or _("Not available"))
+		if scriptHandler.getLastScriptRepeatCount() == 1:
+			# Pressed twice: the tab and its whole path.
+			ui.message(f"{tabNumber(number, locked)}, {_panelPath(main, panel)}")
 			return
-		# The new folder is said by the panel itself, as after Ctrl+Tab.
-		tcCommand(main, CM_ACTIVATE_TAB_FIRST + number - 1)
+		if number - 1 == current:
+			ui.message(tabNumber(number, locked))
+			return
+		self._tabAction(main, panel, lambda: tcCommand(main, CM_ACTIVATE_TAB_FIRST + number - 1))
 
 	@script(
-		# Translators: input help for Alt+Shift+T in Total Commander's main window.
-		description=_("Opens the menu of the folder tabs (duplicate, rename, lock, save, load, recently closed)"),
-		gesture="kb:alt+shift+t",
+		# Translators: input help for Ctrl+Tab and Ctrl+Shift+Tab in Total Commander's main window.
+		description=_("Switches to the next or previous folder tab, as Total Commander does, and says its number"),
+		gestures=("kb:control+tab", "kb:control+shift+tab"),
 	)
-	def script_tabsMenu(self, gesture):
-		# TC opens this menu only with a right click on a tab (author, 2026-12-06).
+	def script_switchTab(self, gesture):
 		if not self._inMainWindow():
 			gesture.send()
 			return
-		tcCommand(api.getForegroundObject().windowHandle, CM_TABS_MENU)
+		main, panel = _activePanel(api.getForegroundObject().windowHandle)
+		if panel is None or panelTabs(main, panel)[0] < 2:
+			gesture.send()
+			return
+		self._tabAction(main, panel, gesture.send)
+
+	@script(
+		# Translators: input help for Ctrl+T, Ctrl+Up Arrow and Ctrl+W in Total Commander's main window.
+		description=_("Opens or closes a folder tab, as Total Commander does, and says which one"),
+		gestures=("kb:control+t", "kb:control+upArrow", "kb:control+w"),
+	)
+	def script_openCloseTab(self, gesture):
+		if not self._inMainWindow():
+			gesture.send()
+			return
+		main, panel = _activePanel(api.getForegroundObject().windowHandle)
+		if panel is None:
+			gesture.send()
+			return
+		self._tabAction(main, panel, gesture.send)
+
+	def _tabAction(self, main, panel, action):
+		"""Runs a tab key or command, keeps the panel quiet (a tab stands for a path: the item is
+		not said, author 2026-12-07) and says what happened to the tabs."""
+		before = panelTabs(main, panel)
+		self._tabBusy = True
+		self._viewQuietUntil = time.monotonic() + _VIEW_QUIET_SECONDS
+		action()
+		core.callLater(TAB_SETTLE_MS, self._tabReport, main, panel, before)
+
+	def _tabReport(self, main, panel, before):
+		self._tabBusy = False
+		if api.getForegroundObject().windowHandle != main:
+			# Another window came up (e.g. Ctrl+Tab set to open the list of tabs): it speaks itself.
+			self._rememberTabs(main)
+			return
+		text = self._tabChange(main, panel, before, panelTabs(main, panel))
+		self._rememberTabs(main)
+		if text:
+			ui.message(text)
+
+	def _tabChange(self, main, panel, before, after):
+		"""What is said for a change of the tabs of the active panel; "" when nothing changed."""
+		(oldCount, oldCurrent, _oldLocked), (count, current, locked) = before, after
+		if count > oldCount:
+			# In the foreground the new tab is the active one; in the background (Ctrl+Up) TC puts
+			# it at the end. Its own lock, not the active tab's (measured 2026-12-09).
+			number = current + 1 if current != oldCurrent else count
+			return tabOpened(number, count, isTabLocked(main, panel, number - 1))
+		if count < oldCount:
+			return f"{tabClosed(oldCurrent + 1)}, {tabPosition(current + 1, count, locked)}, {_panelPath(main, panel)}"
+		if current != oldCurrent:
+			return tabNumber(current + 1, locked)
+		return ""
+
+	def _rememberTabs(self, main):
+		self._tabMemory = {(main, p): panelTabs(main, p) for p in (0, 1)}
+
+	def _checkTabs(self, main):
+		"""When the focus comes back to a panel: tabs opened or closed meanwhile, from the tab
+		menu or in the other panel (JAWS script, 2026-12-07)."""
+		if self._tabBusy or not _user32.IsWindow(main):
+			return
+		_main, active = _activePanel(main)
+		texts = []
+		for p in (0, 1):
+			old = self._tabMemory.get((main, p))
+			new = panelTabs(main, p)
+			if old is None or old[0] == new[0]:
+				continue
+			if p == active:
+				texts.append(self._tabChange(main, p, old, new))
+			else:
+				texts.append(otherPanelChange(new[0] > old[0]))
+		self._rememberTabs(main)
+		text = ", ".join(t for t in texts if t)
+		if text:
+			ui.message(text)
+
+	@script(
+		# Translators: input help for Alt+Shift+T in Total Commander's main window.
+		description=_("Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"),
+		gesture="kb:alt+shift+t",
+	)
+	def script_tabsMenu(self, gesture):
+		# TC opens the tab menu only with a right click on a tab (author, 2026-12-06/07).
+		if not self._inMainWindow():
+			gesture.send()
+			return
+		main, panel = _activePanel(api.getForegroundObject().windowHandle)
+		if panel is None:
+			ui.message(_("Not available"))
+			return
+		count, current, locked = panelTabs(main, panel)
+		if scriptHandler.getLastScriptRepeatCount() == 1:
+			# With one tab TC has neither the tab header nor its menu.
+			if count < 2:
+				ui.message(_("Not available"))
+				return
+			tcCommand(main, CM_TABS_MENU)
+			return
+		ui.message(f"{tabPosition(current + 1, count, locked)}, {_panelPath(main, panel)}")
 
 	@script(
 		# Translators: input help for NVDA+End in Total Commander's main window.
@@ -468,6 +572,8 @@ class AppModule(appModuleHandler.AppModule):
 					core.callLater(_DIALOG_RETRY_MS, self._introLater, root, cls)
 		elif cls == _MAIN_CLASS:
 			self._announcedDialog = None
+			# Tabs opened or closed meanwhile (tab menu, the other panel), said on coming back.
+			core.callLater(TAB_SETTLE_MS, self._checkTabs, root)
 		if cls.startswith(_PROGRESS_PREFIX) and self._progressWindow != root:
 			self._progressWindow = root
 			core.callLater(_PROGRESS_INTERVAL_MS, self._progressReport, root)
