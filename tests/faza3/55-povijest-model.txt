@@ -1,0 +1,35 @@
+# History window as in the JAWS script: title by key, item on every arrow, position and parts; folder history with visits.
+! Add-Type -Path C:\app\tc.cs
+^t @1200
+^t @1200
+^t @1200
+^w @1500  # one closed tab
+^+a @2000  # list of tabs
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{UP} @900
+{UP} @900
+NVDA+%+d @1500
+{ESC} @1500
+{HOME} @700
+{DOWN} @700
+{ENTER} @1200
+{BACKSPACE} @1200
+{DOWN} @700
+{ENTER} @1200
+{BACKSPACE} @1200
+{UP} @700
+{ENTER} @1200
+{BACKSPACE} @1200
+%{DOWN} @2000  # folder history
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+NVDA+%+d @1500
+{ESC} @1500

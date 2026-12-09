@@ -36,6 +36,8 @@ from .labels import *  # noqa: F401,F403
 from .review import *  # noqa: F401,F403
 from .sysinfo import *  # noqa: F401,F403
 from .tabs import *  # noqa: F401,F403
+from .history import describe as describeHistory, partName as historyPartName, title as historyTitle
+from .history import FOLDERS as HISTORY_FOLDERS, TABS as HISTORY_TABS
 
 
 class MainWindow(IAccessible):
@@ -55,16 +57,53 @@ _HISTORY_CLASS = "THistoryForm"  # folder history (Alt+Down) and the list of tab
 
 
 class HistoryList(IAccessible):
-	"""TC's history window: its title is TC's internal "PathSelForm" and its role a pane
-	(measured 2026-12-06); it is a list of folders or tabs, so NVDA's word for a list, no name."""
+	"""TC's history window, the list of tabs or the folder history: its title is TC's internal
+	"PathSelForm" and its role a pane (measured 2026-12-06). Named by the key that opened it, and
+	every arrow says the item (see history.py)."""
+
+	_HISTORY_RETRY_MS = 100
+	_HISTORY_RETRIES = 5
 
 	def _get_name(self):
-		# TC reports the chosen item as the window's new name; only the caption itself is hidden.
+		# TC reports the chosen item as the window's new name; the caption is replaced.
 		name = super()._get_name() or ""
-		return "" if name == winUser.getWindowText(self.windowHandle) else name
+		if name == winUser.getWindowText(self.windowHandle):
+			return historyTitle(self.appModule._historyKind)
+		return name
 
 	def _get_role(self):
 		return controlTypes.Role.LIST
+
+	def event_nameChange(self):
+		# Said on the key instead: TC does not report an item equal to the one before.
+		pass
+
+	@script(gestures=(
+		"kb:upArrow", "kb:downArrow", "kb:home", "kb:end", "kb:pageUp", "kb:pageDown",
+	))
+	def script_moveInHistory(self, gesture):
+		gesture.send()
+		core.callLater(self._HISTORY_RETRY_MS, self._reportHistoryItem, 0)
+
+	def _reportHistoryItem(self, tries):
+		app = self.appModule
+		item = super()._get_name() or ""
+		if item == winUser.getWindowText(self.windowHandle):
+			item = ""
+		described = describeHistory(self.windowHandle, app._historyKind, item)
+		if described is None and tries < self._HISTORY_RETRIES:
+			# The highlighted line is not painted yet (JAWS script: up to five tenths).
+			core.callLater(self._HISTORY_RETRY_MS, self._reportHistoryItem, tries + 1)
+			return
+		text, part = described if described else (item, app._historyPart)
+		if part != app._historyPart:
+			name = historyPartName(self.windowHandle, app._historyKind, part)
+			# On TC's caption line the caption is the item itself: said once.
+			if name and name != text:
+				text = f"{name}, {text}"
+			app._historyPart = part
+		if text:
+			ui.message(text)
 
 
 class AppModule(appModuleHandler.AppModule):
@@ -89,6 +128,9 @@ class AppModule(appModuleHandler.AppModule):
 		# key is being handled now.
 		self._tabMemory = {}
 		self._tabBusy = False
+		# The history window: which list the last key opened, and the part of it last said.
+		self._historyKind = None
+		self._historyPart = 0
 		# The TC dialog whose painted question or summary was already said.
 		self._announcedDialog = None
 		# The progress window being reported periodically.
@@ -506,6 +548,15 @@ class AppModule(appModuleHandler.AppModule):
 		if text:
 			ui.message(text)
 
+	@script(gestures=("kb:control+shift+a", "kb:alt+downArrow"))
+	def script_openHistory(self, gesture):
+		# TC's own keys for the list of tabs and the folder history: the key names the list
+		# (author, 2026-12-08), since the window's caption is TC's internal "PathSelForm".
+		if self._inMainWindow():
+			self._historyKind = HISTORY_TABS if gesture.mainKeyName == "a" else HISTORY_FOLDERS
+			self._historyPart = 0
+		gesture.send()
+
 	@script(
 		# Translators: input help for Alt+Shift+T in Total Commander's main window.
 		description=_("Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"),
@@ -572,6 +623,7 @@ class AppModule(appModuleHandler.AppModule):
 					core.callLater(_DIALOG_RETRY_MS, self._introLater, root, cls)
 		elif cls == _MAIN_CLASS:
 			self._announcedDialog = None
+			self._historyKind = None
 			# Tabs opened or closed meanwhile (tab menu, the other panel), said on coming back.
 			core.callLater(TAB_SETTLE_MS, self._checkTabs, root)
 		if cls.startswith(_PROGRESS_PREFIX) and self._progressWindow != root:

@@ -40,6 +40,26 @@ msgstr "Prelazi na sljedeću ili prethodnu karticu mape, kao Total Commander, i 
 msgid "Opens or closes a folder tab, as Total Commander does, and says which one"
 msgstr "Otvara ili zatvara karticu mape, kao Total Commander, i kaže koju"
 
+#. Translators: an item and its position in its part of the list, e.g. "lijevo, 2 of 4".
+msgid "{item}, {number} of {count}"
+msgstr "{item}, {number} od {count}"
+
+#. Translators: the list of tabs (Ctrl+Shift+A), its open tabs.
+msgid "Tabs"
+msgstr "Kartice"
+
+#. Translators: the upper part of the folder history (Alt+Down Arrow).
+msgid "Most visited"
+msgstr "Najčešće posjećene"
+
+#. Translators: the lower part of the folder history.
+msgid "Recent"
+msgstr "Nedavne"
+
+#. Translators: the folder history (Alt+Down Arrow), said on opening it.
+msgid "Folder history"
+msgstr "Povijest mapa"
+
 #. Translators: a folder tab after switching to it, e.g. "Tab 2".
 msgid "Tab {number}"
 msgstr "Kartica {number}"
