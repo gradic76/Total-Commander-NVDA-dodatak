@@ -250,8 +250,8 @@ def _changes(leftText, rightText):
 	if not parts:
 		# Translators: a row TC marks although its words and signs are the same.
 		parts.append(_("spaces only"))
-	# Translators: the changes within a row, e.g. "Changed: brod, to: nova rijec".
-	return _("Changed: {changes}").format(changes="; ".join(parts))
+	# Translators: the differences within a row, e.g. "Difference: brod, to: nova rijec" (author, 2026-12-09: "Difference", not "Changed", as in the JAWS script).
+	return _("Difference: {changes}").format(changes="; ".join(parts))
 
 
 def _showReview(collector):

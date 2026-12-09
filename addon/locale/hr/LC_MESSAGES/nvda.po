@@ -430,9 +430,9 @@ msgstr "samo lijevo: {words}"
 msgid "spaces only"
 msgstr "samo razmaci"
 
-#. Translators: the changes within a row, e.g. "Changed: brod, to: nova rijec".
-msgid "Changed: {changes}"
-msgstr "Promijenjeno: {changes}"
+#. Translators: the differences within a row, e.g. "Difference: brod, to: nova rijec".
+msgid "Difference: {changes}"
+msgstr "Razlika: {changes}"
 
 #. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
 msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
