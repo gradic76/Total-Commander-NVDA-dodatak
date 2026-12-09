@@ -44,11 +44,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 ## Male kontrole
 
-- Brza pretraga (slovo u ploči): "Brza pretraga", bez TC-ova internog naslova "QUICKSEARCH".
+- Brzo traženje (slovo u ploči): "Brzo traženje", bez TC-ova internog naslova "QUICKSEARCH".
 - Kartice mapa (Gordan 2026-12-07, isto u JAWS skripti): kartica predstavlja putanju, pa se nakon radnji s karticama stavka ne govori. Ctrl+1 do Ctrl+9 (dodatak šalje TC-ovu naredbu; TC-ove postavke se ne diraju), Ctrl+Tab, Ctrl+Shift+Tab: "Kartica 2" (i "zaključana", po TC-ovoj zvjezdici u imenu kartice); Ctrl+broj dvaput brzo: i putanja; kartice kojih nema "Nije dostupno". Alt+Shift+T: "Kartica 2 od 3" i putanja; dvaput brzo izbornik kartica (TC ga inače otvara samo desnim klikom; s jednom karticom "Nije dostupno"). Ctrl+T, Ctrl+strelica gore: "Otvorena kartica, 3 od 3". Ctrl+W: "Kartica 3 zatvorena, Kartica 3 od 3" i putanja. Promjene iz izbornika kartica i u drugoj ploči kažu se pri povratku u ploču ("Otvorena kartica u drugoj ploči"). Broj kartica i aktivna kartica čitaju se iz TC-ove trake kartica (standardna Windowsova kontrola). TC-ova tipka Ctrl+Shift+A: popis kartica.
 - Popis kartica (Ctrl+Shift+A) i povijest mapa (Alt+strelica dolje), isto u JAWS skripti (Gordan 2026-12-08): pri otvaranju "Kartice" ili "Povijest mapa" po tipki, umjesto TC-ova internog naslova "PathSelForm"; na svakoj strelici stavka, i kad je ista kao prethodna (TC tada ne javlja promjenu). Popis kartica: stavka i položaj u svojem dijelu ("lijevo, 2 od 3"); na ulasku u zatvorene kartice TC-ov natpis "Nedavno zatvorene kartice", pri povratku "Kartice". Povijest mapa: bez položaja; najčešće posjećene s brojem posjeta ("C:\app\proba\lijevo\, 2"), na ulasku u ostatak "Nedavne". Istaknuti redak i dijelovi čitaju se iz NVDA-ova modela prikaza (druga boja pozadine, veći razmak među dijelovima), uz ponovno iscrtavanje popisa.
 - Naredbeni redak: "Naredbeni redak"; s otvorenom povijesti (Alt+F8): "Povijest naredbenog retka".
-- Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Traka s tipkama" ili "Okomita traka s tipkama"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)
+- Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Vrpca s gumbima" ili "Okomita vrpca s gumbima"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)
 
 ## Dijalozi
 
@@ -63,7 +63,7 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 - Naslov kratko: "Lister, citaj.txt" (mapa se zna iz ploče). Isto nakon N i P (sljedeća i prethodna datoteka).
 - Tipke 1 do 8 kažu način prikaza TC-ovim riječima ("Samo tekst", "Binarno (fiksna duljina retka)", "Heksadecimalno"...).
-- F2 (ponovno učitavanje): kratki zvuk. F6: "Tekstni kursor uključeno/isključeno"; strelice čitaju tekst samo dok je uključen. F11: "Uvećani prozor", Alt+Enter: "Cijeli zaslon", s uključeno ili isključeno.
+- F2 (ponovno učitavanje): kratki zvuk. F6: "Pokaži tekstni kursor uključeno/isključeno"; strelice čitaju tekst samo dok je uključen. F11: "Uvećani prozor", Alt+Enter: "Cijeli zaslon", s uključeno ili isključeno.
 - NVDA+End: položaj u datoteci u postocima. (JAWS: Insert+Page Down.)
 - Strelice, Ctrl+strelice, Home, End, Ctrl+Home i Ctrl+End čita NVDA sam. Traženje (F7) pročita redak s pronađenim.
 - Nije izmjereno: čitaj sve (NVDA+strelica dolje). U Sandboxu stane nakon prvog retka, vjerojatno jer nijemi sintetizator ne javlja dokle je stigao; treba provjeriti uhom. Veličina slova (plus, minus) još nije vezana: NVDA tipku plus imenuje prema rasporedu tipkovnice, pa se veže na Gordanovoj tipkovnici.
@@ -94,6 +94,10 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 - TC-ovi podaci su samo iscrtani, a Tab do njih ne dolazi (Gordan 2026-11-29: nečitljivo; NVDA-ov pregled zaslona daje vrijednosti bez natpisa). Dodatak čita podatke odabrane kartice pri otvaranju i pri svakoj promjeni kartice, redak po redak ("Ugrađeno RAM-a: 4.094 MB"); prazan podatak "prazno". Fokus se ne pomiče.
 - Alt+Shift+V: podaci odabrane kartice u virtualnom prozoru (kartica kao naslov, grupe kao podnaslovi).
+
+## TC-ovi tekstovi (2026-12-09, isto u JAWS skripti)
+
+- Pravilo: poruka dodatka koja ponavlja TC-ov tekst preuzima ga iz TC-ovih jezičnih datoteka (WCMD_<jezik>.MNU, .LNG, .INC). Usklađeno: "Brzi pregled u panelu", "Brzo traženje", "Vrpca s gumbima", "Okomita vrpca s gumbima", "Pokaži tekstni kursor", "Izaberi naredbu" i gumbi Prikaži u usklađivanju mapa ("Datoteke za kopiranje s lijeva na desno", "Jednake datoteke", "Različite datoteke", "Datoteke za kopiranje s desna na lijevo", "Datoteke koje postoje na obje strane", "Datoteke koje postoje samo na jednoj strani"). Za ostale jezike isto pri prijevodu.
 
 ## Izaberi naredbu (2026-12-09, isto u JAWS skripti)
 

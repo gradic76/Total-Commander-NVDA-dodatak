@@ -157,7 +157,7 @@ msgstr "Nesortirano"
 
 #. Translators: TC's command, said after Ctrl+Q.
 msgid "Quick View Panel"
-msgstr "Brzi pregled u ploči"
+msgstr "Brzi pregled u panelu"
 
 #. Translators: TC's filter, said after Ctrl+F10.
 msgid "All Files"
@@ -234,7 +234,7 @@ msgstr "Pretpregled u Eksploreru"
 
 #. Translators: Lister's command (F6), TC's menu word; followed by NVDA's on or off.
 msgid "Show text cursor"
-msgstr "Tekstni kursor"
+msgstr "Pokaži tekstni kursor"
 
 #. Translators: Lister's maximized window (F11); followed by NVDA's on or off.
 msgid "Maximized window"
@@ -278,27 +278,27 @@ msgstr "zdesna nalijevo"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+L: TC's Show button.
 msgid "show left to right"
-msgstr "prikaži slijeva nadesno"
+msgstr "Datoteke za kopiranje s lijeva na desno"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+E.
 msgid "show equal"
-msgstr "prikaži jednake"
+msgstr "Jednake datoteke"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+N.
 msgid "show different"
-msgstr "prikaži različite"
+msgstr "Različite datoteke"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+R.
 msgid "show right to left"
-msgstr "prikaži zdesna nalijevo"
+msgstr "Datoteke za kopiranje s desna na lijevo"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+D.
 msgid "show duplicates"
-msgstr "prikaži dvostruke"
+msgstr "Datoteke koje postoje na obje strane"
 
 #. Translators: Synchronize dirs, Ctrl+Shift+S.
 msgid "show singles"
-msgstr "prikaži jednostruke"
+msgstr "Datoteke koje postoje samo na jednoj strani"
 
 #. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
 msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
@@ -338,7 +338,7 @@ msgstr "Pregledaj"
 
 #. Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
 msgid "Quick search"
-msgstr "Brza pretraga"
+msgstr "Brzo traženje"
 
 #. Translators: TC's command line, JAWS script's word.
 msgid "Command line"
@@ -346,11 +346,11 @@ msgstr "Naredbeni redak"
 
 #. Translators: TC's vertical button bar, said on entering it (JAWS script's word).
 msgid "Vertical button bar"
-msgstr "Okomita traka s tipkama"
+msgstr "Okomita vrpca s gumbima"
 
 #. Translators: TC's button bar, said on entering it (JAWS script's word).
 msgid "Button bar"
-msgstr "Traka s tipkama"
+msgstr "Vrpca s gumbima"
 
 #. Translators: TC's command line history (Alt+F8), JAWS script's word.
 msgid "Command line history"
