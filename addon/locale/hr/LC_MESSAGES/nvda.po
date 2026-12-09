@@ -60,6 +60,14 @@ msgstr "Nedavne"
 msgid "Folder history"
 msgstr "Povijest mapa"
 
+#. Translators: a position in a list, e.g. "3 of 40" (an icon in the button bar editor).
+msgid "{number} of {count}"
+msgstr "{number} od {count}"
+
+#. Translators: an empty button (a gap) in the button bar editor.
+msgid "space"
+msgstr "razmak"
+
 #. Translators: the picture button beside a Command field; TC's title of the dialog it opens.
 msgid "Choose command"
 msgstr "Izaberi naredbu"

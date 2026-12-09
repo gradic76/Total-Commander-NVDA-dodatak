@@ -1,0 +1,18 @@
+# Quick search (letter in a panel) and the button bar editor (cm_ButtonConfig 498): what NVDA says.
+! Add-Type -Path C:\app\tc.cs
+c @2000  # quick search
+! [Tc]::Fg() | Select-Object -First 6
+{ESC} @1500
+! [Tc]::Cmd(498)
+! Start-Sleep 3
+! [Tc]::Fg() | Select-Object -First 30
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{DOWN} @900
+{DOWN} @900
+{DOWN} @900
+{TAB} @900
+{TAB} @900
+{DOWN} @900
+{ESC} @1500

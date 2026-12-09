@@ -44,8 +44,8 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 
 ## Male kontrole
 
-- Brzo traženje (slovo u ploči): "Brzo traženje", bez TC-ova internog naslova "QUICKSEARCH".
-- Kartice mapa (Gordan 2026-12-07, isto u JAWS skripti): kartica predstavlja putanju, pa se nakon radnji s karticama stavka ne govori. Ctrl+1 do Ctrl+9 (dodatak šalje TC-ovu naredbu; TC-ove postavke se ne diraju), Ctrl+Tab, Ctrl+Shift+Tab: "Kartica 2" (i "zaključana", po TC-ovoj zvjezdici u imenu kartice); Ctrl+broj dvaput brzo: i putanja; kartice kojih nema "Nije dostupno". Alt+Shift+T: "Kartica 2 od 3" i putanja; dvaput brzo izbornik kartica (TC ga inače otvara samo desnim klikom; s jednom karticom "Nije dostupno"). Ctrl+T, Ctrl+strelica gore: "Otvorena kartica, 3 od 3". Ctrl+W: "Kartica 3 zatvorena, Kartica 3 od 3" i putanja. Promjene iz izbornika kartica i u drugoj ploči kažu se pri povratku u ploču ("Otvorena kartica u drugoj ploči"). Broj kartica i aktivna kartica čitaju se iz TC-ove trake kartica (standardna Windowsova kontrola). TC-ova tipka Ctrl+Shift+A: popis kartica.
+- Brzo traženje (slovo u ploči): "Brzo traženje", bez TC-ova internog naslova "QUICKSEARCH" ("Quick Search") i praznog okna oko polja (2026-12-09).
+- Kartice mapa (Gordan 2026-12-07, isto u JAWS skripti): kartica predstavlja putanju, pa se nakon radnji s karticama stavka ne govori. Ctrl+1 do Ctrl+9 (dodatak šalje TC-ovu naredbu; TC-ove postavke se ne diraju), Ctrl+Tab, Ctrl+Shift+Tab: "Kartica 2" (i "zaključana", po TC-ovoj zvjezdici u imenu kartice); Ctrl+broj dvaput brzo: putanja (broj je rekao prvi pritisak); kartice kojih nema "Nije dostupno". Alt+Shift+T: "Kartica 2 od 3" i putanja; dvaput brzo izbornik kartica (TC ga inače otvara samo desnim klikom; s jednom karticom "Nije dostupno"). Ctrl+T, Ctrl+strelica gore: "Otvorena kartica, 3 od 3". Ctrl+W: "Kartica 3 zatvorena, Kartica 3 od 3" i putanja. Promjene iz izbornika kartica i u drugoj ploči kažu se pri povratku u ploču ("Otvorena kartica u drugoj ploči"). Broj kartica i aktivna kartica čitaju se iz TC-ove trake kartica (standardna Windowsova kontrola). TC-ova tipka Ctrl+Shift+A: popis kartica.
 - Popis kartica (Ctrl+Shift+A) i povijest mapa (Alt+strelica dolje), isto u JAWS skripti (Gordan 2026-12-08): pri otvaranju "Kartice" ili "Povijest mapa" po tipki, umjesto TC-ova internog naslova "PathSelForm"; na svakoj strelici stavka, i kad je ista kao prethodna (TC tada ne javlja promjenu). Popis kartica: stavka i položaj u svojem dijelu ("lijevo, 2 od 3"); na ulasku u zatvorene kartice TC-ov natpis "Nedavno zatvorene kartice", pri povratku "Kartice". Povijest mapa: bez položaja; najčešće posjećene s brojem posjeta ("C:\app\proba\lijevo\, 2"), na ulasku u ostatak "Nedavne". Istaknuti redak i dijelovi čitaju se iz NVDA-ova modela prikaza (druga boja pozadine, veći razmak među dijelovima), uz ponovno iscrtavanje popisa.
 - Naredbeni redak: "Naredbeni redak"; s otvorenom povijesti (Alt+F8): "Povijest naredbenog retka".
 - Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku "Vrpca s gumbima" ili "Okomita vrpca s gumbima"; gumbi su gumbi (NVDA je govorio "nepoznato"). (Natpisi kao u JAWS-u.)
@@ -98,6 +98,11 @@ Sve tipke mogu se promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total
 ## TC-ovi tekstovi (2026-12-09, isto u JAWS skripti)
 
 - Pravilo: poruka dodatka koja ponavlja TC-ov tekst preuzima ga iz TC-ovih jezičnih datoteka (WCMD_<jezik>.MNU, .LNG, .INC). Usklađeno: "Brzi pregled u panelu", "Brzo traženje", "Vrpca s gumbima", "Okomita vrpca s gumbima", "Pokaži tekstni kursor", "Izaberi naredbu" i gumbi Prikaži u usklađivanju mapa ("Datoteke za kopiranje s lijeva na desno", "Jednake datoteke", "Različite datoteke", "Datoteke za kopiranje s desna na lijevo", "Datoteke koje postoje na obje strane", "Datoteke koje postoje samo na jednoj strani"). Za ostale jezike isto pri prijevodu.
+
+## Promijeni vrpcu s gumbima (2026-12-09, isto u JAWS skripti)
+
+- Popis gumba i popis ikona su sličice bez teksta (NVDA je govorio "stavka popisa"). Gumb kaže svoj naputak (najniže polje dijaloga), inače naredbu (najviše polje), prazan gumb "razmak", pa položaj ("cm_srcshort, 3 od 26"); ikona samo položaj.
+- Prelazak između ploča Tabom: s više kartica i aktivna kartica iza TC-ova imena ploče ("LIJEVO, Kartica 1, popis"; Gordan 2026-12-09).
 
 ## Izaberi naredbu (2026-12-09, isto u JAWS skripti)
 

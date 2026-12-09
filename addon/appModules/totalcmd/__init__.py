@@ -37,6 +37,7 @@ from .review import *  # noqa: F401,F403
 from .sysinfo import *  # noqa: F401,F403
 from .tabs import *  # noqa: F401,F403
 from .cmdselect import *  # noqa: F401,F403
+from .buttonbar import *  # noqa: F401,F403
 from .history import describe as describeHistory, partName as historyPartName, title as historyTitle
 from .history import FOLDERS as HISTORY_FOLDERS, TABS as HISTORY_TABS
 
@@ -51,6 +52,24 @@ class MainWindow(IAccessible):
 	def reportFocus(self):
 		# After some dialogs (F7) the focus rests on the main window itself for a moment; its short
 		# name was already said by event_foreground.
+		pass
+
+
+class QuickSearchWindow(IAccessible):
+	"""The quick search window and the pane inside it: the title is TC's internal "QUICKSEARCH",
+	which NVDA said as the field's ancestor ("Quick Search", author 2026-12-09), and the empty pane
+	then came as "pane"; neither is said, the field itself is named."""
+
+	def _get_isPresentableFocusAncestor(self):
+		return False
+
+	def _get_name(self):
+		return ""
+
+	def event_foreground(self):
+		pass
+
+	def reportFocus(self):
 		pass
 
 
@@ -129,6 +148,7 @@ class AppModule(appModuleHandler.AppModule):
 		# key is being handled now.
 		self._tabMemory = {}
 		self._tabBusy = False
+		self._tabSayPath = False
 		# The history window: which list the last key opened, and the part of it last said.
 		self._historyKind = None
 		self._historyPart = 0
@@ -193,11 +213,20 @@ class AppModule(appModuleHandler.AppModule):
 		):
 			clsList.insert(0, MainWindow)
 			return
+		if (
+			isinstance(obj, IAccessible) and obj.IAccessibleChildID == 0 and obj.windowClassName != "Edit"
+			and obj.windowHandle and winUser.getClassName(winUser.getAncestor(obj.windowHandle, winUser.GA_ROOT)) == "TQUICKSEARCH"
+		):
+			clsList.insert(0, QuickSearchWindow)
+			return
 		if obj.windowClassName == _HISTORY_CLASS and isinstance(obj, IAccessible) and obj.IAccessibleChildID == 0:
 			clsList.insert(0, HistoryList)
 			return
 		if isCmdSelectItem(obj):
 			clsList.insert(0, CmdSelectItem)
+			return
+		if isButtonBarItem(obj):
+			clsList.insert(0, ButtonBarItem)
 			return
 		if isinstance(obj, IAccessible) and obj.role == controlTypes.Role.COMBOBOX and isColorBox(obj):
 			clsList.insert(0, ColorBox)
@@ -456,8 +485,13 @@ class AppModule(appModuleHandler.AppModule):
 			ui.message(_("Not available"))
 			return
 		if scriptHandler.getLastScriptRepeatCount() == 1:
-			# Pressed twice: the tab and its whole path.
-			ui.message(f"{tabNumber(number, locked)}, {_panelPath(main, panel)}")
+			# Pressed twice: the first press said the tab, the second adds its whole path (the
+			# number was said twice, author 2026-12-09). When the first press is still being
+			# reported, the path is added to that report.
+			if self._tabBusy:
+				self._tabSayPath = True
+				return
+			ui.message(_panelPath(main, panel) or _("Not available"))
 			return
 		if number - 1 == current:
 			ui.message(tabNumber(number, locked))
@@ -505,12 +539,15 @@ class AppModule(appModuleHandler.AppModule):
 
 	def _tabReport(self, main, panel, before):
 		self._tabBusy = False
+		sayPath, self._tabSayPath = self._tabSayPath, False
 		if api.getForegroundObject().windowHandle != main:
 			# Another window came up (e.g. Ctrl+Tab set to open the list of tabs): it speaks itself.
 			self._rememberTabs(main)
 			return
 		text = self._tabChange(main, panel, before, panelTabs(main, panel))
 		self._rememberTabs(main)
+		if text and sayPath:
+			text = f"{text}, {_panelPath(main, panel)}"
 		if text:
 			ui.message(text)
 

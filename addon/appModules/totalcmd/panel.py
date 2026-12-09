@@ -277,7 +277,16 @@ class FileItem(IAccessible):
 
 
 class PanelList(IAccessible):
-	"""A panel's list itself ("LEFT list"): quiet right after a view change, like its items."""
+	"""A panel's list itself ("LEFT list"): quiet right after a view change, like its items.
+	With more than one folder tab, the active tab after TC's panel name ("DESNO, Tab 2"), so moving
+	between the panels tells which tab is there (author, 2026-12-09)."""
+
+	def _get_name(self):
+		name = super()._get_name() or ""
+		from .tabs import panelTabs, tabNumber
+		main = _mainWindow(self.windowHandle)
+		count, current, locked = panelTabs(main, _panelIndex(self.windowHandle)) if main else (1, 0, False)
+		return f"{name.strip()}, {tabNumber(current + 1, locked)}" if count > 1 and name else name
 
 	def reportFocus(self):
 		if self.appModule._inViewQuiet():

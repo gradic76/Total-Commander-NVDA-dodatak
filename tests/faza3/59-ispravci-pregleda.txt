@@ -1,0 +1,32 @@
+# Fixes 2026-12-09: Ctrl+number twice while switching, quick search title, button bar editor items, tab number when moving between panels.
+! Add-Type -Path C:\app\tc.cs
+^t @1500
+^t @1500
+^1 @120
+^1 @2000  # twice while switching: once, with the path
+{TAB} @1500  # right panel, one tab
+{TAB} @1500  # left panel, three tabs
+c @2000  # quick search
+{ESC} @1500
+! [Tc]::Cmd(498)
+! Start-Sleep 3
+{TAB} @1200  # list of buttons
+{HOME} @1000
+{RIGHT} @1000
+{RIGHT} @1000
+{RIGHT} @1000
+{LEFT} @1000
+{END} @1000
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{TAB} @900
+{ESC} @1500

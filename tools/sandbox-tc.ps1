@@ -37,6 +37,9 @@ $t = [regex]::Replace($t, '(?ms)^(\[right\].*?^path=)[^\r\n]*', ('${1}C:\app\pro
 $t = [regex]::Replace($t, '(?m)^sortorder=\d+', 'sortorder=0')
 $t = [regex]::Replace($t, '(?m)^negative Sortorder=\d+', 'negative Sortorder=0')
 $t = [regex]::Replace($t, '(?m)^InstallDir=[^\r\n]*', 'InstallDir=C:\app\App\TotalCommander')
+# Folder tabs saved in the test copy (the author's tries) point to folders the Sandbox does not have:
+# each run starts with one tab per panel (2026-12-09).
+$t = [regex]::Replace($t, '(?ms)^\[(left|right)tabs\][^\[]*', '')
 [IO.File]::WriteAllText($ini, $t, $enc)
 
 # Without a key file TC opens with its registration reminder; the test copy's key is used then.
