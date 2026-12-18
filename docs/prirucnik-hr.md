@@ -108,7 +108,7 @@ Control+Shift+A otvara popis kartica, a Alt+strelica dolje povijest mapa. Pri ot
 - Popis kartica: stavka i položaj u svojem dijelu, na primjer "Dokumenti, 2 od 4". Na prelasku u zatvorene kartice čuje se Total Commanderov natpis "Nedavno zatvorene kartice", a pri povratku "Kartice".
 - Povijest mapa: gornji dio su najčešće posjećene mape, uz koje se čuje broj posjeta. Donji dio su nedavne mape. Na prelasku između dijelova čuje se "Najčešće posjećene", odnosno "Nedavne". Položaj se ne govori, jer je povijest dulja od prozora.
 
-Između grupa u ovim popisima možete skakati tipkama Page Up i Page Down.
+Tipkama Page Up i Page Down krećete se po stranicu. Kad tako prijeđete u drugu grupu, čuje se njezino ime prije stavke.
 
 ## Male kontrole
 

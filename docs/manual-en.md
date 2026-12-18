@@ -108,7 +108,7 @@ Control+Shift+A opens the list of tabs, and Alt+Down Arrow the folder history. W
 - List of tabs: the item and its position within its part, for example "Documents, 2 of 4". When you move into the closed tabs, you hear Total Commander's caption "Recently closed tabs", and when you come back, "Tabs".
 - Folder history: the upper part holds the most visited folders, with the number of visits. The lower part holds the recent folders. When you move between the parts, you hear "Most visited" or "Recent". The position is not spoken, because the history is longer than the window.
 
-Page Up and Page Down jump between the groups in these lists.
+Page Up and Page Down move by a page. When you cross into another group that way, its name is spoken before the item.
 
 ## Small controls
 
