@@ -1,6 +1,6 @@
 # Blind Commander by Nemoviz
 
-Dodatak za JAWS i NVDA. Priručnik, hrvatski izvorni tekst (zajednički za JAWS skripte i NVDA dodatak; isti tekst je u oba repozitorija).
+Dodatak za JAWS i NVDA.
 
 ## Prije početka
 

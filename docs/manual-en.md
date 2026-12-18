@@ -1,6 +1,6 @@
 # Blind Commander by Nemoviz
 
-Add-on for JAWS and NVDA. Manual (shared by the JAWS scripts and the NVDA add-on; the same text is in both repositories). Translated from the Croatian original, docs\prirucnik-hr.md.
+Add-on for JAWS and NVDA.
 
 ## Before you start
 
