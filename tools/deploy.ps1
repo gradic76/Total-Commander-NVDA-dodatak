@@ -14,6 +14,7 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $addon = Join-Path $root 'addon'
 & (Join-Path $PSScriptRoot 'msgfmt.ps1')
+& (Join-Path $PSScriptRoot 'make-manual-html.ps1') | Out-Null
 
 $nameLine = Get-Content -LiteralPath (Join-Path $addon 'manifest.ini') -Encoding UTF8 | Where-Object { $_ -match '^name\s*=' } | Select-Object -First 1
 $name = ($nameLine -replace '^name\s*=\s*', '').Trim().Trim('"')

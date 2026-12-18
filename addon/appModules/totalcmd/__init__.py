@@ -646,6 +646,32 @@ class AppModule(appModuleHandler.AppModule):
 		main, panel = _activePanel(api.getForegroundObject().windowHandle)
 		ui.message(_statusText(main, panel) or _("Not available"))
 
+	@script(
+		# Translators: input help for NVDA+Shift+End in Total Commander's main window.
+		description=_("Reports the status bar and the free space of the other panel, e.g. to check the target before copying"),
+		gesture="kb(desktop):NVDA+shift+end",
+	)
+	def script_reportOtherStatusBar(self, gesture):
+		# Like JAWS Shift+Insert+Page Down (author, 2026-12-10). In the laptop layout NVDA+Shift+End is
+		# the status bar of the active panel, so there the command has no key of its own: the user
+		# assigns one in Input gestures.
+		if not self._inMainWindow():
+			gesture.send()
+			return
+		main, panel = _activePanel(api.getForegroundObject().windowHandle)
+		if panel is None:
+			ui.message(_("Not available"))
+			return
+		other = 1 - panel
+		status = _statusText(main, other)
+		free = _windowText(_tcGet(main, _GET_FREE[other])).strip()
+		if not status and not free:
+			ui.message(_("Not available"))
+			return
+		# Translators: the inactive panel before its status line and free space.
+		side = (_("Left panel"), _("Right panel"))[other]
+		ui.message(", ".join(part for part in (side, status, free) if part))
+
 	# --- TC's own dialogs (phase 2) -------------------------------------------------------
 
 	def event_gainFocus(self, obj, nextHandler):

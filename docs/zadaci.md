@@ -81,6 +81,14 @@ Gordan je u dužem radu s TC-om ocijenio da je dosadašnji Insert usporavao. Ist
 3. Razmaknica na neizračunatoj mapi: TC javi promjenu imena stavke (NameChange, novo ime je cijeli redak s "?" i tabulatorima, ručka prozora 0), a JAWS ga je izgovarao. Utišano: u ploči se promjena imena s tabulatorom ne izgovara; izgovara se samo "odabrano"/"nije odabrano" i ime. Izračunata veličina se više ne izgovara (Gordan: tišina; veličina je na Alt+1). U NVDA-u izmjeriti dolazi li isti događaj (nameChange) i izgovara li ga NVDA.
 4. Za priručnik oba čitača: razmaknica na mapi računa veličinu ako je to uključeno u TC-ovoj Konfiguraciji (Upravljanje, tvornički uključeno); kad u naredbenom retku ima teksta, razmaknica vjerojatno upisuje razmak (nije izmjereno).
 
+## Zamatanje, prvi korak (2026-12-18)
+
+- Verzija 1.0.0 (manifest), ime "Blind Commander by Nemoviz" u manifestu (hr i en); interno ime dodatka ostaje nemovizTotalCommander, kategorija ulaznih gesti "Total Commander".
+- Pomoć dodatka (addon\doc\hr, en\readme.html) sada se pravi iz zajedničkog priručnika: tools\make-manual-html.ps1 (docs\prirucnik-hr.md, docs\manual-<jezik>.md). Deploy i build ga pozivaju. Kad stignu prijevodi priručnika, svaki manual-<kod>.md daje addon\doc\<kod>\readme.html.
+- README.md je zajednički README (docs\readme-hr.md); staro README je docs\razvoj-dodatka.md (povijest i izmjereni nalazi).
+- Paket: tools\build.ps1 daje dist\nemovizTotalCommander-1.0.0.nvda-addon (77 KB; zip s tar.exe, imena bez "./", bez .po i .pyc). Provjereno: manifest.ini je u korijenu zipa. NIJE još instaliran u NVDA ni u Sandboxu.
+- NVDA+Shift+End (stolni raspored): statusni redak i slobodni prostor druge ploče ("Desna ploča, <status>, <slobodno>"; WM_USER+50 11 i 12 za slobodni prostor). NAPISANO, NIJE IZMJERENO: u pokusnoj kopiji TC-a (D:\TotalCommanderPortable(OS)) nema wincmd.key (nestao nakon 2026-12-06; prvi put se vratio kad je Gordan sam pokrenuo svoju kopiju), pa Sandbox ne može pokrenuti TC. Koraci: tests\faza3\60-druga-ploca-status.txt.
+- Redoslijed (JAWS projekt, 2026-12-18): NVDA paket, installer (Sandbox), prijevodi priručnika na 19 jezika, konačna gradnja.
 ## Preneseno iz JAWS projekta u dodatak (2026-12-09), PROVJERENO UHOM 2026-12-09 (Gordan: "sve radi sad kako treba", s ispravcima iz 567cfd9: dvostruki Ctrl+broj, brzo traženje, vrpca s gumbima, kartica uz ime ploče)
 
 Napravljeno i izmjereno u Sandboxu (tests\faza3\54-57): kartice konačno (bb1fa2e), popis kartica i povijest mapa (e6af83a), Izaberi naredbu (03d2e42), TC-ovi tekstovi u hrvatskom prijevodu (4d53c81), "Razlika:" u pregledu usporedbe (4c1d15f). Nije preneseno jer nije bilo u bilješkama, a JAWS ga ima: uređivač vrpce s gumbima (TBUTTONCHANGEDLG: popis gumba i ikona; JAWS commit 3b99c3e) - provjeriti u velikom pregledu.

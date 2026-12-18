@@ -55,6 +55,7 @@ _TC_GET = winUser.WM_USER + 50
 _GET_LIST = (1, 2)  # left, right file list
 _GET_HEADER = (5, 6)
 _GET_STATUS = (7, 8)
+_GET_FREE = (11, 12)  # volume label and free space of the drive, left and right
 _GET_PATH = (9, 10)
 _GET_ACTIVE_LIST = 3
 _GET_ACTIVE_PANEL = 1000  # 1 left, 2 right
@@ -277,4 +278,4 @@ def _controlWords(hwnd):
 
 
 
-__all__ = ["CATEGORY", "_GW_HWNDPREV", "_PRODUCT_NAME", "_SOUNDS", "_sound", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_STATUS", "_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords","_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]
+__all__ = ["CATEGORY", "_GW_HWNDPREV", "_PRODUCT_NAME", "_SOUNDS", "_sound", "_LISTER_CLASS", "_DUPLICATE_FOCUS_SECONDS", "_GET_ACTIVE_LIST", "_GET_ACTIVE_PANEL", "_GET_HEADER", "_GET_LIST", "_GET_PATH", "_GET_FREE", "_GET_STATUS","_GW_CHILD", "_GW_HWNDNEXT", "_LIST_CLASS", "_MAIN_CLASS", "_MARK_COUNT_FALLBACK_MS", "_RDW_ALLCHILDREN", "_RDW_INVALIDATE", "_RDW_UPDATENOW", "_SMTO_ABORTIFHUNG", "_SendMessageTimeout", "_TC_GET", "_TREE_DIALOG_CLASS", "_TREE_KEY_CHECK_MS", "_TREE_KEY_SECONDS", "_VIEW_MESSAGE_DELAY_MS", "_VIEW_QUIET_SECONDS", "_activePanel", "_childWindows", "_controlWords","_headerTitles", "_mainWindow", "_markCounts", "_nvdaBlank", "_panelIndex", "_panelPath", "_parentName", "_plain", "_readHeader", "_statusText", "_stripFilter", "_tcGet", "_user32", "_windowLines", "_windowText"]

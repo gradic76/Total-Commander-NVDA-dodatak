@@ -24,6 +24,10 @@ msgstr "Nije dostupno"
 msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
 msgstr "Kaže aktivnu ploču i njezinu putanju; pritisnuto dvaput brzo, kopira putanju u međuspremnik"
 
+#. Translators: input help for NVDA+Shift+End in Total Commander's main window.
+msgid "Reports the status bar and the free space of the other panel, e.g. to check the target before copying"
+msgstr "Kaže statusni redak i slobodni prostor druge ploče, npr. za provjeru odredišta prije kopiranja"
+
 #. Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
 msgid "Switches to the folder tab with that number in the active panel"
 msgstr "Prelazi na karticu mape s tim brojem u aktivnoj ploči"

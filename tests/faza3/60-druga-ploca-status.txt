@@ -1,0 +1,5 @@
+# NVDA+Shift+End (desktop layout): status line and free space of the other panel.
+NVDA+{END} @1500  # active panel (left)
+NVDA++{END} @2000  # other panel (right)
+{TAB} @1200
+NVDA++{END} @2000  # other panel (left)

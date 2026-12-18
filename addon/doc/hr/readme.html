@@ -1,129 +1,142 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="hr">
 <head>
 <meta charset="utf-8">
-<title>Total Commander: pomoć za NVDA dodatak</title>
+<title>Blind Commander by Nemoviz</title>
 </head>
 <body>
-<h1>Total Commander: pomoć za NVDA dodatak</h1>
-<p>Dodatak olakšava rad u Total Commanderu s NVDA-om. Verzija 0.1.0, u razvoju.</p>
-<p>Dizajn i projekt: Nemoguća vizija; Kodiranje: Claude (Anthropic).</p>
-
-<h2>Ploča s datotekama</h2>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Dodatak za JAWS i NVDA.</p>
+<h2>Prije početka</h2>
+<p>Ovaj priručnik opisuje samo ono što skripte i dodatak mijenjaju ili dodaju. Sve ostalo u Total Commanderu radi kako je opisano u njegovoj pomoći, a vaš čitač ekrana to čita sam.</p>
+<p>Nazivi i tekstovi koji dolaze iz Total Commandera (imena ploča, naslovi stupaca, nazivi prikaza) izgovaraju se na jeziku Total Commandera. Primjeri u ovom priručniku su iz hrvatskog Total Commandera.</p>
+<h2>Pomoć u programu</h2>
 <ul>
-<li>Strelice čitaju samo ime stavke. Ostali stupci su na Alt+broj.</li>
-<li>".." kaže i u koju mapu vodi.</li>
-<li>Položaj se broji bez "..". Čuje se ako je u NVDA-u uključeno izgovaranje položaja objekta.</li>
-<li>Označena stavka: "odabrano" prije imena.</li>
-<li>Razmaknica: označi stavku ili makne oznaku, kursor ostaje na mjestu; čuje se "odabrano" ili "nije odabrano" i ime.</li>
-<li>Insert pritisnut dvaput brzo: označi stavku i prijeđe na sljedeću; čuje se stavka i njezino novo stanje, pa stavka na koju je kursor sletio. Broj označenih je na NVDA+End.</li>
-<li>Kad uđete u drugu mapu, najprije se čuje nova putanja, pa stavka.</li>
+<li>Ako koristite JAWS: Insert+F1 daje pomoć za mjesto na kojem ste (ploča, Lister, usporedba, usklađivanje, popis kartica). Insert+H daje popis tipki skripti, a Insert+F1 pritisnut dvaput brzo opću pomoć. Insert+Q kaže verziju skripti.</li>
+<li>Ako koristite NVDA: pomoć dodatka otvara se iz upravitelja dodataka. Sve tipke dodatka mogu se promijeniti pod Postavke, Ulazne geste, kategorija Total Commander.</li>
 </ul>
-
-<h2>Stablo mapa</h2>
+<h2>Uvod i kratke osnove</h2>
+<p>Total Commander, koji se do 2002. zvao Windows Commander, nastao je kao Windows inačica Norton Commandera za DOS. Norton Commander bio je DOS-ovo sučelje koje je olakšavalo rad u naredbenom retku, i u vrijeme DOS-a, pa čak i ranih Windowsa 3.x, teško da je postojalo računalo na kojem nije bio instaliran. Prelaskom na Windows 95 i kasnije inačice izgubio je smisao, jer je ipak imao određena ograničenja u radu. Symantec je napravio inačicu Norton Commander 95, no bila je jako spora i glomazna i nije zaživjela. U međuvremenu je Christian Ghisler, švicarski programer, 1993. počeo razvijati Windows Commander, koji je zbog riječi "Windows" u imenu kasnije preimenovao u Total Commander. U radu se pokazao kvalitetnijim i boljim, korisnici su ga prihvatili i razvija se do danas. Više možete pročitati na www.ghisler.com.</p>
+<p>Osnovni princip rada je da istovremeno imate otvorene dvije ploče, lijevu i desnu. U svakoj ploči otvorena je određena mapa na vašem disku ili diskovima, npr. C:\Windows i D:\Dokumenti. Tipkovnim prečacima možete raditi cijeli niz radnji s datotekama i mapama između dviju ploča. Osim standardnih radnji imate mogućnost pakiranja, tj. arhiviranja, i raspakiravanja najčešćih formata poput .zip, .rar i .7z. Pritom ne morate imati instalirane te aplikacije, jer Commander ima ugrađenu podršku za njih.</p>
+<p>Uz sve to nudi vrlo moćno višestruko preimenovanje datoteka, usklađivanje mapa, usporedbu datoteka po sadržaju, FTP klijent, rad s mrežom i još ponešto. I na kraju, ali ne manje važno, u Total Commanderu možete izraditi vlastiti izbornik Start potpuno prema svojim željama i potrebama, tako da uopće ne morate koristiti Windowsov izbornik Start.</p>
+<p>Na službenoj stranici možete pronaći i mnoštvo dodataka kojima se može dodatno proširiti funkcionalnost, ali to ostavljamo vama.</p>
+<h3>Najčešće radnje i njihovi prečaci</h3>
 <ul>
-<li>U stablu (Control+F8 u ploči i dijalog Alt+F10) strelice kažu ime mape, je li rasklopljena ili sklopljena i razinu.</li>
-<li>Strelica desno otvara granu i prelazi na prvu podmapu; strelica lijevo na otvorenoj grani zatvara je. U dijalogu Alt+F10 grane su uvijek otvorene, pa se čuju samo ime i razina.</li>
-<li>Total Commander stanje grane ne daje, pa ga dodatak zaključuje iz kretanja. Na početku se otvorena grana može čuti kao sklopljena.</li>
+<li>Tab: prebacivanje između ploča</li>
+<li>Alt+F1 i Alt+F2: promjena pogona u lijevoj, odnosno desnoj ploči</li>
+<li>F5: kopiranje</li>
+<li>F6: premještanje</li>
+<li>F7: nova mapa</li>
+<li>F8 ili Delete: brisanje</li>
+<li>Shift+F5: kopija datoteke ili mape na istom mjestu, pod novim imenom</li>
+<li>Shift+F6: preimenovanje</li>
+<li>Alt+F5: izrada arhive</li>
+<li>Alt+F6: raspakiravanje arhive</li>
+<li>F2: osvježavanje ploče</li>
+<li>F3: pregled (Lister)</li>
+<li>F4: uređivanje (tekstualne datoteke, zadano u Bloku za pisanje)</li>
 </ul>
-
-<h2>Prikazi</h2>
+<p>Total Commander ima gotovo sve funkcije pokrivene tipkovničkim prečacima i sve ih možete pronaći u službenoj pomoći za program. Ovo iznad je najosnovnije, da se možete snaći ako tek počinjete koristiti Total Commander.</p>
+<p>Ova JAWS skripta, odnosno NVDA dodatak, ima najviše posla oko toga da se sve oko ploča i rada s njima, svi dijalozi i dodatni prozori pravilno čitaju i da sve informacije u njima budu dostupne, kako biste znali što radite. S obzirom na to da Commander stvarno ima odličnu pokrivenost prečacima, skripta nema previše svojih: dodano je samo ono što je trebalo dodati mimo Commandera i mimo uobičajenih naredbi čitača ekrana.</p>
+<p>Malo više o tome u nastavku.</p>
+<h2>Ploče s datotekama</h2>
+<h3>Kretanje</h3>
 <ul>
-<li>Alt+F10: odmah se čuje "Stablo mapa". Total Commander najprije pretražuje disk; u prozoru stabla Control+F1 i Control+F2 ponovno pretražuju disk, a izlazi se Enterom ili Escom.</li>
-<li>Total Commanderove tipke za prikaz i sortiranje (Control+F1 do Control+F8 i druge) kažu novi prikaz riječima Total Commandera, npr. "Samo imena datoteka" ili "Po veličini".</li>
+<li>Strelicama gore i dolje krećete se po datotekama i mapama.</li>
+<li>Stavka ".." je korak natrag u nadređenu mapu, a čuje se i kamo vodi, npr. ".. Dokumenti".</li>
+<li>F2 i Control+R osvježavaju sadržaj ploče, uz kratki zvuk.</li>
 </ul>
-
-<h2>Tipke</h2>
+<h3>Prelazak između ploča</h3>
+<p>Total Commander podijeljen je na lijevu i desnu ploču, između kojih se krećete Tabom. Pri prelasku se najavljuje ploča (lijevo ili desno), a ako ploča ima više otvorenih kartica, čuje se i broj aktivne kartice, pa stavka na kojoj ste.</p>
+<h3>Označavanje</h3>
+<p>U Total Commanderu tradicionalni način označavanja je tipka Insert. S obzirom na to da je Insert zadano tipka čitača ekrana, to je bilo pomalo nezgodno. Srećom, Total Commander nudi i razmaknicu kao drugu tipku za označavanje, i to je riješilo problem.</p>
+<p>Kad na stavci pritisnete razmaknicu, čut ćete "odabrano", a ponovnim pritiskom razmaknice na istu stavku "nije odabrano". Više stavki označavate jednostavno tako da se po popisu krećete strelicama i usput razmaknicom označavate ono što vam treba. Za razliku od Windowsovog Explorera, ne morate pritom držati Control.</p>
+<p>Napomena: pritiskom razmaknice na mapu izračunava se njezina veličina i prikazuje umjesto oznake &lt;DIR&gt; u stupcu veličine u prikazu Svi atributi datoteka. Kod većih mapa to može potrajati, a ovu mogućnost možete isključiti u izborniku Podešavanje, Opća podešavanja, stranica Upravljanje.</p>
+<p>Tipka Insert nije sasvim izgubila funkciju i može se koristiti za označavanje dvostrukim pritiskom, no obratite pažnju da se ponaša malo drugačije od razmaknice. Označavanje Insertom nakon označavanja automatski pomiče fokus na sljedeću stavku, pa čujete npr. "Datoteka 1.docx odabrano, Datoteka 2.docx". Označavanje Insertom na mapama ne izračunava njihovu veličinu.</p>
+<p>Razlike između ove dvije tipke nisu velike i koju god odaberete, nećete pogriješiti. Insert je zgodan kad označavate više datoteka zaredom, jer se automatski spušta na sljedeću stavku. Razmaknica ima prednost što je pritišćete samo jednom i što njome lakše dolazite do veličine mape. To je samo stvar navike.</p>
+<h3>Stupci i detalji</h3>
 <ul>
-<li>Alt+1 do Alt+9: stupci iza imena, s naslovom stupca iz Total Commandera. Prazan stupac: "prazno"; stupac kojeg nema: "Nije dostupno". Dvaput brzo: svi stupci u preglednom prozoru.</li>
-<li>NVDA+strelica gore (laptop: NVDA+L): cijeli redak i položaj.</li>
-<li>NVDA+End (laptop: NVDA+Shift+End): statusni redak aktivne ploče.</li>
-<li>Alt+Shift+P: aktivna ploča i njezina putanja, npr. "Lijeva ploča, D:\Glazba". Dvaput brzo: kopira putanju u međuspremnik.</li>
+<li>Alt+1 do Alt+9: stupci iza imena, s naslovom iz zaglavlja, na primjer "Veličina: 99". Stupci slijede redoslijed u Total Commanderu, pa rade u svakom prikazu i s vašim vlastitim stupcima. U prikazu svih atributa: Alt+1 veličina, Alt+2 datum i vrijeme, Alt+3 atributi. Stupac kojeg nema: "Nije dostupno". Pritisnuto dvaput brzo: svi podaci stupaca stavke u preglednom prozoru.</li>
+<li>Cijeli redak stavke s položajem: tipka čitača ekrana i strelica gore (Insert+strelica gore). Ako koristite NVDA s prijenosnim rasporedom tipkovnice: NVDA+L.</li>
+<li>Statusni redak aktivne ploče (broj i veličina označenih): ako koristite JAWS, Insert+Page Down; ako koristite NVDA, NVDA+End (s prijenosnim rasporedom NVDA+Shift+End). Ako koristite NVDA: End je tipka iz bloka sa strelicama, a ne End na numeričkoj tipkovnici, jer je NVDA tipka s numeričkim Endom NVDA-ova vlastita naredba.</li>
+<li>Statusni redak i slobodni prostor druge ploče, na primjer za provjeru odredišta prije kopiranja: ako koristite JAWS, Shift+Insert+Page Down; ako koristite NVDA, NVDA+Shift+End. Ako koristite NVDA s prijenosnim rasporedom tipkovnice, ta naredba nema zadanu tipku, jer je NVDA+Shift+End ondje statusni redak; dodijelite joj vlastitu pod Postavke, Ulazne geste, kategorija Total Commander.</li>
+<li>Alt+Shift+P: aktivna ploča i njezina putanja, na primjer "Lijeva ploča, c:\Dokumenti". Pritisnuto dvaput brzo, putanja se kopira u međuspremnik.</li>
 </ul>
-<p>Tipke se mogu promijeniti u NVDA-u: Postavke, Ulazne geste, kategorija Total Commander.</p>
-
+<h3>Prikazi i sortiranje</h3>
+<p>U Total Commanderu mape i datoteke u pločama možete prikazati i rasporediti na više načina. Sve mogućnosti i prečace za njih naći ćete u izborniku Prikaz. Skripta i dodatak samo pomažu da se svaki odabir pravilno izgovori, Commanderovim nazivima.</p>
+<h3>Stablo mapa</h3>
+<p>Control+F8 prikazuje stablo mapa u aktivnoj ploči. Po stablu se krećete strelicama: strelica desno otvara zatvorenu granu, a strelica lijevo zatvara otvorenu, kao u svakom klasičnom prikazu stabla.</p>
+<p>Alt+F10 otvara zaseban prozor sa stablom mapa. Ovdje su sve grane odmah otvorene i ne mogu se zatvarati, a krećući se strelicama čujete ime mape i razinu.</p>
 <h2>Kartice mapa</h2>
+<p>Od verzije 6.0 (2003.) Total Commander u pločama ima i kartice, kakve godinama poznajete iz web-preglednika i još nekih aplikacija. Time su znatno povećane mogućnosti rada s mapama i datotekama: više niste ograničeni samo na dvije mape, lijevu i desnu, nego ih u karticama možete imati otvorenih gotovo neograničeno, što je vrlo praktično za intenzivniji rad.</p>
+<p>Uz sve Commanderove naredbe za kartice, sa skriptom ili dodatkom možete koristiti i sljedeće prečace:</p>
 <ul>
-<li>Kartica predstavlja putanju, pa se nakon radnji s karticama ne govori stavka u ploči. Kad ploča ima više kartica, prelazak u nju Tabom kaže i aktivnu karticu, npr. "LIJEVO, Kartica 1".</li>
-<li>Ctrl+1 do Ctrl+9, Ctrl+Tab, Ctrl+Shift+Tab: prelazi na karticu i kaže njezin broj, npr. "Kartica 2", i "zaključana" ako je zaključana. Ctrl+broj dvaput brzo: putanja. Kartice kojih nema: "Nije dostupno".</li>
-<li>Alt+Shift+T: aktivna kartica, broj kartica i putanja, npr. "Kartica 2 od 3". Dvaput brzo: izbornik kartica (udvostruči, preimenuj ili zaključaj, spremi i učitaj kartice, nedavno zatvorene), koji Total Commander inače otvara samo desnim klikom.</li>
-<li>Ctrl+T i Ctrl+strelica gore: "Otvorena kartica, 3 od 3". Ctrl+W: "Kartica 3 zatvorena", nova aktivna kartica i putanja. Kartice otvorene ili zatvorene iz izbornika ili u drugoj ploči javljaju se pri povratku u ploču.</li>
-<li>Ctrl+Shift+A: popis svih kartica (Total Commander). Pri otvaranju "Kartice"; strelice kažu karticu i njezin položaj, a na ulasku u zatvorene kartice "Nedavno zatvorene kartice".</li>
-<li>Alt+strelica dolje: povijest mapa (Total Commander). Pri otvaranju "Povijest mapa"; strelice kažu mapu, a najčešće posjećene i broj posjeta; na ulasku u ostale "Nedavne".</li>
+<li>Control+1 do Control+9: prelazak na karticu s tim brojem. Pritisnuto dvaput brzo: čuje se i njezina putanja. Ako pritisnete Control+4, a imate otvorene samo tri kartice, čut ćete "Nije dostupno".</li>
+<li>Control+Tab, Control+Shift+Tab: sljedeća i prethodna kartica, ukrug.</li>
+<li>Alt+Shift+T: otvorena kartica, na primjer "Kartica 2 od 3", i njezina putanja. Pritisnuto dvaput brzo: izbornik kartica, koji Total Commander inače otvara samo desnim klikom miša.</li>
 </ul>
-
+<p>Zaključane kartice prepoznaju se po znaku * u nazivu, zato tu mogućnost nemojte isključivati u Konfiguraciji (Kartice mapa).</p>
+<p>Sve radnje s karticama (otvaranje, zatvaranje, prelazak) najavljuju se govorom.</p>
+<h3>Popis kartica i povijest mapa</h3>
+<p>Control+Shift+A otvara popis kartica, a Alt+strelica dolje povijest mapa. Pri otvaranju čuje se "Kartice", odnosno "Povijest mapa". Strelice čitaju stavku, i kad je ista kao prethodna. Enter otvara stavku, a Escape zatvara popis.</p>
+<ul>
+<li>Popis kartica: stavka i položaj u svojem dijelu, na primjer "Dokumenti, 2 od 4". Na prelasku u zatvorene kartice čuje se Total Commanderov natpis "Nedavno zatvorene kartice", a pri povratku "Kartice".</li>
+<li>Povijest mapa: gornji dio su najčešće posjećene mape, uz koje se čuje broj posjeta. Donji dio su nedavne mape. Na prelasku između dijelova čuje se "Najčešće posjećene", odnosno "Nedavne". Položaj se ne govori, jer je povijest dulja od prozora.</li>
+</ul>
+<p>Između grupa u ovim popisima možete skakati tipkama Page Up i Page Down.</p>
 <h2>Male kontrole</h2>
-<ul>
-<li>Brzo traženje, naredbeni redak i njegova povijest (Alt+F8) imaju natpis.</li>
-<li>Trake s tipkama (Alt+Shift+F11, Alt+Shift+F12): pri ulasku se čuje koja je traka.</li>
-</ul>
-
+<h3>Brzo traženje</h3>
+<p>Brzo traženje, slično kretanju prvim slovom u Windowsovom Exploreru, pokrećete tako da krenete tipkati naziv stavke koju tražite. Za razliku od Explorera, gdje za to imate poprilično ograničeno vrijeme, ovdje se otvara polje za upisivanje u kojem ne morate žuriti. Kako upisujete sve više znakova, u ploči ostaje sve manje stavki. Tipkom Escape zatvarate polje za traženje, a strelicama gore i dolje birate rezultat. Iz popisa rezultata izlazite preko stavke "..", Backspaceom ili s Alt+strelica lijevo.</p>
+<h3>Naredbeni redak</h3>
+<p>Total Commander ima i svoj naredbeni redak, pa ne morate stalno otvarati naredbeni redak Windowsa ili PowerShell. Aktivirate ga lijevom ili desnom strelicom i u njega upisujete ili lijepite naredbe.</p>
+<p>Alt+F8: povijest naredbenog retka.</p>
+<p>Pri ulasku u Total Commander i povratku iz dijaloga čuje se samo "Total Commander", a ne cijeli naslov s imenom korisnika i vlasnikom licence. Cijeli naslov i dalje daje uobičajena naredba čitača ekrana za naslov prozora.</p>
 <h2>Dijalozi</h2>
+<p>Zahvaljujući skriptama i dodatku svi dijalozi (kopiranje, pakiranje, FTP prijenos i drugi) uredno su čitljivi. Cijeli dijalog možete pročitati s Insert+B, a sažetak napretka kopiranja s Insert+Page Down u JAWS-u, odnosno NVDA+End u NVDA-u.</p>
+<p>Za vrijeme kopiranja, premještanja i brisanja čitač ekrana svakih 25 sekundi sam kaže trenutnu datoteku i ukupni postotak.</p>
+<h2>Lister (F3)</h2>
 <ul>
-<li>NVDA+B u svim dijalozima Total Commandera čita naslov i sav tekst prozora.</li>
-<li>Potvrde i pitanja Total Commandera (npr. brisanje): pitanje se čuje odmah pri otvaranju, prije gumba. NVDA+B čita pitanje i gumbe.</li>
-<li>Prepisivanje: pri otvaranju sažetak s imenom datoteke, veličinom i datumom postojeće i nove; NVDA+B čita obje s punim putanjama.</li>
-<li>Izbornik diskova (Alt+F1, Alt+F2): slovo i oznaka diska, "Ovaj PC", "Dokumenti", "Mreža".</li>
-<li>Napredak kopiranja, premještanja i brisanja: automatski postoci su utišani, a svakih 25 sekundi čuje se trenutna datoteka i ukupni postotak. NVDA+End kaže sažetak (ukupno, trenutna datoteka, broj, preostalo vrijeme), NVDA+B sve retke prozora.</li>
+<li>Sve naredbe i rezultati se izgovaraju.</li>
+<li>Za čitanje tekstualnih datoteka strelicama tekstni kursor mora biti uključen (F6 ga uključuje i isključuje).</li>
+<li>Položaj unutar datoteke čuje se s Insert+Page Down u JAWS-u, odnosno NVDA+End u NVDA-u.</li>
+<li>Tipke + i - povećavaju, odnosno smanjuju slova, uz najavu i zvuk; Control+0 vraća veličinu slova na spremljenu.</li>
 </ul>
-
-<h2>Višestruko preimenovanje</h2>
+<h2>Kratki vodiči</h2>
+<h3>Višestruko preimenovanje</h3>
+<ol>
+<li>U ploči označite datoteke koje želite preimenovati.</li>
+<li>Control+M otvara Višestruko preimenovanje.</li>
+<li>U polje "Maska za preimenovanje: Ime" upišite novi oblik imena. [N] je staro ime, [C] brojač, npr. "Odmor [C]" daje Odmor 1, Odmor 2 i tako dalje.</li>
+<li>Po potrebi u polja "Traži" i "Zamijeni s" upišite što se u imenima zamjenjuje.</li>
+<li>Alt+Shift+V otvara pregled svih starih i novih imena. Provjerite ih i Escapeom se vratite.</li>
+<li>Tabom dođite do gumba Preimenuj i pritisnite Enter.</li>
+<li>Ako niste zadovoljni, gumb Vrati staro vraća prijašnja imena.</li>
+</ol>
+<h3>Usklađivanje mapa</h3>
+<ol>
+<li>U lijevoj ploči otvorite jednu mapu, a u desnoj drugu.</li>
+<li>U izborniku Naredbe izaberite Uskladi mape.</li>
+<li>Po želji uključite potvrdne okvire podmape, po sadržaju ili Asimetrično.</li>
+<li>Pritisnite gumb Usporedi.</li>
+<li>Strelicama se krećite po rezultatima. Uz svaku datoteku čuje se što će se s njom dogoditi, a razmaknica mijenja radnju.</li>
+<li>Alt+Shift+V otvara pregled: što će se kopirati, brisati ili preskočiti, s brojkama.</li>
+<li>Gumb Uskladi otvara dijalog sa smjerovima kopiranja; potvrdom počinje usklađivanje.</li>
+</ol>
+<h3>Usporedba sadržaja datoteka</h3>
+<ol>
+<li>Stavite kursor na jednu datoteku u lijevoj ploči i na drugu u desnoj, ili označite dvije datoteke u istoj ploči.</li>
+<li>U izborniku Datoteka izaberite Usporedi sadržaj.</li>
+<li>Čuju se obje datoteke i broj razlika.</li>
+<li>Gumbi Sljedeća razlika i Prethodna razlika vode od razlike do razlike. Ako koristite NVDA: čuje se redak lijeve, pa desne datoteke. Ako koristite JAWS: retci se čuju samo u načinu Uređivanje, a izvan njega samo statusni redak, jer se ondje ne može znati koja je razlika trenutna.</li>
+<li>Alt+Shift+V otvara pregled svih razlika, s oba retka i onim što se u retku razlikuje.</li>
+<li>Za kopiranje redaka s jedne strane na drugu uključite Uređivanje, dođite do retka, pa gumbom "Kopiraj -&gt;" ili "Kopiraj &lt;-" prenesite redak. Izmjene se spremaju pri zatvaranju prozora.</li>
+</ol>
+<h2>Sistemske informacije (izbornik Naredbe)</h2>
 <ul>
-<li>Alt+Shift+V: virtualni prozor s tablicom starih i novih imena svih datoteka, za provjeru znak po znak. Escape vraća u preimenovanje.</li>
-<li>Pojedino novo ime ispravlja se gumbom "Učitaj ili uredi imena", pa uređivanjem imena: Total Commander otvori nova imena u uređivaču teksta. Nakon toga isprazni polja maske i traženja i zamjene, ali primijenjene promjene ostaju u popisu. Prije preimenovanja provjerite s Alt+Shift+V.</li>
+<li>Ako koristite JAWS: Insert+B pročita prozor, a JAWS-ova virtualizacija prozora (Insert+Alt+W) pokazuje sve podatke.</li>
+<li>Ako koristite NVDA: podaci odabrane kartice čitaju se pri otvaranju i pri promjeni kartice, redak po redak, a Alt+Shift+V ih prikazuje u virtualnom prozoru.</li>
 </ul>
-
-<h2>Lister</h2>
-<ul>
-<li>Naslov kratko, npr. "Lister, citaj.txt", i nakon N i P.</li>
-<li>Tipke 1 do 8 kažu način prikaza. F2: kratki zvuk. F6: tekstni kursor uključen ili isključen. F11: uvećani prozor. Alt+Enter: cijeli zaslon.</li>
-<li>NVDA+End: položaj u datoteci u postocima.</li>
-</ul>
-
-<h2>Usporedba po sadržaju</h2>
-<ul>
-<li>Pri otvaranju se čuju obje datoteke i broj razlika; NVDA+B isto.</li>
-<li>Okna se čitaju redak po redak.</li>
-<li>Sljedeća i Prethodna razlika kažu redak iz lijeve, pa iz desne datoteke.</li>
-<li>Prepisivanje razlike s jedne strane na drugu: Uređivanje (Alt+E), pa Sljedeća razlika (Alt+S) ili Prethodna razlika (Alt+R) do željene razlike, pa Kopiraj (Alt+manje od za desno na lijevo, Alt+veće od za lijevo na desno). Kopira se Total Commanderov trenutni redak: dok se ne pomakne razlikom ili strelicama u samom oknu, to je prvi redak. Nakon kopiranja čuje se izmijenjeni redak s brojem 0. Promjene se spremaju pri zatvaranju usporedbe.</li>
-<li>Alt+Shift+V: virtualni prozor sa svim razlikama koje je Total Commander označio, s njegovim postavkama. Za svaku razliku redak lijevo i desno u cijelosti, a za redak koji postoji na obje strane i što je promijenjeno, npr. "Razlika: 45, u: 30" (i velika i mala slova i interpunkcija). Kod binarnih datoteka (slike, Word, arhive) samo broj razlika. Za velike datoteke s malo razlika pregled je brži uz kvačicu "Prikaži samo razlike".</li>
-</ul>
-
-<h2>Usklađivanje mapa</h2>
-<ul>
-<li>Retci rezultata: ime datoteke i odnos, npr. "razlika.txt, različito". NVDA+strelica gore čita cijeli redak.</li>
-<li>Control+Shift+L, E, N, R, D, S: ime gumba Prikaži i statusni redak.</li>
-<li>Alt+Shift+V: virtualni prozor "Rezultat usporedbe": putanje obiju strana, brojke, što će se dogoditi pri usklađivanju (rečenica o simetričnom ili asimetričnom načinu: u asimetričnom desna mapa postaje kopija lijeve, a što nema lijevo, briše se desno; uspoređuje li se i sadržaj; radnja za svaku datoteku mijenja se razmaknicom) i tablica za svaku radnju (kopira se s lijeva na desno, s desna na lijevo, briše se, preskače se, ništa se ne radi, jednake), s podatkom koja je datoteka novija. Na svakoj strani piše samo ono po čemu se datoteke razlikuju: vrijeme (npr. "2. ožujka 2026. u 21:15") ako su vremena različita, veličina ako je vrijeme isto, a za datoteku na jednoj strani njezino vrijeme i "nema datoteke". Radnja je ona koju Total Commander trenutno predlaže ili koju ste odabrali razmaknicom. Prije pritiska na Uskladi tu se vidi i što će se izbrisati u asimetričnom načinu.</li>
-</ul>
-
-<h2>Promijeni vrpcu s gumbima</h2>
-<ul>
-<li>U popisu gumba čuje se naputak gumba ili njegova naredba i položaj; prazan gumb je "razmak". U popisu ikona čuje se položaj.</li>
-</ul>
-
-<h2>Izaberi naredbu</h2>
-<ul>
-<li>Gumb sa slikom uz polje Naredba (izbornik Start, gumbna traka) zove se "Izaberi naredbu".</li>
-<li>U dijalogu Izaberi naredbu popisi kategorija i naredbi kažu stavku i položaj; naredba se čita s opisom, npr. "cm_LeftShort, Lijevo: Samo imena datoteka". Na rubu popisa čuje se zvuk.</li>
-</ul>
-
-<h2>Konfiguracija</h2>
-<ul>
-<li>Polja i gumbi bez imena dobivaju natpis po položaju: natpis lijevo od njih, iznad njih ili ime grupe.</li>
-<li>Gumb "&gt;&gt;" uz polje s putanjom kaže ime polja i "pregledaj"; uz boje kaže ime boje.</li>
-</ul>
-
-<h2>Sistemske informacije</h2>
-<ul>
-<li>Podaci kartice (Hardver, Softver, Mreža) čitaju se sami pri otvaranju prozora i pri svakoj promjeni kartice (Control+Tab), redak po redak: "natpis: vrijednost". Prazan podatak: "prazno".</li>
-<li>Alt+Shift+V: podaci odabrane kartice u virtualnom prozoru, s grupama kao naslovima, za čitanje znak po znak.</li>
-</ul>
-
-<h2>Poznato</h2>
-<ul>
-<li>Dodatak ne radi istovremeno s dodatkom extendedTotalCMD. Onemogućite jedan od njih.</li>
-<li>Oba Inserta ostaju NVDA tipke. Dvostruki brzi pritisak na Insert NVDA propušta Total Commanderu, pa se tako označava; dodatak nema postavki.</li>
-<li>Uređivač vlastitih stupaca (Konfiguracija, Vlastiti stupci, Novi ili Uredi): naslov, sadržaj, poravnanje i gumb "+" pojedinog stupca Total Commander ne uključuje u kretanje Tabom, pa ih tipkovnicom nije moguće dosegnuti. Rješenje je planirano za sljedeću verziju.</li>
-</ul>
+<h2>Poznata ograničenja</h2>
+<p>Izrada i uređivanje vlastitih stupaca zasad nisu dostupni, jer do dijela polja u tom dijalogu tipka Tab ne dolazi. Nastojat ćemo to riješiti u nekoj od sljedećih inačica.</p>
 </body>
 </html>

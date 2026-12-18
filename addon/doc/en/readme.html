@@ -1,99 +1,142 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Total Commander: NVDA add-on help</title>
+<title>Blind Commander by Nemoviz</title>
 </head>
 <body>
-<h1>Total Commander: NVDA add-on help</h1>
-<p>The add-on makes Total Commander easier to use with NVDA. Version 0.1.0, in development.</p>
-<p>Design and project: Nemoguća vizija; Coding: Claude (Anthropic).</p>
-
-<h2>File panel</h2>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Add-on for JAWS and NVDA.</p>
+<h2>Before you start</h2>
+<p>This manual describes only what the scripts and the add-on change or add. Everything else in Total Commander works as described in its own help, and your screen reader reads it by itself.</p>
+<p>Names and texts that come from Total Commander (panel names, column titles, view names) are spoken in Total Commander's language. The examples in this manual are from the English Total Commander.</p>
+<h2>Help in the program</h2>
 <ul>
-<li>Arrow keys read only the name of the item. The other columns are on Alt+number.</li>
-<li>".." also says which folder it leads to.</li>
-<li>The position is counted without "..". You hear it if reporting object position information is on in NVDA.</li>
-<li>A marked item: "selected" before the name.</li>
-<li>Insert: marks the item and moves to the next one; you hear how many items are marked, then the next item.</li>
-<li>When you go into another folder, you first hear the new path, then the item.</li>
+<li>If you use JAWS: Insert+F1 gives help for the place you are in (panel, Lister, compare, synchronize, list of tabs). Insert+H gives the list of script keys, and Insert+F1 pressed twice quickly gives general help. Insert+Q says the version of the scripts.</li>
+<li>If you use NVDA: the add-on's help opens from the add-on manager. All keys of the add-on can be changed under Preferences, Input gestures, category Total Commander.</li>
 </ul>
-
-<h2>Folder tree</h2>
+<h2>Introduction and the basics</h2>
+<p>Total Commander, called Windows Commander until 2002, began as a Windows version of Norton Commander for DOS. Norton Commander was a DOS interface that made working on the command line easier, and in the days of DOS, and even the early Windows 3.x, there was hardly a computer without it. With Windows 95 and later versions it lost its point, since it had certain limitations. Symantec made Norton Commander 95, but it was very slow and bulky and never caught on. Meanwhile Christian Ghisler, a Swiss programmer, began developing Windows Commander in 1993, which he later renamed Total Commander because of the word "Windows" in the name. It proved better and more capable in daily work, users took to it, and it is still developed today. You can read more at www.ghisler.com.</p>
+<p>The basic principle is that you have two panels open at the same time, left and right. Each panel shows a folder on your disk or disks, for example C:\Windows and D:\Documents. With keyboard shortcuts you can do a whole range of things with files and folders between the two panels. Besides the standard operations you can pack, that is archive, and unpack the most common formats such as .zip, .rar and .7z. You do not need those applications installed, because Commander has built-in support for them.</p>
+<p>On top of that it offers a very powerful multi-rename tool, folder synchronization, comparing files by content, an FTP client, network access and more. Last but not least, you can build your own Start menu in Total Commander exactly as you want it, so you need not use the Windows Start menu at all.</p>
+<p>On the official website you can also find plenty of plugins that extend it further, but we leave that to you.</p>
+<h3>The most common actions and their shortcuts</h3>
 <ul>
-<li>In the tree (Control+F8 in a panel and the Alt+F10 dialog) the arrow keys say the folder name, whether it is expanded or collapsed, and the level.</li>
-<li>Right Arrow opens a branch and moves to its first subfolder; Left Arrow on an open branch closes it. In the Alt+F10 dialog all branches are always open, so only the name and level are said.</li>
-<li>Total Commander does not expose the branch state, so the add-on infers it from movement. At first an open branch may be reported as collapsed.</li>
+<li>Tab: switch between the panels</li>
+<li>Alt+F1 and Alt+F2: change the drive in the left or the right panel</li>
+<li>F5: copy</li>
+<li>F6: move</li>
+<li>F7: new folder</li>
+<li>F8 or Delete: delete</li>
+<li>Shift+F5: copy a file or folder in the same place, under a new name</li>
+<li>Shift+F6: rename</li>
+<li>Alt+F5: pack into an archive</li>
+<li>Alt+F6: unpack an archive</li>
+<li>F2: refresh the panel</li>
+<li>F3: view (Lister)</li>
+<li>F4: edit (text files, in Notepad by default)</li>
 </ul>
-
-<h2>Views</h2>
+<p>Total Commander covers almost all its functions with keyboard shortcuts, and you will find them all in its official help. The list above is the bare minimum to get you going if you are just starting with Total Commander.</p>
+<p>Most of the work of these JAWS scripts and this NVDA add-on is making sure that everything about the panels and working with them, all dialogs and extra windows, is read correctly and that all their information is available, so that you know what you are doing. Since Commander really has excellent keyboard coverage, the scripts do not add many keys of their own: only what had to be added beyond Commander and beyond the usual screen reader commands.</p>
+<p>More about that below.</p>
+<h2>File panels</h2>
+<h3>Moving around</h3>
 <ul>
-<li>Alt+F10: you hear "Directory tree" at once. Total Commander first scans the disk; in the tree window Control+F1 and Control+F2 scan the disk again, and you leave it with Enter or Escape.</li>
-<li>Total Commander's view and sort keys (Control+F1 to Control+F8 and others) say the new view in Total Commander's words, for example "Brief view" or "Sorted by size".</li>
+<li>Up and Down Arrow move through the files and folders.</li>
+<li>The ".." item takes you back to the parent folder, and you also hear where it leads, for example ".. Documents".</li>
+<li>F2 and Control+R refresh the panel, with a short sound.</li>
 </ul>
-
-<h2>Keys</h2>
+<h3>Moving between the panels</h3>
+<p>Total Commander is divided into a left and a right panel, and Tab moves between them. When you switch, the panel is announced (left or right), and if the panel has more than one tab open, also the number of the active tab, then the item you are on.</p>
+<h3>Marking</h3>
+<p>In Total Commander the traditional way of marking is the Insert key. Since Insert is the screen reader key by default, that was a bit awkward. Fortunately Total Commander also offers the space bar for marking, and that solved the problem.</p>
+<p>When you press the space bar on an item, you hear "selected", and pressing it again on the same item gives "not selected". You mark several items simply by moving through the list with the arrow keys and marking what you need with the space bar on the way. Unlike in Windows Explorer, you do not need to hold Control.</p>
+<p>Note: pressing the space bar on a folder calculates its size and shows it instead of &lt;DIR&gt; in the size column of the Full view. For large folders this can take a while; you can turn it off in the Configuration menu, Options, page Operation.</p>
+<p>The Insert key has not lost its function entirely: it can still mark when pressed twice quickly, but note that it behaves a little differently from the space bar. After marking, Insert moves to the next item automatically, so you hear for example "Document 1.docx selected, Document 2.docx". Marking a folder with Insert does not calculate its size.</p>
+<p>The differences between the two keys are small, and whichever you choose, you will not go wrong. Insert is handy when you mark several files in a row, because it moves down by itself. The space bar has the advantage that you press it only once and that it gives you the folder size more easily. It is just a matter of habit.</p>
+<h3>Columns and details</h3>
 <ul>
-<li>Alt+1 to Alt+9: the columns after the name, with the column title from Total Commander. An empty column: "blank"; a column that does not exist: "Not available". Pressed twice quickly: all columns in a browseable window.</li>
-<li>NVDA+Up arrow (laptop: NVDA+L): the whole row and the position.</li>
-<li>NVDA+End (laptop: NVDA+Shift+End): the status bar of the active panel.</li>
-<li>Alt+Shift+P: the path of the active panel. Pressed twice quickly: copies the path to the clipboard.</li>
-<li>Alt+Shift+A: which panel is active.</li>
+<li>Alt+1 to Alt+9: the columns after the name, with the title from the header, for example "Size: 99". The columns follow their order in Total Commander, so they work in every view and with your own custom columns. In the Full view: Alt+1 size, Alt+2 date and time, Alt+3 attributes. A column that does not exist: "Not available". Pressed twice quickly: all column data of the item in a review window.</li>
+<li>The whole row of the item with its position: the screen reader key and Up Arrow (Insert+Up Arrow). If you use NVDA with the laptop keyboard layout: NVDA+L.</li>
+<li>The status line of the active panel (number and size of marked items): if you use JAWS, Insert+Page Down; if you use NVDA, NVDA+End (with the laptop layout NVDA+Shift+End). If you use NVDA: End is the key in the block with the arrow keys, not End on the numeric keypad, because the NVDA key with the numeric End is NVDA's own command.</li>
+<li>The status line and free space of the other panel, for example to check the destination before copying: if you use JAWS, Shift+Insert+Page Down; if you use NVDA, NVDA+Shift+End. If you use NVDA with the laptop keyboard layout, this command has no default key, because NVDA+Shift+End is the status line there; assign your own under Preferences, Input gestures, category Total Commander.</li>
+<li>Alt+Shift+P: the active panel and its path, for example "Left panel, c:\Documents". Pressed twice quickly, the path is copied to the clipboard.</li>
 </ul>
-<p>The keys can be changed in NVDA: Preferences, Input gestures, category Total Commander.</p>
-
+<h3>Views and sorting</h3>
+<p>In Total Commander you can show and arrange the files and folders in the panels in many ways. You will find all the options and their shortcuts in the Show menu. The scripts and the add-on just make sure that each choice is spoken correctly, with Commander's own names.</p>
+<h3>Folder tree</h3>
+<p>Control+F8 shows the folder tree in the active panel. You move through the tree with the arrow keys: Right Arrow opens a closed branch and Left Arrow closes an open one, as in any classic tree view.</p>
+<p>Alt+F10 opens a separate window with the folder tree. Here all branches are open at once and cannot be closed; moving with the arrow keys you hear the folder name and its level.</p>
+<h2>Folder tabs</h2>
+<p>Since version 6.0 (2003) Total Commander also has tabs in its panels, like the ones you have known for years from web browsers and some other applications. This greatly widens what you can do with folders and files: you are no longer limited to two folders, left and right, but can have almost any number open in tabs, which is very practical for heavier work.</p>
+<p>Besides all of Commander's commands for tabs, with the scripts or the add-on you can also use these shortcuts:</p>
+<ul>
+<li>Control+1 to Control+9: switch to the tab with that number. Pressed twice quickly: you also hear its path. If you press Control+4 and have only three tabs open, you hear "Not available".</li>
+<li>Control+Tab, Control+Shift+Tab: the next and previous tab, round in a circle.</li>
+<li>Alt+Shift+T: the open tab, for example "Tab 2 of 3", and its path. Pressed twice quickly: the tabs menu, which Total Commander otherwise opens only with a right mouse click.</li>
+</ul>
+<p>Locked tabs are recognized by the * sign in their name, so do not turn that option off in the Configuration (Folder tabs).</p>
+<p>All actions with tabs (opening, closing, switching) are announced.</p>
+<h3>List of tabs and folder history</h3>
+<p>Control+Shift+A opens the list of tabs, and Alt+Down Arrow the folder history. When they open you hear "Tabs" or "Folder history". The arrow keys read the item, also when it is the same as the previous one. Enter opens the item, and Escape closes the list.</p>
+<ul>
+<li>List of tabs: the item and its position within its part, for example "Documents, 2 of 4". When you move into the closed tabs, you hear Total Commander's caption "Recently closed tabs", and when you come back, "Tabs".</li>
+<li>Folder history: the upper part holds the most visited folders, with the number of visits. The lower part holds the recent folders. When you move between the parts, you hear "Most visited" or "Recent". The position is not spoken, because the history is longer than the window.</li>
+</ul>
+<p>Page Up and Page Down jump between the groups in these lists.</p>
 <h2>Small controls</h2>
-<ul>
-<li>Quick search, the command line and its history (Alt+F8) have labels.</li>
-<li>Button bars (Alt+Shift+F11, Alt+Shift+F12): on entering you hear which bar it is.</li>
-</ul>
-
+<h3>Quick search</h3>
+<p>Quick search, similar to jumping by the first letter in Windows Explorer, starts when you begin typing the name of the item you are looking for. Unlike in Explorer, where you have rather little time for it, here a field opens for the letters and you need not hurry. The more characters you type, the fewer items remain in the panel. Escape closes the search field, and Up and Down Arrow choose a result. You leave the list of results through the ".." item, with Backspace or with Alt+Left Arrow.</p>
+<h3>Command line</h3>
+<p>Total Commander has its own command line, so you do not have to keep opening the Windows Command Prompt or PowerShell. You get to it with Left or Right Arrow and type or paste commands there.</p>
+<p>Alt+F8: the command line history.</p>
+<p>When you enter Total Commander and come back from a dialog, you hear only "Total Commander", not the whole title with the user name and the licence owner. Your screen reader's usual command for the window title still gives the whole title.</p>
 <h2>Dialogs</h2>
+<p>Thanks to the scripts and the add-on, all dialogs (copying, packing, FTP transfer and others) are read properly. You can read a whole dialog with Insert+B, and the summary of copy progress with Insert+Page Down in JAWS or NVDA+End in NVDA.</p>
+<p>While copying, moving or deleting, the screen reader says the current file and the total percentage by itself every 25 seconds.</p>
+<h2>Lister (F3)</h2>
 <ul>
-<li>NVDA+B in all of Total Commander's dialogs reads the title and all text of the window.</li>
-<li>Total Commander's confirmations and questions (for example deleting): the question is said at once when it opens, before the button. NVDA+B reads the question and the buttons.</li>
-<li>Overwrite: on opening a summary with the file name and the size and date of the existing and the new file; NVDA+B reads both with full paths.</li>
-<li>Drive menu (Alt+F1, Alt+F2): the drive letter and label, "This PC", "Documents", "Network".</li>
-<li>Copy, move and delete progress: the automatic percentages are silent; every 25 seconds you hear the current file and the total. NVDA+End says a summary (total, current file, counts, time left), NVDA+B all lines of the window.</li>
+<li>All commands and results are spoken.</li>
+<li>To read text files with the arrow keys, the text cursor must be on (F6 turns it on and off).</li>
+<li>The position in the file: Insert+Page Down in JAWS, NVDA+End in NVDA.</li>
+<li>Plus and minus make the font larger or smaller, with an announcement and a sound; Control+0 returns to the saved font size.</li>
 </ul>
-
-<h2>Multi-Rename</h2>
+<h2>Short guides</h2>
+<h3>Multi-rename</h3>
+<ol>
+<li>In the panel, mark the files you want to rename.</li>
+<li>Control+M opens the Multi-Rename Tool.</li>
+<li>In the "Rename mask: file name" field, type the new form of the name. [N] is the old name and [C] a counter; for example "Holiday [C]" gives Holiday 1, Holiday 2 and so on.</li>
+<li>If needed, type what to replace in the names into the "Search for" and "Replace with" fields.</li>
+<li>Alt+Shift+V opens a review of all old and new names. Check them and return with Escape.</li>
+<li>Tab to the Start! button and press Enter.</li>
+<li>If you are not happy with the result, the Undo button brings back the old names.</li>
+</ol>
+<h3>Synchronize dirs</h3>
+<ol>
+<li>Open one folder in the left panel and another in the right one.</li>
+<li>In the Commands menu, choose Synchronize Dirs.</li>
+<li>If you wish, check Subdirs, by content or Asymmetric.</li>
+<li>Press the Compare button.</li>
+<li>Move through the results with the arrow keys. For each file you hear what will happen to it, and the space bar changes the action.</li>
+<li>Alt+Shift+V opens a review: what will be copied, deleted or skipped, with the numbers.</li>
+<li>The Synchronize button opens a dialog with the copy directions; confirming it starts the synchronization.</li>
+</ol>
+<h3>Comparing files by content</h3>
+<ol>
+<li>Put the cursor on one file in the left panel and on the other in the right panel, or mark two files in the same panel.</li>
+<li>In the Files menu, choose Compare By Content.</li>
+<li>You hear both files and the number of differences.</li>
+<li>The Next difference and Previous difference buttons take you from one difference to the next. If you use NVDA: you hear the line of the left, then of the right file. If you use JAWS: the lines are heard only in Edit mode, and outside it only the status line, because there it cannot be known which difference is the current one.</li>
+<li>Alt+Shift+V opens a review of all differences, with both lines and what differs in the line.</li>
+<li>To copy lines from one side to the other, turn on Edit, go to the line, and copy it with "Copy -&gt;" or "Copy &lt;-". The changes are saved when you close the window.</li>
+</ol>
+<h2>System Information (Commands menu)</h2>
 <ul>
-<li>Alt+Shift+V: a virtual window with a table of the old and new names of all files, to check them character by character. Escape returns to Multi-Rename.</li>
-<li>A single new name is corrected with the button "Load or edit names", then editing the names: Total Commander opens the new names in a text editor. Afterwards it empties the mask and search and replace fields, but the changes applied stay in the list. Check with Alt+Shift+V before renaming.</li>
+<li>If you use JAWS: Insert+B reads the window, and JAWS's window virtualization (Insert+Alt+W) shows all the data.</li>
+<li>If you use NVDA: the data of the selected tab are read when the window opens and when the tab changes, line by line, and Alt+Shift+V shows them in a virtual window.</li>
 </ul>
-
-<h2>Lister</h2>
-<ul>
-<li>A short title, for example "Lister, citaj.txt", also after N and P.</li>
-<li>Keys 1 to 8 say the display mode. F2: a short sound. F6: text cursor on or off. F11: maximized window. Alt+Enter: full screen.</li>
-<li>NVDA+End: the position in the file in percent.</li>
-</ul>
-
-<h2>Compare by content</h2>
-<ul>
-<li>On opening you hear both files and the number of differences; NVDA+B the same.</li>
-<li>The panes are read line by line.</li>
-<li>Next and Previous difference say the line of the left file, then of the right file.</li>
-</ul>
-
-<h2>Synchronize dirs</h2>
-<ul>
-<li>Result rows: the file name and the relation, for example "razlika.txt, different". NVDA+Up Arrow reads the whole row.</li>
-<li>Control+Shift+L, E, N, R, D, S: the name of the Show button and the status line.</li>
-<li>Alt+Shift+V: a virtual window with a table of all rows (name, relation, sizes and dates on both sides).</li>
-</ul>
-
-<h2>Configuration</h2>
-<ul>
-<li>Fields and buttons without a name get a label from their position: the label to their left, above them, or the group name.</li>
-<li>The "<h2>Known issues</h2>gt;<h2>Known issues</h2>gt;" button beside a path field says the field name and "browse"; beside a colour it says the colour name.</li>
-</ul>
-
-<h2>Known issues</h2>
-<ul>
-<li>The add-on does not work together with the extendedTotalCMD add-on. Disable one of them.</li>
-<li>Insert: when Total Commander first starts, the add-on creates the configuration profile "Total Commander", which NVDA switches on in Total Commander. In NVDA Settings, category Total Commander, you choose which Insert marks items: extended (default; the numeric Insert stays the NVDA key), numeric, both (Caps Lock becomes the NVDA key) or neither (press the NVDA key twice quickly to mark). There the button "Restore the Total Commander profile to the add-on's defaults" brings the profile back if you changed or deleted it.</li>
-</ul>
+<h2>Known limitations</h2>
+<p>Creating and editing custom columns is not available yet, because the Tab key does not reach some of the fields in that dialog. We will try to solve this in a later version.</p>
 </body>
 </html>
