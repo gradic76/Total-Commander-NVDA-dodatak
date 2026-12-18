@@ -46,7 +46,7 @@ Cijeli priručnik: [prirucnik-hr.md](prirucnik-hr.md).
 
 ## Javite nam
 
-Dijalozi dodataka (pluginova) za Total Commander uglavnom su obični Windowsovi dijalozi, koje čitač ekrana čita sam. Ako naiđete na dio Total Commandera ili nekog dodatka koji se ne čita, javite nam: [adresa za prijave].
+Dijalozi dodataka (pluginova) za Total Commander uglavnom su obični Windowsovi dijalozi, koje čitač ekrana čita sam. Ako naiđete na dio Total Commandera ili nekog dodatka koji se ne čita, [javite nam](mailto:support@nemoviz.org).
 
 ## Autori i licenca
 
