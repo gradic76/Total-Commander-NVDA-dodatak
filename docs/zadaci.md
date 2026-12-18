@@ -134,3 +134,12 @@ Pravilo za oba čitača: naša poruka koja ponavlja TC-ov tekst uzima ga iz TC-a
 ## Iz JAWS projekta: pregled usporedbe po sadržaju (Gordan, 2026-12-09)
 
 Redak koji kaže što se u retku razlikuje počinje s "Razlika:", a ne "Promijenjeno:" (Gordan: različiti pojmovi). U NVDA dodatku promijeniti "Changed: {changes}" (hr "Promijenjeno: {changes}") u "Difference: {changes}" / "Razlika: {changes}". Prazna strana u JAWS-u je naša riječ "prazno" (msgTcBlank). JAWS izvedba: TOTALCMD64_reviewcmp.jss.
+
+## Iz JAWS projekta: dokumentacija i ime (Gordan, 2026-12-10)
+
+- Ime: Blind Commander (dulje "Blind Commander by Nemoviz"), zajednička dokumentacija za oba čitača. Pojedinosti u JAWS projektu, docs\zadaci.md.
+- ZADATAK (Gordan: treba): statusni redak i slobodni prostor druge ploče, kao JAWS Shift+Insert+Page Down. ODLUKA (Gordan, 2026-12-10): kb(desktop):NVDA+shift+end (u stolnom rasporedu NVDA ga ne koristi, provjereno u userGuide.html; kao JAWS Shift+Insert+Page Down). U prijenosnom rasporedu bez tipke (ondje je NVDA+Shift+End statusni redak); korisnik je dodjeljuje u Ulaznim gestama. U priručniku napisano.
+- Otvoreno za odluku: napredak kopiranja oba čitača javljaju sami, ali NVDA svakih 25 s, a JAWS na svakih novih 10 % ukupnog (najviše jednom u 6 s); uskladiti ili navesti kao razliku. Usporedba po sadržaju: NVDA na Sljedeća/Prethodna razlika čita retke i izvan Uređivanja, JAWS samo u Uređivanju (izvan njega statusni redak). Lister plus, minus i Control+0 rade i u NVDA-u (Gordan provjerio 2026-12-10); README dodatka to još ne kaže ("Veličina slova još nije vezana"), ispraviti.
+- README dodatka zastario (provjereno prema kodu 2026-12-10): "Stanje: ... faza 1 (ploča)"; Lister "Veličina slova još nije vezana" (lister.py veže plus, minus i Control+0); Višestruko preimenovanje "Prvi prijedlog; slijede usklađivanje i usporedba" (oba su gotova). Zamijeniti zajedničkim priručnikom Blind Commandera.
+- Napredak kopiranja (Gordan, 2026-12-10): JAWS uskladi s NVDA-om, svakih 25 s datoteka pa "Ukupno N %". U NVDA-u ništa.
+- NVDA+End (Gordan, 2026-12-10): radi samo s Endom iz bloka sa strelicama; NVDA tipka s numeričkim Endom (Num Lock isključen) je NVDA-ova naredba (ulazak u objekt). Ne preuzimati numerički End; u priručniku napisano.
