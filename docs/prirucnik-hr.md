@@ -10,7 +10,7 @@ Nazivi i tekstovi koji dolaze iz Total Commandera (imena ploča, naslovi stupaca
 
 ## Pomoć u programu
 
-- Ako koristite JAWS: Insert+F1 daje pomoć za mjesto na kojem ste (ploča, Lister, usporedba, usklađivanje, popis kartica). Insert+H daje popis tipki skripti, a Insert+F1 pritisnut dvaput brzo opću pomoć. Insert+Q kaže verziju skripti.
+- Ako koristite JAWS: Insert+F1 daje pomoć za mjesto na kojem ste (ploča, Lister, usporedba, usklađivanje, popis kartica). Insert+H daje popis tipki skripti, a Insert+F1 pritisnut dvaput brzo otvara cijeli priručnik. Insert+Q kaže verziju skripti.
 - Ako koristite NVDA: pomoć dodatka otvara se iz upravitelja dodataka. Sve tipke dodatka mogu se promijeniti pod Postavke, Ulazne geste, kategorija Total Commander.
 
 ## Uvod i kratke osnove

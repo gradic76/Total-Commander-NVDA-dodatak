@@ -10,7 +10,7 @@ Names and texts that come from Total Commander (panel names, column titles, view
 
 ## Help in the program
 
-- If you use JAWS: Insert+F1 gives help for the place you are in (panel, Lister, compare, synchronize, list of tabs). Insert+H gives the list of script keys, and Insert+F1 pressed twice quickly gives general help. Insert+Q says the version of the scripts.
+- If you use JAWS: Insert+F1 gives help for the place you are in (panel, Lister, compare, synchronize, list of tabs). Insert+H gives the list of script keys, and Insert+F1 pressed twice quickly opens the whole manual. Insert+Q says the version of the scripts.
 - If you use NVDA: the add-on's help opens from the add-on manager. All keys of the add-on can be changed under Preferences, Input gestures, category Total Commander.
 
 ## Introduction and the basics

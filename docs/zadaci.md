@@ -157,3 +157,4 @@ Redak koji kaže što se u retku razlikuje počinje s "Razlika:", a ne "Promijen
 - Verzija 1.0.0 za oba (manifest.ini: version = 1.0.0), prvo izdanje kao beta. U JAWS skripti promijenjeno.
 - Zajednički priručnik i README (hr, en) su u docs; README dodatka i addon\doc\<jezik>\readme.html zamijeniti njima (HTML iz Markdowna, kao JAWS tools\make-manual-html.ps1).
 - Zajednički installer je zaseban projekt; treba gotov paket .nvda-addon. Redoslijed: NVDA paket, installer (Sandbox), prijevodi priručnika na 19 jezika, konačna gradnja.
+- Prijevodi (2026-12-18): docs\manual-<jezik>.md i docs\readme-<jezik>.md za svih 21 jezik kopirani iz JAWS projekta (isti tekst za oba). Za addon\doc\<jezik>\readme.html treba ih pretvoriti u HTML; NVDA-ove oznake jezika (zh_CN, nb_NO, pt_BR...) usporediti s našima (zh, nb).

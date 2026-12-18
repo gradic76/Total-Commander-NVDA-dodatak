@@ -26,7 +26,7 @@ The scripts and the add-on work the same way and use the same keys. Where the ke
 
 ## Installation
 
-There is no installer yet. The plan is that it offers three check boxes: JAWS, NVDA and the recommended Total Commander settings, and installs one, two or all of them. For JAWS it finds the installed versions of JAWS 2025 and later and puts the scripts into each. For NVDA it hands the add-on to NVDA, which installs it the usual way. The recommended settings are optional: a list of the changes is shown first, and the existing settings file is saved as a copy.
+The installer offers three check boxes: JAWS, NVDA and the recommended Total Commander settings, and installs one, two or all of them. For JAWS it finds the installed versions of JAWS 2025 and later and puts the scripts into each. For NVDA it hands the add-on to NVDA, which installs it the usual way. The recommended settings are optional: a list of the changes is shown first, and the existing settings file is saved as a copy.
 
 If you use NVDA: the add-on cannot work together with other Total Commander add-ons. Disable or remove them before installing.
 
@@ -39,7 +39,7 @@ What the screen reader says that comes from Total Commander follows Total Comman
 
 ## Help
 
-- If you use JAWS: Insert+F1 gives help for the place you are in, Insert+H the list of script keys, and Insert+F1 pressed twice quickly general help.
+- If you use JAWS: Insert+F1 gives help for the place you are in, Insert+H the list of script keys, and Insert+F1 pressed twice quickly opens the whole manual.
 - If you use NVDA: the add-on's help is in the add-on manager, and the keys can be changed in NVDA under Preferences, Input gestures, category Total Commander.
 
 The whole manual: [manual-en.md](manual-en.md).

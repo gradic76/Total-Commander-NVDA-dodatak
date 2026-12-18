@@ -26,7 +26,7 @@ Skripte i dodatak rade jednako i koriste iste tipke. Gdje se tipke razlikuju, pr
 
 ## Instalacija
 
-Instalacijski program još ne postoji. Planirano je da nudi tri potvrdna okvira: JAWS, NVDA i preporučene postavke Total Commandera, pa instalira jedno, drugo, treće ili sve. Za JAWS pronalazi instalirane verzije JAWS-a 2025 i novije i u svaku stavlja skripte. Za NVDA predaje dodatak NVDA-u, koji ga instalira na uobičajen način. Preporučene postavke su na izbor: prije promjene pokazuje se popis promjena, a postojeća datoteka s postavkama sprema se kao kopija.
+Instalacijski program nudi tri potvrdna okvira: JAWS, NVDA i preporučene postavke Total Commandera, pa instalira jedno, drugo, treće ili sve. Za JAWS pronalazi instalirane verzije JAWS-a 2025 i novije i u svaku stavlja skripte. Za NVDA predaje dodatak NVDA-u, koji ga instalira na uobičajen način. Preporučene postavke su na izbor: prije promjene pokazuje se popis promjena, a postojeća datoteka s postavkama sprema se kao kopija.
 
 Ako koristite NVDA: dodatak ne može raditi s drugim Total Commander dodacima. Prije instalacije onemogućite ili uklonite druge dodatke.
 
@@ -39,7 +39,7 @@ Ono što čitač ekrana izgovara, a dolazi iz Total Commandera, prati jezik Tota
 
 ## Pomoć
 
-- Ako koristite JAWS: Insert+F1 daje pomoć za mjesto na kojem ste, Insert+H popis tipki skripti, a Insert+F1 pritisnut dvaput brzo opću pomoć.
+- Ako koristite JAWS: Insert+F1 daje pomoć za mjesto na kojem ste, Insert+H popis tipki skripti, a Insert+F1 pritisnut dvaput brzo otvara cijeli priručnik.
 - Ako koristite NVDA: pomoć dodatka je u upravitelju dodataka, a tipke se mogu promijeniti u NVDA-u pod Postavke, Ulazne geste, kategorija Total Commander.
 
 Cijeli priručnik: [prirucnik-hr.md](prirucnik-hr.md).
