@@ -143,3 +143,9 @@ Redak koji kaže što se u retku razlikuje počinje s "Razlika:", a ne "Promijen
 - README dodatka zastario (provjereno prema kodu 2026-12-10): "Stanje: ... faza 1 (ploča)"; Lister "Veličina slova još nije vezana" (lister.py veže plus, minus i Control+0); Višestruko preimenovanje "Prvi prijedlog; slijede usklađivanje i usporedba" (oba su gotova). Zamijeniti zajedničkim priručnikom Blind Commandera.
 - Napredak kopiranja (Gordan, 2026-12-10): JAWS uskladi s NVDA-om, svakih 25 s datoteka pa "Ukupno N %". U NVDA-u ništa.
 - NVDA+End (Gordan, 2026-12-10): radi samo s Endom iz bloka sa strelicama; NVDA tipka s numeričkim Endom (Num Lock isključen) je NVDA-ova naredba (ulazak u objekt). Ne preuzimati numerički End; u priručniku napisano.
+
+## Iz JAWS projekta: verzija, HTML priručnik, installer (Gordan, 2026-12-18)
+
+- Verzija 1.0.0 za oba (manifest.ini: version = 1.0.0), prvo izdanje kao beta. U JAWS skripti promijenjeno.
+- Zajednički priručnik i README (hr, en) su u docs; README dodatka i addon\doc\<jezik>\readme.html zamijeniti njima (HTML iz Markdowna, kao JAWS tools\make-manual-html.ps1).
+- Zajednički installer je zaseban projekt; treba gotov paket .nvda-addon. Redoslijed: NVDA paket, installer (Sandbox), prijevodi priručnika na 19 jezika, konačna gradnja.
