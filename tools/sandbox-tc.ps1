@@ -10,6 +10,8 @@ param(
     [Parameter(Mandatory = $true)][string]$Steps,
     [switch]$WithExtended,
     [switch]$Addon,
+    # With -Addon: another add-on folder instead of addon (e.g. a built package unpacked, to test the package itself).
+    [string]$AddonFolder,
     [string]$Tc = 'D:\TotalCommanderPortable(OS)',
     [string]$LogFile,
     [int]$TimeoutSeconds = 280,
@@ -86,7 +88,7 @@ $a = @{
     ExeArgs = '/i=C:\app\Data\TotalCommander\TotalCommander.ini'; TimeoutSeconds = $TimeoutSeconds
 }
 if ($WithExtended) { $a.EnableAddons = @('extendedtotalcmd') }
-if ($Addon) { $a.AddonFolder = Join-Path $root 'addon' }
+if ($Addon) { $a.AddonFolder = if ($AddonFolder) { (Resolve-Path -LiteralPath $AddonFolder).Path } else { Join-Path $root 'addon' } }
 if ($LogFile) { $a.LogFile = $LogFile }
 if ($NvdaFile) { $a.NvdaFile = @($NvdaFile | ForEach-Object { $_.Replace('\n', "`r`n") }) }
 try { & $tool @a; $code = $LASTEXITCODE }
