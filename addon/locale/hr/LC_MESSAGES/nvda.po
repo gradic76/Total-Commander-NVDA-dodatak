@@ -387,25 +387,6 @@ msgstr "Mijenja se {changed} od {total} imena"
 msgid "In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"
 msgstr "U višestrukom preimenovanju, usklađivanju mapa, usporedbi po sadržaju i sistemskim informacijama prikazuje sve u virtualnom prozoru za detaljan pregled"
 
-#. Translators: column headers of the Synchronize dirs review table.
-msgid "Name"
-msgstr "Ime"
-
-msgid "Relation"
-msgstr "Odnos"
-
-msgid "Left size"
-msgstr "Veličina lijevo"
-
-msgid "Left date"
-msgstr "Datum lijevo"
-
-msgid "Right size"
-msgstr "Veličina desno"
-
-msgid "Right date"
-msgstr "Datum desno"
-
 #. Translators: the left and right side of Synchronize dirs, when no folder name tells them apart.
 msgid "left"
 msgstr "lijevo"

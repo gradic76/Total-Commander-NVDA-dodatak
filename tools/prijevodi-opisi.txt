@@ -1,0 +1,19 @@
+cs|Umožňuje plně používat Total Commander s NVDA: panely se soubory, karty složek, dialogy, Lister, porovnání, synchronizace složek a hromadné přejmenování.
+da|Gør Total Commander fuldt brugbar med NVDA: filpaneler, mappefaneblade, dialoger, Lister, sammenligning, synkronisering af mapper og omdøbning af flere filer.
+de|Macht Total Commander mit NVDA vollständig nutzbar: Dateifenster, Tabs, Dialoge, Lister, Vergleichen, Verzeichnisse synchronisieren und Mehrfach-Umbenennen.
+es|Hace Total Commander totalmente utilizable con NVDA: paneles de archivos, pestañas de carpeta, diálogos, Lister, comparar, sincronizar directorios y renombrar varios.
+fr|Rend Total Commander pleinement utilisable avec NVDA : panneaux de fichiers, onglets de dossier, boîtes de dialogue, Lister, comparaison, synchronisation de dossiers et renommage multiple.
+hu|A Total Commandert teljes mértékben használhatóvá teszi az NVDA-val: fájlpanelek, mappafülek, párbeszédpanelek, Lister, összehasonlítás, könyvtárak szinkronizálása és többszörös átnevezés.
+it|Rende Total Commander pienamente utilizzabile con NVDA: pannelli dei file, schede delle cartelle, finestre di dialogo, Lister, confronto, sincronizzazione delle cartelle e rinomina multipla.
+ko|NVDA로 Total Commander를 완전히 사용할 수 있게 합니다. 파일 패널, 폴더 탭, 대화 상자, Lister, 비교, 폴더 동기화, 여러 파일 이름 바꾸기를 지원합니다.
+nb|Gjør Total Commander fullt brukbar med NVDA: filpaneler, mappefaner, dialoger, Lister, sammenligning, synkronisering av mapper og gi nytt navn til flere.
+nl|Maakt Total Commander volledig bruikbaar met NVDA: bestandspanelen, maptabbladen, dialoogvensters, Lister, vergelijken, mappen synchroniseren en meervoudig hernoemen.
+pl|Umożliwia pełne korzystanie z Total Commandera z NVDA: panele plików, zakładki folderów, okna dialogowe, Lister, porównywanie, synchronizacja katalogów i grupowa zmiana nazw.
+ro|Face Total Commander pe deplin utilizabil cu NVDA: panouri de fișiere, file de folder, dialoguri, Lister, comparare, sincronizare directoare și redenumire multiplă.
+ru|Делает Total Commander полностью доступным с NVDA: файловые панели, вкладки папок, диалоги, Lister, сравнение, синхронизация каталогов и групповое переименование.
+sk|Umožňuje plne používať Total Commander s NVDA: panely so súbormi, záložky priečinkov, dialógy, Lister, porovnanie, synchronizácia priečinkov a hromadné premenovanie.
+sl|Omogoča popolno uporabo programa Total Commander z NVDA: plošče z datotekami, zavihki map, pogovorna okna, Lister, primerjava, sinhronizacija map in večkratno preimenovanje.
+sr|Omogućava potpuno korišćenje programa Total Commander sa NVDA: paneli sa datotekama, kartice fascikli, dijalozi, Lister, poređenje, sinhronizacija fascikli i višestruko preimenovanje.
+sv|Gör Total Commander fullt användbart med NVDA: filpaneler, mappflikar, dialogrutor, Lister, jämförelse, synkronisering av mappar och namnbyte av flera filer.
+uk|Робить Total Commander повністю доступним з NVDA: файлові панелі, вкладки папок, діалоги, Lister, порівняння, синхронізація каталогів і групове перейменування.
+zh|让 Total Commander 在 NVDA 下完全可用：文件面板、文件夹标签、对话框、Lister、比较、同步文件夹和批量重命名。

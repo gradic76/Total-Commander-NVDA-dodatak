@@ -1,0 +1,554 @@
+# Blind Commander for NVDA: hu (machine translation from English, not reviewed).
+# Design and project: Nemoguca vizija; Coding: Claude (Anthropic). GPL-2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: blindCommander 1.0.0\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: input help for NVDA+up arrow in a file panel.
+msgid "Reports the whole row of the focused item and its position"
+msgstr "Felolvassa a fókuszban lévő elem teljes sorát és a helyét"
+
+#. Translators: input help for Alt+1 to Alt+9 in a file panel.
+msgid "Reports a column after the name (Alt+1 to Alt+9); pressed twice, shows all columns"
+msgstr "Felolvas egy oszlopot a név után (Alt+1 – Alt+9); gyors dupla megnyomásra az összes oszlopot megjeleníti"
+
+#. Translators: when there is nothing to report.
+msgid "Not available"
+msgstr "Nem érhető el"
+
+#. Translators: input help for Alt+Shift+P.
+msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
+msgstr "Felolvassa az aktív panelt és az elérési útját; gyors dupla megnyomásra a vágólapra másolja az elérési utat"
+
+#. Translators: input help for NVDA+Shift+End in Total Commander's main window.
+msgid "Reports the status bar and the free space of the other panel, e.g. to check the target before copying"
+msgstr "Felolvassa a másik panel állapotsorát és szabad helyét, például a cél ellenőrzéséhez másolás előtt"
+
+#. Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
+msgid "Switches to the folder tab with that number in the active panel"
+msgstr "Átvált az aktív panel megadott számú mappafülére"
+
+#. Translators: input help for Alt+Shift+T in Total Commander's main window.
+msgid "Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"
+msgstr "Megmondja az aktív panel mappafülét és az elérési útját; gyors dupla megnyomásra megnyitja a mappafülek menüjét"
+
+#. Translators: input help for Ctrl+Tab and Ctrl+Shift+Tab in Total Commander's main window.
+msgid "Switches to the next or previous folder tab, as Total Commander does, and says its number"
+msgstr "Átvált a következő vagy előző mappafülre, mint a Total Commander, és megmondja a számát"
+
+#. Translators: input help for Ctrl+T, Ctrl+Up Arrow and Ctrl+W in Total Commander's main window.
+msgid "Opens or closes a folder tab, as Total Commander does, and says which one"
+msgstr "Megnyit vagy bezár egy mappafület, mint a Total Commander, és megmondja, melyiket"
+
+#. Translators: an item and its position in its part of the list, e.g. "lijevo, 2 of 4".
+msgid "{item}, {number} of {count}"
+msgstr "{item}, {number}/{count}"
+
+#. Translators: the list of tabs (Ctrl+Shift+A), its open tabs.
+msgid "Tabs"
+msgstr "Fülek"
+
+#. Translators: the upper part of the folder history (Alt+Down Arrow).
+msgid "Most visited"
+msgstr "Leggyakrabban látogatott"
+
+#. Translators: the lower part of the folder history.
+msgid "Recent"
+msgstr "Legutóbbi"
+
+#. Translators: the folder history (Alt+Down Arrow), said on opening it.
+msgid "Folder history"
+msgstr "Mappaelőzmények"
+
+#. Translators: a position in a list, e.g. "3 of 40" (an icon in the button bar editor).
+msgid "{number} of {count}"
+msgstr "{number}/{count}"
+
+#. Translators: an empty button (a gap) in the button bar editor.
+msgid "space"
+msgstr "térköz"
+
+#. Translators: the picture button beside a Command field; TC's title of the dialog it opens.
+msgid "Choose command"
+msgstr "Válassz parancsot"
+
+#. Translators: a folder tab after switching to it, e.g. "Tab 2".
+msgid "Tab {number}"
+msgstr "{number}. fül"
+
+#. Translators: a folder tab and the number of tabs, e.g. "Tab 2 of 3".
+msgid "Tab {number} of {count}"
+msgstr "{number}. fül, összesen {count}"
+
+#. Translators: a folder tab just opened, e.g. "Opened tab, 3 of 3".
+msgid "Opened tab, {number} of {count}"
+msgstr "Fül megnyitva, {number}. a(z) {count} közül"
+
+#. Translators: a folder tab just closed, e.g. "Tab 5 closed".
+msgid "Tab {number} closed"
+msgstr "{number}. fül bezárva"
+
+#. Translators: said after a locked folder tab (TC marks it with "*").
+msgid "locked"
+msgstr "zárolt"
+
+#. Translators: a folder tab was opened in the inactive panel (e.g. from the tab menu).
+msgid "Opened tab in the other panel"
+msgstr "Fül megnyitva a másik panelen"
+
+#. Translators: a folder tab was closed in the inactive panel.
+msgid "Closed tab in the other panel"
+msgstr "Fül bezárva a másik panelen"
+
+#. Translators: the active panel in Alt+Shift+P, before its path.
+msgid "Left panel"
+msgstr "Bal panel"
+
+msgid "Right panel"
+msgstr "Jobb panel"
+
+#. Translators: input help for NVDA+End in Total Commander's main window.
+msgid "Reports the status bar of the active panel"
+msgstr "Felolvassa az aktív panel állapotsorát"
+
+#. Translators: input help for Insert in a file panel (pressed twice quickly, NVDA passes it to TC).
+msgid "Pressed twice quickly, marks the item and moves to the next one, saying the item and its new state"
+msgstr "Gyors dupla megnyomásra megjelöli az elemet és a következőre lép; megmondja az elemet és az új állapotát"
+
+#. Translators: input help for TC's view and sort keys.
+msgid "Changes the panel view or sorting as Total Commander does, and says the new one"
+msgstr "Megváltoztatja a panel nézetét vagy rendezését, mint a Total Commander, és megmondja az újat"
+
+#. Translators: TC's view, said after Ctrl+F1 (TC's menu word).
+msgid "Brief view"
+msgstr "Csak név"
+
+#. Translators: TC's view, said after Ctrl+F2.
+msgid "Full view"
+msgstr "Teljes"
+
+#. Translators: TC's view, said after Ctrl+Shift+F1.
+msgid "Thumbnail view"
+msgstr "Miniatűrök"
+
+#. Translators: TC's view, said after Ctrl+Shift+F2.
+msgid "Comments view"
+msgstr "Gyorsfeljegyzés"
+
+#. Translators: TC's view, said after Ctrl+F8.
+msgid "Tree view"
+msgstr "Mappalista"
+
+#. Translators: TC's view, said after Ctrl+Shift+F8.
+msgid "Separate tree"
+msgstr "Különálló mappalista"
+
+#. Translators: TC's sort order, said after Ctrl+F3.
+msgid "Sorted by name"
+msgstr "Név szerint"
+
+#. Translators: TC's sort order, said after Ctrl+F4.
+msgid "Sorted by extension"
+msgstr "Kiterjesztés szerint"
+
+#. Translators: TC's sort order, said after Ctrl+F5.
+msgid "Sorted by date"
+msgstr "Idő szerint"
+
+#. Translators: TC's sort order, said after Ctrl+F6.
+msgid "Sorted by size"
+msgstr "Méret szerint"
+
+#. Translators: TC's sort order, said after Ctrl+F7.
+msgid "Unsorted"
+msgstr "Rendezetlen"
+
+#. Translators: TC's command, said after Ctrl+Q.
+msgid "Quick View Panel"
+msgstr "Gyors nézőke"
+
+#. Translators: TC's filter, said after Ctrl+F10.
+msgid "All Files"
+msgstr "Minden fájl"
+
+#. Translators: TC's filter, said after Ctrl+F11.
+msgid "Programs"
+msgstr "Programok"
+
+#. Translators: input help for Alt+F10 in Total Commander's main window.
+msgid "Opens Total Commander's directory tree window and says its name"
+msgstr "Megnyitja a Total Commander könyvtárfa ablakát, és megmondja a nevét"
+
+#. Translators: TC's directory tree window (Alt+F10), in TC's own words.
+msgid "Directory tree"
+msgstr "Mappalista"
+
+#. Translators: input help for NVDA+B in Total Commander's dialogs.
+msgid "In Total Commander's own dialogs, reads the whole dialog including its painted text"
+msgstr "A Total Commander saját párbeszédpaneleiben felolvassa a teljes párbeszédpanelt a rajzolt szöveggel együtt"
+
+#. Translators: said when the overwrite dialog opens. {operation} is TC's own word
+#. (e.g. "Overwrite"), {existing} and {new} are TC's "size, date" of the two files.
+msgid "{operation} {name}. Existing: {existing}. New: {new}."
+msgstr "{operation} {name}. Meglévő: {existing}. Új: {new}."
+
+#. Translators: total progress of a copy, e.g. "Total 16 %".
+msgid "Total {percent}"
+msgstr "Összesen {percent}"
+
+#. Translators: progress of the current file, e.g. "file 100 %".
+msgid "file {percent}"
+msgstr "fájl {percent}"
+
+#. Translators: time left of a copy, as TC shows it.
+msgid "left {time}"
+msgstr "hátralévő {time}"
+
+#. Translators: the pack dialog's button that shows only a digit, the compression level.
+msgid "Compression ratio {level}"
+msgstr "Tömörítés mértéke {level}"
+
+#. Translators: Lister's display mode (key 1), TC's menu word.
+msgid "Text only"
+msgstr "Csak szöveg"
+
+#. Translators: Lister's display mode (key 2).
+msgid "Binary (fixed line length)"
+msgstr "Bináris (rögzített sorhosszúság)"
+
+#. Translators: Lister's display mode (key 3).
+msgid "Hex"
+msgstr "Hexa"
+
+#. Translators: Lister's display mode (key 4).
+msgid "Image/Multimedia"
+msgstr "Kép/Multimédia"
+
+#. Translators: Lister's display mode (key 5).
+msgid "HTML text (strip tags)"
+msgstr "HTML szöveg"
+
+#. Translators: Lister's display mode (key 6).
+msgid "Unicode"
+msgstr "Unicode"
+
+#. Translators: Lister's display mode (key 7).
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#. Translators: Lister's display mode (key 8).
+msgid "Explorer Preview"
+msgstr "Explorer Előnézet"
+
+#. Translators: Lister's command (F6), TC's menu word; followed by NVDA's on or off.
+msgid "Show text cursor"
+msgstr "Szöveges kurzor megjelenítés"
+
+#. Translators: Lister's maximized window (F11); followed by NVDA's on or off.
+msgid "Maximized window"
+msgstr "Teljes méretű ablak"
+
+#. Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
+msgid "Full screen mode"
+msgstr "Teljes képernyő"
+
+#. Translators: Synchronize dirs: the row is switched off (the file is skipped).
+msgid "skip"
+msgstr "kihagyás"
+
+#. Translators: Synchronize dirs: the file exists only on the left.
+msgid "left only"
+msgstr "csak bal"
+
+#. Translators: Synchronize dirs: the file exists only on the right.
+msgid "right only"
+msgstr "csak jobb"
+
+#. Translators: Synchronize dirs: the two files are equal.
+msgid "equal"
+msgstr "egyforma"
+
+#. Translators: Synchronize dirs: the two files differ.
+msgid "different"
+msgstr "eltérő"
+
+#. Translators: Synchronize dirs: not compared by content yet.
+msgid "not compared yet"
+msgstr "még nincs összehasonlítva"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "left to right"
+msgstr "balról jobbra"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "right to left"
+msgstr "jobbról balra"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+L: TC's Show button.
+msgid "show left to right"
+msgstr "Másolás balról jobbra"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+E.
+msgid "show equal"
+msgstr "Egyenlő fájlok"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+N.
+msgid "show different"
+msgstr "Nem egyenlő fájlok"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+R.
+msgid "show right to left"
+msgstr "Másolás jobbról balra"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+D.
+msgid "show duplicates"
+msgstr "Mindkét oldalon meglevő fájlok"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+S.
+msgid "show singles"
+msgstr "Csak az egyik oldalon meglevő fájlok"
+
+#. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
+msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
+msgstr "A Könyvtárak szinkronizálása ablakban átkapcsol egy Megjelenítés gombot, mint a Total Commander, és megmondja az állapotsorral együtt"
+
+#. Translators: Multi-Rename, the picture button with the names menu.
+msgid "Load or edit names"
+msgstr "Nevek betöltése vagy szerkesztése"
+
+#. Translators: Synchronize dirs, the picture button with saved comparisons.
+msgid "Saved comparisons"
+msgstr "Mentett összehasonlítások"
+
+#. Translators: Synchronize dirs, the "1x" button: the file filter.
+msgid "File filter"
+msgstr "Fájlszűrő"
+
+#. Translators: Synchronize dirs, the file mask field.
+msgid "File mask"
+msgstr "Fájlmaszk"
+
+#. Translators: Synchronize dirs, the left folder field.
+msgid "Left folder"
+msgstr "Bal mappa"
+
+#. Translators: Synchronize dirs, the right folder field.
+msgid "Right folder"
+msgstr "Jobb mappa"
+
+#. Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
+#. field beside it, e.g. "Search in, browse" (author, 2026-11-28).
+msgid "browse"
+msgstr "tallózás"
+
+msgid "Browse"
+msgstr "Tallózás"
+
+#. Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
+msgid "Quick search"
+msgstr "Gyorskeresés"
+
+#. Translators: TC's command line, JAWS script's word.
+msgid "Command line"
+msgstr "Parancssor"
+
+#. Translators: TC's vertical button bar, said on entering it (JAWS script's word).
+msgid "Vertical button bar"
+msgstr "Függőleges eszköztár"
+
+#. Translators: TC's button bar, said on entering it (JAWS script's word).
+msgid "Button bar"
+msgstr "Eszköztár"
+
+#. Translators: TC's command line history (Alt+F8), JAWS script's word.
+msgid "Command line history"
+msgstr "Parancssor előzményei"
+
+#. Translators: Configuration, Columns: the time format box.
+msgid "Time format"
+msgstr "Időformátum"
+
+#. Translators: column headers of the Multi-Rename review table.
+msgid "Old name"
+msgstr "Régi név"
+
+msgid "New name"
+msgstr "Új név"
+
+#. Translators: the summary above the Multi-Rename review table.
+msgid "{changed} of {total} names change"
+msgstr "{total} névből {changed} változik"
+
+#. Translators: input help for the review key.
+msgid "In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"
+msgstr "A Többszörös átnevezésben, Könyvtárak szinkronizálásában, Tartalom összehasonlításában és Rendszerinformációkban mindent egy virtuális ablakban jelenít meg részletes ellenőrzéshez"
+
+#. Translators: the left and right side of Synchronize dirs, when no folder name tells them apart.
+msgid "left"
+msgstr "bal"
+
+msgid "right"
+msgstr "jobb"
+
+#. Translators: the review's count lines; {side} is the folder name of a side.
+msgid "Files in {side}: {count}"
+msgstr "Fájlok itt: {side}: {count}"
+
+msgid "Differences found: {count}"
+msgstr "Talált eltérések: {count}"
+
+msgid "Only in {side}: {count}"
+msgstr "Csak itt: {side}: {count}"
+
+#. Translators: when TC's Show equal button is off.
+msgid "Equal files not shown: {count}"
+msgstr "Nem látható azonos fájlok: {count}"
+
+#. Translators: the main heading of the Synchronize dirs review.
+msgid "Comparison result"
+msgstr "Az összehasonlítás eredménye"
+
+#. Translators: column headers of the review tables.
+msgid "Location"
+msgstr "Hely"
+
+msgid "Newer in"
+msgstr "Újabb itt"
+
+#. Translators: the full paths of the two sides, at the top of the review.
+msgid "Left: {path}"
+msgstr "Bal: {path}"
+
+msgid "Right: {path}"
+msgstr "Jobb: {path}"
+
+#. Translators: the heading of the count lines for what TC will do.
+msgid "What happens on Synchronize:"
+msgstr "Mi történik szinkronizáláskor:"
+
+#. Translators: under the count of the compare review: the rows are read from TC's panes.
+msgid "The differences are the ones Total Commander marks, with its options."
+msgstr "Az eltérések azok, amelyeket a Total Commander a beállításai szerint jelöl."
+
+#. Translators: the compare review of binary files (images, documents, archives).
+msgid "Binary files: Total Commander compares them byte by byte; the differences are not shown here."
+msgstr "Bináris fájlok: a Total Commander bájtonként hasonlítja össze őket; az eltérések itt nem jelennek meg."
+
+#. Translators: when the file was too long to be read to the end.
+msgid "Only the beginning of the files was read."
+msgstr "Csak a fájlok eleje lett beolvasva."
+
+#. Translators: the sides in the compare review.
+msgid "Left"
+msgstr "Bal"
+
+msgid "Right"
+msgstr "Jobb"
+
+#. Translators: a heading of the compare review, e.g. "Difference 2, line 45" or "lines 45 to 47".
+msgid "line {n}"
+msgstr "{n}. sor"
+
+msgid "lines {first} to {last}"
+msgstr "{first}–{last}. sor"
+
+msgid "Difference {n}, {where}"
+msgstr "{n}. eltérés, {where}"
+
+#. Translators: a side of the compare review whose row was changed in Edit mode and not saved yet.
+msgid "{side}, changed"
+msgstr "{side}, módosítva"
+
+#. Translators: one change within a row, e.g. "brod, to: nova rijec".
+msgid "{old}, to: {new}"
+msgstr "{old}, erre: {new}"
+
+#. Translators: words only in the right line, e.g. "only on the right: ali drukcije".
+msgid "only on the right: {words}"
+msgstr "csak jobb oldalon: {words}"
+
+#. Translators: words only in the left line.
+msgid "only on the left: {words}"
+msgstr "csak bal oldalon: {words}"
+
+#. Translators: a row TC marks although its words and signs are the same.
+msgid "spaces only"
+msgstr "csak szóközök"
+
+#. Translators: the differences within a row, e.g. "Difference: brod, to: nova rijec".
+msgid "Difference: {changes}"
+msgstr "Eltérés: {changes}"
+
+#. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
+msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
+msgstr "Aszimmetrikus: {right} a(z) {left} mappa másolata lesz. Ami nincs a(z) {left} mappában, az törlődik a(z) {right} mappában. Alapértelmezés szerint a(z) {left} mappa nem változik."
+
+#. Translators: when TC's "by content" check box is on (author, 2026-11-29).
+msgid "The content of the files is compared too."
+msgstr "A fájlok tartalma is összehasonlításra kerül."
+
+#. Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
+msgid "The action for each file is changed with the space bar in the list; this review shows the current choice."
+msgstr "Az egyes fájlok művelete a listában a szóközzel módosítható; ez az áttekintés a jelenlegi választást mutatja."
+
+#. Translators: the outcome of a symmetric Synchronize, in plain words.
+msgid "Symmetric: copying goes both ways. What is on one side only is copied to the other, the newer version replaces the older one. Nothing is deleted."
+msgstr "Szimmetrikus: a másolás mindkét irányba történik. Ami csak az egyik oldalon van, átmásolódik a másikra, az újabb változat felülírja a régebbit. Semmi sem törlődik."
+
+#. Translators: review section and count line: files TC copies to the right side;
+#. {source} and {target} are the folder names, e.g. "Laptop to Backup".
+msgid "Copied from left to right, {source} to {target}"
+msgstr "Másolás balról jobbra, {source} → {target}"
+
+#. Translators: review section and count line: files TC copies to the left side.
+msgid "Copied from right to left, {source} to {target}"
+msgstr "Másolás jobbról balra, {source} → {target}"
+
+#. Translators: review section and count line: files TC deletes on the right side.
+msgid "Deleted on the right, in folder {side}"
+msgstr "Törlés jobb oldalon, a(z) {side} mappában"
+
+#. Translators: review section and count line: files TC deletes on the left side.
+msgid "Deleted on the left, in folder {side}"
+msgstr "Törlés bal oldalon, a(z) {side} mappában"
+
+#. Translators: review section and count line: rows set to skip (space bar).
+msgid "Skipped"
+msgstr "Kihagyva"
+
+#. Translators: review section and count line: same date, different content; TC does nothing.
+msgid "No action (same date, different content)"
+msgstr "Nincs művelet (azonos dátum, eltérő tartalom)"
+
+#. Translators: review section and count line: equal files (when TC shows them).
+msgid "Equal"
+msgstr "Azonos"
+
+#. Translators: a review cell: the file does not exist on that side.
+msgid "no file"
+msgstr "nincs fájl"
+
+#. Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+msgid "only in {side}"
+msgstr "csak itt: {side}"
+
+#. Translators: a review cell: both files have the same date and time.
+msgid "same date"
+msgstr "azonos dátum"
+
+#. Translators: the date picture for Windows (d day, MMMM month name, yyyy year), e.g. "2 March 2026".
+msgid "d MMMM yyyy"
+msgstr "yyyy. MMMM d."
+
+#. Translators: a date with the time of day, e.g. "2 March 2026 at 21:15".
+msgid "{date} at {time}"
+msgstr "{date} {time}"
+
+#. Translators: a file size in the review, e.g. "33.000 bytes" (the number as TC writes it).
+msgid "{size} bytes"
+msgstr "{size} bájt"
+

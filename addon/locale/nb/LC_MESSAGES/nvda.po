@@ -1,0 +1,554 @@
+# Blind Commander for NVDA: nb (machine translation from English, not reviewed).
+# Design and project: Nemoguca vizija; Coding: Claude (Anthropic). GPL-2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: blindCommander 1.0.0\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: input help for NVDA+up arrow in a file panel.
+msgid "Reports the whole row of the focused item and its position"
+msgstr "Leser hele raden til elementet i fokus og plasseringen"
+
+#. Translators: input help for Alt+1 to Alt+9 in a file panel.
+msgid "Reports a column after the name (Alt+1 to Alt+9); pressed twice, shows all columns"
+msgstr "Leser en kolonne etter navnet (Alt+1 til Alt+9); trykket to ganger raskt vises alle kolonner"
+
+#. Translators: when there is nothing to report.
+msgid "Not available"
+msgstr "Ikke tilgjengelig"
+
+#. Translators: input help for Alt+Shift+P.
+msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
+msgstr "Leser det aktive panelet og stien; trykket to ganger raskt kopieres stien til utklippstavlen"
+
+#. Translators: input help for NVDA+Shift+End in Total Commander's main window.
+msgid "Reports the status bar and the free space of the other panel, e.g. to check the target before copying"
+msgstr "Leser statuslinjen og ledig plass i det andre panelet, for eksempel for å kontrollere målet før kopiering"
+
+#. Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
+msgid "Switches to the folder tab with that number in the active panel"
+msgstr "Bytter til mappefanen med det nummeret i det aktive panelet"
+
+#. Translators: input help for Alt+Shift+T in Total Commander's main window.
+msgid "Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"
+msgstr "Sier mappefanen i det aktive panelet og stien; trykket to ganger raskt åpnes menyen for mappefaner"
+
+#. Translators: input help for Ctrl+Tab and Ctrl+Shift+Tab in Total Commander's main window.
+msgid "Switches to the next or previous folder tab, as Total Commander does, and says its number"
+msgstr "Bytter til neste eller forrige mappefane, som Total Commander, og sier nummeret"
+
+#. Translators: input help for Ctrl+T, Ctrl+Up Arrow and Ctrl+W in Total Commander's main window.
+msgid "Opens or closes a folder tab, as Total Commander does, and says which one"
+msgstr "Åpner eller lukker en mappefane, som Total Commander, og sier hvilken"
+
+#. Translators: an item and its position in its part of the list, e.g. "lijevo, 2 of 4".
+msgid "{item}, {number} of {count}"
+msgstr "{item}, {number} av {count}"
+
+#. Translators: the list of tabs (Ctrl+Shift+A), its open tabs.
+msgid "Tabs"
+msgstr "Faner"
+
+#. Translators: the upper part of the folder history (Alt+Down Arrow).
+msgid "Most visited"
+msgstr "Mest besøkte"
+
+#. Translators: the lower part of the folder history.
+msgid "Recent"
+msgstr "Nylige"
+
+#. Translators: the folder history (Alt+Down Arrow), said on opening it.
+msgid "Folder history"
+msgstr "Mappehistorikk"
+
+#. Translators: a position in a list, e.g. "3 of 40" (an icon in the button bar editor).
+msgid "{number} of {count}"
+msgstr "{number} av {count}"
+
+#. Translators: an empty button (a gap) in the button bar editor.
+msgid "space"
+msgstr "mellomrom"
+
+#. Translators: the picture button beside a Command field; TC's title of the dialog it opens.
+msgid "Choose command"
+msgstr "Velg kommando"
+
+#. Translators: a folder tab after switching to it, e.g. "Tab 2".
+msgid "Tab {number}"
+msgstr "Fane {number}"
+
+#. Translators: a folder tab and the number of tabs, e.g. "Tab 2 of 3".
+msgid "Tab {number} of {count}"
+msgstr "Fane {number} av {count}"
+
+#. Translators: a folder tab just opened, e.g. "Opened tab, 3 of 3".
+msgid "Opened tab, {number} of {count}"
+msgstr "Fane åpnet, {number} av {count}"
+
+#. Translators: a folder tab just closed, e.g. "Tab 5 closed".
+msgid "Tab {number} closed"
+msgstr "Fane {number} lukket"
+
+#. Translators: said after a locked folder tab (TC marks it with "*").
+msgid "locked"
+msgstr "låst"
+
+#. Translators: a folder tab was opened in the inactive panel (e.g. from the tab menu).
+msgid "Opened tab in the other panel"
+msgstr "Fane åpnet i det andre panelet"
+
+#. Translators: a folder tab was closed in the inactive panel.
+msgid "Closed tab in the other panel"
+msgstr "Fane lukket i det andre panelet"
+
+#. Translators: the active panel in Alt+Shift+P, before its path.
+msgid "Left panel"
+msgstr "Venstre panel"
+
+msgid "Right panel"
+msgstr "Høyre panel"
+
+#. Translators: input help for NVDA+End in Total Commander's main window.
+msgid "Reports the status bar of the active panel"
+msgstr "Leser statuslinjen til det aktive panelet"
+
+#. Translators: input help for Insert in a file panel (pressed twice quickly, NVDA passes it to TC).
+msgid "Pressed twice quickly, marks the item and moves to the next one, saying the item and its new state"
+msgstr "Trykket to ganger raskt merkes elementet og det flyttes til neste; sier elementet og den nye tilstanden"
+
+#. Translators: input help for TC's view and sort keys.
+msgid "Changes the panel view or sorting as Total Commander does, and says the new one"
+msgstr "Endrer panelets visning eller sortering som Total Commander og sier den nye"
+
+#. Translators: TC's view, said after Ctrl+F1 (TC's menu word).
+msgid "Brief view"
+msgstr "Kort info"
+
+#. Translators: TC's view, said after Ctrl+F2.
+msgid "Full view"
+msgstr "Full info"
+
+#. Translators: TC's view, said after Ctrl+Shift+F1.
+msgid "Thumbnail view"
+msgstr "Miniatyrbildevisning"
+
+#. Translators: TC's view, said after Ctrl+Shift+F2.
+msgid "Comments view"
+msgstr "Kommentarer"
+
+#. Translators: TC's view, said after Ctrl+F8.
+msgid "Tree view"
+msgstr "Trestruktur"
+
+#. Translators: TC's view, said after Ctrl+Shift+F8.
+msgid "Separate tree"
+msgstr "Enkelt tre"
+
+#. Translators: TC's sort order, said after Ctrl+F3.
+msgid "Sorted by name"
+msgstr "Navn"
+
+#. Translators: TC's sort order, said after Ctrl+F4.
+msgid "Sorted by extension"
+msgstr "Type"
+
+#. Translators: TC's sort order, said after Ctrl+F5.
+msgid "Sorted by date"
+msgstr "Tid"
+
+#. Translators: TC's sort order, said after Ctrl+F6.
+msgid "Sorted by size"
+msgstr "Størrelse"
+
+#. Translators: TC's sort order, said after Ctrl+F7.
+msgid "Unsorted"
+msgstr "Usortert"
+
+#. Translators: TC's command, said after Ctrl+Q.
+msgid "Quick View Panel"
+msgstr "Hurtigvisning"
+
+#. Translators: TC's filter, said after Ctrl+F10.
+msgid "All Files"
+msgstr "Alle filer"
+
+#. Translators: TC's filter, said after Ctrl+F11.
+msgid "Programs"
+msgstr "Programmer"
+
+#. Translators: input help for Alt+F10 in Total Commander's main window.
+msgid "Opens Total Commander's directory tree window and says its name"
+msgstr "Åpner Total Commanders vindu med mappetreet og sier navnet"
+
+#. Translators: TC's directory tree window (Alt+F10), in TC's own words.
+msgid "Directory tree"
+msgstr "Trestruktur"
+
+#. Translators: input help for NVDA+B in Total Commander's dialogs.
+msgid "In Total Commander's own dialogs, reads the whole dialog including its painted text"
+msgstr "I Total Commanders egne dialoger leses hele dialogen, også den tegnede teksten"
+
+#. Translators: said when the overwrite dialog opens. {operation} is TC's own word
+#. (e.g. "Overwrite"), {existing} and {new} are TC's "size, date" of the two files.
+msgid "{operation} {name}. Existing: {existing}. New: {new}."
+msgstr "{operation} {name}. Eksisterende: {existing}. Ny: {new}."
+
+#. Translators: total progress of a copy, e.g. "Total 16 %".
+msgid "Total {percent}"
+msgstr "Totalt {percent}"
+
+#. Translators: progress of the current file, e.g. "file 100 %".
+msgid "file {percent}"
+msgstr "fil {percent}"
+
+#. Translators: time left of a copy, as TC shows it.
+msgid "left {time}"
+msgstr "gjenstår {time}"
+
+#. Translators: the pack dialog's button that shows only a digit, the compression level.
+msgid "Compression ratio {level}"
+msgstr "Komprimeringsgrad {level}"
+
+#. Translators: Lister's display mode (key 1), TC's menu word.
+msgid "Text only"
+msgstr "Kun tekst"
+
+#. Translators: Lister's display mode (key 2).
+msgid "Binary (fixed line length)"
+msgstr "Binær (fast linjelengde)"
+
+#. Translators: Lister's display mode (key 3).
+msgid "Hex"
+msgstr "Heksadesimalt"
+
+#. Translators: Lister's display mode (key 4).
+msgid "Image/Multimedia"
+msgstr "Bilde/multimedia"
+
+#. Translators: Lister's display mode (key 5).
+msgid "HTML text (strip tags)"
+msgstr "HTML-tekst (fjern tags)"
+
+#. Translators: Lister's display mode (key 6).
+msgid "Unicode"
+msgstr "Unicode"
+
+#. Translators: Lister's display mode (key 7).
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#. Translators: Lister's display mode (key 8).
+msgid "Explorer Preview"
+msgstr "Utforskerforhåndsvisning"
+
+#. Translators: Lister's command (F6), TC's menu word; followed by NVDA's on or off.
+msgid "Show text cursor"
+msgstr "Vis tekstmarkør"
+
+#. Translators: Lister's maximized window (F11); followed by NVDA's on or off.
+msgid "Maximized window"
+msgstr "Maksimert vindu"
+
+#. Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
+msgid "Full screen mode"
+msgstr "Fullskjerm"
+
+#. Translators: Synchronize dirs: the row is switched off (the file is skipped).
+msgid "skip"
+msgstr "hopp over"
+
+#. Translators: Synchronize dirs: the file exists only on the left.
+msgid "left only"
+msgstr "bare venstre"
+
+#. Translators: Synchronize dirs: the file exists only on the right.
+msgid "right only"
+msgstr "bare høyre"
+
+#. Translators: Synchronize dirs: the two files are equal.
+msgid "equal"
+msgstr "lik"
+
+#. Translators: Synchronize dirs: the two files differ.
+msgid "different"
+msgstr "ulik"
+
+#. Translators: Synchronize dirs: not compared by content yet.
+msgid "not compared yet"
+msgstr "ikke sammenlignet ennå"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "left to right"
+msgstr "fra venstre til høyre"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "right to left"
+msgstr "fra høyre til venstre"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+L: TC's Show button.
+msgid "show left to right"
+msgstr "Filer som skal kopieres fra venstre til høyre"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+E.
+msgid "show equal"
+msgstr "Like filer"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+N.
+msgid "show different"
+msgstr "Ulike filer"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+R.
+msgid "show right to left"
+msgstr "Filer som skal kopieres fra høyre til venstre"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+D.
+msgid "show duplicates"
+msgstr "Filer som finnes på begge sider"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+S.
+msgid "show singles"
+msgstr "Filer som bare finnes på en side"
+
+#. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
+msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
+msgstr "I Synkroniser mapper bytter en Vis-knapp som i Total Commander og sier det sammen med statuslinjen"
+
+#. Translators: Multi-Rename, the picture button with the names menu.
+msgid "Load or edit names"
+msgstr "Last inn eller rediger navn"
+
+#. Translators: Synchronize dirs, the picture button with saved comparisons.
+msgid "Saved comparisons"
+msgstr "Lagrede sammenligninger"
+
+#. Translators: Synchronize dirs, the "1x" button: the file filter.
+msgid "File filter"
+msgstr "Filfilter"
+
+#. Translators: Synchronize dirs, the file mask field.
+msgid "File mask"
+msgstr "Filmaske"
+
+#. Translators: Synchronize dirs, the left folder field.
+msgid "Left folder"
+msgstr "Venstre mappe"
+
+#. Translators: Synchronize dirs, the right folder field.
+msgid "Right folder"
+msgstr "Høyre mappe"
+
+#. Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
+#. field beside it, e.g. "Search in, browse" (author, 2026-11-28).
+msgid "browse"
+msgstr "bla gjennom"
+
+msgid "Browse"
+msgstr "Bla gjennom"
+
+#. Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
+msgid "Quick search"
+msgstr "Hurtigsøk"
+
+#. Translators: TC's command line, JAWS script's word.
+msgid "Command line"
+msgstr "Kommandolinje"
+
+#. Translators: TC's vertical button bar, said on entering it (JAWS script's word).
+msgid "Vertical button bar"
+msgstr "Loddrett knappelinje"
+
+#. Translators: TC's button bar, said on entering it (JAWS script's word).
+msgid "Button bar"
+msgstr "Knappelinje"
+
+#. Translators: TC's command line history (Alt+F8), JAWS script's word.
+msgid "Command line history"
+msgstr "Kommandolinjehistorikk"
+
+#. Translators: Configuration, Columns: the time format box.
+msgid "Time format"
+msgstr "Tidsformat"
+
+#. Translators: column headers of the Multi-Rename review table.
+msgid "Old name"
+msgstr "Gammelt navn"
+
+msgid "New name"
+msgstr "Nytt navn"
+
+#. Translators: the summary above the Multi-Rename review table.
+msgid "{changed} of {total} names change"
+msgstr "{changed} av {total} navn endres"
+
+#. Translators: input help for the review key.
+msgid "In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"
+msgstr "I Gi nytt navn til flere, Synkroniser mapper, Sammenlign innhold og Systeminformasjon vises alt i et virtuelt vindu for detaljert gjennomgang"
+
+#. Translators: the left and right side of Synchronize dirs, when no folder name tells them apart.
+msgid "left"
+msgstr "venstre"
+
+msgid "right"
+msgstr "høyre"
+
+#. Translators: the review's count lines; {side} is the folder name of a side.
+msgid "Files in {side}: {count}"
+msgstr "Filer i {side}: {count}"
+
+msgid "Differences found: {count}"
+msgstr "Funne forskjeller: {count}"
+
+msgid "Only in {side}: {count}"
+msgstr "Bare i {side}: {count}"
+
+#. Translators: when TC's Show equal button is off.
+msgid "Equal files not shown: {count}"
+msgstr "Like filer som ikke vises: {count}"
+
+#. Translators: the main heading of the Synchronize dirs review.
+msgid "Comparison result"
+msgstr "Resultat av sammenligningen"
+
+#. Translators: column headers of the review tables.
+msgid "Location"
+msgstr "Plassering"
+
+msgid "Newer in"
+msgstr "Nyere i"
+
+#. Translators: the full paths of the two sides, at the top of the review.
+msgid "Left: {path}"
+msgstr "Venstre: {path}"
+
+msgid "Right: {path}"
+msgstr "Høyre: {path}"
+
+#. Translators: the heading of the count lines for what TC will do.
+msgid "What happens on Synchronize:"
+msgstr "Hva som skjer ved synkronisering:"
+
+#. Translators: under the count of the compare review: the rows are read from TC's panes.
+msgid "The differences are the ones Total Commander marks, with its options."
+msgstr "Forskjellene er de Total Commander markerer, med sine innstillinger."
+
+#. Translators: the compare review of binary files (images, documents, archives).
+msgid "Binary files: Total Commander compares them byte by byte; the differences are not shown here."
+msgstr "Binærfiler: Total Commander sammenligner dem byte for byte; forskjellene vises ikke her."
+
+#. Translators: when the file was too long to be read to the end.
+msgid "Only the beginning of the files was read."
+msgstr "Bare begynnelsen av filene ble lest."
+
+#. Translators: the sides in the compare review.
+msgid "Left"
+msgstr "Venstre"
+
+msgid "Right"
+msgstr "Høyre"
+
+#. Translators: a heading of the compare review, e.g. "Difference 2, line 45" or "lines 45 to 47".
+msgid "line {n}"
+msgstr "linje {n}"
+
+msgid "lines {first} to {last}"
+msgstr "linje {first} til {last}"
+
+msgid "Difference {n}, {where}"
+msgstr "Forskjell {n}, {where}"
+
+#. Translators: a side of the compare review whose row was changed in Edit mode and not saved yet.
+msgid "{side}, changed"
+msgstr "{side}, endret"
+
+#. Translators: one change within a row, e.g. "brod, to: nova rijec".
+msgid "{old}, to: {new}"
+msgstr "{old}, til: {new}"
+
+#. Translators: words only in the right line, e.g. "only on the right: ali drukcije".
+msgid "only on the right: {words}"
+msgstr "bare til høyre: {words}"
+
+#. Translators: words only in the left line.
+msgid "only on the left: {words}"
+msgstr "bare til venstre: {words}"
+
+#. Translators: a row TC marks although its words and signs are the same.
+msgid "spaces only"
+msgstr "bare mellomrom"
+
+#. Translators: the differences within a row, e.g. "Difference: brod, to: nova rijec".
+msgid "Difference: {changes}"
+msgstr "Forskjell: {changes}"
+
+#. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
+msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
+msgstr "Asymmetrisk: {right} blir en kopi av mappen {left}. Det som ikke er i mappen {left}, slettes i mappen {right}. Som standard endres ikke mappen {left}."
+
+#. Translators: when TC's "by content" check box is on (author, 2026-11-29).
+msgid "The content of the files is compared too."
+msgstr "Innholdet i filene sammenlignes også."
+
+#. Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
+msgid "The action for each file is changed with the space bar in the list; this review shows the current choice."
+msgstr "Handlingen for hver fil endres med mellomromstasten i listen; denne oversikten viser gjeldende valg."
+
+#. Translators: the outcome of a symmetric Synchronize, in plain words.
+msgid "Symmetric: copying goes both ways. What is on one side only is copied to the other, the newer version replaces the older one. Nothing is deleted."
+msgstr "Symmetrisk: det kopieres begge veier. Det som bare er på én side, kopieres til den andre, og den nyere versjonen erstatter den eldre. Ingenting slettes."
+
+#. Translators: review section and count line: files TC copies to the right side;
+#. {source} and {target} are the folder names, e.g. "Laptop to Backup".
+msgid "Copied from left to right, {source} to {target}"
+msgstr "Kopieres fra venstre til høyre, {source} til {target}"
+
+#. Translators: review section and count line: files TC copies to the left side.
+msgid "Copied from right to left, {source} to {target}"
+msgstr "Kopieres fra høyre til venstre, {source} til {target}"
+
+#. Translators: review section and count line: files TC deletes on the right side.
+msgid "Deleted on the right, in folder {side}"
+msgstr "Slettes til høyre, i mappen {side}"
+
+#. Translators: review section and count line: files TC deletes on the left side.
+msgid "Deleted on the left, in folder {side}"
+msgstr "Slettes til venstre, i mappen {side}"
+
+#. Translators: review section and count line: rows set to skip (space bar).
+msgid "Skipped"
+msgstr "Hoppes over"
+
+#. Translators: review section and count line: same date, different content; TC does nothing.
+msgid "No action (same date, different content)"
+msgstr "Ingen handling (samme dato, ulikt innhold)"
+
+#. Translators: review section and count line: equal files (when TC shows them).
+msgid "Equal"
+msgstr "Like"
+
+#. Translators: a review cell: the file does not exist on that side.
+msgid "no file"
+msgstr "ingen fil"
+
+#. Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+msgid "only in {side}"
+msgstr "bare i {side}"
+
+#. Translators: a review cell: both files have the same date and time.
+msgid "same date"
+msgstr "samme dato"
+
+#. Translators: the date picture for Windows (d day, MMMM month name, yyyy year), e.g. "2 March 2026".
+msgid "d MMMM yyyy"
+msgstr "d. MMMM yyyy"
+
+#. Translators: a date with the time of day, e.g. "2 March 2026 at 21:15".
+msgid "{date} at {time}"
+msgstr "{date} kl. {time}"
+
+#. Translators: a file size in the review, e.g. "33.000 bytes" (the number as TC writes it).
+msgid "{size} bytes"
+msgstr "{size} byte"
+

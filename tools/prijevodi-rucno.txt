@@ -1,0 +1,365 @@
+# Hand-made translations of the add-on's messages that the JAWS scripts do not have (mostly the descriptions
+# shown in NVDA's Input gestures). Machine translation from English, not reviewed. Terms as in the JAWS scripts'
+# language files (tab, panel, folder). tools\prijevodi.ps1 -Build reads this file.
+# Numbers: 1 2 4 5 6 7 8 9 10 15 27 28 29 44 46 77 95 (lines of tests\rad\prevedi\izvor.txt).
+
+[cs]
+1|Přečte celý řádek vybrané položky a její pozici
+2|Přečte sloupec za názvem (Alt+1 až Alt+9); po dvojitém rychlém stisku zobrazí všechny sloupce
+4|Přečte aktivní panel a jeho cestu; po dvojitém rychlém stisku zkopíruje cestu do schránky
+5|Přečte stavový řádek a volné místo druhého panelu, například pro kontrolu cíle před kopírováním
+6|Přepne na kartu složky s daným číslem v aktivním panelu
+7|Řekne kartu složky aktivního panelu a její cestu; po dvojitém rychlém stisku otevře nabídku karet složek
+8|Přepne na další nebo předchozí kartu složky jako Total Commander a řekne její číslo
+9|Otevře nebo zavře kartu složky jako Total Commander a řekne, kterou
+10|{item}, {number} z {count}
+15|{number} z {count}
+27|Přečte stavový řádek aktivního panelu
+28|Po dvojitém rychlém stisku označí položku a přejde na další; řekne položku a její nový stav
+29|Změní zobrazení nebo řazení panelu jako Total Commander a řekne nové
+44|Otevře okno stromu složek Total Commanderu a řekne jeho název
+46|V dialozích Total Commanderu přečte celý dialog včetně vykresleného textu
+77|V synchronizaci složek přepne tlačítko Zobrazit jako Total Commander a řekne to se stavovým řádkem
+95|Ve vícenásobném přejmenování, synchronizaci složek, porovnání obsahu a systémových informacích zobrazí vše ve virtuálním okně pro podrobnou kontrolu
+
+[da]
+1|Læser hele rækken for det fokuserede element og dets placering
+2|Læser en kolonne efter navnet (Alt+1 til Alt+9); ved dobbelt hurtigt tryk vises alle kolonner
+4|Læser det aktive panel og dets sti; ved dobbelt hurtigt tryk kopieres stien til udklipsholderen
+5|Læser statuslinjen og den ledige plads i det andet panel, f.eks. for at kontrollere målet før kopiering
+6|Skifter til mappefanebladet med det nummer i det aktive panel
+7|Siger det aktive panels mappefaneblad og dets sti; ved dobbelt hurtigt tryk åbnes menuen for mappefaneblade
+8|Skifter til næste eller forrige mappefaneblad som Total Commander og siger nummeret
+9|Åbner eller lukker et mappefaneblad som Total Commander og siger hvilket
+10|{item}, {number} af {count}
+15|{number} af {count}
+27|Læser statuslinjen for det aktive panel
+28|Ved dobbelt hurtigt tryk markeres elementet og der gås til det næste; siger elementet og dets nye tilstand
+29|Ændrer panelets visning eller sortering som Total Commander og siger den nye
+44|Åbner Total Commanders vindue med mappetræet og siger dets navn
+46|I Total Commanders egne dialoger læses hele dialogen, også den malede tekst
+77|I Synkroniser mapper skifter en Vis-knap som i Total Commander og siger det sammen med statuslinjen
+95|I Omdøb flere, Synkroniser mapper, Sammenlign indhold og Systemoplysninger vises alt i et virtuelt vindue til detaljeret gennemgang
+
+[de]
+1|Liest die ganze Zeile des fokussierten Elements und seine Position vor
+2|Liest eine Spalte nach dem Namen vor (Alt+1 bis Alt+9); zweimal schnell gedrückt, zeigt alle Spalten
+4|Liest das aktive Fenster und seinen Pfad vor; zweimal schnell gedrückt, kopiert den Pfad in die Zwischenablage
+5|Liest die Statusleiste und den freien Speicherplatz des anderen Fensters vor, z. B. um das Ziel vor dem Kopieren zu prüfen
+6|Wechselt im aktiven Fenster zum Tab mit dieser Nummer
+7|Nennt den Tab des aktiven Fensters und seinen Pfad; zweimal schnell gedrückt, öffnet das Tab-Menü
+8|Wechselt wie Total Commander zum nächsten oder vorherigen Tab und nennt seine Nummer
+9|Öffnet oder schließt wie Total Commander einen Tab und nennt, welchen
+10|{item}, {number} von {count}
+15|{number} von {count}
+27|Liest die Statusleiste des aktiven Fensters vor
+28|Zweimal schnell gedrückt, markiert es das Element und geht zum nächsten; nennt das Element und seinen neuen Zustand
+29|Ändert wie Total Commander die Ansicht oder Sortierung des Fensters und nennt die neue
+44|Öffnet das Verzeichnisbaum-Fenster von Total Commander und nennt seinen Namen
+46|Liest in den eigenen Dialogen von Total Commander den ganzen Dialog einschließlich des gezeichneten Textes vor
+77|Schaltet in Verzeichnisse synchronisieren wie Total Commander eine Anzeigen-Schaltfläche um und nennt sie mit der Statusleiste
+95|Zeigt in Mehrfach-Umbenennen, Verzeichnisse synchronisieren, Dateien vergleichen und Systeminformationen alles in einem virtuellen Fenster zur genauen Prüfung
+
+[es]
+1|Lee la fila completa del elemento enfocado y su posición
+2|Lee una columna después del nombre (Alt+1 a Alt+9); pulsada dos veces rápido, muestra todas las columnas
+4|Lee el panel activo y su ruta; pulsada dos veces rápido, copia la ruta al portapapeles
+5|Lee la barra de estado y el espacio libre del otro panel, por ejemplo para comprobar el destino antes de copiar
+6|Cambia a la pestaña de carpeta con ese número en el panel activo
+7|Dice la pestaña de carpeta del panel activo y su ruta; pulsada dos veces rápido, abre el menú de pestañas de carpeta
+8|Cambia a la pestaña de carpeta siguiente o anterior, como Total Commander, y dice su número
+9|Abre o cierra una pestaña de carpeta, como Total Commander, y dice cuál
+10|{item}, {number} de {count}
+15|{number} de {count}
+27|Lee la barra de estado del panel activo
+28|Pulsada dos veces rápido, marca el elemento y pasa al siguiente; dice el elemento y su nuevo estado
+29|Cambia la vista u ordenación del panel como Total Commander y dice la nueva
+44|Abre la ventana del árbol de directorios de Total Commander y dice su nombre
+46|En los diálogos propios de Total Commander, lee todo el diálogo, incluido el texto dibujado
+77|En Sincronizar directorios, cambia un botón Mostrar como Total Commander y lo dice con la barra de estado
+95|En Renombrar varios, Sincronizar directorios, Comparar por contenido e Información del sistema, muestra todo en una ventana virtual para revisarlo con detalle
+
+[fr]
+1|Lit toute la ligne de l'élément ciblé et sa position
+2|Lit une colonne après le nom (Alt+1 à Alt+9) ; appuyé deux fois rapidement, affiche toutes les colonnes
+4|Lit le panneau actif et son chemin ; appuyé deux fois rapidement, copie le chemin dans le presse-papiers
+5|Lit la barre d'état et l'espace libre de l'autre panneau, par exemple pour vérifier la destination avant la copie
+6|Passe à l'onglet de dossier portant ce numéro dans le panneau actif
+7|Dit l'onglet de dossier du panneau actif et son chemin ; appuyé deux fois rapidement, ouvre le menu des onglets de dossier
+8|Passe à l'onglet de dossier suivant ou précédent, comme Total Commander, et dit son numéro
+9|Ouvre ou ferme un onglet de dossier, comme Total Commander, et dit lequel
+10|{item}, {number} sur {count}
+15|{number} sur {count}
+27|Lit la barre d'état du panneau actif
+28|Appuyé deux fois rapidement, marque l'élément et passe au suivant ; dit l'élément et son nouvel état
+29|Change l'affichage ou le tri du panneau comme Total Commander et dit le nouveau
+44|Ouvre la fenêtre de l'arborescence des dossiers de Total Commander et dit son nom
+46|Dans les boîtes de dialogue propres à Total Commander, lit toute la boîte, y compris le texte dessiné
+77|Dans Synchroniser les dossiers, bascule un bouton Afficher comme Total Commander et le dit avec la barre d'état
+95|Dans Renommage multiple, Synchroniser les dossiers, Comparer par contenu et Informations système, affiche tout dans une fenêtre virtuelle pour un examen détaillé
+
+[hu]
+1|Felolvassa a fókuszban lévő elem teljes sorát és a helyét
+2|Felolvas egy oszlopot a név után (Alt+1 – Alt+9); gyors dupla megnyomásra az összes oszlopot megjeleníti
+4|Felolvassa az aktív panelt és az elérési útját; gyors dupla megnyomásra a vágólapra másolja az elérési utat
+5|Felolvassa a másik panel állapotsorát és szabad helyét, például a cél ellenőrzéséhez másolás előtt
+6|Átvált az aktív panel megadott számú mappafülére
+7|Megmondja az aktív panel mappafülét és az elérési útját; gyors dupla megnyomásra megnyitja a mappafülek menüjét
+8|Átvált a következő vagy előző mappafülre, mint a Total Commander, és megmondja a számát
+9|Megnyit vagy bezár egy mappafület, mint a Total Commander, és megmondja, melyiket
+10|{item}, {number}/{count}
+15|{number}/{count}
+27|Felolvassa az aktív panel állapotsorát
+28|Gyors dupla megnyomásra megjelöli az elemet és a következőre lép; megmondja az elemet és az új állapotát
+29|Megváltoztatja a panel nézetét vagy rendezését, mint a Total Commander, és megmondja az újat
+44|Megnyitja a Total Commander könyvtárfa ablakát, és megmondja a nevét
+46|A Total Commander saját párbeszédpaneleiben felolvassa a teljes párbeszédpanelt a rajzolt szöveggel együtt
+77|A Könyvtárak szinkronizálása ablakban átkapcsol egy Megjelenítés gombot, mint a Total Commander, és megmondja az állapotsorral együtt
+95|A Többszörös átnevezésben, Könyvtárak szinkronizálásában, Tartalom összehasonlításában és Rendszerinformációkban mindent egy virtuális ablakban jelenít meg részletes ellenőrzéshez
+
+[it]
+1|Legge l'intera riga dell'elemento con il focus e la sua posizione
+2|Legge una colonna dopo il nome (Alt+1 – Alt+9); premuto due volte rapidamente, mostra tutte le colonne
+4|Legge il pannello attivo e il suo percorso; premuto due volte rapidamente, copia il percorso negli appunti
+5|Legge la barra di stato e lo spazio libero dell'altro pannello, ad esempio per controllare la destinazione prima di copiare
+6|Passa alla scheda della cartella con quel numero nel pannello attivo
+7|Dice la scheda della cartella del pannello attivo e il suo percorso; premuto due volte rapidamente, apre il menu delle schede
+8|Passa alla scheda successiva o precedente, come Total Commander, e ne dice il numero
+9|Apre o chiude una scheda, come Total Commander, e dice quale
+10|{item}, {number} di {count}
+15|{number} di {count}
+27|Legge la barra di stato del pannello attivo
+28|Premuto due volte rapidamente, contrassegna l'elemento e passa al successivo; dice l'elemento e il suo nuovo stato
+29|Cambia la visualizzazione o l'ordinamento del pannello come Total Commander e dice la nuova
+44|Apre la finestra della struttura delle cartelle di Total Commander e ne dice il nome
+46|Nelle finestre di dialogo di Total Commander legge l'intera finestra, compreso il testo disegnato
+77|In Sincronizza cartelle, cambia un pulsante Mostra come Total Commander e lo dice con la barra di stato
+95|In Rinomina multipla, Sincronizza cartelle, Confronta per contenuto e Informazioni di sistema, mostra tutto in una finestra virtuale per un esame dettagliato
+
+[ko]
+1|포커스된 항목의 전체 행과 위치를 읽어 줍니다
+2|이름 뒤의 열을 읽어 줍니다(Alt+1 ~ Alt+9). 빠르게 두 번 누르면 모든 열을 보여 줍니다
+4|활성 패널과 그 경로를 읽어 줍니다. 빠르게 두 번 누르면 경로를 클립보드에 복사합니다
+5|다른 패널의 상태 표시줄과 여유 공간을 읽어 줍니다. 예를 들어 복사 전에 대상을 확인할 때 씁니다
+6|활성 패널에서 해당 번호의 폴더 탭으로 이동합니다
+7|활성 패널의 폴더 탭과 경로를 알려 줍니다. 빠르게 두 번 누르면 폴더 탭 메뉴를 엽니다
+8|Total Commander처럼 다음 또는 이전 폴더 탭으로 이동하고 번호를 알려 줍니다
+9|Total Commander처럼 폴더 탭을 열거나 닫고 어느 탭인지 알려 줍니다
+10|{item}, {number}/{count}
+15|{number}/{count}
+27|활성 패널의 상태 표시줄을 읽어 줍니다
+28|빠르게 두 번 누르면 항목을 표시하고 다음으로 이동하며, 항목과 새 상태를 알려 줍니다
+29|Total Commander처럼 패널의 보기 또는 정렬을 바꾸고 새 설정을 알려 줍니다
+44|Total Commander의 폴더 트리 창을 열고 이름을 알려 줍니다
+46|Total Commander 자체 대화 상자에서 그려진 텍스트를 포함해 대화 상자 전체를 읽어 줍니다
+77|폴더 동기화에서 Total Commander처럼 표시 버튼을 전환하고 상태 표시줄과 함께 알려 줍니다
+95|여러 파일 이름 바꾸기, 폴더 동기화, 내용 비교, 시스템 정보에서 모든 내용을 가상 창에 자세히 검토할 수 있게 보여 줍니다
+
+[nb]
+1|Leser hele raden til elementet i fokus og plasseringen
+2|Leser en kolonne etter navnet (Alt+1 til Alt+9); trykket to ganger raskt vises alle kolonner
+4|Leser det aktive panelet og stien; trykket to ganger raskt kopieres stien til utklippstavlen
+5|Leser statuslinjen og ledig plass i det andre panelet, for eksempel for å kontrollere målet før kopiering
+6|Bytter til mappefanen med det nummeret i det aktive panelet
+7|Sier mappefanen i det aktive panelet og stien; trykket to ganger raskt åpnes menyen for mappefaner
+8|Bytter til neste eller forrige mappefane, som Total Commander, og sier nummeret
+9|Åpner eller lukker en mappefane, som Total Commander, og sier hvilken
+10|{item}, {number} av {count}
+15|{number} av {count}
+27|Leser statuslinjen til det aktive panelet
+28|Trykket to ganger raskt merkes elementet og det flyttes til neste; sier elementet og den nye tilstanden
+29|Endrer panelets visning eller sortering som Total Commander og sier den nye
+44|Åpner Total Commanders vindu med mappetreet og sier navnet
+46|I Total Commanders egne dialoger leses hele dialogen, også den tegnede teksten
+77|I Synkroniser mapper bytter en Vis-knapp som i Total Commander og sier det sammen med statuslinjen
+95|I Gi nytt navn til flere, Synkroniser mapper, Sammenlign innhold og Systeminformasjon vises alt i et virtuelt vindu for detaljert gjennomgang
+
+[nl]
+1|Leest de hele rij van het item met focus voor, met de positie
+2|Leest een kolom na de naam voor (Alt+1 tot Alt+9); twee keer snel ingedrukt toont alle kolommen
+4|Leest het actieve paneel en het pad voor; twee keer snel ingedrukt kopieert het pad naar het klembord
+5|Leest de statusbalk en de vrije ruimte van het andere paneel voor, bijvoorbeeld om de bestemming te controleren voor het kopiëren
+6|Schakelt in het actieve paneel naar het maptabblad met dat nummer
+7|Noemt het maptabblad van het actieve paneel en het pad; twee keer snel ingedrukt opent het menu van de maptabbladen
+8|Schakelt zoals Total Commander naar het volgende of vorige maptabblad en noemt het nummer
+9|Opent of sluit zoals Total Commander een maptabblad en noemt welke
+10|{item}, {number} van {count}
+15|{number} van {count}
+27|Leest de statusbalk van het actieve paneel voor
+28|Twee keer snel ingedrukt markeert het het item en gaat naar het volgende; noemt het item en de nieuwe status
+29|Wijzigt zoals Total Commander de weergave of sortering van het paneel en noemt de nieuwe
+44|Opent het venster met de mapstructuur van Total Commander en noemt de naam
+46|Leest in de eigen dialoogvensters van Total Commander het hele dialoogvenster voor, ook de getekende tekst
+77|Schakelt in Mappen synchroniseren zoals Total Commander een knop Tonen om en noemt dit met de statusbalk
+95|Toont in Meervoudig hernoemen, Mappen synchroniseren, Inhoud vergelijken en Systeeminformatie alles in een virtueel venster voor een gedetailleerde controle
+
+[pl]
+1|Czyta cały wiersz elementu z fokusem i jego pozycję
+2|Czyta kolumnę po nazwie (Alt+1 do Alt+9); naciśnięty dwa razy szybko, pokazuje wszystkie kolumny
+4|Czyta aktywny panel i jego ścieżkę; naciśnięty dwa razy szybko, kopiuje ścieżkę do schowka
+5|Czyta pasek stanu i wolne miejsce drugiego panelu, na przykład do sprawdzenia celu przed kopiowaniem
+6|Przechodzi do zakładki folderu o tym numerze w aktywnym panelu
+7|Podaje zakładkę folderu aktywnego panelu i jej ścieżkę; naciśnięty dwa razy szybko, otwiera menu zakładek folderów
+8|Przechodzi do następnej lub poprzedniej zakładki folderu, jak Total Commander, i podaje jej numer
+9|Otwiera lub zamyka zakładkę folderu, jak Total Commander, i podaje, którą
+10|{item}, {number} z {count}
+15|{number} z {count}
+27|Czyta pasek stanu aktywnego panelu
+28|Naciśnięty dwa razy szybko, zaznacza element i przechodzi do następnego; podaje element i jego nowy stan
+29|Zmienia widok lub sortowanie panelu, jak Total Commander, i podaje nowe
+44|Otwiera okno drzewa folderów Total Commandera i podaje jego nazwę
+46|W oknach dialogowych Total Commandera czyta całe okno, łącznie z narysowanym tekstem
+77|W Synchronizacji katalogów przełącza przycisk Pokaż, jak Total Commander, i podaje to wraz z paskiem stanu
+95|W Grupowej zmianie nazw, Synchronizacji katalogów, Porównywaniu zawartości i Informacjach o systemie pokazuje wszystko w oknie wirtualnym do szczegółowego przeglądu
+
+[ro]
+1|Citește rândul întreg al elementului cu focalizare și poziția lui
+2|Citește o coloană după nume (Alt+1 până la Alt+9); apăsată de două ori repede, arată toate coloanele
+4|Citește panoul activ și calea lui; apăsată de două ori repede, copiază calea în clipboard
+5|Citește bara de stare și spațiul liber al celuilalt panou, de exemplu pentru a verifica destinația înainte de copiere
+6|Trece la fila de folder cu acel număr din panoul activ
+7|Spune fila de folder a panoului activ și calea ei; apăsată de două ori repede, deschide meniul filelor de folder
+8|Trece la fila de folder următoare sau anterioară, ca Total Commander, și spune numărul ei
+9|Deschide sau închide o filă de folder, ca Total Commander, și spune care
+10|{item}, {number} din {count}
+15|{number} din {count}
+27|Citește bara de stare a panoului activ
+28|Apăsată de două ori repede, marchează elementul și trece la următorul; spune elementul și starea lui nouă
+29|Schimbă afișarea sau sortarea panoului, ca Total Commander, și spune pe cea nouă
+44|Deschide fereastra cu arborele de directoare din Total Commander și spune numele ei
+46|În dialogurile proprii ale Total Commander, citește tot dialogul, inclusiv textul desenat
+77|În Sincronizare directoare, comută un buton Afișare, ca Total Commander, și îl spune împreună cu bara de stare
+95|În Redenumire multiplă, Sincronizare directoare, Comparare după conținut și Informații de sistem, arată totul într-o fereastră virtuală pentru o verificare amănunțită
+
+[ru]
+1|Читает всю строку элемента в фокусе и его позицию
+2|Читает столбец после имени (Alt+1 — Alt+9); при двойном быстром нажатии показывает все столбцы
+4|Читает активную панель и её путь; при двойном быстром нажатии копирует путь в буфер обмена
+5|Читает строку состояния и свободное место другой панели, например для проверки назначения перед копированием
+6|Переключается на вкладку папки с этим номером в активной панели
+7|Называет вкладку папки активной панели и её путь; при двойном быстром нажатии открывает меню вкладок папок
+8|Переключается на следующую или предыдущую вкладку папки, как Total Commander, и называет её номер
+9|Открывает или закрывает вкладку папки, как Total Commander, и говорит, какую
+10|{item}, {number} из {count}
+15|{number} из {count}
+27|Читает строку состояния активной панели
+28|При двойном быстром нажатии отмечает элемент и переходит к следующему; называет элемент и его новое состояние
+29|Меняет вид или сортировку панели, как Total Commander, и называет новые
+44|Открывает окно дерева каталогов Total Commander и называет его имя
+46|В собственных диалогах Total Commander читает весь диалог, включая нарисованный текст
+77|В синхронизации каталогов переключает кнопку «Показать», как Total Commander, и называет это вместе со строкой состояния
+95|В групповом переименовании, синхронизации каталогов, сравнении по содержимому и системной информации показывает всё в виртуальном окне для подробной проверки
+
+[sk]
+1|Prečíta celý riadok položky so zameraním a jej pozíciu
+2|Prečíta stĺpec za názvom (Alt+1 až Alt+9); po dvojitom rýchlom stlačení zobrazí všetky stĺpce
+4|Prečíta aktívny panel a jeho cestu; po dvojitom rýchlom stlačení skopíruje cestu do schránky
+5|Prečíta stavový riadok a voľné miesto druhého panela, napríklad na kontrolu cieľa pred kopírovaním
+6|Prepne na záložku priečinka s týmto číslom v aktívnom paneli
+7|Povie záložku priečinka aktívneho panela a jej cestu; po dvojitom rýchlom stlačení otvorí ponuku záložiek priečinkov
+8|Prepne na nasledujúcu alebo predchádzajúcu záložku priečinka ako Total Commander a povie jej číslo
+9|Otvorí alebo zatvorí záložku priečinka ako Total Commander a povie, ktorú
+10|{item}, {number} z {count}
+15|{number} z {count}
+27|Prečíta stavový riadok aktívneho panela
+28|Po dvojitom rýchlom stlačení označí položku a prejde na ďalšiu; povie položku a jej nový stav
+29|Zmení zobrazenie alebo triedenie panela ako Total Commander a povie nové
+44|Otvorí okno stromu priečinkov Total Commandera a povie jeho názov
+46|V dialógoch Total Commandera prečíta celý dialóg vrátane nakresleného textu
+77|V synchronizácii priečinkov prepne tlačidlo Zobraziť ako Total Commander a povie to so stavovým riadkom
+95|V hromadnom premenovaní, synchronizácii priečinkov, porovnaní obsahu a systémových informáciách zobrazí všetko vo virtuálnom okne na podrobnú kontrolu
+
+[sl]
+1|Prebere celotno vrstico elementa v fokusu in njegov položaj
+2|Prebere stolpec za imenom (Alt+1 do Alt+9); ob dvojnem hitrem pritisku prikaže vse stolpce
+4|Prebere aktivno ploščo in njeno pot; ob dvojnem hitrem pritisku kopira pot v odložišče
+5|Prebere vrstico stanja in prosti prostor druge plošče, na primer za preverjanje cilja pred kopiranjem
+6|Preklopi na zavihek mape s to številko v aktivni plošči
+7|Pove zavihek mape aktivne plošče in njegovo pot; ob dvojnem hitrem pritisku odpre meni zavihkov map
+8|Preklopi na naslednji ali prejšnji zavihek mape kot Total Commander in pove njegovo številko
+9|Odpre ali zapre zavihek mape kot Total Commander in pove, kateri je
+10|{item}, {number} od {count}
+15|{number} od {count}
+27|Prebere vrstico stanja aktivne plošče
+28|Ob dvojnem hitrem pritisku označi element in preide na naslednjega; pove element in njegovo novo stanje
+29|Spremeni pogled ali razvrstitev plošče kot Total Commander in pove novo
+44|Odpre okno drevesa map programa Total Commander in pove njegovo ime
+46|V lastnih pogovornih oknih programa Total Commander prebere celotno okno, vključno z narisanim besedilom
+77|V Sinhronizaciji map preklopi gumb Pokaži kot Total Commander in to pove z vrstico stanja
+95|V Večkratnem preimenovanju, Sinhronizaciji map, Primerjavi vsebine in Sistemskih informacijah prikaže vse v navideznem oknu za podroben pregled
+
+[sr]
+1|Čita ceo red stavke u fokusu i njen položaj
+2|Čita kolonu iza imena (Alt+1 do Alt+9); pritisnuto dvaput brzo, prikazuje sve kolone
+4|Čita aktivni panel i njegovu putanju; pritisnuto dvaput brzo, kopira putanju u klipbord
+5|Čita statusnu traku i slobodan prostor drugog panela, na primer za proveru odredišta pre kopiranja
+6|Prelazi na karticu fascikle sa tim brojem u aktivnom panelu
+7|Kaže karticu fascikle aktivnog panela i njenu putanju; pritisnuto dvaput brzo, otvara meni kartica fascikli
+8|Prelazi na sledeću ili prethodnu karticu fascikle, kao Total Commander, i kaže njen broj
+9|Otvara ili zatvara karticu fascikle, kao Total Commander, i kaže koju
+10|{item}, {number} od {count}
+15|{number} od {count}
+27|Čita statusnu traku aktivnog panela
+28|Pritisnuto dvaput brzo, označava stavku i prelazi na sledeću; kaže stavku i njeno novo stanje
+29|Menja prikaz ili sortiranje panela kao Total Commander i kaže novo
+44|Otvara prozor sa stablom fascikli programa Total Commander i kaže njegovo ime
+46|U sopstvenim dijalozima programa Total Commander čita ceo dijalog, uključujući nacrtani tekst
+77|U sinhronizaciji fascikli prebacuje dugme Prikaži kao Total Commander i to kaže sa statusnom trakom
+95|U višestrukom preimenovanju, sinhronizaciji fascikli, poređenju sadržaja i sistemskim informacijama prikazuje sve u virtuelnom prozoru za detaljan pregled
+
+[sv]
+1|Läser hela raden för det fokuserade objektet och dess position
+2|Läser en kolumn efter namnet (Alt+1 till Alt+9); trycks två gånger snabbt visas alla kolumner
+4|Läser den aktiva panelen och dess sökväg; trycks två gånger snabbt kopieras sökvägen till urklipp
+5|Läser statusraden och det lediga utrymmet i den andra panelen, till exempel för att kontrollera målet före kopiering
+6|Växlar till mappfliken med det numret i den aktiva panelen
+7|Säger mappfliken i den aktiva panelen och dess sökväg; trycks två gånger snabbt öppnas menyn för mappflikar
+8|Växlar till nästa eller föregående mappflik, som Total Commander, och säger dess nummer
+9|Öppnar eller stänger en mappflik, som Total Commander, och säger vilken
+10|{item}, {number} av {count}
+15|{number} av {count}
+27|Läser den aktiva panelens statusrad
+28|Trycks två gånger snabbt markeras objektet och nästa blir aktivt; säger objektet och dess nya tillstånd
+29|Ändrar panelens vy eller sortering som Total Commander och säger den nya
+44|Öppnar Total Commanders fönster med mappträdet och säger dess namn
+46|I Total Commanders egna dialogrutor läses hela dialogrutan, även den ritade texten
+77|I Synkronisera mappar växlar en Visa-knapp som i Total Commander och säger det tillsammans med statusraden
+95|I Byt namn på flera, Synkronisera mappar, Jämför innehåll och Systeminformation visas allt i ett virtuellt fönster för detaljerad granskning
+
+[uk]
+1|Читає весь рядок елемента у фокусі та його позицію
+2|Читає стовпець після імені (Alt+1 — Alt+9); при подвійному швидкому натисканні показує всі стовпці
+4|Читає активну панель і її шлях; при подвійному швидкому натисканні копіює шлях у буфер обміну
+5|Читає рядок стану та вільне місце іншої панелі, наприклад для перевірки призначення перед копіюванням
+6|Перемикається на вкладку папки з цим номером в активній панелі
+7|Називає вкладку папки активної панелі та її шлях; при подвійному швидкому натисканні відкриває меню вкладок папок
+8|Перемикається на наступну або попередню вкладку папки, як Total Commander, і називає її номер
+9|Відкриває або закриває вкладку папки, як Total Commander, і каже, яку
+10|{item}, {number} з {count}
+15|{number} з {count}
+27|Читає рядок стану активної панелі
+28|При подвійному швидкому натисканні позначає елемент і переходить до наступного; називає елемент і його новий стан
+29|Змінює вигляд або сортування панелі, як Total Commander, і називає нові
+44|Відкриває вікно дерева каталогів Total Commander і називає його ім'я
+46|У власних діалогах Total Commander читає весь діалог, зокрема намальований текст
+77|У синхронізації каталогів перемикає кнопку «Показати», як Total Commander, і називає це разом із рядком стану
+95|У груповому перейменуванні, синхронізації каталогів, порівнянні за вмістом і системній інформації показує все у віртуальному вікні для детальної перевірки
+
+[zh]
+1|朗读焦点项目的整行内容及其位置
+2|朗读名称之后的一列（Alt+1 到 Alt+9）；快速按两次显示所有列
+4|朗读活动面板及其路径；快速按两次将路径复制到剪贴板
+5|朗读另一个面板的状态栏和可用空间，例如在复制前检查目标位置
+6|在活动面板中切换到该编号的文件夹标签
+7|说出活动面板的文件夹标签及其路径；快速按两次打开文件夹标签菜单
+8|像 Total Commander 一样切换到下一个或上一个文件夹标签，并说出其编号
+9|像 Total Commander 一样打开或关闭文件夹标签，并说出是哪一个
+10|{item}，{number}/{count}
+15|{number}/{count}
+27|朗读活动面板的状态栏
+28|快速按两次，标记项目并移到下一项；说出项目及其新状态
+29|像 Total Commander 一样更改面板的视图或排序，并说出新的设置
+44|打开 Total Commander 的文件夹树窗口并说出其名称
+46|在 Total Commander 自己的对话框中朗读整个对话框，包括绘制的文字
+77|在同步文件夹中，像 Total Commander 一样切换显示按钮，并连同状态栏一起说出
+95|在批量重命名、同步文件夹、比较内容和系统信息中，在虚拟窗口中显示全部内容，便于详细检查

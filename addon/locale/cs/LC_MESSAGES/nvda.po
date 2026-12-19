@@ -1,0 +1,554 @@
+# Blind Commander for NVDA: cs (machine translation from English, not reviewed).
+# Design and project: Nemoguca vizija; Coding: Claude (Anthropic). GPL-2.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: blindCommander 1.0.0\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: input help for NVDA+up arrow in a file panel.
+msgid "Reports the whole row of the focused item and its position"
+msgstr "Přečte celý řádek vybrané položky a její pozici"
+
+#. Translators: input help for Alt+1 to Alt+9 in a file panel.
+msgid "Reports a column after the name (Alt+1 to Alt+9); pressed twice, shows all columns"
+msgstr "Přečte sloupec za názvem (Alt+1 až Alt+9); po dvojitém rychlém stisku zobrazí všechny sloupce"
+
+#. Translators: when there is nothing to report.
+msgid "Not available"
+msgstr "Není k dispozici"
+
+#. Translators: input help for Alt+Shift+P.
+msgid "Reports the active panel and its path; pressed twice, copies the path to the clipboard"
+msgstr "Přečte aktivní panel a jeho cestu; po dvojitém rychlém stisku zkopíruje cestu do schránky"
+
+#. Translators: input help for NVDA+Shift+End in Total Commander's main window.
+msgid "Reports the status bar and the free space of the other panel, e.g. to check the target before copying"
+msgstr "Přečte stavový řádek a volné místo druhého panelu, například pro kontrolu cíle před kopírováním"
+
+#. Translators: input help for Ctrl+1 to Ctrl+9 in Total Commander's main window.
+msgid "Switches to the folder tab with that number in the active panel"
+msgstr "Přepne na kartu složky s daným číslem v aktivním panelu"
+
+#. Translators: input help for Alt+Shift+T in Total Commander's main window.
+msgid "Says the folder tab of the active panel and its path; pressed twice, opens the menu of the folder tabs"
+msgstr "Řekne kartu složky aktivního panelu a její cestu; po dvojitém rychlém stisku otevře nabídku karet složek"
+
+#. Translators: input help for Ctrl+Tab and Ctrl+Shift+Tab in Total Commander's main window.
+msgid "Switches to the next or previous folder tab, as Total Commander does, and says its number"
+msgstr "Přepne na další nebo předchozí kartu složky jako Total Commander a řekne její číslo"
+
+#. Translators: input help for Ctrl+T, Ctrl+Up Arrow and Ctrl+W in Total Commander's main window.
+msgid "Opens or closes a folder tab, as Total Commander does, and says which one"
+msgstr "Otevře nebo zavře kartu složky jako Total Commander a řekne, kterou"
+
+#. Translators: an item and its position in its part of the list, e.g. "lijevo, 2 of 4".
+msgid "{item}, {number} of {count}"
+msgstr "{item}, {number} z {count}"
+
+#. Translators: the list of tabs (Ctrl+Shift+A), its open tabs.
+msgid "Tabs"
+msgstr "Karty"
+
+#. Translators: the upper part of the folder history (Alt+Down Arrow).
+msgid "Most visited"
+msgstr "Nejnavštěvovanější"
+
+#. Translators: the lower part of the folder history.
+msgid "Recent"
+msgstr "Nedávné"
+
+#. Translators: the folder history (Alt+Down Arrow), said on opening it.
+msgid "Folder history"
+msgstr "Historie složek"
+
+#. Translators: a position in a list, e.g. "3 of 40" (an icon in the button bar editor).
+msgid "{number} of {count}"
+msgstr "{number} z {count}"
+
+#. Translators: an empty button (a gap) in the button bar editor.
+msgid "space"
+msgstr "mezera"
+
+#. Translators: the picture button beside a Command field; TC's title of the dialog it opens.
+msgid "Choose command"
+msgstr "Vybrat příkaz"
+
+#. Translators: a folder tab after switching to it, e.g. "Tab 2".
+msgid "Tab {number}"
+msgstr "Karta {number}"
+
+#. Translators: a folder tab and the number of tabs, e.g. "Tab 2 of 3".
+msgid "Tab {number} of {count}"
+msgstr "Karta {number} z {count}"
+
+#. Translators: a folder tab just opened, e.g. "Opened tab, 3 of 3".
+msgid "Opened tab, {number} of {count}"
+msgstr "Otevřena karta, {number} z {count}"
+
+#. Translators: a folder tab just closed, e.g. "Tab 5 closed".
+msgid "Tab {number} closed"
+msgstr "Karta {number} zavřena"
+
+#. Translators: said after a locked folder tab (TC marks it with "*").
+msgid "locked"
+msgstr "zamčená"
+
+#. Translators: a folder tab was opened in the inactive panel (e.g. from the tab menu).
+msgid "Opened tab in the other panel"
+msgstr "Otevřena karta v druhém panelu"
+
+#. Translators: a folder tab was closed in the inactive panel.
+msgid "Closed tab in the other panel"
+msgstr "Zavřena karta v druhém panelu"
+
+#. Translators: the active panel in Alt+Shift+P, before its path.
+msgid "Left panel"
+msgstr "Levý panel"
+
+msgid "Right panel"
+msgstr "Pravý panel"
+
+#. Translators: input help for NVDA+End in Total Commander's main window.
+msgid "Reports the status bar of the active panel"
+msgstr "Přečte stavový řádek aktivního panelu"
+
+#. Translators: input help for Insert in a file panel (pressed twice quickly, NVDA passes it to TC).
+msgid "Pressed twice quickly, marks the item and moves to the next one, saying the item and its new state"
+msgstr "Po dvojitém rychlém stisku označí položku a přejde na další; řekne položku a její nový stav"
+
+#. Translators: input help for TC's view and sort keys.
+msgid "Changes the panel view or sorting as Total Commander does, and says the new one"
+msgstr "Změní zobrazení nebo řazení panelu jako Total Commander a řekne nové"
+
+#. Translators: TC's view, said after Ctrl+F1 (TC's menu word).
+msgid "Brief view"
+msgstr "Seznam"
+
+#. Translators: TC's view, said after Ctrl+F2.
+msgid "Full view"
+msgstr "Podrobnosti"
+
+#. Translators: TC's view, said after Ctrl+Shift+F1.
+msgid "Thumbnail view"
+msgstr "Miniatury"
+
+#. Translators: TC's view, said after Ctrl+Shift+F2.
+msgid "Comments view"
+msgstr "Komentáře"
+
+#. Translators: TC's view, said after Ctrl+F8.
+msgid "Tree view"
+msgstr "Strom složek"
+
+#. Translators: TC's view, said after Ctrl+Shift+F8.
+msgid "Separate tree"
+msgstr "Samostatný strom složek"
+
+#. Translators: TC's sort order, said after Ctrl+F3.
+msgid "Sorted by name"
+msgstr "Název"
+
+#. Translators: TC's sort order, said after Ctrl+F4.
+msgid "Sorted by extension"
+msgstr "Přípona"
+
+#. Translators: TC's sort order, said after Ctrl+F5.
+msgid "Sorted by date"
+msgstr "Datum a čas"
+
+#. Translators: TC's sort order, said after Ctrl+F6.
+msgid "Sorted by size"
+msgstr "Velikost"
+
+#. Translators: TC's sort order, said after Ctrl+F7.
+msgid "Unsorted"
+msgstr "Bez řazení"
+
+#. Translators: TC's command, said after Ctrl+Q.
+msgid "Quick View Panel"
+msgstr "Náhled"
+
+#. Translators: TC's filter, said after Ctrl+F10.
+msgid "All Files"
+msgstr "Všechny soubory"
+
+#. Translators: TC's filter, said after Ctrl+F11.
+msgid "Programs"
+msgstr "Programy"
+
+#. Translators: input help for Alt+F10 in Total Commander's main window.
+msgid "Opens Total Commander's directory tree window and says its name"
+msgstr "Otevře okno stromu složek Total Commanderu a řekne jeho název"
+
+#. Translators: TC's directory tree window (Alt+F10), in TC's own words.
+msgid "Directory tree"
+msgstr "Strom složek"
+
+#. Translators: input help for NVDA+B in Total Commander's dialogs.
+msgid "In Total Commander's own dialogs, reads the whole dialog including its painted text"
+msgstr "V dialozích Total Commanderu přečte celý dialog včetně vykresleného textu"
+
+#. Translators: said when the overwrite dialog opens. {operation} is TC's own word
+#. (e.g. "Overwrite"), {existing} and {new} are TC's "size, date" of the two files.
+msgid "{operation} {name}. Existing: {existing}. New: {new}."
+msgstr "{operation} {name}. Stávající: {existing}. Nový: {new}."
+
+#. Translators: total progress of a copy, e.g. "Total 16 %".
+msgid "Total {percent}"
+msgstr "Celkem {percent}"
+
+#. Translators: progress of the current file, e.g. "file 100 %".
+msgid "file {percent}"
+msgstr "soubor {percent}"
+
+#. Translators: time left of a copy, as TC shows it.
+msgid "left {time}"
+msgstr "zbývá {time}"
+
+#. Translators: the pack dialog's button that shows only a digit, the compression level.
+msgid "Compression ratio {level}"
+msgstr "Stupeň komprese {level}"
+
+#. Translators: Lister's display mode (key 1), TC's menu word.
+msgid "Text only"
+msgstr "Pouze text"
+
+#. Translators: Lister's display mode (key 2).
+msgid "Binary (fixed line length)"
+msgstr "Binární (pevná šířka řádku)"
+
+#. Translators: Lister's display mode (key 3).
+msgid "Hex"
+msgstr "Hexadecimální"
+
+#. Translators: Lister's display mode (key 4).
+msgid "Image/Multimedia"
+msgstr "Obrázek nebo multimediální soubor"
+
+#. Translators: Lister's display mode (key 5).
+msgid "HTML text (strip tags)"
+msgstr "Text HTML (bez značek)"
+
+#. Translators: Lister's display mode (key 6).
+msgid "Unicode"
+msgstr "Unicode"
+
+#. Translators: Lister's display mode (key 7).
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#. Translators: Lister's display mode (key 8).
+msgid "Explorer Preview"
+msgstr "Náhled pomocí Průzkumníka"
+
+#. Translators: Lister's command (F6), TC's menu word; followed by NVDA's on or off.
+msgid "Show text cursor"
+msgstr "Zobrazit textový kurzor"
+
+#. Translators: Lister's maximized window (F11); followed by NVDA's on or off.
+msgid "Maximized window"
+msgstr "Maximalizované okno"
+
+#. Translators: Lister's full screen mode (Alt+Enter); followed by NVDA's on or off.
+msgid "Full screen mode"
+msgstr "Celá obrazovka"
+
+#. Translators: Synchronize dirs: the row is switched off (the file is skipped).
+msgid "skip"
+msgstr "přeskočit"
+
+#. Translators: Synchronize dirs: the file exists only on the left.
+msgid "left only"
+msgstr "pouze vlevo"
+
+#. Translators: Synchronize dirs: the file exists only on the right.
+msgid "right only"
+msgstr "pouze vpravo"
+
+#. Translators: Synchronize dirs: the two files are equal.
+msgid "equal"
+msgstr "shodné"
+
+#. Translators: Synchronize dirs: the two files differ.
+msgid "different"
+msgstr "rozdílné"
+
+#. Translators: Synchronize dirs: not compared by content yet.
+msgid "not compared yet"
+msgstr "dosud neporovnáno"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "left to right"
+msgstr "zleva doprava"
+
+#. Translators: Synchronize dirs: copy direction.
+msgid "right to left"
+msgstr "zprava doleva"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+L: TC's Show button.
+msgid "show left to right"
+msgstr "Soubory ke zkopírování zleva doprava"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+E.
+msgid "show equal"
+msgstr "Shodné soubory"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+N.
+msgid "show different"
+msgstr "Rozdílné soubory"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+R.
+msgid "show right to left"
+msgstr "Soubory ke zkopírování zprava doleva"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+D.
+msgid "show duplicates"
+msgstr "Soubory existující na obou stranách"
+
+#. Translators: Synchronize dirs, Ctrl+Shift+S.
+msgid "show singles"
+msgstr "Soubory existující pouze na jedné straně"
+
+#. Translators: input help for Ctrl+Shift+L, E, N, R, D and S in Synchronize dirs.
+msgid "In Synchronize dirs, switches a Show button as Total Commander does and says it with the status line"
+msgstr "V synchronizaci složek přepne tlačítko Zobrazit jako Total Commander a řekne to se stavovým řádkem"
+
+#. Translators: Multi-Rename, the picture button with the names menu.
+msgid "Load or edit names"
+msgstr "Načíst nebo upravit názvy"
+
+#. Translators: Synchronize dirs, the picture button with saved comparisons.
+msgid "Saved comparisons"
+msgstr "Uložená porovnání"
+
+#. Translators: Synchronize dirs, the "1x" button: the file filter.
+msgid "File filter"
+msgstr "Filtr souborů"
+
+#. Translators: Synchronize dirs, the file mask field.
+msgid "File mask"
+msgstr "Maska souborů"
+
+#. Translators: Synchronize dirs, the left folder field.
+msgid "Left folder"
+msgstr "Levá složka"
+
+#. Translators: Synchronize dirs, the right folder field.
+msgid "Right folder"
+msgstr "Pravá složka"
+
+#. Translators: TC's ">>" buttons that open a file or folder chooser; after the name of the
+#. field beside it, e.g. "Search in, browse" (author, 2026-11-28).
+msgid "browse"
+msgstr "procházet"
+
+msgid "Browse"
+msgstr "Procházet"
+
+#. Translators: TC's quick search box (typing letters in a panel), JAWS script's word.
+msgid "Quick search"
+msgstr "Rychlé hledání"
+
+#. Translators: TC's command line, JAWS script's word.
+msgid "Command line"
+msgstr "Příkazový řádek"
+
+#. Translators: TC's vertical button bar, said on entering it (JAWS script's word).
+msgid "Vertical button bar"
+msgstr "Svislý panel tlačítek"
+
+#. Translators: TC's button bar, said on entering it (JAWS script's word).
+msgid "Button bar"
+msgstr "Panel tlačítek"
+
+#. Translators: TC's command line history (Alt+F8), JAWS script's word.
+msgid "Command line history"
+msgstr "Historie příkazového řádku"
+
+#. Translators: Configuration, Columns: the time format box.
+msgid "Time format"
+msgstr "Formát času"
+
+#. Translators: column headers of the Multi-Rename review table.
+msgid "Old name"
+msgstr "Starý název"
+
+msgid "New name"
+msgstr "Nový název"
+
+#. Translators: the summary above the Multi-Rename review table.
+msgid "{changed} of {total} names change"
+msgstr "Mění se {changed} z {total} názvů"
+
+#. Translators: input help for the review key.
+msgid "In Multi-Rename, Synchronize dirs, Compare by content and System information, shows everything in a virtual window for detailed review"
+msgstr "Ve vícenásobném přejmenování, synchronizaci složek, porovnání obsahu a systémových informacích zobrazí vše ve virtuálním okně pro podrobnou kontrolu"
+
+#. Translators: the left and right side of Synchronize dirs, when no folder name tells them apart.
+msgid "left"
+msgstr "vlevo"
+
+msgid "right"
+msgstr "vpravo"
+
+#. Translators: the review's count lines; {side} is the folder name of a side.
+msgid "Files in {side}: {count}"
+msgstr "Souborů v {side}: {count}"
+
+msgid "Differences found: {count}"
+msgstr "Nalezené rozdíly: {count}"
+
+msgid "Only in {side}: {count}"
+msgstr "Jen v {side}: {count}"
+
+#. Translators: when TC's Show equal button is off.
+msgid "Equal files not shown: {count}"
+msgstr "Nezobrazené shodné soubory: {count}"
+
+#. Translators: the main heading of the Synchronize dirs review.
+msgid "Comparison result"
+msgstr "Výsledek porovnání"
+
+#. Translators: column headers of the review tables.
+msgid "Location"
+msgstr "Umístění"
+
+msgid "Newer in"
+msgstr "Novější v"
+
+#. Translators: the full paths of the two sides, at the top of the review.
+msgid "Left: {path}"
+msgstr "Vlevo: {path}"
+
+msgid "Right: {path}"
+msgstr "Vpravo: {path}"
+
+#. Translators: the heading of the count lines for what TC will do.
+msgid "What happens on Synchronize:"
+msgstr "Co se stane při synchronizaci:"
+
+#. Translators: under the count of the compare review: the rows are read from TC's panes.
+msgid "The differences are the ones Total Commander marks, with its options."
+msgstr "Rozdíly jsou ty, které označuje Total Commander, s jeho nastavením."
+
+#. Translators: the compare review of binary files (images, documents, archives).
+msgid "Binary files: Total Commander compares them byte by byte; the differences are not shown here."
+msgstr "Binární soubory: Total Commander je porovnává bajt po bajtu; rozdíly se zde nezobrazují."
+
+#. Translators: when the file was too long to be read to the end.
+msgid "Only the beginning of the files was read."
+msgstr "Byl přečten jen začátek souborů."
+
+#. Translators: the sides in the compare review.
+msgid "Left"
+msgstr "Vlevo"
+
+msgid "Right"
+msgstr "Vpravo"
+
+#. Translators: a heading of the compare review, e.g. "Difference 2, line 45" or "lines 45 to 47".
+msgid "line {n}"
+msgstr "řádek {n}"
+
+msgid "lines {first} to {last}"
+msgstr "řádky {first} až {last}"
+
+msgid "Difference {n}, {where}"
+msgstr "Rozdíl {n}, {where}"
+
+#. Translators: a side of the compare review whose row was changed in Edit mode and not saved yet.
+msgid "{side}, changed"
+msgstr "{side}, změněno"
+
+#. Translators: one change within a row, e.g. "brod, to: nova rijec".
+msgid "{old}, to: {new}"
+msgstr "{old}, na: {new}"
+
+#. Translators: words only in the right line, e.g. "only on the right: ali drukcije".
+msgid "only on the right: {words}"
+msgstr "jen vpravo: {words}"
+
+#. Translators: words only in the left line.
+msgid "only on the left: {words}"
+msgstr "jen vlevo: {words}"
+
+#. Translators: a row TC marks although its words and signs are the same.
+msgid "spaces only"
+msgstr "jen mezery"
+
+#. Translators: the differences within a row, e.g. "Difference: brod, to: nova rijec".
+msgid "Difference: {changes}"
+msgstr "Rozdíl: {changes}"
+
+#. Translators: the outcome of an asymmetric Synchronize, in plain words (measured, tests\faza3\21-26).
+msgid "Asymmetric: {right} becomes a copy of folder {left}. What is not in folder {left} is deleted in folder {right}. By default, folder {left} does not change."
+msgstr "Asymetricky: {right} se stane kopií složky {left}. Co není ve složce {left}, se ve složce {right} smaže. Ve výchozím stavu se složka {left} nemění."
+
+#. Translators: when TC's "by content" check box is on (author, 2026-11-29).
+msgid "The content of the files is compared too."
+msgstr "Porovnává se i obsah souborů."
+
+#. Translators: after the mode sentence: the action of every file can be changed (author, 2026-11-29).
+msgid "The action for each file is changed with the space bar in the list; this review shows the current choice."
+msgstr "Akce pro každý soubor se mění mezerníkem v seznamu; tento přehled ukazuje aktuální volbu."
+
+#. Translators: the outcome of a symmetric Synchronize, in plain words.
+msgid "Symmetric: copying goes both ways. What is on one side only is copied to the other, the newer version replaces the older one. Nothing is deleted."
+msgstr "Symetricky: kopíruje se oběma směry. Co je jen na jedné straně, zkopíruje se na druhou, novější verze nahradí starší. Nic se nemaže."
+
+#. Translators: review section and count line: files TC copies to the right side;
+#. {source} and {target} are the folder names, e.g. "Laptop to Backup".
+msgid "Copied from left to right, {source} to {target}"
+msgstr "Kopíruje se zleva doprava, {source} do {target}"
+
+#. Translators: review section and count line: files TC copies to the left side.
+msgid "Copied from right to left, {source} to {target}"
+msgstr "Kopíruje se zprava doleva, {source} do {target}"
+
+#. Translators: review section and count line: files TC deletes on the right side.
+msgid "Deleted on the right, in folder {side}"
+msgstr "Maže se vpravo, ve složce {side}"
+
+#. Translators: review section and count line: files TC deletes on the left side.
+msgid "Deleted on the left, in folder {side}"
+msgstr "Maže se vlevo, ve složce {side}"
+
+#. Translators: review section and count line: rows set to skip (space bar).
+msgid "Skipped"
+msgstr "Přeskočí se"
+
+#. Translators: review section and count line: same date, different content; TC does nothing.
+msgid "No action (same date, different content)"
+msgstr "Nic se neděje (stejné datum, jiný obsah)"
+
+#. Translators: review section and count line: equal files (when TC shows them).
+msgid "Equal"
+msgstr "Shodné"
+
+#. Translators: a review cell: the file does not exist on that side.
+msgid "no file"
+msgstr "soubor chybí"
+
+#. Translators: a review cell: the file exists on one side only, e.g. "only in Laptop".
+msgid "only in {side}"
+msgstr "jen v {side}"
+
+#. Translators: a review cell: both files have the same date and time.
+msgid "same date"
+msgstr "stejné datum"
+
+#. Translators: the date picture for Windows (d day, MMMM month name, yyyy year), e.g. "2 March 2026".
+msgid "d MMMM yyyy"
+msgstr "d. MMMM yyyy"
+
+#. Translators: a date with the time of day, e.g. "2 March 2026 at 21:15".
+msgid "{date} at {time}"
+msgstr "{date} v {time}"
+
+#. Translators: a file size in the review, e.g. "33.000 bytes" (the number as TC writes it).
+msgid "{size} bytes"
+msgstr "{size} bajtů"
+
