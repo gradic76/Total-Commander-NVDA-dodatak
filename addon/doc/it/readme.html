@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Blind Commander by Nemoviz</title>
+</head>
+<body>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Componente aggiuntivo per JAWS e NVDA.</p>
+<h2>Prima di iniziare</h2>
+<p>Questo manuale descrive solo ciò che gli script e il componente aggiuntivo cambiano o aggiungono. Tutto il resto in Total Commander funziona come descritto nella sua guida, e il vostro screen reader lo legge da solo.</p>
+<p>Nomi e testi che vengono da Total Commander (nomi dei pannelli, titoli delle colonne, nomi delle visualizzazioni) sono pronunciati nella lingua di Total Commander. Gli esempi di questo manuale vengono dal Total Commander in italiano.</p>
+<h2>Aiuto nel programma</h2>
+<ul>
+<li>Se usate JAWS: Insert+F1 dà l'aiuto per il punto in cui vi trovate (pannello, Lister, confronto, sincronizzazione, elenco delle schede). Insert+H dà l'elenco dei tasti degli script, e Insert+F1 premuto due volte rapidamente apre il manuale completo. Insert+Q dice la versione degli script.</li>
+<li>Se usate NVDA: l'aiuto del componente si apre dal gestore dei componenti aggiuntivi. Tutti i tasti del componente si possono cambiare in Preferenze, Tasti e gesti di immissione, categoria Total Commander.</li>
+</ul>
+<h2>Introduzione e nozioni di base</h2>
+<p>Total Commander, che fino al 2002 si chiamava Windows Commander, è nato come versione per Windows di Norton Commander per DOS. Norton Commander era un'interfaccia DOS che facilitava il lavoro dalla riga di comando, e ai tempi del DOS, e persino dei primi Windows 3.x, c'era a malapena un computer senza. Con Windows 95 e le versioni successive perse il suo senso, perché aveva certi limiti. Symantec fece Norton Commander 95, ma era molto lento e pesante e non ebbe successo. Nel frattempo Christian Ghisler, programmatore svizzero, nel 1993 iniziò a sviluppare Windows Commander, che più tardi rinominò Total Commander per via della parola "Windows" nel nome. Nell'uso si è dimostrato migliore e più capace, gli utenti lo hanno adottato, e viene sviluppato ancora oggi. Per saperne di più: www.ghisler.com.</p>
+<p>Il principio di base è avere due pannelli aperti insieme, sinistro e destro. Ognuno mostra una cartella del vostro disco, per esempio C:\Windows e D:\Documenti. Con le scorciatoie da tastiera potete fare tutta una serie di operazioni su file e cartelle tra i due pannelli. Oltre alle operazioni comuni, potete comprimere, cioè archiviare, e decomprimere i formati più diffusi come .zip, .rar e .7z, senza avere installati quei programmi, perché Commander li gestisce da sé.</p>
+<p>In più offre uno strumento di rinomina multipla molto potente, la sincronizzazione delle cartelle, il confronto dei file per contenuto, un client FTP, l'accesso alla rete e altro ancora. Infine, in Total Commander potete creare un vostro menu Start, interamente come lo volete, così da non aver affatto bisogno del menu Start di Windows.</p>
+<p>Sul sito ufficiale trovate anche molti plugin che ne ampliano le funzioni, ma questo lo lasciamo a voi.</p>
+<h3>Le azioni più comuni e le loro scorciatoie</h3>
+<ul>
+<li>Tab: passare da un pannello all'altro</li>
+<li>Alt+F1 e Alt+F2: cambiare unità nel pannello sinistro o destro</li>
+<li>F5: copiare</li>
+<li>F6: spostare</li>
+<li>F7: nuova cartella</li>
+<li>F8 o Canc: eliminare</li>
+<li>Maiusc+F5: copiare un file o una cartella nello stesso posto, con un nuovo nome</li>
+<li>Maiusc+F6: rinominare</li>
+<li>Alt+F5: creare un archivio</li>
+<li>Alt+F6: decomprimere un archivio</li>
+<li>F2: aggiornare il pannello</li>
+<li>F3: visualizzare (Lister)</li>
+<li>F4: modificare (file di testo, nel Blocco note per impostazione predefinita)</li>
+</ul>
+<p>Total Commander copre quasi tutte le sue funzioni con scorciatoie da tastiera, e le trovate tutte nella sua guida ufficiale. L'elenco sopra è il minimo per orientarvi se iniziate ora con Total Commander.</p>
+<p>Il grosso del lavoro di questi script per JAWS e di questo componente per NVDA consiste nel far sì che tutto ciò che riguarda i pannelli, tutte le finestre di dialogo e le finestre aggiuntive siano letti correttamente e che tutte le loro informazioni siano disponibili, perché sappiate cosa state facendo. Poiché Commander ha davvero un'ottima copertura di scorciatoie, gli script ne aggiungono poche: solo ciò che andava aggiunto oltre a Commander e ai comandi abituali dello screen reader.</p>
+<p>Maggiori dettagli qui sotto.</p>
+<h2>Pannelli dei file</h2>
+<h3>Spostarsi</h3>
+<ul>
+<li>Freccia su e Freccia giù scorrono file e cartelle.</li>
+<li>L'elemento ".." riporta alla cartella superiore, e sentite anche dove porta, per esempio ".. Documenti".</li>
+<li>F2 e Ctrl+R aggiornano il pannello, con un breve suono.</li>
+</ul>
+<h3>Passare da un pannello all'altro</h3>
+<p>Total Commander è diviso in un pannello sinistro e uno destro, tra cui si passa con Tab. Al passaggio viene annunciato il pannello (sinistro o destro), e se il pannello ha più schede aperte, anche il numero della scheda attiva, poi l'elemento su cui siete.</p>
+<h3>Selezione</h3>
+<p>In Total Commander si seleziona tradizionalmente con il tasto Insert. Poiché Insert è per impostazione predefinita il tasto dello screen reader, la cosa era un po' scomoda. Per fortuna Total Commander permette di selezionare anche con la barra spaziatrice, e questo ha risolto il problema.</p>
+<p>Quando premete la barra spaziatrice su un elemento, sentite "selezionato", e premendola di nuovo sullo stesso elemento "non selezionato". Per selezionare più elementi basta scorrere l'elenco con le frecce e selezionare strada facendo con la barra spaziatrice ciò che vi serve. A differenza di Esplora file di Windows, non dovete tenere premuto Ctrl.</p>
+<p>Nota: la barra spaziatrice su una cartella ne calcola la dimensione e la mostra al posto di &lt;DIR&gt; nella colonna della dimensione nella visualizzazione Elenco completo. Con cartelle grandi può richiedere tempo; potete disattivarlo nel menu Impostazioni, Impostazioni programma, pagina Operazioni.</p>
+<p>Il tasto Insert non ha perso del tutto la sua funzione: premuto due volte rapidamente seleziona ancora, ma si comporta un po' diversamente dalla barra spaziatrice. Dopo la selezione, Insert passa automaticamente all'elemento successivo, e sentite per esempio "Documento 1.docx selezionato, Documento 2.docx". Selezionare una cartella con Insert non ne calcola la dimensione.</p>
+<p>Le differenze tra i due tasti sono piccole, e qualunque scegliate non sbaglierete. Insert è comodo per selezionare più file di seguito, perché scende da solo. La barra spaziatrice ha il vantaggio di premerla una volta sola e di dare più facilmente la dimensione di una cartella. È solo questione di abitudine.</p>
+<h3>Colonne e dettagli</h3>
+<ul>
+<li>Alt+1 fino ad Alt+9: le colonne dopo il nome, con il titolo dell'intestazione, per esempio "Dimensione: 99". Le colonne seguono il loro ordine in Total Commander, quindi funzionano in ogni visualizzazione e con le vostre colonne personalizzate. Nella visualizzazione Elenco completo: Alt+1 dimensione, Alt+2 data e ora, Alt+3 attributi. Una colonna che non esiste: "Non disponibile". Premuto due volte rapidamente: tutti i dati delle colonne dell'elemento in una finestra di consultazione.</li>
+<li>La riga intera dell'elemento con la posizione: il tasto dello screen reader e Freccia su (Insert+Freccia su). Se usate NVDA con lo schema di tastiera per portatili: NVDA+L.</li>
+<li>La riga di stato del pannello attivo (numero e dimensione degli elementi selezionati): con JAWS, Insert+Pagina giù; con NVDA, NVDA+Fine (nello schema per portatili NVDA+Maiusc+Fine). Con NVDA: Fine è il tasto del blocco delle frecce, non Fine del tastierino numerico, perché il tasto NVDA con il Fine numerico è un comando proprio di NVDA.</li>
+<li>La riga di stato e lo spazio libero dell'altro pannello, per esempio per controllare la destinazione prima di copiare: con JAWS, Maiusc+Insert+Pagina giù; con NVDA, NVDA+Maiusc+Fine. Con NVDA nello schema per portatili questo comando non ha un tasto predefinito, perché lì NVDA+Maiusc+Fine è la riga di stato; assegnatene uno vostro in Preferenze, Tasti e gesti di immissione, categoria Total Commander.</li>
+<li>Alt+Maiusc+P: il pannello attivo e il suo percorso, per esempio "Pannello sinistro, c:\Documenti". Premuto due volte rapidamente, il percorso viene copiato negli appunti.</li>
+</ul>
+<h3>Visualizzazioni e ordinamento</h3>
+<p>In Total Commander potete mostrare e ordinare file e cartelle in molti modi. Tutte le possibilità e le loro scorciatoie sono nel menu Visualizza. Gli script e il componente si occupano solo che ogni scelta sia pronunciata bene, con i nomi di Commander.</p>
+<h3>Struttura delle cartelle</h3>
+<p>Ctrl+F8 mostra la struttura delle cartelle nel pannello attivo. Vi muovete con le frecce: Freccia destra apre un ramo chiuso e Freccia sinistra chiude uno aperto, come in ogni classica vista ad albero.</p>
+<p>Alt+F10 apre una finestra separata con la struttura delle cartelle. Qui tutti i rami sono aperti subito e non si chiudono; con le frecce sentite il nome della cartella e il livello.</p>
+<h2>Schede delle cartelle</h2>
+<p>Dalla versione 6.0 (2003) Total Commander ha anche le schede nei suoi pannelli, come quelle che conoscete da anni nei browser web e in altri programmi. Questo amplia molto le possibilità: non siete più limitati a due cartelle, sinistra e destra, ma potete averne aperte in schede quasi quante volete, il che è molto pratico per un lavoro più intenso.</p>
+<p>Oltre a tutti i comandi di Commander per le schede, con gli script o il componente potete usare queste scorciatoie:</p>
+<ul>
+<li>Ctrl+1 fino a Ctrl+9: passare alla scheda con quel numero. Premuto due volte rapidamente: sentite anche il suo percorso. Se premete Ctrl+4 e avete solo tre schede aperte, sentite "Non disponibile".</li>
+<li>Ctrl+Tab, Ctrl+Maiusc+Tab: scheda successiva e precedente, in giro.</li>
+<li>Alt+Maiusc+T: la scheda aperta, per esempio "Scheda 2 di 3", e il suo percorso. Premuto due volte rapidamente: il menu delle schede, che Total Commander altrimenti apre solo con il tasto destro del mouse.</li>
+</ul>
+<p>Le schede bloccate si riconoscono dal segno * nel nome, quindi non disattivate questa opzione nelle impostazioni (Schede).</p>
+<p>Tutte le azioni con le schede (apertura, chiusura, cambio) vengono annunciate.</p>
+<h3>Elenco delle schede e cronologia delle cartelle</h3>
+<p>Ctrl+Maiusc+A apre l'elenco delle schede, e Alt+Freccia giù la cronologia delle cartelle. All'apertura sentite "Schede" o "Cronologia cartelle". Le frecce leggono l'elemento, anche quando è uguale al precedente. Invio apre l'elemento ed Esc chiude l'elenco.</p>
+<ul>
+<li>Elenco delle schede: l'elemento e la sua posizione nella sua parte, per esempio "Documenti, 2 di 4". Entrando nelle schede chiuse sentite la dicitura di Total Commander "Schede recentemente eliminate", e tornando indietro "Schede".</li>
+<li>Cronologia delle cartelle: la parte superiore contiene le cartelle più visitate, con il numero di visite. Quella inferiore le recenti. Passando da una parte all'altra sentite "Più visitate" o "Recenti". La posizione non viene detta, perché la cronologia è più lunga della finestra.</li>
+</ul>
+<p>Pagina su e Pagina giù saltano tra i gruppi di questi elenchi.</p>
+<h2>Piccoli controlli</h2>
+<h3>Ricerca rapida</h3>
+<p>La ricerca rapida, simile al salto per prima lettera in Esplora file di Windows, parte appena iniziate a digitare il nome dell'elemento cercato. A differenza di Esplora file, dove avete poco tempo, qui si apre un campo di immissione e non dovete affrettarvi. Più caratteri digitate, meno elementi restano nel pannello. Esc chiude il campo di ricerca, e Freccia su e Freccia giù scelgono un risultato. Uscite dall'elenco dei risultati con l'elemento "..", con Backspace o con Alt+Freccia sinistra.</p>
+<h3>Riga di comando</h3>
+<p>Total Commander ha una propria riga di comando, così non dovete aprire continuamente il Prompt dei comandi di Windows o PowerShell. Ci arrivate con Freccia sinistra o destra e vi digitate o incollate comandi.</p>
+<p>Alt+F8: la cronologia della riga di comando.</p>
+<p>Entrando in Total Commander e tornando da una finestra di dialogo sentite solo "Total Commander", non l'intero titolo con il nome utente e il titolare della licenza. Il comando abituale del vostro screen reader per il titolo della finestra dà sempre il titolo completo.</p>
+<h2>Finestre di dialogo</h2>
+<p>Grazie agli script e al componente, tutte le finestre di dialogo (copia, compressione, trasferimento FTP e altre) vengono lette correttamente. Leggete un'intera finestra di dialogo con Insert+B, e il riepilogo dell'avanzamento di una copia con Insert+Pagina giù in JAWS o NVDA+Fine in NVDA.</p>
+<p>Durante la copia, lo spostamento o l'eliminazione, lo screen reader dice da solo ogni 25 secondi il file corrente e la percentuale totale.</p>
+<h2>Lister (F3)</h2>
+<ul>
+<li>Tutti i comandi e i risultati vengono pronunciati.</li>
+<li>Per leggere i file di testo con le frecce, il cursore di testo deve essere attivo (F6 lo attiva e disattiva).</li>
+<li>La posizione nel file: Insert+Pagina giù in JAWS, NVDA+Fine in NVDA.</li>
+<li>Più e meno ingrandiscono o rimpiccioliscono il carattere, con annuncio e suono; Ctrl+0 ripristina la dimensione salvata.</li>
+</ul>
+<h2>Guide rapide</h2>
+<h3>Rinomina multipla</h3>
+<ol>
+<li>Nel pannello, selezionate i file da rinominare.</li>
+<li>Ctrl+M apre lo Strumento multi rinomina.</li>
+<li>Nel campo "Maschera rinomina: nome file" digitate la nuova forma del nome. [N] è il nome vecchio e [C] un contatore; per esempio "Vacanze [C]" dà Vacanze 1, Vacanze 2 e così via.</li>
+<li>Se serve, digitate nei campi "Trova" e "Sostituisci con" ciò che va sostituito nei nomi.</li>
+<li>Alt+Maiusc+V apre una revisione di tutti i nomi vecchi e nuovi. Controllateli e tornate con Esc.</li>
+<li>Andate con Tab al pulsante Inizia! e premete Invio.</li>
+<li>Se il risultato non vi soddisfa, il pulsante Annulla ripristina i nomi precedenti.</li>
+</ol>
+<h3>Sincronizzare le cartelle</h3>
+<ol>
+<li>Aprite una cartella nel pannello sinistro e un'altra nel destro.</li>
+<li>Nel menu Comandi, scegliete Sincronizza cartella.</li>
+<li>Se volete, selezionate Sottocartella, per contenuto o Asimmetrico.</li>
+<li>Premete il pulsante Confronta.</li>
+<li>Scorrete i risultati con le frecce. Per ogni file sentite cosa gli succederà, e la barra spaziatrice cambia l'azione.</li>
+<li>Alt+Maiusc+V apre una revisione: cosa verrà copiato, eliminato o saltato, con i numeri.</li>
+<li>Il pulsante Sincronizza apre una finestra con le direzioni di copia; confermandola inizia la sincronizzazione.</li>
+</ol>
+<h3>Confrontare il contenuto dei file</h3>
+<ol>
+<li>Mettete il cursore su un file nel pannello sinistro e sull'altro nel destro, oppure selezionate due file nello stesso pannello.</li>
+<li>Nel menu File, scegliete Confronta per contenuto.</li>
+<li>Sentite entrambi i file e il numero di differenze.</li>
+<li>I pulsanti Differenza successiva e Differenza precedente portano da una differenza all'altra. Con NVDA: sentite la riga del file sinistro, poi del destro. Con JAWS: le righe si sentono solo in modalità Modifica, e fuori da essa solo la riga di stato, perché lì non si può sapere quale sia la differenza corrente.</li>
+<li>Alt+Maiusc+V apre una revisione di tutte le differenze, con entrambe le righe e ciò che differisce nella riga.</li>
+<li>Per copiare righe da un lato all'altro, attivate Modifica, andate alla riga e copiatela con "Copia -&gt;" o "Copia &lt;-". Le modifiche vengono salvate alla chiusura della finestra.</li>
+</ol>
+<h2>Informazioni sul sistema (menu Comandi)</h2>
+<ul>
+<li>Con JAWS: Insert+B legge la finestra, e la virtualizzazione della finestra di JAWS (Insert+Alt+W) mostra tutti i dati.</li>
+<li>Con NVDA: i dati della scheda scelta vengono letti all'apertura e a ogni cambio di scheda, riga per riga, e Alt+Maiusc+V li mostra in una finestra virtuale.</li>
+</ul>
+<h2>Limiti noti</h2>
+<p>Creare e modificare colonne personalizzate non è ancora possibile, perché il tasto Tab non raggiunge alcuni campi di quella finestra. Cercheremo di risolverlo in una versione successiva.</p>
+</body>
+</html>

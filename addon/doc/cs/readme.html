@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Blind Commander by Nemoviz</title>
+</head>
+<body>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Doplněk pro JAWS a NVDA.</p>
+<h2>Než začnete</h2>
+<p>Tato příručka popisuje jen to, co skripty a doplněk mění nebo přidávají. Vše ostatní v Total Commanderu funguje tak, jak popisuje jeho nápověda, a váš odečítač obrazovky to čte sám.</p>
+<p>Názvy a texty, které pocházejí z Total Commanderu (názvy panelů, nadpisy sloupců, názvy zobrazení), se vyslovují v jazyce Total Commanderu. Příklady v této příručce jsou z české verze Total Commanderu.</p>
+<h2>Nápověda v programu</h2>
+<ul>
+<li>Pokud používáte JAWS: Insert+F1 dává nápovědu k místu, kde jste (panel, Lister, porovnání, synchronizace, seznam záložek). Insert+H dává seznam kláves skriptů a Insert+F1 stisknuté dvakrát rychle otevře celou příručku. Insert+Q řekne verzi skriptů.</li>
+<li>Pokud používáte NVDA: nápověda doplňku se otevírá ze správce doplňků. Všechny klávesy doplňku lze změnit v Možnosti, Klávesové příkazy, kategorie Total Commander.</li>
+</ul>
+<h2>Úvod a základy</h2>
+<p>Total Commander, který se do roku 2002 jmenoval Windows Commander, vznikl jako verze Norton Commanderu pro Windows. Norton Commander bylo rozhraní pro DOS, které usnadňovalo práci v příkazovém řádku, a v době DOSu, a dokonce i raných Windows 3.x, nebyl snad počítač, kde by nebyl nainstalován. S Windows 95 a pozdějšími verzemi ztratil smysl, protože měl určitá omezení. Symantec vydal Norton Commander 95, ale byl velmi pomalý a těžkopádný a neujal se. Mezitím švýcarský programátor Christian Ghisler v roce 1993 začal vyvíjet Windows Commander, který později kvůli slovu "Windows" v názvu přejmenoval na Total Commander. V práci se ukázal jako lepší a schopnější, uživatelé ho přijali a vyvíjí se dodnes. Více na www.ghisler.com.</p>
+<p>Základní princip je, že máte současně otevřené dva panely, levý a pravý. Každý ukazuje složku na vašem disku, například C:\Windows a D:\Dokumenty. Klávesovými zkratkami můžete mezi oběma panely dělat celou řadu operací se soubory a složkami. Kromě běžných operací můžete balit, tedy archivovat, a rozbalovat nejběžnější formáty jako .zip, .rar a .7z, aniž byste měli nainstalované příslušné programy, protože Commander je podporuje sám.</p>
+<p>Navíc nabízí velmi silné hromadné přejmenování, synchronizaci složek, porovnání souborů podle obsahu, FTP klienta, práci se sítí a další. A v neposlední řadě si v Total Commanderu můžete vytvořit vlastní nabídku Start přesně podle svých představ, takže nabídku Start ve Windows vůbec nepotřebujete.</p>
+<p>Na oficiálních stránkách najdete i spoustu zásuvných modulů, které funkce dále rozšiřují, ale to necháváme na vás.</p>
+<h3>Nejčastější operace a jejich zkratky</h3>
+<ul>
+<li>Tab: přepínání mezi panely</li>
+<li>Alt+F1 a Alt+F2: změna jednotky v levém, resp. pravém panelu</li>
+<li>F5: kopírování</li>
+<li>F6: přesun</li>
+<li>F7: nová složka</li>
+<li>F8 nebo Delete: odstranění</li>
+<li>Shift+F5: kopie souboru nebo složky na stejném místě pod novým názvem</li>
+<li>Shift+F6: přejmenování</li>
+<li>Alt+F5: vytvoření archivu</li>
+<li>Alt+F6: rozbalení archivu</li>
+<li>F2: obnovení panelu</li>
+<li>F3: zobrazení (Lister)</li>
+<li>F4: úprava (textové soubory, ve výchozím stavu v Poznámkovém bloku)</li>
+</ul>
+<p>Total Commander pokrývá téměř všechny funkce klávesovými zkratkami a všechny je najdete v jeho oficiální nápovědě. Výše uvedené je naprosté minimum, abyste se zorientovali, pokud s Total Commanderem teprve začínáte.</p>
+<p>Většina práce těchto skriptů pro JAWS a tohoto doplňku pro NVDA spočívá v tom, aby se vše kolem panelů, všechny dialogy a další okna správně četly a všechny jejich informace byly dostupné, abyste věděli, co děláte. Protože Commander má opravdu výborné pokrytí zkratkami, skripty jich přidávají málo: jen to, co bylo potřeba přidat nad rámec Commanderu a běžných příkazů odečítače obrazovky.</p>
+<p>Více v následujících oddílech.</p>
+<h2>Panely se soubory</h2>
+<h3>Pohyb</h3>
+<ul>
+<li>Šipkami nahoru a dolů procházíte soubory a složky.</li>
+<li>Položka ".." vede zpět do nadřazené složky a uslyšíte i kam vede, například ".. Dokumenty".</li>
+<li>F2 a Control+R obnoví panel, s krátkým zvukem.</li>
+</ul>
+<h3>Přechod mezi panely</h3>
+<p>Total Commander je rozdělen na levý a pravý panel, mezi kterými přecházíte Tabem. Při přechodu se ohlásí panel (levý nebo pravý), a pokud má panel otevřeno více záložek, také číslo aktivní záložky, potom položka, na které jste.</p>
+<h3>Výběr</h3>
+<p>V Total Commanderu se tradičně vybírá klávesou Insert. Protože Insert je ve výchozím stavu klávesou odečítače obrazovky, bylo to trochu nepohodlné. Naštěstí Total Commander umožňuje vybírat i mezerníkem, a to problém vyřešilo.</p>
+<p>Když na položce stisknete mezerník, uslyšíte "vybráno", a dalším stisknutím na stejné položce "nevybráno". Více položek vyberete jednoduše tak, že procházíte seznam šipkami a cestou mezerníkem vybíráte, co potřebujete. Na rozdíl od Průzkumníka Windows přitom nemusíte držet Control.</p>
+<p>Poznámka: mezerník na složce spočítá její velikost a zobrazí ji místo &lt;DIR&gt; ve sloupci velikosti v zobrazení Podrobnosti. U velkých složek to může trvat; vypnout to můžete v nabídce Konfigurace, Možnosti, stránka Funkce.</p>
+<p>Klávesa Insert neztratila svou funkci úplně: stisknutá dvakrát rychle stále vybírá, ale chová se trochu jinak než mezerník. Po výběru Insert automaticky přejde na další položku, takže uslyšíte například "Dokument 1.docx vybráno, Dokument 2.docx". Výběr složky Insertem nepočítá její velikost.</p>
+<p>Rozdíly mezi oběma klávesami jsou malé a ať zvolíte kteroukoli, neuděláte chybu. Insert se hodí, když vybíráte více souborů za sebou, protože se posouvá sám. Mezerník má výhodu, že ho stisknete jen jednou a snáz s ním zjistíte velikost složky. Je to jen věc zvyku.</p>
+<h3>Sloupce a podrobnosti</h3>
+<ul>
+<li>Alt+1 až Alt+9: sloupce za názvem, s nadpisem ze záhlaví, například "Velikost: 99". Sloupce odpovídají pořadí v Total Commanderu, takže fungují v každém zobrazení i s vašimi vlastními sloupci. V zobrazení Podrobnosti: Alt+1 velikost, Alt+2 datum a čas, Alt+3 atributy. Sloupec, který neexistuje: "Není k dispozici". Stisknuto dvakrát rychle: všechny údaje sloupců položky v přehledovém okně.</li>
+<li>Celý řádek položky s pozicí: klávesa odečítače obrazovky a šipka nahoru (Insert+šipka nahoru). Pokud používáte NVDA s rozložením klávesnice pro notebook: NVDA+L.</li>
+<li>Stavový řádek aktivního panelu (počet a velikost vybraných): s JAWS Insert+Page Down; s NVDA NVDA+End (v rozložení pro notebook NVDA+Shift+End). S NVDA: End je klávesa v bloku se šipkami, ne End na numerické klávesnici, protože klávesa NVDA s numerickým Endem je vlastní příkaz NVDA.</li>
+<li>Stavový řádek a volné místo druhého panelu, například pro kontrolu cíle před kopírováním: s JAWS Shift+Insert+Page Down; s NVDA NVDA+Shift+End. S NVDA v rozložení pro notebook tento příkaz nemá výchozí klávesu, protože NVDA+Shift+End je tam stavový řádek; přiřaďte mu vlastní v Možnosti, Klávesové příkazy, kategorie Total Commander.</li>
+<li>Alt+Shift+P: aktivní panel a jeho cesta, například "Levý panel, c:\Dokumenty". Stisknuto dvakrát rychle se cesta zkopíruje do schránky.</li>
+</ul>
+<h3>Zobrazení a řazení</h3>
+<p>V Total Commanderu můžete soubory a složky zobrazit a uspořádat mnoha způsoby. Všechny možnosti a jejich zkratky najdete v nabídce Zobrazit. Skripty a doplněk se jen starají o to, aby se každá volba správně vyslovila, názvy Commanderu.</p>
+<h3>Strom složek</h3>
+<p>Control+F8 zobrazí strom složek v aktivním panelu. Pohybujete se šipkami: šipka vpravo otevře zavřenou větev a šipka vlevo zavře otevřenou, jako v každém klasickém stromovém zobrazení.</p>
+<p>Alt+F10 otevře samostatné okno se stromem složek. Zde jsou všechny větve hned otevřené a nelze je zavírat; šipkami uslyšíte název složky a úroveň.</p>
+<h2>Záložky složek</h2>
+<p>Od verze 6.0 (2003) má Total Commander v panelech i záložky, jaké léta znáte z webových prohlížečů a dalších programů. To značně rozšiřuje možnosti: už nejste omezeni na dvě složky, levou a pravou, ale můžete jich mít v záložkách otevřeno téměř libovolně mnoho, což je pro intenzivnější práci velmi praktické.</p>
+<p>Kromě všech příkazů Commanderu pro záložky můžete se skripty nebo doplňkem používat i tyto zkratky:</p>
+<ul>
+<li>Control+1 až Control+9: přechod na záložku s tímto číslem. Stisknuto dvakrát rychle: uslyšíte i její cestu. Pokud stisknete Control+4 a máte otevřené jen tři záložky, uslyšíte "Není k dispozici".</li>
+<li>Control+Tab, Control+Shift+Tab: další a předchozí záložka, dokola.</li>
+<li>Alt+Shift+T: otevřená záložka, například "Karta 2 z 3", a její cesta. Stisknuto dvakrát rychle: nabídka záložek, kterou Total Commander jinak otevírá jen pravým tlačítkem myši.</li>
+</ul>
+<p>Zamčené záložky se poznají podle znaku * v názvu, proto tuto možnost v konfiguraci (Záložky) nevypínejte.</p>
+<p>Všechny operace se záložkami (otevření, zavření, přepnutí) se ohlašují.</p>
+<h3>Seznam záložek a historie složek</h3>
+<p>Control+Shift+A otevře seznam záložek a Alt+šipka dolů historii složek. Při otevření uslyšíte "Karty", resp. "Historie složek". Šipky čtou položku, i když je stejná jako předchozí. Enter položku otevře, Escape seznam zavře.</p>
+<ul>
+<li>Seznam záložek: položka a její pozice ve své části, například "Dokumenty, 2 z 4". Při vstupu do zavřených záložek uslyšíte nadpis Total Commanderu "Naposledy zavřené záložky", při návratu "Karty".</li>
+<li>Historie složek: horní část obsahuje nejnavštěvovanější složky s počtem návštěv. Spodní část obsahuje nedávné. Při přechodu mezi částmi uslyšíte "Nejnavštěvovanější", resp. "Nedávné". Pozice se neříká, protože historie je delší než okno.</li>
+</ul>
+<p>Klávesami Page Up a Page Down přeskakujete mezi skupinami v těchto seznamech.</p>
+<h2>Malé ovládací prvky</h2>
+<h3>Rychlé hledání</h3>
+<p>Rychlé hledání, podobné skoku podle prvního písmene v Průzkumníku Windows, spustíte tak, že začnete psát název hledané položky. Na rozdíl od Průzkumníka, kde na to máte dost málo času, se zde otevře pole pro zadání a nemusíte spěchat. Čím více znaků zadáte, tím méně položek v panelu zůstane. Escape zavře pole hledání a šipkami nahoru a dolů vyberete výsledek. Ze seznamu výsledků odejdete přes položku "..", Backspacem nebo Alt+šipka vlevo.</p>
+<h3>Příkazový řádek</h3>
+<p>Total Commander má vlastní příkazový řádek, takže nemusíte stále otevírat příkazový řádek Windows nebo PowerShell. Dostanete se do něj šipkou vlevo nebo vpravo a píšete nebo vkládáte do něj příkazy.</p>
+<p>Alt+F8: historie příkazového řádku.</p>
+<p>Při vstupu do Total Commanderu a při návratu z dialogu uslyšíte jen "Total Commander", ne celý titulek se jménem uživatele a držitelem licence. Obvyklý příkaz vašeho odečítače obrazovky pro titulek okna dává stále celý titulek.</p>
+<h2>Dialogy</h2>
+<p>Díky skriptům a doplňku se všechny dialogy (kopírování, balení, přenos FTP a další) čtou správně. Celý dialog přečtete Insert+B a souhrn průběhu kopírování Insert+Page Down v JAWS, resp. NVDA+End v NVDA.</p>
+<p>Během kopírování, přesouvání a odstraňování odečítač obrazovky sám každých 25 sekund řekne aktuální soubor a celkové procento.</p>
+<h2>Lister (F3)</h2>
+<ul>
+<li>Všechny příkazy a výsledky se vyslovují.</li>
+<li>Ke čtení textových souborů šipkami musí být zapnutý textový kurzor (F6 ho zapíná a vypíná).</li>
+<li>Pozice v souboru: Insert+Page Down v JAWS, NVDA+End v NVDA.</li>
+<li>Plus a minus zvětšují, resp. zmenšují písmo, s ohlášením a zvukem; Control+0 obnoví uloženou velikost písma.</li>
+</ul>
+<h2>Krátké návody</h2>
+<h3>Hromadné přejmenování</h3>
+<ol>
+<li>V panelu vyberte soubory, které chcete přejmenovat.</li>
+<li>Control+M otevře Hromadné přejmenování.</li>
+<li>Do pole "Maska přejmenování: Název souboru" zadejte novou podobu názvu. [N] je starý název, [C] počítadlo; například "Dovolená [C]" dá Dovolená 1, Dovolená 2 a tak dále.</li>
+<li>Podle potřeby do polí "Najít" a "Nahradit za" zadejte, co se má v názvech nahradit.</li>
+<li>Alt+Shift+V otevře přehled všech starých a nových názvů. Zkontrolujte je a Escapem se vraťte.</li>
+<li>Tabem přejděte na tlačítko Spustit a stiskněte Enter.</li>
+<li>Pokud nejste s výsledkem spokojeni, tlačítko Vrátit zpět vrátí původní názvy.</li>
+</ol>
+<h3>Synchronizace složek</h3>
+<ol>
+<li>V levém panelu otevřete jednu složku a v pravém druhou.</li>
+<li>V nabídce Příkazy zvolte Synchronizovat složky.</li>
+<li>Podle potřeby zaškrtněte Podsložky, Podle obsahu nebo Asymetricky.</li>
+<li>Stiskněte tlačítko Porovnat.</li>
+<li>Šipkami procházejte výsledky. U každého souboru uslyšíte, co se s ním stane, a mezerník akci změní.</li>
+<li>Alt+Shift+V otevře přehled: co se zkopíruje, odstraní nebo přeskočí, s čísly.</li>
+<li>Tlačítko Synchronizovat otevře dialog se směry kopírování; potvrzením začne synchronizace.</li>
+</ol>
+<h3>Porovnání obsahu souborů</h3>
+<ol>
+<li>Dejte kurzor na jeden soubor v levém panelu a na druhý v pravém, nebo vyberte dva soubory ve stejném panelu.</li>
+<li>V nabídce Soubor zvolte Porovnat podle obsahu.</li>
+<li>Uslyšíte oba soubory a počet rozdílů.</li>
+<li>Tlačítka Další rozdíl a Předchozí rozdíl vedou od rozdílu k rozdílu. S NVDA: uslyšíte řádek levého, pak pravého souboru. S JAWS: řádky uslyšíte jen v režimu úprav, mimo něj jen stavový řádek, protože tam nelze zjistit, který rozdíl je aktuální.</li>
+<li>Alt+Shift+V otevře přehled všech rozdílů s oběma řádky a tím, čím se řádek liší.</li>
+<li>Ke kopírování řádků z jedné strany na druhou zapněte Režim úprav, přejděte na řádek a zkopírujte ho tlačítkem "Kopírovat doprava -&gt;" nebo "Kopírovat doleva &lt;-". Změny se uloží při zavření okna.</li>
+</ol>
+<h2>Informace o systému (nabídka Příkazy)</h2>
+<ul>
+<li>S JAWS: Insert+B přečte okno a virtualizace okna v JAWS (Insert+Alt+W) ukáže všechny údaje.</li>
+<li>S NVDA: údaje vybrané záložky se čtou při otevření a při změně záložky, řádek po řádku, a Alt+Shift+V je ukáže ve virtuálním okně.</li>
+</ul>
+<h2>Známá omezení</h2>
+<p>Vytváření a úprava vlastních sloupců zatím nejsou k dispozici, protože klávesa Tab některá pole tohoto dialogu nedosáhne. Pokusíme se to vyřešit v některé z dalších verzí.</p>
+</body>
+</html>

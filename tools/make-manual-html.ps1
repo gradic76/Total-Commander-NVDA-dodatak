@@ -52,9 +52,16 @@ foreach ($file in $sources) {
     if ($list) { $out.Add("</$list>") }
     $html = @("<!DOCTYPE html>", "<html lang=""$lang"">", "<head>", "<meta charset=""utf-8"">",
         ("<title>" + (Inline $title) + "</title>"), "</head>", "<body>") + $out + @("</body>", "</html>")
-    $dir = Join-Path $root ("addon\doc\" + $lang)
-    [void][IO.Directory]::CreateDirectory($dir)
-    $target = Join-Path $dir "readme.html"
-    [IO.File]::WriteAllLines($target, [string[]]$html, $utf8)
-    "{0} -> {1}" -f $file.Name, $target.Substring($root.Length + 1)
+    # NVDA's own codes where they differ from the manuals' (Norwegian Bokmal nb_NO, simplified
+    # Chinese zh_CN): the add-on's help is looked up under NVDA's language code, so both are written.
+    $nvdaCodes = @{ nb = "nb_NO"; zh = "zh_CN" }
+    $folders = @($lang)
+    if ($nvdaCodes.ContainsKey($lang)) { $folders += $nvdaCodes[$lang] }
+    foreach ($folder in $folders) {
+        $dir = Join-Path $root ("addon\doc\" + $folder)
+        [void][IO.Directory]::CreateDirectory($dir)
+        $target = Join-Path $dir "readme.html"
+        [IO.File]::WriteAllLines($target, [string[]]$html, $utf8)
+        "{0} -> {1}" -f $file.Name, $target.Substring($root.Length + 1)
+    }
 }

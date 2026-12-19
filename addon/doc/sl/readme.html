@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<title>Blind Commander by Nemoviz</title>
+</head>
+<body>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Dodatek za JAWS in NVDA.</p>
+<h2>Preden začnete</h2>
+<p>Ta priročnik opisuje le to, kar skripti in dodatek spreminjajo ali dodajajo. Vse drugo v Total Commanderju deluje, kot je opisano v njegovi pomoči, vaš bralnik zaslona pa to bere sam.</p>
+<p>Imena in besedila, ki prihajajo iz Total Commanderja (imena plošč, naslovi stolpcev, imena prikazov), so izgovorjena v jeziku Total Commanderja. Primeri v tem priročniku so iz slovenskega Total Commanderja.</p>
+<h2>Pomoč v programu</h2>
+<ul>
+<li>Če uporabljate JAWS: Insert+F1 da pomoč za mesto, kjer ste (plošča, Lister, primerjava, sinhronizacija, seznam zavihkov). Insert+H da seznam tipk skriptov, Insert+F1, pritisnjena dvakrat hitro, pa odpre celoten priročnik. Insert+Q pove različico skriptov.</li>
+<li>Če uporabljate NVDA: pomoč dodatka se odpre iz upravitelja dodatkov. Vse tipke dodatka lahko spremenite v Nastavitve, Kretnje vnosa, kategorija Total Commander.</li>
+</ul>
+<h2>Uvod in osnove</h2>
+<p>Total Commander, ki se je do leta 2002 imenoval Windows Commander, je nastal kot različica Norton Commanderja za Windows. Norton Commander je bil vmesnik za DOS, ki je olajšal delo v ukazni vrstici, in v času DOS-a, celo zgodnjih Windows 3.x, skoraj ni bilo računalnika brez njega. Z Windows 95 in poznejšimi različicami je izgubil smisel, saj je imel določene omejitve. Symantec je izdal Norton Commander 95, vendar je bil zelo počasen in okoren in se ni prijel. Medtem je švicarski programer Christian Ghisler leta 1993 začel razvijati Windows Commander, ki ga je pozneje zaradi besede "Windows" v imenu preimenoval v Total Commander. Pri delu se je izkazal za boljšega in zmogljivejšega, uporabniki so ga sprejeli in se razvija še danes. Več na www.ghisler.com.</p>
+<p>Osnovno načelo je, da imate hkrati odprti dve plošči, levo in desno. Vsaka kaže mapo na vašem disku, na primer C:\Windows in D:\Dokumenti. S tipkovnimi bližnjicami lahko med ploščama izvajate celo vrsto opravil z datotekami in mapami. Poleg običajnih opravil lahko pakirate, torej arhivirate, in razpakirate najpogostejše oblike, kot so .zip, .rar in .7z, ne da bi imeli nameščene te programe, saj jih Commander podpira sam.</p>
+<p>Poleg tega ponuja zelo zmogljivo sočasno preimenovanje, sinhronizacijo map, primerjavo datotek po vsebini, odjemalca FTP, delo z omrežjem in še kaj. In ne nazadnje lahko v Total Commanderju naredite svoj meni Start, popolnoma po svojih željah, tako da menija Start v Windows sploh ne potrebujete.</p>
+<p>Na uradni strani najdete tudi veliko vtičnikov, ki dodatno razširijo zmožnosti, a to prepuščamo vam.</p>
+<h3>Najpogostejša opravila in njihove bližnjice</h3>
+<ul>
+<li>Tab: preklapljanje med ploščama</li>
+<li>Alt+F1 in Alt+F2: menjava pogona v levi oziroma desni plošči</li>
+<li>F5: kopiranje</li>
+<li>F6: premikanje</li>
+<li>F7: nova mapa</li>
+<li>F8 ali Delete: brisanje</li>
+<li>Shift+F5: kopija datoteke ali mape na istem mestu pod novim imenom</li>
+<li>Shift+F6: preimenovanje</li>
+<li>Alt+F5: izdelava arhiva</li>
+<li>Alt+F6: razpakiranje arhiva</li>
+<li>F2: osvežitev plošče</li>
+<li>F3: ogled (Lister)</li>
+<li>F4: urejanje (besedilne datoteke, privzeto v Beležnici)</li>
+</ul>
+<p>Total Commander pokrije skoraj vse funkcije s tipkovnimi bližnjicami in vse jih najdete v njegovi uradni pomoči. Zgornje je čisti minimum, da se znajdete, če s Total Commanderjem šele začenjate.</p>
+<p>Večina dela teh skriptov za JAWS in tega dodatka za NVDA je v tem, da se vse okoli plošč, vsa pogovorna okna in dodatna okna pravilno berejo in da so vsi njihovi podatki dostopni, da veste, kaj počnete. Ker ima Commander res odlično pokritost z bližnjicami, skripti dodajo malo svojih: le tisto, kar je bilo treba dodati poleg Commanderja in običajnih ukazov bralnika zaslona.</p>
+<p>Več v nadaljevanju.</p>
+<h2>Plošči z datotekami</h2>
+<h3>Premikanje</h3>
+<ul>
+<li>S puščicama gor in dol se premikate po datotekah in mapah.</li>
+<li>Element ".." vodi nazaj v nadrejeno mapo, slišite pa tudi, kam vodi, na primer ".. Dokumenti".</li>
+<li>F2 in Control+R osvežita ploščo, s kratkim zvokom.</li>
+</ul>
+<h3>Prehod med ploščama</h3>
+<p>Total Commander je razdeljen na levo in desno ploščo, med katerima prehajate s tipko Tab. Ob prehodu se najavi plošča (leva ali desna), in če ima plošča odprtih več zavihkov, tudi številka dejavnega zavihka, nato element, na katerem ste.</p>
+<h3>Označevanje</h3>
+<p>V Total Commanderju se tradicionalno označuje s tipko Insert. Ker je Insert privzeto tipka bralnika zaslona, je bilo to nekoliko nerodno. Na srečo Total Commander omogoča označevanje tudi s preslednico, kar je rešilo težavo.</p>
+<p>Ko na elementu pritisnete preslednico, slišite "izbrano", ob ponovnem pritisku na istem elementu pa "ni izbrano". Več elementov označite preprosto tako, da se po seznamu premikate s puščicami in sproti s preslednico označite, kar potrebujete. Za razliko od Raziskovalca v Windows vam pri tem ni treba držati tipke Control.</p>
+<p>Opomba: preslednica na mapi izračuna njeno velikost in jo prikaže namesto &lt;DIR&gt; v stolpcu velikosti v prikazu Polni prikaz. Pri velikih mapah lahko to traja; izklopite ga lahko v meniju Nastavitve, Možnosti, stran Operacije.</p>
+<p>Tipka Insert ni povsem izgubila svoje funkcije: pritisnjena dvakrat hitro še vedno označuje, vendar se obnaša nekoliko drugače od preslednice. Po označitvi Insert samodejno preide na naslednji element, tako da slišite na primer "Dokument 1.docx izbrano, Dokument 2.docx". Označevanje mape z Insertom ne izračuna njene velikosti.</p>
+<p>Razlike med tipkama so majhne in katero koli izberete, ne boste zgrešili. Insert je priročen, ko označujete več datotek zaporedoma, ker se sam premakne navzdol. Preslednica ima prednost, da jo pritisnete le enkrat in z njo laže pridete do velikosti mape. Gre le za navado.</p>
+<h3>Stolpci in podrobnosti</h3>
+<ul>
+<li>Alt+1 do Alt+9: stolpci za imenom, z naslovom iz glave, na primer "Velikost: 99". Stolpci sledijo vrstnemu redu v Total Commanderju, zato delujejo v vsakem prikazu in z vašimi lastnimi stolpci. V polnem prikazu: Alt+1 velikost, Alt+2 datum in čas, Alt+3 atributi. Stolpec, ki ne obstaja: "Ni na voljo". Pritisnjeno dvakrat hitro: vsi podatki stolpcev elementa v preglednem oknu.</li>
+<li>Cela vrstica elementa s položajem: tipka bralnika zaslona in puščica gor (Insert+puščica gor). Če uporabljate NVDA s postavitvijo tipkovnice za prenosnik: NVDA+L.</li>
+<li>Vrstica stanja dejavne plošče (število in velikost označenih): z JAWS Insert+Page Down; z NVDA NVDA+End (v postavitvi za prenosnik NVDA+Shift+End). Z NVDA: End je tipka v bloku s puščicami, ne End na številčnici, saj je tipka NVDA z End na številčnici NVDA-jev lasten ukaz.</li>
+<li>Vrstica stanja in prosti prostor druge plošče, na primer za preverjanje cilja pred kopiranjem: z JAWS Shift+Insert+Page Down; z NVDA NVDA+Shift+End. Z NVDA v postavitvi za prenosnik ta ukaz nima privzete tipke, ker je tam NVDA+Shift+End vrstica stanja; dodelite mu svojo v Nastavitve, Kretnje vnosa, kategorija Total Commander.</li>
+<li>Alt+Shift+P: dejavna plošča in njena pot, na primer "Leva plošča, c:\Dokumenti". Pritisnjeno dvakrat hitro se pot kopira v odložišče.</li>
+</ul>
+<h3>Prikazi in razvrščanje</h3>
+<p>V Total Commanderju lahko datoteke in mape prikažete in razvrstite na več načinov. Vse možnosti in njihove bližnjice najdete v meniju Prikaz. Skripti in dodatek le poskrbijo, da je vsaka izbira pravilno izgovorjena, z imeni Commanderja.</p>
+<h3>Drevo map</h3>
+<p>Control+F8 prikaže drevo map v dejavni plošči. Premikate se s puščicami: puščica desno odpre zaprto vejo, puščica levo pa zapre odprto, kot v vsakem klasičnem drevesnem prikazu.</p>
+<p>Alt+F10 odpre ločeno okno z drevesom map. Tu so vse veje takoj odprte in se ne dajo zapreti; s puščicami slišite ime mape in raven.</p>
+<h2>Zavihki map</h2>
+<p>Od različice 6.0 (2003) ima Total Commander v ploščah tudi zavihke, kakršne že leta poznate iz spletnih brskalnikov in drugih programov. To močno razširi možnosti: niste več omejeni na dve mapi, levo in desno, temveč jih imate lahko v zavihkih odprtih skoraj poljubno veliko, kar je za intenzivnejše delo zelo praktično.</p>
+<p>Poleg vseh ukazov Commanderja za zavihke lahko s skripti ali dodatkom uporabljate tudi te bližnjice:</p>
+<ul>
+<li>Control+1 do Control+9: prehod na zavihek s to številko. Pritisnjeno dvakrat hitro: slišite tudi njegovo pot. Če pritisnete Control+4, imate pa odprte le tri zavihke, slišite "Ni na voljo".</li>
+<li>Control+Tab, Control+Shift+Tab: naslednji in prejšnji zavihek, v krogu.</li>
+<li>Alt+Shift+T: odprti zavihek, na primer "Zavihek 2 od 3", in njegova pot. Pritisnjeno dvakrat hitro: meni zavihkov, ki ga Total Commander sicer odpre le z desnim gumbom miške.</li>
+</ul>
+<p>Zaklenjene zavihke prepoznate po znaku * v imenu, zato te možnosti v nastavitvah (Zavihki map) ne izklapljajte.</p>
+<p>Vsa opravila z zavihki (odpiranje, zapiranje, preklapljanje) se najavijo.</p>
+<h3>Seznam zavihkov in zgodovina map</h3>
+<p>Control+Shift+A odpre seznam zavihkov, Alt+puščica dol pa zgodovino map. Ob odprtju slišite "Zavihki" oziroma "Zgodovina map". Puščice berejo element, tudi ko je enak prejšnjemu. Enter odpre element, Escape zapre seznam.</p>
+<ul>
+<li>Seznam zavihkov: element in njegov položaj v svojem delu, na primer "Dokumenti, 2 od 4". Ob vstopu v zaprte zavihke slišite napis Total Commanderja "Trenutno zaprti zavihki", ob vrnitvi pa "Zavihki".</li>
+<li>Zgodovina map: zgornji del vsebuje najpogosteje obiskane mape s številom obiskov. Spodnji del vsebuje nedavne. Ob prehodu med deloma slišite "Najpogosteje obiskane" oziroma "Nedavne". Položaj se ne izgovori, ker je zgodovina daljša od okna.</li>
+</ul>
+<p>S tipkama Page Up in Page Down skačete med skupinami v teh seznamih.</p>
+<h2>Majhni kontrolniki</h2>
+<h3>Hitro iskanje</h3>
+<p>Hitro iskanje, podobno skoku po prvi črki v Raziskovalcu v Windows, začnete tako, da začnete tipkati ime iskanega elementa. Za razliko od Raziskovalca, kjer imate za to precej malo časa, se tu odpre polje za vnos in vam se ni treba muditi. Več znakov kot vnesete, manj elementov ostane v plošči. Escape zapre polje za iskanje, s puščicama gor in dol pa izberete rezultat. S seznama rezultatov odidete prek elementa "..", s tipko Backspace ali z Alt+puščica levo.</p>
+<h3>Ukazna vrstica</h3>
+<p>Total Commander ima svojo ukazno vrstico, zato vam ni treba ves čas odpirati ukazne vrstice Windows ali PowerShella. Do nje pridete s puščico levo ali desno in vanjo tipkate ali lepite ukaze.</p>
+<p>Alt+F8: zgodovina ukazne vrstice.</p>
+<p>Ob vstopu v Total Commander in vrnitvi iz pogovornega okna slišite le "Total Commander", ne celotnega naslova z uporabniškim imenom in imetnikom licence. Običajni ukaz vašega bralnika zaslona za naslov okna še vedno da celoten naslov.</p>
+<h2>Pogovorna okna</h2>
+<p>Zahvaljujoč skriptom in dodatku se vsa pogovorna okna (kopiranje, pakiranje, prenos FTP in druga) pravilno berejo. Celotno pogovorno okno preberete z Insert+B, povzetek napredka kopiranja pa z Insert+Page Down v JAWS oziroma NVDA+End v NVDA.</p>
+<p>Med kopiranjem, premikanjem in brisanjem bralnik zaslona vsakih 25 sekund sam pove trenutno datoteko in skupni odstotek.</p>
+<h2>Lister (F3)</h2>
+<ul>
+<li>Vsi ukazi in rezultati se izgovorijo.</li>
+<li>Za branje besedilnih datotek s puščicami mora biti besedilni kazalec vklopljen (F6 ga vklopi in izklopi).</li>
+<li>Položaj v datoteki: Insert+Page Down v JAWS, NVDA+End v NVDA.</li>
+<li>Plus in minus povečata oziroma zmanjšata pisavo, z najavo in zvokom; Control+0 povrne shranjeno velikost.</li>
+</ul>
+<h2>Kratka navodila</h2>
+<h3>Sočasno preimenovanje</h3>
+<ol>
+<li>V plošči označite datoteke, ki jih želite preimenovati.</li>
+<li>Control+M odpre Sočasno preimenovanje več datotek.</li>
+<li>V polje "Maska preimenovanja: ime datoteke" vnesite novo obliko imena. [N] je staro ime, [C] števec; na primer "Počitnice [C]" da Počitnice 1, Počitnice 2 in tako naprej.</li>
+<li>Po potrebi v polji "Poišči" in "Zamenjaj z" vnesite, kaj naj se v imenih zamenja.</li>
+<li>Alt+Shift+V odpre pregled vseh starih in novih imen. Preverite jih in se z Escape vrnite.</li>
+<li>S tipko Tab pojdite do gumba Začni in pritisnite Enter.</li>
+<li>Če z rezultatom niste zadovoljni, gumb Prekliči povrne prejšnja imena.</li>
+</ol>
+<h3>Sinhronizacija map</h3>
+<ol>
+<li>V levi plošči odprite eno mapo, v desni pa drugo.</li>
+<li>V meniju Ukazi izberite Sinhroniziraj mape.</li>
+<li>Po želji označite Podmape, po vsebini ali Nesimetrično.</li>
+<li>Pritisnite gumb Primerjaj.</li>
+<li>Po rezultatih se premikajte s puščicami. Pri vsaki datoteki slišite, kaj se bo z njo zgodilo, preslednica pa spremeni dejanje.</li>
+<li>Alt+Shift+V odpre pregled: kaj bo kopirano, izbrisano ali preskočeno, s številkami.</li>
+<li>Gumb Sinhroniziraj odpre pogovorno okno s smermi kopiranja; s potrditvijo se sinhronizacija začne.</li>
+</ol>
+<h3>Primerjava vsebine datotek</h3>
+<ol>
+<li>Postavite kazalec na eno datoteko v levi plošči in na drugo v desni ali označite dve datoteki v isti plošči.</li>
+<li>V meniju Datoteka izberite Primerjaj po vsebini.</li>
+<li>Slišite obe datoteki in število razlik.</li>
+<li>Gumba Naslednja razlika in Prejšnja razlika vodita od razlike do razlike. Z NVDA: slišite vrstico leve, nato desne datoteke. Z JAWS: vrstice slišite le v urejevalnem načinu, zunaj njega le vrstico stanja, ker tam ni mogoče vedeti, katera razlika je trenutna.</li>
+<li>Alt+Shift+V odpre pregled vseh razlik z obema vrsticama in tem, v čem se vrstica razlikuje.</li>
+<li>Za kopiranje vrstic z ene strani na drugo vklopite Urejevalni način, pojdite na vrstico in jo kopirajte z gumbom "Kopiraj -&gt;" ali "Kopiraj &lt;-". Spremembe se shranijo ob zaprtju okna.</li>
+</ol>
+<h2>Informacije o sistemu (meni Ukazi)</h2>
+<ul>
+<li>Z JAWS: Insert+B prebere okno, virtualizacija okna v JAWS (Insert+Alt+W) pa pokaže vse podatke.</li>
+<li>Z NVDA: podatki izbranega zavihka se preberejo ob odprtju in ob menjavi zavihka, vrstico za vrstico, Alt+Shift+V pa jih pokaže v navideznem oknu.</li>
+</ul>
+<h2>Znane omejitve</h2>
+<p>Izdelava in urejanje lastnih stolpcev še nista mogoča, ker tipka Tab ne doseže nekaterih polj tega pogovornega okna. To bomo poskušali rešiti v eni od naslednjih različic.</p>
+</body>
+</html>

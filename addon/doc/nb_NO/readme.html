@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<title>Blind Commander by Nemoviz</title>
+</head>
+<body>
+<h1>Blind Commander by Nemoviz</h1>
+<p>Tillegg for JAWS og NVDA.</p>
+<h2>Før du begynner</h2>
+<p>Denne veiledningen beskriver bare det skriptene og tillegget endrer eller legger til. Alt annet i Total Commander fungerer slik hjelpen beskriver, og skjermleseren din leser det selv.</p>
+<p>Navn og tekster som kommer fra Total Commander (navn på panelene, kolonneoverskrifter, navn på visninger), uttales på Total Commanders språk. Eksemplene i denne veiledningen er fra norsk Total Commander.</p>
+<h2>Hjelp i programmet</h2>
+<ul>
+<li>Hvis du bruker JAWS: Insert+F1 gir hjelp for stedet du er (panel, Lister, sammenligning, synkronisering, listen over faner). Insert+H gir listen over skripttaster, og Insert+F1 trykket to ganger raskt åpner hele veiledningen. Insert+Q sier skriptenes versjon.</li>
+<li>Hvis du bruker NVDA: tilleggets hjelp åpnes fra tilleggsbehandlingen. Alle tilleggets taster kan endres under Preferanser, Inndatagester, kategorien Total Commander.</li>
+</ul>
+<h2>Innledning og grunnlag</h2>
+<p>Total Commander, som fram til 2002 het Windows Commander, oppsto som en Windows-utgave av Norton Commander for DOS. Norton Commander var et DOS-grensesnitt som gjorde arbeidet på kommandolinjen enklere, og i DOS-tiden, ja selv under de tidlige Windows 3.x, fantes det knapt en datamaskin uten den. Med Windows 95 og senere utgaver mistet den sin mening fordi den hadde visse begrensninger. Symantec ga ut Norton Commander 95, men den var svært treg og tung og slo aldri an. I mellomtiden begynte den sveitsiske programmereren Christian Ghisler i 1993 å utvikle Windows Commander, som han senere ga nytt navn, Total Commander, på grunn av ordet "Windows" i navnet. I praksis viste den seg bedre og mer kapabel, brukerne tok den i bruk, og den utvikles fortsatt i dag. Les mer på www.ghisler.com.</p>
+<p>Grunnprinsippet er at du har to paneler åpne samtidig, venstre og høyre. Hvert viser en mappe på disken din, for eksempel C:\Windows og D:\Dokumenter. Med hurtigtaster kan du utføre en lang rekke handlinger med filer og mapper mellom de to panelene. I tillegg til de vanlige handlingene kan du pakke, altså arkivere, og pakke ut de vanligste formatene som .zip, .rar og .7z uten å ha programmene installert, fordi Commander selv støtter dem.</p>
+<p>Den tilbyr også en svært kraftig omdøping av flere filer, synkronisering av mapper, sammenligning av filer etter innhold, en FTP-klient, nettverkstilgang og mer. Og sist, men ikke minst, kan du i Total Commander lage din egen Start-meny helt etter ønske, så du slett ikke trenger Windows' Start-meny.</p>
+<p>På det offisielle nettstedet finner du også mange programtillegg som utvider funksjonene, men det overlater vi til deg.</p>
+<h3>De vanligste handlingene og hurtigtastene deres</h3>
+<ul>
+<li>Tab: bytt mellom panelene</li>
+<li>Alt+F1 og Alt+F2: bytt stasjon i venstre eller høyre panel</li>
+<li>F5: kopier</li>
+<li>F6: flytt</li>
+<li>F7: ny mappe</li>
+<li>F8 eller Delete: slett</li>
+<li>Shift+F5: kopi av en fil eller mappe på samme sted under et nytt navn</li>
+<li>Shift+F6: gi nytt navn</li>
+<li>Alt+F5: lag et arkiv</li>
+<li>Alt+F6: pakk ut et arkiv</li>
+<li>F2: oppdater panelet</li>
+<li>F3: vis (Lister)</li>
+<li>F4: rediger (tekstfiler, som standard i Notisblokk)</li>
+</ul>
+<p>Total Commander dekker nesten alle funksjoner med hurtigtaster, og du finner dem alle i den offisielle hjelpen. Listen over er det minste du trenger for å finne fram hvis du nettopp har begynt med Total Commander.</p>
+<p>Det meste av arbeidet i disse JAWS-skriptene og dette NVDA-tillegget går ut på at alt rundt panelene, alle dialoger og ekstra vinduer leses riktig og at all informasjonen deres er tilgjengelig, så du vet hva du gjør. Siden Commander har virkelig gode hurtigtaster, legger skriptene bare til noen få egne: bare det som måtte legges til utover Commanders og skjermleserens vanlige kommandoer.</p>
+<p>Mer om det nedenfor.</p>
+<h2>Filpaneler</h2>
+<h3>Bevegelse</h3>
+<ul>
+<li>Med pil opp og pil ned beveger du deg gjennom filer og mapper.</li>
+<li>Elementet ".." fører tilbake til overordnet mappe, og du hører også hvor det fører, for eksempel ".. Dokumenter".</li>
+<li>F2 og Ctrl+R oppdaterer panelet med en kort lyd.</li>
+</ul>
+<h3>Bytte mellom panelene</h3>
+<p>Total Commander er delt i et venstre og et høyre panel, som du bytter mellom med Tab. Når du bytter, sies panelet (venstre eller høyre), og hvis panelet har flere faner åpne, også nummeret på den aktive fanen, deretter elementet du står på.</p>
+<h3>Merking</h3>
+<p>I Total Commander merker man tradisjonelt med Insert-tasten. Siden Insert som standard er skjermleserens tast, var det litt tungvint. Heldigvis kan Total Commander også merke med mellomromstasten, og det løste problemet.</p>
+<p>Når du trykker mellomrom på et element, hører du "valgt", og et nytt trykk på samme element gir "ikke valgt". Flere elementer merker du ganske enkelt ved å gå gjennom listen med piltastene og underveis merke det du trenger med mellomrom. I motsetning til Windows Utforsker trenger du ikke holde Ctrl nede.</p>
+<p>Merk: mellomrom på en mappe beregner mappens størrelse og viser den i stedet for &lt;DIR&gt; i størrelseskolonnen i visningen Full info. For store mapper kan det ta tid; du kan slå det av i menyen Konfigurasjon, Generelt, siden Handling.</p>
+<p>Insert-tasten har ikke helt mistet sin rolle: trykket to ganger raskt merker den fortsatt, men oppfører seg litt annerledes enn mellomrom. Etter merkingen går Insert automatisk videre til neste element, så du hører for eksempel "Dokument 1.docx valgt, Dokument 2.docx". Merking av en mappe med Insert beregner ikke størrelsen.</p>
+<p>Forskjellene mellom de to tastene er små, og uansett hvilken du velger, går du ikke feil. Insert er praktisk når du merker flere filer etter hverandre, fordi den går videre selv. Mellomrom har den fordelen at du bare trykker én gang og lettere får mappens størrelse. Det er bare en vanesak.</p>
+<h3>Kolonner og detaljer</h3>
+<ul>
+<li>Alt+1 til Alt+9: kolonnene etter navnet, med overskriften fra kolonnehodet, for eksempel "Størrelse: 99". Kolonnene følger rekkefølgen i Total Commander, så de virker i enhver visning og med dine egne kolonner. I visningen Full info: Alt+1 størrelse, Alt+2 dato og klokkeslett, Alt+3 attributter. En kolonne som ikke finnes: "Ikke tilgjengelig". Trykket to ganger raskt: alle elementets kolonnedata i et oversiktsvindu.</li>
+<li>Hele elementets rad med posisjon: skjermlesertasten og pil opp (Insert+pil opp). Hvis du bruker NVDA med tastaturoppsettet for bærbar: NVDA+L.</li>
+<li>Statuslinjen for det aktive panelet (antall og størrelse på merkede): med JAWS Insert+Page Down; med NVDA NVDA+End (i oppsettet for bærbar NVDA+Shift+End). Med NVDA: End er tasten i blokken med piltastene, ikke End på det numeriske tastaturet, fordi NVDA-tasten med numerisk End er NVDAs egen kommando.</li>
+<li>Statuslinjen og ledig plass i det andre panelet, for eksempel for å sjekke målet før kopiering: med JAWS Shift+Insert+Page Down; med NVDA NVDA+Shift+End. Med NVDA i oppsettet for bærbar har denne kommandoen ingen standardtast, fordi NVDA+Shift+End der er statuslinjen; tildel den din egen under Preferanser, Inndatagester, kategorien Total Commander.</li>
+<li>Alt+Shift+P: det aktive panelet og stien, for eksempel "Venstre panel, c:\Dokumenter". Trykket to ganger raskt kopieres stien til utklippstavlen.</li>
+</ul>
+<h3>Visninger og sortering</h3>
+<p>I Total Commander kan du vise og ordne filer og mapper på mange måter. Alle mulighetene og hurtigtastene deres finner du i menyen Vis. Skriptene og tillegget sørger bare for at hvert valg uttales riktig, med Commanders egne navn.</p>
+<h3>Mappetre</h3>
+<p>Ctrl+F8 viser mappetreet i det aktive panelet. Du beveger deg med piltastene: pil høyre åpner en lukket gren, og pil venstre lukker en åpen, som i enhver klassisk trevisning.</p>
+<p>Alt+F10 åpner et eget vindu med mappetreet. Her er alle grener åpne fra start og kan ikke lukkes; med piltastene hører du mappens navn og nivå.</p>
+<h2>Mappefaner</h2>
+<p>Siden versjon 6.0 (2003) har Total Commander også faner i panelene, slik du i årevis har kjent dem fra nettlesere og andre programmer. Det utvider mulighetene betydelig: du er ikke lenger begrenset til to mapper, venstre og høyre, men kan ha nesten så mange åpne i faner du vil, noe som er svært praktisk ved mer intensivt arbeid.</p>
+<p>I tillegg til alle Commanders kommandoer for faner kan du med skriptene eller tillegget også bruke disse hurtigtastene:</p>
+<ul>
+<li>Ctrl+1 til Ctrl+9: bytt til fanen med det nummeret. Trykket to ganger raskt: du hører også stien. Hvis du trykker Ctrl+4 og bare har tre faner åpne, hører du "Ikke tilgjengelig".</li>
+<li>Ctrl+Tab, Ctrl+Shift+Tab: neste og forrige fane, i ring.</li>
+<li>Alt+Shift+T: den åpne fanen, for eksempel "Fane 2 av 3", og stien. Trykket to ganger raskt: fanemenyen, som Total Commander ellers bare åpner med høyreklikk.</li>
+</ul>
+<p>Låste faner kjennes på tegnet * i navnet, så ikke slå av den innstillingen i konfigurasjonen (Mappefaner).</p>
+<p>Alle handlinger med faner (åpne, lukke, bytte) sies.</p>
+<h3>Listen over faner og mappehistorikken</h3>
+<p>Ctrl+Shift+A åpner listen over faner, og Alt+pil ned mappehistorikken. Når de åpnes, hører du "Faner" eller "Mappehistorikk". Piltastene leser elementet, også når det er det samme som det forrige. Enter åpner elementet, og Escape lukker listen.</p>
+<ul>
+<li>Listen over faner: elementet og posisjonen i sin del, for eksempel "Dokumenter, 2 av 4". Når du går inn i de lukkede fanene, hører du Total Commanders overskrift "Nylig lukkede faner", og når du går tilbake, "Faner".</li>
+<li>Mappehistorikk: den øverste delen inneholder de mest besøkte mappene med antall besøk. Den nederste delen inneholder de nylige. Når du går mellom delene, hører du "Mest besøkte" eller "Nylige". Posisjonen sies ikke, fordi historikken er lengre enn vinduet.</li>
+</ul>
+<p>Med Page Up og Page Down hopper du mellom gruppene i disse listene.</p>
+<h2>Små kontroller</h2>
+<h3>Hurtigsøk</h3>
+<p>Hurtigsøket, som ligner hoppet etter første bokstav i Windows Utforsker, starter når du begynner å skrive navnet på elementet du leter etter. I motsetning til Utforsker, der du har ganske kort tid, åpnes her et redigeringsfelt, og du trenger ikke skynde deg. Jo flere tegn du skriver, jo færre elementer blir igjen i panelet. Escape lukker søkefeltet, og med pil opp og pil ned velger du et resultat. Du forlater resultatlisten via elementet "..", med Backspace eller med Alt+pil venstre.</p>
+<h3>Kommandolinje</h3>
+<p>Total Commander har sin egen kommandolinje, så du ikke hele tiden trenger å åpne Windows' ledetekst eller PowerShell. Du kommer dit med pil venstre eller høyre og skriver eller limer inn kommandoer der.</p>
+<p>Alt+F8: kommandolinjens historikk.</p>
+<p>Når du går inn i Total Commander og kommer tilbake fra en dialog, hører du bare "Total Commander", ikke hele tittelen med brukernavn og lisensinnehaver. Skjermleserens vanlige kommando for vindustittelen gir fortsatt hele tittelen.</p>
+<h2>Dialoger</h2>
+<p>Takket være skriptene og tillegget leses alle dialoger (kopiering, pakking, FTP-overføring og andre) riktig. En hel dialog leser du med Insert+B, og et sammendrag av kopieringens framdrift med Insert+Page Down i JAWS eller NVDA+End i NVDA.</p>
+<p>Under kopiering, flytting og sletting sier skjermleseren av seg selv hvert 25. sekund gjeldende fil og samlet prosent.</p>
+<h2>Lister (F3)</h2>
+<ul>
+<li>Alle kommandoer og resultater uttales.</li>
+<li>For å lese tekstfiler med piltastene må tekstmarkøren være slått på (F6 slår den av og på).</li>
+<li>Posisjonen i filen: Insert+Page Down i JAWS, NVDA+End i NVDA.</li>
+<li>Pluss og minus gjør skriften større eller mindre, med melding og lyd; Ctrl+0 gjenoppretter den lagrede størrelsen.</li>
+</ul>
+<h2>Korte veiledninger</h2>
+<h3>Døp om flere filer</h3>
+<ol>
+<li>Merk filene du vil gi nytt navn i panelet.</li>
+<li>Ctrl+M åpner Døp om flere filer.</li>
+<li>Skriv den nye formen på navnet i feltet "Omdøpingsmaske: filnavn". [N] er det gamle navnet, [C] en teller; for eksempel gir "Ferie [C]" Ferie 1, Ferie 2 og så videre.</li>
+<li>Skriv om nødvendig i feltene "Søk etter" og "Erstatt med" hva som skal byttes ut i navnene.</li>
+<li>Alt+Shift+V åpner en oversikt over alle gamle og nye navn. Sjekk dem, og gå tilbake med Escape.</li>
+<li>Gå med Tab til knappen Start!, og trykk Enter.</li>
+<li>Hvis du ikke er fornøyd med resultatet, henter knappen Angre tilbake de gamle navnene.</li>
+</ol>
+<h3>Synkronisere mapper</h3>
+<ol>
+<li>Åpne én mappe i venstre panel og en annen i høyre.</li>
+<li>Velg Synkronisere map i menyen Kommandoer.</li>
+<li>Kryss av for Undermapper, Etter innhold eller Asymetrisk etter behov.</li>
+<li>Trykk knappen Sammenligne.</li>
+<li>Gå gjennom resultatene med piltastene. Ved hver fil hører du hva som vil skje med den, og mellomrom endrer handlingen.</li>
+<li>Alt+Shift+V åpner en oversikt: hva som kopieres, slettes eller hoppes over, med tallene.</li>
+<li>Synkroniseringsknappen åpner en dialog med kopiretningene; når du bekrefter, starter synkroniseringen.</li>
+</ol>
+<h3>Sammenligne filer etter innhold</h3>
+<ol>
+<li>Still markøren på én fil i venstre panel og den andre i høyre, eller merk to filer i samme panel.</li>
+<li>Velg Sammenlign etter innhold i menyen Fil.</li>
+<li>Du hører begge filene og antall forskjeller.</li>
+<li>Knappene Neste forskjell og Forrige forskjell fører fra forskjell til forskjell. Med NVDA: du hører linjen fra venstre, deretter fra høyre fil. Med JAWS: linjene høres bare i modusen Rediger, og utenfor den bare statuslinjen, fordi man der ikke kan vite hvilken forskjell som er den gjeldende.</li>
+<li>Alt+Shift+V åpner en oversikt over alle forskjeller med begge linjene og det linjen skiller seg i.</li>
+<li>For å kopiere linjer fra den ene siden til den andre slår du på Rediger, går til linjen og kopierer den med "Kopier -&gt;" eller "Kopier &lt;-". Endringene lagres når vinduet lukkes.</li>
+</ol>
+<h2>Systeminformasjon (menyen Kommandoer)</h2>
+<ul>
+<li>Med JAWS: Insert+B leser vinduet, og JAWS' vindusvirtualisering (Insert+Alt+W) viser alle dataene.</li>
+<li>Med NVDA: dataene for den valgte fanen leses ved åpning og ved bytte av fane, linje for linje, og Alt+Shift+V viser dem i et virtuelt vindu.</li>
+</ul>
+<h2>Kjente begrensninger</h2>
+<p>Oppretting og redigering av egne kolonner er ennå ikke mulig, fordi Tab-tasten ikke når noen av feltene i den dialogen. Vi prøver å løse det i en senere versjon.</p>
+</body>
+</html>
